@@ -1,0 +1,25 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ombraNigro" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b2e" />
+      <stop offset="55%" stop-color="#11101a" />
+      <stop offset="100%" stop-color="#07070b" />
+    </linearGradient>
+    <linearGradient id="espectreVerd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bef264" />
+      <stop offset="55%" stop-color="#84cc16" />
+      <stop offset="100%" stop-color="#3f6212" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#ombraNigro)" stroke="#050508" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#espectreVerd)" stroke-width="1.6" opacity="0.85" />
+
+  
+  <circle cx="120" cy="166" r="56" fill="none" stroke="url(#espectreVerd)" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.7" />
+  <path d="M 120 114 C 154 114, 168 144, 152 172 C 138 196, 102 192, 98 168 C 95 150, 112 138, 126 144 C 136 148, 138 162, 128 168" fill="none" stroke="url(#espectreVerd)" stroke-width="2.2" stroke-linecap="round" />
+
+  
+  <path d="M 120 202 C 134 214, 132 234, 120 242 C 108 234, 106 214, 120 202 Z" fill="url(#espectreVerd)" opacity="0.85" />
+  <circle cx="120" cy="226" r="4" fill="#ecfccb" />
+</svg>

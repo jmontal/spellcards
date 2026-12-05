@@ -1,0 +1,30 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsMorat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#26133a" />
+      <stop offset="100%" stop-color="#11071c" />
+    </linearGradient>
+    <linearGradient id="orMorat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dca1" />
+      <stop offset="100%" stop-color="#b88435" />
+    </linearGradient>
+    <radialGradient id="gemmaMorada" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e0aaff" />
+      <stop offset="55%" stop-color="#9d4edd" />
+      <stop offset="100%" stop-color="#3c096c" />
+    </radialGradient>
+  </defs>
+  <rect x="6" y="6" width="228" height="328" rx="14" fill="url(#fonsMorat)" stroke="#090310" stroke-width="3" />
+  <rect x="14" y="14" width="212" height="312" rx="10" fill="none" stroke="url(#orMorat)" stroke-width="1.5" />
+
+  
+  <polygon points="120,104 127,155 178,162 127,169 120,220 113,169 62,162 113,155" fill="none" stroke="url(#orMorat)" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="120" cy="162" r="34" fill="none" stroke="url(#orMorat)" stroke-width="0.9" stroke-dasharray="3 3" />
+
+  
+  <ellipse cx="120" cy="162" rx="16" ry="20" fill="url(#gemmaMorada)" stroke="url(#orMorat)" stroke-width="2" />
+  <polygon points="120,147 129,162 120,177 111,162" fill="none" stroke="#f3d5ff" stroke-width="0.8" opacity="0.7" />
+
+  
+  <path d="M 116 232 A 10 10 0 1 0 128 242 A 8 8 0 1 1 116 232 Z" fill="url(#orMorat)" />
+</svg>

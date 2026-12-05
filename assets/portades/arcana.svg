@@ -1,0 +1,41 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nitArcana" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="bronzeArca" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="45%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <radialGradient id="resplendorArca" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="70%" stop-color="#1d4ed8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#nitArcana)" stroke="#05080f" stroke-width="3" />
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#resplendorArca)" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#bronzeArca)" stroke-width="1.6" opacity="0.85" />
+  <rect x="23" y="23" width="194" height="294" rx="8" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.45" />
+
+  
+  <circle cx="120" cy="170" r="66" fill="none" stroke="url(#bronzeArca)" stroke-width="2" />
+  <circle cx="120" cy="170" r="56" fill="none" stroke="#7dd3fc" stroke-width="0.9" stroke-dasharray="5 3" opacity="0.75" />
+  <circle cx="120" cy="170" r="42" fill="none" stroke="url(#bronzeArca)" stroke-width="1.4" />
+
+  
+  <polygon points="120,104 128,162 186,170 128,178 120,236 112,178 54,170 112,162" fill="none" stroke="url(#bronzeArca)" stroke-width="1.5" stroke-linejoin="round" />
+  <polygon points="120,124 134,156 166,170 134,184 120,216 106,184 74,170 106,156" fill="none" stroke="#bae6fd" stroke-width="1" opacity="0.7" />
+
+  
+  <circle cx="120" cy="170" r="11" fill="#0f172a" stroke="url(#bronzeArca)" stroke-width="2" />
+  <circle cx="120" cy="170" r="4" fill="#fde68a" />
+
+  
+  <path d="M 46 86 A 12 12 0 1 0 58 98 A 9.5 9.5 0 1 1 46 86 Z" fill="url(#bronzeArca)" opacity="0.85" />
+  <path d="M 194 254 A 12 12 0 1 0 182 242 A 9.5 9.5 0 1 1 194 254 Z" fill="url(#bronzeArca)" opacity="0.85" />
+</svg>

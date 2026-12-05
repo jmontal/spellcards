@@ -1,0 +1,22 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ombraNigroContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b2e" />
+      <stop offset="55%" stop-color="#11101a" />
+      <stop offset="100%" stop-color="#07070b" />
+    </linearGradient>
+    <linearGradient id="espectreVerdContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bef264" />
+      <stop offset="55%" stop-color="#84cc16" />
+      <stop offset="100%" stop-color="#3f6212" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#ombraNigroContra)" stroke="#050508" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#espectreVerdContra)" stroke-width="1.6" opacity="0.85" />
+
+  <circle cx="120" cy="170" r="44" fill="none" stroke="url(#espectreVerdContra)" stroke-width="1.4" opacity="0.75" />
+  <circle cx="120" cy="170" r="18" fill="none" stroke="url(#espectreVerdContra)" stroke-width="1.6" />
+  <line x1="76" y1="170" x2="164" y2="170" stroke="url(#espectreVerdContra)" stroke-width="1.1" opacity="0.6" />
+  <line x1="120" y1="126" x2="120" y2="214" stroke="url(#espectreVerdContra)" stroke-width="1.1" opacity="0.6" />
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsAbismeContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23163b" />
+      <stop offset="55%" stop-color="#120b21" />
+      <stop offset="100%" stop-color="#080510" />
+    </linearGradient>
+    <linearGradient id="violetaAbismeContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#581c87" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#fonsAbismeContra)" stroke="#05030a" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.6" />
+
+  <polygon points="120,122 162,170 120,218 78,170" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.6" />
+  <circle cx="120" cy="170" r="14" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.3" />
+  <circle cx="120" cy="170" r="4" fill="#e9d5ff" />
+</svg>

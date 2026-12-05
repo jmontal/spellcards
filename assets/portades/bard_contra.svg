@@ -1,0 +1,21 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsBardContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b1628" />
+      <stop offset="55%" stop-color="#220c17" />
+      <stop offset="100%" stop-color="#12050b" />
+    </linearGradient>
+    <linearGradient id="orBardContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#fonsBardContra)" stroke="#090205" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#orBardContra)" stroke-width="1.7" />
+
+  <circle cx="120" cy="170" r="46" fill="none" stroke="url(#orBardContra)" stroke-width="1.4" />
+  <circle cx="120" cy="170" r="32" fill="none" stroke="url(#orBardContra)" stroke-width="1" stroke-dasharray="3 4" />
+  <circle cx="120" cy="170" r="6" fill="url(#orBardContra)" />
+</svg>

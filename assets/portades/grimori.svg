@@ -1,0 +1,32 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cuirGrimoriC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2420" />
+      <stop offset="55%" stop-color="#191412" />
+      <stop offset="100%" stop-color="#0d0a09" />
+    </linearGradient>
+    <linearGradient id="llautoGrimoriC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d08a" />
+      <stop offset="50%" stop-color="#c2883a" />
+      <stop offset="100%" stop-color="#6e4718" />
+    </linearGradient>
+    <linearGradient id="ivoriGrimoriC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5e8" />
+      <stop offset="100%" stop-color="#d6c7a8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#cuirGrimoriC)" stroke="#070505" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="1.7" />
+  <rect x="23" y="23" width="194" height="294" rx="7" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="0.7" stroke-dasharray="4 3" opacity="0.55" />
+  <line x1="34" y1="24" x2="34" y2="316" stroke="url(#llautoGrimoriC)" stroke-width="1.1" opacity="0.45" />
+
+  <circle cx="120" cy="170" r="56" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="1.5" opacity="0.85" />
+  <circle cx="120" cy="170" r="46" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="0.85" stroke-dasharray="4 3" opacity="0.65" />
+  <polygon points="120,118 165,170 120,222 75,170" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="1.1" opacity="0.55" />
+
+  
+  <path d="M 68 170 Q 120 132 172 170 Q 120 208 68 170 Z" fill="#191412" stroke="url(#ivoriGrimoriC)" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="120" cy="170" r="18" fill="none" stroke="url(#llautoGrimoriC)" stroke-width="1.6" />
+  <circle cx="120" cy="170" r="7" fill="url(#ivoriGrimoriC)" />
+</svg>

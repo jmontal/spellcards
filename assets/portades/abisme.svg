@@ -1,0 +1,24 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsAbisme" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#23163b" />
+      <stop offset="55%" stop-color="#120b21" />
+      <stop offset="100%" stop-color="#080510" />
+    </linearGradient>
+    <linearGradient id="violetaAbisme" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#581c87" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#fonsAbisme)" stroke="#05030a" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#violetaAbisme)" stroke-width="1.6" />
+
+  
+  <path d="M 52 170 Q 120 116 188 170 Q 120 224 52 170 Z" fill="#0b0614" stroke="url(#violetaAbisme)" stroke-width="2" />
+  <circle cx="120" cy="170" r="24" fill="none" stroke="url(#violetaAbisme)" stroke-width="1.8" />
+  <circle cx="120" cy="170" r="9" fill="#e9d5ff" />
+  <line x1="120" y1="104" x2="120" y2="128" stroke="url(#violetaAbisme)" stroke-width="1.4" opacity="0.75" />
+  <line x1="120" y1="212" x2="120" y2="236" stroke="url(#violetaAbisme)" stroke-width="1.4" opacity="0.75" />
+</svg>

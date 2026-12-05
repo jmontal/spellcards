@@ -1,0 +1,17 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsSerpC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1a18" />
+      <stop offset="100%" stop-color="#0d0c0b" />
+    </linearGradient>
+    <linearGradient id="orSerpC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd197" />
+      <stop offset="100%" stop-color="#a67c37" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="228" height="328" rx="14" fill="url(#fonsSerpC)" stroke="#050505" stroke-width="3" />
+  <rect x="14" y="14" width="212" height="312" rx="10" fill="none" stroke="url(#orSerpC)" stroke-width="1.5" />
+  <polygon points="120,126 154,170 120,214 86,170" fill="none" stroke="url(#orSerpC)" stroke-width="1.4" />
+  <circle cx="120" cy="170" r="12" fill="none" stroke="url(#orSerpC)" stroke-width="1.4" />
+  <circle cx="120" cy="170" r="4" fill="url(#orSerpC)" />
+</svg>

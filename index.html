@@ -1,0 +1,2847 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador de cartes de conjurs</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card-bg: #ffffff;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --negre-trencat: #3f3f46;
+      --escala-carta: 1.42;
+      --gruix-vora-escola: 2.5px;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 1260px;
+      margin: 2rem auto;
+      padding: 0 1rem 3rem;
+      line-height: 1.45;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .panell-control {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    .formulari-dues-columnes {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+      gap: 1.5rem;
+      align-items: stretch;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 860px) {
+      .formulari-dues-columnes {
+        grid-template-columns: 1fr;
+        align-items: start;
+      }
+    }
+
+    .columna-formulari {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      min-width: 0;
+    }
+
+    .camp-conjurs-creixent {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .camp-conjurs-creixent textarea {
+      flex: 1;
+      min-height: 360px;
+      resize: vertical;
+    }
+
+    .subtitol-seccio-form {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .fila-camps-curts {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 11.5rem;
+      gap: 0.85rem;
+      align-items: start;
+    }
+
+    @media (max-width: 560px) {
+      .fila-camps-curts {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .camp {
+      margin-bottom: 0;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .fila-checkboxes-tapes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .camp-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0;
+    }
+
+    .camp-checkbox input[type="checkbox"] {
+      width: 1.05rem;
+      height: 1.05rem;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .camp-checkbox label {
+      margin-bottom: 0;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Previsualització de portada i contraportada */
+    .preview-tapes-caixa {
+      margin-top: 0.55rem;
+      padding: 0.7rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #f8fafc;
+    }
+
+    .preview-tapes-capcalera {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .preview-tapes-titol {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .preview-tapes-fitxers {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .preview-tapes-graella {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .preview-tapa-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .preview-tapa-item.desactivada {
+      opacity: 0.42;
+    }
+
+    .preview-tapa-etiqueta {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #334155;
+    }
+
+    .preview-tapa-marc {
+      position: relative;
+      width: 112px;
+      height: calc(112px * 8.5 / 6);
+      border-radius: 6px;
+      border: 2px solid #1c1917;
+      background: #231f1e;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .preview-tapa-marc img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .preview-tapa-classe {
+      position: absolute;
+      bottom: 0.36rem;
+      left: 0.25rem;
+      right: 0.25rem;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .preview-tapa-classe span {
+      display: inline-block;
+      padding: 0.08rem 0.26rem;
+      border-radius: 3px;
+      background: rgba(15, 23, 42, 0.74);
+      font-size: 0.44rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #f8fafc;
+      line-height: 1.1;
+    }
+
+    .preview-tapa-fallback {
+      display: none;
+      padding: 0.4rem;
+      text-align: center;
+      font-size: 0.65rem;
+      line-height: 1.2;
+      color: #e2e8f0;
+    }
+
+    .preview-tapa-marc.sense-imatge img {
+      display: none;
+    }
+
+    .preview-tapa-marc.sense-imatge .preview-tapa-fallback {
+      display: block;
+    }
+
+    .slots-conjurs-fieldset {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem 1rem;
+      margin: 0;
+      background: #f8fafc;
+    }
+
+    .slots-conjurs-fieldset legend {
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0 0.4rem;
+      color: var(--text);
+    }
+
+    .slots-graella {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.25rem;
+    }
+
+    .slots-nivells-alts {
+      margin-top: 0.65rem;
+    }
+
+    .slot-camp {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-bottom: 0;
+      font-size: 0.84rem;
+    }
+
+    .slot-camp input[type="number"] {
+      width: 100%;
+      padding: 0.4rem 0.5rem;
+      font-size: 0.92rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      background: #fff;
+    }
+
+    .btn-nivells-alts {
+      margin-top: 0.65rem;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.82rem;
+      background-color: #475569;
+    }
+
+    .btn-nivells-alts:hover {
+      background-color: #334155;
+    }
+
+    /* Contadors addicionals (màx. 3) */
+    .contadors-addicionals-llista {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: 0.35rem;
+    }
+
+    .comptador-addicional-fila {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) 5.5rem minmax(0, 1.25fr);
+      gap: 0.55rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 7px;
+      background: #ffffff;
+      align-items: end;
+    }
+
+    @media (max-width: 680px) {
+      .comptador-addicional-fila {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .comptador-addicional-camp {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      margin-bottom: 0;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .comptador-addicional-camp input {
+      width: 100%;
+      padding: 0.38rem 0.5rem;
+      font-size: 0.88rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      background: #fff;
+      font-weight: 400;
+      color: var(--text);
+    }
+
+    select, input[type="text"], input[type="number"], textarea {
+      width: 100%;
+      padding: 0.6rem;
+      font-size: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      background: #fff;
+    }
+
+    textarea {
+      min-height: 290px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92rem;
+    }
+
+    .accions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+
+    button {
+      padding: 0.7rem 1.3rem;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+      border-radius: 6px;
+      background-color: var(--primary);
+      color: white;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background-color: var(--primary-hover);
+    }
+
+    button.secundari {
+      background-color: #334155;
+    }
+
+    button.secundari:hover {
+      background-color: #1e293b;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .ajuda {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    .estat-busqueda {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      border-radius: 8px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+    }
+
+    .ok { color: #15803d; }
+    .error { color: #b91c1c; }
+
+    /* Graella de cartes (proporció exacta 6cm × 8.5cm) */
+    .graella-cartes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 0.9rem;
+      margin-top: 1.5rem;
+    }
+
+    .contenidor-impressio {
+      display: none;
+    }
+
+    @media screen {
+      .graella-cartes {
+        display: grid;
+        grid-template-columns: repeat(3, max-content);
+        justify-content: center;
+        gap: 1.35rem;
+      }
+
+      @media (max-width: 900px) {
+        .graella-cartes {
+          grid-template-columns: repeat(auto-fit, max-content);
+        }
+      }
+
+      .carta-unitat {
+        position: relative;
+        width: calc(6cm * var(--escala-carta));
+        height: calc(8.5cm * var(--escala-carta));
+        cursor: pointer;
+        perspective: 1200px;
+      }
+
+      .carta-unitat-escala {
+        width: 100%;
+        height: 100%;
+        zoom: var(--escala-carta);
+      }
+
+      .carta-unitat-interior {
+        position: relative;
+        width: 6cm;
+        height: 8.5cm;
+        transform-style: preserve-3d;
+        transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .carta-unitat.girada .carta-unitat-interior {
+        transform: rotateY(180deg);
+      }
+
+      .carta-unitat:hover .carta {
+        box-shadow: 0 8px 18px rgba(15, 23, 42, 0.16);
+      }
+
+      .carta-unitat-interior > .carta {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 6cm;
+        height: 8.5cm;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+      }
+
+      .carta-unitat-interior > .carta-front {
+        display: flex;
+        transform: rotateY(0deg);
+      }
+
+      .carta-unitat-interior > .carta-revers {
+        display: flex;
+        transform: rotateY(180deg);
+      }
+    }
+
+    .carta {
+      --color-escola: #3f3f46;
+      position: relative;
+      box-sizing: border-box;
+      width: 6cm;
+      height: 8.5cm;
+      overflow: hidden;
+      background: var(--card-bg);
+      border: var(--gruix-vora-escola) solid var(--color-escola);
+      border-radius: 7px;
+      padding: 0.38rem 0.45rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.24rem;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* Portada i contraportada (SVG extern) */
+    .carta-tapa-llibre {
+      --color-escola: #292524;
+      padding: 0;
+      border-color: #1c1917;
+      background: #231f1e;
+    }
+
+    .tapa-imatge-svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .tapa-etiqueta-inferior {
+      position: absolute;
+      bottom: 0.78rem;
+      left: 0.55rem;
+      right: 0.55rem;
+      text-align: center;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .tapa-classe-sola {
+      display: inline-block;
+      padding: 0.14rem 0.42rem;
+      border-radius: 4px;
+      background: rgba(15, 23, 42, 0.72);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f8fafc;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+      line-height: 1.15;
+    }
+
+    .contraportada-contador {
+      --slot-pas: 17.2px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 0.18rem;
+      width: 100%;
+      min-height: 0;
+      padding: 0.1rem 0.08rem 0.04rem;
+      box-sizing: border-box;
+      background: #ffffff;
+      color: #0f172a;
+      text-align: left;
+    }
+
+    .contraportada-contador-capcalera {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 0.12rem;
+      margin-bottom: 0.02rem;
+      border-bottom: 1.5px solid #cbd5e1;
+      font-size: 0.58rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f172a;
+    }
+
+    .contraportada-contador-titol {
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .contraportada-dc-header {
+      width: 1.15rem;
+      text-align: center;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .contador-fila {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.08rem;
+      padding: 0.08rem 0.02rem;
+      border-bottom: 1px dashed #e2e8f0;
+      min-height: 0;
+    }
+
+    .contador-fila:last-child {
+      border-bottom: none;
+    }
+
+    .contador-etiqueta {
+      font-size: 0.58rem;
+      font-weight: 700;
+      white-space: nowrap;
+      color: #1e293b;
+      text-align: left;
+      flex-shrink: 0;
+      margin-right: 0.05rem;
+    }
+
+    .contador-dreta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.1rem;
+      flex-shrink: 0;
+    }
+
+    .contador-caselles {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .contador-dc-valor {
+      width: 1.15rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      line-height: 1;
+      white-space: nowrap;
+      color: #0f172a;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* Caselles consumibles (nivells 1 a 9 i contadors addicionals) */
+    .casella-nivell {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 14px;
+      height: 14px;
+      margin: 0;
+      border-radius: 3px;
+      border: 1.6px solid #1e293b;
+      background: #ffffff;
+      cursor: pointer;
+      box-sizing: border-box;
+      flex-shrink: 0;
+    }
+
+    .casella-nivell:checked {
+      background: #1e293b;
+      border-color: #0f172a;
+    }
+
+    /* Indicador diferenciador per a Cantrips (a voluntat, no consumible) */
+    .indicador-cantrip {
+      width: 10px;
+      height: 10px;
+      margin: 0 2px;
+      transform: rotate(45deg);
+      border: 1.7px solid #334155;
+      background: #ffffff;
+      box-sizing: border-box;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* Bloc de contadors addicionals a la contraportada */
+    .contraportada-extra-bloc {
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+      width: 100%;
+      margin-top: 0.55rem;
+      padding-top: 0.34rem;
+      border-top: 1.5px solid #cbd5e1;
+      text-align: left;
+      box-sizing: border-box;
+    }
+
+    .extra-comptador-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.04rem;
+      padding: 0.07rem 0.02rem;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .extra-comptador-item:last-child {
+      border-bottom: none;
+    }
+
+    .extra-comptador-linia {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.14rem;
+      min-width: 0;
+    }
+
+    .extra-comptador-nom {
+      font-size: 0.58rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .extra-comptador-caselles {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .extra-comptador-nota {
+      font-size: 0.48rem;
+      font-style: italic;
+      color: #475569;
+      line-height: 1.12;
+      overflow-wrap: anywhere;
+    }
+
+    .carta-revers-tapa-interior {
+      border-style: solid;
+      border-color: #292524;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      padding: 0.52rem 0.42rem 0.36rem;
+      background: #ffffff;
+    }
+
+    /* Ajustos de capçalera per a la contraportada de conjurs diaris sobre fons net */
+    .carta-revers-conjurs-diaris .revers-tapa-contingut {
+      gap: 0.24rem;
+      padding-top: 0.1rem;
+    }
+
+    .carta-revers-conjurs-diaris .revers-tapa-capcalera {
+      gap: 0.12rem;
+    }
+
+    .carta-revers-conjurs-diaris .revers-tapa-propietari {
+      font-size: 0.96rem;
+      font-weight: 800;
+      font-style: normal;
+      letter-spacing: 0.02em;
+      color: #0f172a;
+      border-top: none;
+      border-bottom: 1.5px solid #334155;
+      padding: 0.06rem 0.45rem 0.12rem;
+      line-height: 1.15;
+    }
+
+    .carta-revers-conjurs-diaris .revers-tapa-nivell-classe {
+      font-size: 0.58rem;
+      font-weight: 600;
+      font-style: normal;
+      color: #334155;
+      line-height: 1.15;
+    }
+
+    .revers-tapa-contingut {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0.16rem;
+      padding: 0.02rem 0.03rem;
+      color: #0f172a;
+      background: #ffffff;
+      width: 100%;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    .revers-tapa-capcalera {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.08rem;
+      width: 100%;
+      flex-shrink: 0;
+    }
+
+    .revers-tapa-propietari {
+      font-size: 0.68rem;
+      font-weight: 700;
+      font-style: italic;
+      color: #0f172a;
+      border-top: 1px solid #cbd5e1;
+      border-bottom: 1px solid #cbd5e1;
+      padding: 0.09rem 0.32rem;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      line-height: 1.12;
+    }
+
+    .revers-tapa-nivell-classe {
+      font-size: 0.58rem;
+      font-weight: 600;
+      color: #334155;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      line-height: 1.15;
+    }
+
+    .llegenda-inferior-tapa {
+      flex: 1;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 0.34rem;
+      min-height: 0;
+    }
+
+    .llegenda-dc {
+      width: 100%;
+      padding: 0.28rem 0.24rem;
+      margin-top: 0.06rem;
+      margin-bottom: 0.22rem;
+      border-radius: 4px;
+      border-left: 2.5px solid #0f172a;
+      background: #f1f5f9;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      gap: 0.12rem;
+      flex-shrink: 0;
+      text-align: left;
+    }
+
+    .llegenda-dc-titol {
+      font-size: 0.58rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+
+    .llegenda-dc-text {
+      font-size: 0.64rem;
+      font-weight: 400;
+      line-height: 1.28;
+      color: #0f172a;
+      overflow-wrap: anywhere;
+    }
+
+    .llegenda-escoles {
+      width: 100%;
+      border-top: 1px dashed #cbd5e1;
+      padding: 0.18rem 0.04rem 0.06rem;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      gap: 0.09rem;
+      flex-shrink: 0;
+      min-height: 0;
+    }
+
+    .llegenda-escoles-titol {
+      font-size: 0.49rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.02rem;
+      text-align: left;
+      line-height: 1.08;
+    }
+
+    .llegenda-escoles-graella {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.07rem 0.14rem;
+      width: 100%;
+    }
+
+    .llegenda-escola-item {
+      display: flex;
+      align-items: center;
+      gap: 0.18rem;
+      padding: 0.04rem 0.14rem;
+      border-radius: 2px;
+      border-left: 2px solid var(--color-escola-item, #3f3f46);
+      background: #ffffff;
+      min-width: 0;
+      text-align: left;
+    }
+
+    .llegenda-escola-icona {
+      width: 12px;
+      height: 12px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .llegenda-escola-nom {
+      font-size: 0.48rem;
+      font-weight: 600;
+      color: #1e293b;
+      line-height: 1.06;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .llegenda-components {
+      flex: 1;
+      width: 100%;
+      border-top: 1px dashed #cbd5e1;
+      padding: 0.14rem 0.04rem 0.02rem;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 0.06rem;
+      min-height: 0;
+      text-align: left;
+    }
+
+    .llegenda-components-llista {
+      display: flex;
+      flex-direction: column;
+      gap: 0.04rem;
+      width: 100%;
+    }
+
+    .llegenda-component-item {
+      font-size: 0.47rem;
+      line-height: 1.08;
+      color: #1e293b;
+      padding: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .llegenda-component-item strong {
+      color: #0f172a;
+      font-weight: 700;
+    }
+
+    .llegenda-component-nota {
+      font-size: 0.45rem;
+      line-height: 1.08;
+      color: var(--muted);
+      border-top: 1px dotted #e2e8f0;
+      padding-top: 0.06rem;
+      margin-top: 0.04rem;
+      overflow-wrap: anywhere;
+    }
+
+    .carta-revers {
+      border-style: dashed;
+      gap: 0.16rem;
+    }
+
+    .carta-revers-logo {
+      border-style: solid;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at center, color-mix(in srgb, var(--color-escola) 12%, #ffffff) 0%, #ffffff 72%);
+    }
+
+    .revers-logo-contingut {
+      flex: 1;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.35rem;
+      box-sizing: border-box;
+    }
+
+    .revers-logo-imatge {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+    }
+
+    .revers-logo-escola {
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--color-escola);
+      line-height: 1.15;
+    }
+
+    .revers-logo-sub {
+      font-size: 0.56rem;
+      color: var(--muted);
+      line-height: 1.15;
+    }
+
+    .carta-capcalera {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.28rem;
+      border-bottom: 1.5px solid var(--color-escola);
+      padding-bottom: 0.25rem;
+      flex-shrink: 0;
+      width: 100%;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-capcalera {
+      border-bottom-width: 1px;
+      padding-bottom: 0.16rem;
+      gap: 0.22rem;
+    }
+
+    .carta-titol-bloc {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.3rem;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .carta-titol-text {
+      min-width: 0;
+      text-align: left;
+    }
+
+    .icona-escola-gran {
+      width: 26px;
+      height: 26px;
+      object-fit: contain;
+      flex-shrink: 0;
+      margin-top: 0.04rem;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .icona-escola-gran {
+      width: 19px;
+      height: 19px;
+      margin-top: 0.02rem;
+    }
+
+    .carta-titol {
+      margin: 0;
+      font-size: 0.84rem;
+      line-height: 1.12;
+      overflow-wrap: anywhere;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-titol {
+      font-size: 0.68rem;
+      line-height: 1.08;
+    }
+
+    .carta-subtitol {
+      font-size: 0.62rem;
+      color: var(--muted);
+      font-style: italic;
+      overflow-wrap: anywhere;
+      line-height: 1.1;
+      margin-top: 0.06rem;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-subtitol {
+      font-size: 0.5rem;
+      line-height: 1.05;
+      margin-top: 0.03rem;
+    }
+
+    .carta-nivell {
+      background: var(--negre-trencat);
+      color: #f4f4f5;
+      padding: 0.16rem 0.28rem;
+      border-radius: 4px;
+      max-width: 68px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.04rem;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-nivell {
+      padding: 0.11rem 0.22rem;
+      max-width: 60px;
+      gap: 0.02rem;
+    }
+
+    .carta-nivell-classe {
+      font-size: 0.46rem;
+      font-weight: 600;
+      line-height: 1.05;
+      color: #e4e4e7;
+      letter-spacing: 0.01em;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-nivell-classe {
+      font-size: 0.4rem;
+      line-height: 1;
+    }
+
+    .carta-nivell-valor {
+      font-size: 0.78rem;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #fafafa;
+    }
+
+    .carta-revers:not(.carta-revers-logo) .carta-nivell-valor {
+      font-size: 0.64rem;
+      line-height: 1.02;
+    }
+
+    .carta-meta {
+      font-size: 0.6rem;
+      line-height: 1.15;
+      color: #334155;
+      background: rgba(248, 250, 252, 0.88);
+      padding: 0.18rem 0.32rem;
+      border-radius: 4px;
+      border: 1px solid color-mix(in srgb, var(--color-escola) 35%, #e2e8f0);
+      flex-shrink: 0;
+    }
+
+    .carta-camps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.06rem;
+      font-size: 0.58rem;
+      line-height: 1.15;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 0.22rem;
+      flex-shrink: 0;
+    }
+
+    .carta-camps div strong {
+      color: #0f172a;
+    }
+
+    .carta-descripcio {
+      --desc-font: 0.58rem;
+      --desc-lh: 1.22;
+      font-size: var(--desc-font);
+      line-height: var(--desc-lh);
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .carta-descripcio p {
+      margin: 0 0 0.18rem;
+    }
+
+    .carta-descripcio p:last-child {
+      margin-bottom: 0;
+    }
+
+    .carta-descripcio table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: calc(var(--desc-font) * 0.86);
+      margin: 0.18rem 0;
+      background: rgba(255, 255, 255, 0.82);
+    }
+
+    .carta-descripcio th,
+    .carta-descripcio td {
+      border: 1px solid #94a3b8;
+      padding: 0.07rem 0.12rem;
+      text-align: center;
+    }
+
+    .carta-descripcio caption {
+      font-weight: 600;
+      margin-bottom: 0.08rem;
+      text-align: left;
+      font-size: calc(var(--desc-font) * 0.9);
+    }
+
+    .indicador-continuacio {
+      align-self: flex-end;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      color: var(--color-escola);
+      margin-top: -0.06rem;
+      flex-shrink: 0;
+    }
+
+    .carta-peu {
+      margin-top: auto;
+      padding-top: 0.18rem;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 0.52rem;
+      line-height: 1.1;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.25rem;
+      flex-shrink: 0;
+      width: 100%;
+    }
+
+    .carta-peu span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .carta-buida {
+      border: 1px dashed #cbd5e1;
+      background: transparent;
+    }
+
+    /* Estils específics per imprimir */
+    @page {
+      size: A4 portrait;
+      margin: 0.6cm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        margin: 0;
+        padding: 0;
+        max-width: none;
+      }
+
+      .no-imprimir,
+      #cartes {
+        display: none;
+      }
+
+      .contenidor-impressio {
+        display: block;
+      }
+
+      .bloc-impressio {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .bloc-impressio + .bloc-impressio {
+        page-break-before: always;
+        break-before: page;
+      }
+
+      .fila-impressio {
+        display: flex;
+        justify-content: center;
+        gap: 0.25cm;
+        margin-bottom: 0.22cm;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .fila-impressio:last-child {
+        margin-bottom: 0;
+      }
+
+      .cella-impressio {
+        position: relative;
+        width: 6cm;
+        height: 8.5cm;
+        flex: 0 0 6cm;
+        box-sizing: border-box;
+      }
+
+      /* Guies de tall discretes a les cantonades */
+      .guia-tall {
+        position: absolute;
+        width: 0.22cm;
+        height: 0.22cm;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .guia-tl { top: -0.08cm; left: -0.08cm; border-top: 0.5pt solid #64748b; border-left: 0.5pt solid #64748b; }
+      .guia-tr { top: -0.08cm; right: -0.08cm; border-top: 0.5pt solid #64748b; border-right: 0.5pt solid #64748b; }
+      .guia-bl { bottom: -0.08cm; left: -0.08cm; border-bottom: 0.5pt solid #64748b; border-left: 0.5pt solid #64748b; }
+      .guia-br { bottom: -0.08cm; right: -0.08cm; border-bottom: 0.5pt solid #64748b; border-right: 0.5pt solid #64748b; }
+
+      .cella-impressio .carta {
+        position: static;
+        transform: none;
+        backface-visibility: visible;
+        -webkit-backface-visibility: visible;
+        width: 6cm;
+        height: 8.5cm;
+        box-shadow: none;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .cella-impressio .carta-revers:not(.carta-revers-logo):not(.carta-revers-tapa-interior) {
+        border-style: dashed;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="panell-control no-imprimir">
+    <h1>Generador de cartes de conjurs</h1>
+
+    <form id="formulari-conjurs">
+      <div class="formulari-dues-columnes">
+        <div class="columna-formulari">
+          <h2 class="subtitol-seccio-form">Selecció de conjurs</h2>
+
+          <div class="camp">
+            <label for="classe">Classe de personatge</label>
+            <select id="classe" name="classe">
+              <option value="alchemist">alquimista</option>
+              <option value="antipaladin">antipaladí</option>
+              <option value="bard">bard</option>
+              <option value="witch">bruixa</option>
+              <option value="hunter">caçador</option>
+              <option value="cleric/oracle">clergue/oracle</option>
+              <option value="summoner">convocador</option>
+              <option value="druid">druida</option>
+              <option value="skald">escaldo</option>
+              <option value="spiritualist">espiritista</option>
+              <option value="ranger">explorador</option>
+              <option value="sorcerer/wizard" selected>fetiller/mag</option>
+              <option value="inquisitor">inquisidor</option>
+              <option value="investigator">investigador</option>
+              <option value="magus">magus</option>
+              <option value="paladin">paladí</option>
+              <option value="bloodrager">rabiós de sang</option>
+              <option value="warpriest">sacerdot de guerra</option>
+              <option value="shaman">xaman</option>
+            </select>
+          </div>
+
+          <div class="camp camp-conjurs-creixent">
+            <label for="conjurs">Identificador o nom dels conjurs (un a cada línia)</label>
+            <textarea id="conjurs" name="conjurs"  placeholder="Ex.: 
+detectar-magia
+llegir-magia
+ma-del-mag
+marca-arcana
+prestidigitacio
+missatge
+espurna
+remendar">
+ruixat-de-colors
+deja-vu
+depilar
+caiguda-de-ploma
+disc-flotant
+runes-incendiaries
+reduir-persona
+imatge-silenciosa
+segell-de-cola
+sembrar-un-pensament
+servent-invisible
+alteracio-vocal
+esquitx-d-acid
+detectar-magia
+llegir-magia
+ma-del-mag
+marca-arcana
+prestidigitacio
+missatge
+espurna
+remendar
+so-fantasmal</textarea>
+            <div class="ajuda">Índex a <code>./dades-conjurs/index.json</code>, conjurs a <code>./dades-conjurs/&lt;id&gt;.json</code>, portades a <code>./assets/portades/&lt;nom&gt;.svg</code> i <code>&lt;nom&gt;_contra.svg</code>, i escoles a <code>./assets/escoles/&lt;escola&gt;.svg</code>.</div>
+          </div>
+        </div>
+
+        <div class="columna-formulari">
+          <h2 class="subtitol-seccio-form">Personalització</h2>
+
+          <div class="camp">
+            <label for="propietari">Nom del propietari</label>
+            <input type="text" id="propietari" name="propietari" placeholder="Ex.: Eldrin d'Aurelia" maxlength="60" value="Pèsol"/>
+          </div>
+
+          <div class="fila-camps-curts">
+            <div class="camp">
+              <label for="nivell-classe-propietari">Nivell i classe del propietari</label>
+              <input type="text" id="nivell-classe-propietari" name="nivell-classe-propietari" placeholder="Ex.: Nivell 5 · Mag" maxlength="80" value="Murri Arcà 1 / Mag 1" />
+            </div>
+
+            <div class="camp">
+              <label for="bonus-caracteristica">Bonus de característica</label>
+              <input type="number" id="bonus-caracteristica" name="bonus-caracteristica" min="-3" max="6" value="3" />
+            </div>
+          </div>
+
+          <div class="fila-checkboxes-tapes">
+            <div class="camp-checkbox">
+              <input type="checkbox" id="incloure-portada" name="incloure-portada" checked />
+              <label for="incloure-portada">Incloure portada</label>
+            </div>
+
+            <div class="camp-checkbox">
+              <input type="checkbox" id="incloure-contraportada" name="incloure-contraportada" checked />
+              <label for="incloure-contraportada">Incloure contraportada</label>
+            </div>
+          </div>
+
+          <div class="camp">
+            <label for="portada">Estil de portada i contraportada</label>
+            <select id="portada" name="portada"></select>
+
+            <div class="preview-tapes-caixa" id="preview-tapes">
+              <div class="preview-tapes-capcalera">
+                <span class="preview-tapes-titol" id="preview-tapes-nom">Previsualització</span>
+                <span class="preview-tapes-fitxers" id="preview-tapes-fitxers"></span>
+              </div>
+              <div class="preview-tapes-graella">
+                <div class="preview-tapa-item" id="preview-item-portada">
+                  <span class="preview-tapa-etiqueta">Portada</span>
+                  <div class="preview-tapa-marc" id="preview-marc-portada">
+                    <img id="preview-img-portada" alt="Previsualització portada" />
+                    <div class="preview-tapa-classe" id="preview-classe-portada"><span></span></div>
+                    <div class="preview-tapa-fallback">No s'ha trobat la portada SVG</div>
+                  </div>
+                </div>
+
+                <div class="preview-tapa-item" id="preview-item-contra">
+                  <span class="preview-tapa-etiqueta">Contraportada</span>
+                  <div class="preview-tapa-marc" id="preview-marc-contra">
+                    <img id="preview-img-contra" alt="Previsualització contraportada" />
+                    <div class="preview-tapa-fallback">No s'ha trobat la contraportada SVG</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="slots-conjurs-fieldset" id="fieldset-slots-conjurs">
+            <legend id="legend-slots-conjurs">Conjurs disponibles al dia per nivell (màx. 7 per nivell)</legend>
+
+            <div class="slots-graella">
+              <label class="slot-camp">
+                <span>Cantrips</span>
+                <input type="number" id="slots-nivell-0" data-nivell="0" min="0" max="7" value="6" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 1</span>
+                <input type="number" id="slots-nivell-1" data-nivell="1" min="0" max="7" value="4" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 2</span>
+                <input type="number" id="slots-nivell-2" data-nivell="2" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 3</span>
+                <input type="number" id="slots-nivell-3" data-nivell="3" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 4</span>
+                <input type="number" id="slots-nivell-4" data-nivell="4" min="0" max="7" value="0" />
+              </label>
+            </div>
+
+            <button type="button" id="btn-nivells-alts" class="btn-nivells-alts" aria-expanded="false">
+              Mostrar nivells 5–9
+            </button>
+
+            <div class="slots-graella slots-nivells-alts" id="slots-graella-alts" hidden>
+              <label class="slot-camp">
+                <span>Nivell 5</span>
+                <input type="number" id="slots-nivell-5" data-nivell="5" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 6</span>
+                <input type="number" id="slots-nivell-6" data-nivell="6" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 7</span>
+                <input type="number" id="slots-nivell-7" data-nivell="7" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 8</span>
+                <input type="number" id="slots-nivell-8" data-nivell="8" min="0" max="7" value="0" />
+              </label>
+              <label class="slot-camp">
+                <span>Nivell 9</span>
+                <input type="number" id="slots-nivell-9" data-nivell="9" min="0" max="7" value="0" />
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="slots-conjurs-fieldset" id="fieldset-contadors-addicionals">
+            <legend>Contadors addicionals (màx. 3)</legend>
+
+            <div class="contadors-addicionals-llista">
+              <div class="comptador-addicional-fila">
+                <label class="comptador-addicional-camp">
+                  <span>Nom (1)</span>
+                  <input type="text" id="extra-nom-1" maxlength="40" placeholder="Ex.: Reserva arcana" value="Reserva arcana" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Màxim</span>
+                  <input type="number" id="extra-max-1" min="0" max="12" value="4" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Nota petita</span>
+                  <input type="text" id="extra-nota-1" maxlength="60" placeholder="Ex.: recupera 3 al dia" value="recupera 3 al dia" />
+                </label>
+              </div>
+
+              <div class="comptador-addicional-fila">
+                <label class="comptador-addicional-camp">
+                  <span>Nom (2)</span>
+                  <input type="text" id="extra-nom-2" maxlength="40" placeholder="Ex.: Gràcia arcana" value="" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Màxim</span>
+                  <input type="number" id="extra-max-2" min="0" max="12" value="0" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Nota petita</span>
+                  <input type="text" id="extra-nota-2" maxlength="60" placeholder="Ex.: recupera 1 per descans llarg" value="" />
+                </label>
+              </div>
+
+              <div class="comptador-addicional-fila">
+                <label class="comptador-addicional-camp">
+                  <span>Nom (3)</span>
+                  <input type="text" id="extra-nom-3" maxlength="40" placeholder="Ex.: Usos del tret" value="" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Màxim</span>
+                  <input type="number" id="extra-max-3" min="0" max="12" value="0" />
+                </label>
+                <label class="comptador-addicional-camp">
+                  <span>Nota petita</span>
+                  <input type="text" id="extra-nota-3" maxlength="60" placeholder="Ex.: recupera 1 per descans curt" value="" />
+                </label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      </div>
+
+      <div class="accions">
+        <button type="submit">Generar cartes</button>
+        <button type="button" id="btn-imprimir" class="secundari" disabled>Imprimir cartes</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="estat" class="estat-busqueda no-imprimir">
+    Introdueix una classe i una llista d'identificadors o noms de conjurs i prem "Generar cartes".
+  </div>
+
+  <div id="cartes" class="graella-cartes"></div>
+  <div id="impressio-pagines" class="contenidor-impressio" aria-hidden="true"></div>
+
+  <script>
+    const JSON_LOCAL_URL = "./dades-conjurs/index.json";
+    const DETALL_CONJUR_BASE_URL = "./dades-conjurs/";
+    const PORTADES_BASE_URL = "./assets/portades/";
+    const ESCOLES_BASE_URL = "./assets/escoles/";
+    const COLUMNES_PAGINA = 3;
+    const FILES_PAGINA = 3;
+    const CARTES_PER_PAGINA = COLUMNES_PAGINA * FILES_PAGINA;
+    const MAX_CONJURS_PER_NIVELL_BASE = 10;
+    const MAX_CONTADORS_ADDICIONALS = 3;
+    const MAX_CASELLES_EXTRA = 12;
+    const PAS_CASELLA_PX = 16.0; // 14px casella + 2px gap
+
+    let maxSlotsAdaptat = 7;
+
+    // Nom base sense extensió: la portada és <id>.svg i la contraportada <id>_contra.svg
+    const PORTADES_DISPONIBLES = [
+      { id: "abisme", nom: "Fosc / Astral Profund" },
+      { id: "alquimia", nom: "Alquímia i Laboratori" },
+      { id: "ametista_estel", nom: "Gemma morada i estel" },
+      { id: "arcana", nom: "Cercle arcà i estrelles" },
+      { id: "bard", nom: "Bards i Escaldos" },
+      { id: "familiar_feli", nom: "Familiar felí i botànic" },
+      { id: "forja", nom: "Forja i runes marcials" },
+      { id: "grimori", nom: "Grimori ull arcà" },
+      { id: "grimori2", nom: "Grimori temps" },
+      { id: "icosaedre_ambre", nom: "Icosaedre ambre" },
+      { id: "icosaedre_blau", nom: "Icosaedre blau reial" },
+      { id: "icosaedre_carmi", nom: "Icosaedre carmí" },
+      { id: "icosaedre_maragda", nom: "Icosaedre maragda" },
+      { id: "icosaedre_violeta", nom: "Icosaedre violeta" },
+      { id: "llunes_runa", nom: "Fases lunars i runa" },
+      { id: "naturalesa", nom: "Bosc i arrels druídiques" },
+      { id: "nigromancia", nom: "Nigromància i Arts Ombrívoles" },
+      { id: "serp_sol_lluna", nom: "Serp, sol i lluna" },
+      { id: "tom_pentacle", nom: "Tom alquímic i pentacle" },
+    ];
+
+    const CONFIG_LLIBRE = {
+      propietari: "",
+      nivellClasse: "",
+      bonusCaracteristica: 0,
+      contadorsAddicionals: []
+    };
+
+    const NOMS_CLASSES_CATALA = {
+      alchemist: "alquimista",
+      antipaladin: "antipaladí",
+      bard: "bard",
+      witch: "bruixa",
+      hunter: "caçador",
+      "cleric/oracle": "clergue/oracle",
+      summoner: "convocador",
+      druid: "druida",
+      skald: "escaldo",
+      spiritualist: "espiritista",
+      ranger: "explorador",
+      "sorcerer/wizard": "fetiller/mag",
+      inquisitor: "inquisidor",
+      investigator: "investigador",
+      magus: "magus",
+      paladin: "paladí",
+      bloodrager: "rabiós de sang",
+      warpriest: "sacerdot de guerra",
+      shaman: "xaman"
+    };
+
+    const ESCOLES = {
+      abjuracio: { nom: "Abjuració", color: "#2B85C2" },
+      conjuracio: { nom: "Conjuració", color: "#DCAC18" },
+      encantament: { nom: "Encantament", color: "#CB477F" },
+      endevinacio: { nom: "Endevinació", color: "#46A5AE" },
+      evocacio: { nom: "Evocació", color: "#BC3228" },
+      ilusio: { nom: "Il·lusió", color: "#6F3C89" },
+      nigromancia: { nom: "Nigromància", color: "#91B339" },
+      transmutacio: { nom: "Transmutació", color: "#D6801E" },
+      universal: { nom: "Universal", color: "#999999" }
+    };
+
+    const ESCOLES_CONEGUDES = Object.keys(ESCOLES);
+    const ESCOLES_LLEGENDA = Object.entries(ESCOLES)
+      .map(([slug, info]) => ({ slug, nom: info.nom }));
+
+    const COMPONENTS_LLEGENDA = [
+      {
+        sigla: "Verbal (V)",
+        text: "Incantació en veu clara. Silenci o una mordassa n'impedeixen l'ús; si estàs ensordit, hi ha un 20% de probabilitat d'espatllar el conjur."
+      },
+      {
+        sigla: "Somàtic (S)",
+        text: "Gest precís amb la mà. Cal tenir almenys una mà lliure."
+      },
+      {
+        sigla: "Material (M)",
+        text: "Substància o objecte que es consumeix en llançar-lo. Si no s'indica cost, és menyspreable i es considera a la bossa de components."
+      },
+      {
+        sigla: "Focus (F)",
+        text: "Objecte reutilitzable (no es consumeix). Si no té cost indicat, es considera a la bossa de components."
+      },
+      {
+        sigla: "Focus diví (DF)",
+        text: "Element espiritual: símbol sagrat (clergue/paladí) o branqueta de grèvol/planta sagrada (druida/explorador)."
+      }
+    ];
+
+    const NOTA_COMPONENTS_DOBLES =
+      "F/DF o M/DF: la versió arcana usa Focus (F) o Material (M) (abans de la barra) i la divina usa Focus diví (DF) (després de la barra).";
+
+    const FORMULA_DC_LLEGENDA =
+      "10 + nivell del conjur + bonus de la característica de la classe del llançador.";
+
+    let dadesConjursCache = null;
+    const detallConjursCache = new Map();
+
+    const selectorClasse = document.getElementById("classe");
+    const selectorPortada = document.getElementById("portada");
+    const campPropietari = document.getElementById("propietari");
+    const campNivellClassePropietari = document.getElementById("nivell-classe-propietari");
+    const campBonusCaracteristica = document.getElementById("bonus-caracteristica");
+    const checkboxPortada = document.getElementById("incloure-portada");
+    const checkboxContraportada = document.getElementById("incloure-contraportada");
+    const fieldsetSlotsConjurs = document.getElementById("fieldset-slots-conjurs");
+    const fieldsetContadorsAddicionals = document.getElementById("fieldset-contadors-addicionals");
+    const legendSlotsConjurs = document.getElementById("legend-slots-conjurs");
+    const btnNivellsAlts = document.getElementById("btn-nivells-alts");
+    const slotsGraellaAlts = document.getElementById("slots-graella-alts");
+    const btnImprimir = document.getElementById("btn-imprimir");
+    const contenidorEstat = document.getElementById("estat");
+    const contenidorCartes = document.getElementById("cartes");
+    const contenidorImpressio = document.getElementById("impressio-pagines");
+
+    const previewTapesCaixa = document.getElementById("preview-tapes");
+    const previewTapesNom = document.getElementById("preview-tapes-nom");
+    const previewTapesFitxers = document.getElementById("preview-tapes-fitxers");
+    const previewItemPortada = document.getElementById("preview-item-portada");
+    const previewItemContra = document.getElementById("preview-item-contra");
+    const previewMarcPortada = document.getElementById("preview-marc-portada");
+    const previewMarcContra = document.getElementById("preview-marc-contra");
+    const previewImgPortada = document.getElementById("preview-img-portada");
+    const previewImgContra = document.getElementById("preview-img-contra");
+    const previewClassePortada = document.getElementById("preview-classe-portada");
+
+    for (const opcio of PORTADES_DISPONIBLES) {
+      const optionEl = document.createElement("option");
+      optionEl.value = opcio.id;
+      optionEl.textContent = opcio.nom;
+      selectorPortada.appendChild(optionEl);
+    }
+
+    function calcularMaximSlotsPerAmplada() {
+      const sondeig = document.createElement("div");
+      sondeig.className = "carta carta-revers carta-revers-tapa-interior carta-revers-conjurs-diaris";
+      sondeig.style.position = "fixed";
+      sondeig.style.left = "-9999px";
+      sondeig.style.top = "0";
+      sondeig.style.visibility = "hidden";
+      sondeig.innerHTML = `
+        <div class="revers-tapa-contingut">
+          <div class="contraportada-contador">
+            <div class="contador-fila">
+              <span class="contador-etiqueta">Nivell 9:</span>
+              <div class="contador-dreta">
+                <div class="contador-caselles"></div>
+                <span class="contador-dc-valor">19</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(sondeig);
+
+      const filaEl = sondeig.querySelector(".contador-fila");
+      const etiqEl = sondeig.querySelector(".contador-etiqueta");
+      const dcEl = sondeig.querySelector(".contador-dc-valor");
+      const dretaEl = sondeig.querySelector(".contador-dreta");
+
+      const ampleFila = filaEl ? filaEl.clientWidth : 185;
+      const ampleEtiq = etiqEl ? etiqEl.getBoundingClientRect().width : 42;
+      const ampleDc = dcEl ? dcEl.getBoundingClientRect().width : 19;
+      const ampleExtraDreta = dretaEl ? Math.max(0, dretaEl.getBoundingClientRect().width - ampleDc) : 4;
+
+      sondeig.remove();
+
+      const ampleDisponibleCaselles = Math.max(
+        0,
+        ampleFila - ampleEtiq - ampleDc - ampleExtraDreta - 10
+      );
+      const caben = Math.floor((ampleDisponibleCaselles + 2.0) / PAS_CASELLA_PX);
+      return Math.max(1, Math.min(MAX_CONJURS_PER_NIVELL_BASE, caben));
+    }
+
+    function actualitzarMaximSlotsDinamic() {
+      maxSlotsAdaptat = calcularMaximSlotsPerAmplada();
+
+      if (legendSlotsConjurs) {
+        legendSlotsConjurs.textContent =
+          `Conjurs disponibles al dia per nivell (màx. ${maxSlotsAdaptat} per nivell)`;
+      }
+
+      for (let nivell = 0; nivell <= 9; nivell++) {
+        const input = document.getElementById(`slots-nivell-${nivell}`);
+        if (!input) continue;
+        input.max = String(maxSlotsAdaptat);
+        const actual = parseInt(input.value, 10) || 0;
+        if (actual > maxSlotsAdaptat) {
+          input.value = String(maxSlotsAdaptat);
+        }
+      }
+    }
+
+    actualitzarMaximSlotsDinamic();
+    window.addEventListener("resize", actualitzarMaximSlotsDinamic);
+
+    function actualitzarPreviewTapes() {
+      const portadaId = String(selectorPortada.value || "grimori").trim();
+      const opcioTroba = PORTADES_DISPONIBLES.find(p => p.id === portadaId);
+      const nomEstil = opcioTroba ? opcioTroba.nom : portadaId;
+      const { portadaUrl, contraUrl } = obtenirRutesPortada(portadaId);
+      const classeVisible = obtenirEtiquetaClasse(selectorClasse.value);
+
+      previewTapesNom.textContent = nomEstil;
+      previewTapesFitxers.textContent = `${portadaId}.svg · ${portadaId}_contra.svg`;
+
+      previewMarcPortada.classList.remove("sense-imatge");
+      previewMarcContra.classList.remove("sense-imatge");
+      previewImgPortada.src = portadaUrl;
+      previewImgContra.src = contraUrl;
+
+      const spanClasse = previewClassePortada.querySelector("span");
+      if (spanClasse) {
+        spanClasse.textContent = classeVisible;
+      }
+      previewClassePortada.style.display = checkboxPortada.checked && classeVisible ? "block" : "none";
+
+      previewItemPortada.classList.toggle("desactivada", !checkboxPortada.checked);
+      previewItemContra.classList.toggle("desactivada", !checkboxContraportada.checked);
+      previewTapesCaixa.style.opacity = (!checkboxPortada.checked && !checkboxContraportada.checked) ? "0.55" : "1";
+    }
+
+    previewImgPortada.addEventListener("error", () => {
+      previewMarcPortada.classList.add("sense-imatge");
+    });
+    previewImgPortada.addEventListener("load", () => {
+      previewMarcPortada.classList.remove("sense-imatge");
+    });
+
+    previewImgContra.addEventListener("error", () => {
+      previewMarcContra.classList.add("sense-imatge");
+    });
+    previewImgContra.addEventListener("load", () => {
+      previewMarcContra.classList.remove("sense-imatge");
+    });
+
+    function actualitzarEstatControlsTapes() {
+      const tePortada = checkboxPortada.checked;
+      const teContraportada = checkboxContraportada.checked;
+      const teAlgunTapa = tePortada || teContraportada;
+
+      selectorPortada.disabled = !teAlgunTapa;
+      campPropietari.disabled = !teAlgunTapa;
+      campNivellClassePropietari.disabled = !teContraportada;
+      campBonusCaracteristica.disabled = !teContraportada;
+
+      if (fieldsetSlotsConjurs) {
+        fieldsetSlotsConjurs.disabled = !teContraportada;
+        fieldsetSlotsConjurs.style.opacity = teContraportada ? "1" : "0.55";
+      }
+
+      if (fieldsetContadorsAddicionals) {
+        fieldsetContadorsAddicionals.disabled = !teContraportada;
+        fieldsetContadorsAddicionals.style.opacity = teContraportada ? "1" : "0.55";
+      }
+
+      actualitzarPreviewTapes();
+    }
+
+    selectorPortada.addEventListener("change", actualitzarPreviewTapes);
+    selectorClasse.addEventListener("change", actualitzarPreviewTapes);
+    checkboxPortada.addEventListener("change", actualitzarEstatControlsTapes);
+    checkboxContraportada.addEventListener("change", actualitzarEstatControlsTapes);
+    actualitzarEstatControlsTapes();
+
+    function establirVisibilitatNivellsAlts(mostrar) {
+      slotsGraellaAlts.hidden = !mostrar;
+      slotsGraellaAlts.style.display = mostrar ? "grid" : "none";
+      btnNivellsAlts.setAttribute("aria-expanded", String(mostrar));
+      btnNivellsAlts.textContent = mostrar
+        ? "Amagar nivells 5–9"
+        : "Mostrar nivells 5–9";
+    }
+
+    establirVisibilitatNivellsAlts(false);
+
+    btnNivellsAlts.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const estaObert = btnNivellsAlts.getAttribute("aria-expanded") === "true";
+      establirVisibilitatNivellsAlts(!estaObert);
+    });
+
+    btnImprimir.addEventListener("click", () => {
+      window.print();
+    });
+
+    function obtenirBonusCaracteristica() {
+      const raw = parseInt(campBonusCaracteristica?.value ?? "0", 10);
+      return Number.isFinite(raw) ? Math.max(-10, Math.min(20, raw)) : 0;
+    }
+
+    function calcularDC(nivell, bonusCaracteristica) {
+      return 10 + Number(nivell || 0) + Number(bonusCaracteristica || 0);
+    }
+
+    function obtenirSlotsPerNivell() {
+      actualitzarMaximSlotsDinamic();
+      const slots = {};
+      for (let nivell = 0; nivell <= 9; nivell++) {
+        const input = document.getElementById(`slots-nivell-${nivell}`);
+        const valor = input
+          ? Math.max(0, Math.min(maxSlotsAdaptat, parseInt(input.value, 10) || 0))
+          : 0;
+        if (input && String(valor) !== input.value) {
+          input.value = String(valor);
+        }
+        slots[nivell] = valor;
+      }
+
+      const hiHaNivellsAlts = [5, 6, 7, 8, 9].some(n => slots[n] > 0);
+      if (hiHaNivellsAlts) {
+        establirVisibilitatNivellsAlts(true);
+      }
+
+      return slots;
+    }
+
+    function obtenirContadorsAddicionals() {
+      const resultats = [];
+      for (let i = 1; i <= MAX_CONTADORS_ADDICIONALS; i++) {
+        const nomInput = document.getElementById(`extra-nom-${i}`);
+        const maxInput = document.getElementById(`extra-max-${i}`);
+        const notaInput = document.getElementById(`extra-nota-${i}`);
+
+        const nom = String(nomInput?.value ?? "").trim();
+        const rawMax = parseInt(maxInput?.value ?? "0", 10);
+        const maxim = Number.isFinite(rawMax)
+          ? Math.max(0, Math.min(MAX_CASELLES_EXTRA, rawMax))
+          : 0;
+        if (maxInput && String(maxim) !== maxInput.value) {
+          maxInput.value = String(maxim);
+        }
+        const nota = String(notaInput?.value ?? "").trim();
+
+        if (nom && maxim > 0) {
+          resultats.push({ nom, maxim, nota });
+        }
+      }
+      return resultats;
+    }
+
+    function renderitzarContadorsAddicionals(contadors) {
+      if (!Array.isArray(contadors) || contadors.length === 0) {
+        return "";
+      }
+
+      const itemsHTML = contadors.slice(0, MAX_CONTADORS_ADDICIONALS).map((comp, idxComp) => {
+        const midaCasella = comp.maxim > 8 ? 11 : (comp.maxim > 6 ? 12.5 : 14);
+        const gapCasella = comp.maxim > 8 ? 1.5 : 2;
+        const estilCasella = `width:${midaCasella}px;height:${midaCasella}px;`;
+        const checkboxes = Array.from({ length: comp.maxim }, (_, idxCasella) =>
+          `<input type="checkbox" class="casella-nivell" style="${estilCasella}" aria-label="${escaparHTML(comp.nom)}, punt ${idxCasella + 1}" />`
+        ).join("");
+
+        return `
+          <div class="extra-comptador-item" data-extra-index="${idxComp}">
+            <div class="extra-comptador-linia">
+              <span class="extra-comptador-nom">${escaparHTML(comp.nom)}</span>
+              <div class="extra-comptador-caselles" style="gap:${gapCasella}px;">${checkboxes}</div>
+            </div>
+            ${comp.nota ? `<div class="extra-comptador-nota">${escaparHTML(comp.nota)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="contraportada-extra-bloc">
+          ${itemsHTML}
+        </div>
+      `;
+    }
+
+    function renderitzarContadorContraportada(slotsPerNivell, bonusCaracteristica, contadorsAddicionals = []) {
+      const files = [];
+
+      // 1a línia: Cantrips (nivell 0) amb indicador no consumible diferenciador i DC a la dreta
+      if (slotsPerNivell[0] > 0) {
+        const dcCantrip = calcularDC(0, bonusCaracteristica);
+        const indicadors = Array.from({ length: slotsPerNivell[0] }, (_, idx) =>
+          `<span class="indicador-cantrip" title="Cantrip ${idx + 1} (a voluntat, no es consumeix)"></span>`
+        ).join("");
+        files.push(`
+          <div class="contador-fila fila-cantrips">
+            <span class="contador-etiqueta">Cantrips:</span>
+            <div class="contador-dreta">
+              <div class="contador-caselles">${indicadors}</div>
+              <span class="contador-dc-valor">${dcCantrip}</span>
+            </div>
+          </div>
+        `);
+      }
+
+      // Línies per a cada nivell de 1 a 9 amb checkbox per a cada conjur disponible i DC a la dreta
+      for (let nivell = 1; nivell <= 9; nivell++) {
+        const quantitat = slotsPerNivell[nivell] || 0;
+        if (quantitat > 0) {
+          const dcNivell = calcularDC(nivell, bonusCaracteristica);
+          const checkboxes = Array.from({ length: quantitat }, (_, idx) =>
+            `<input type="checkbox" class="casella-nivell" aria-label="Nivell ${nivell}, conjur ${idx + 1}" />`
+          ).join("");
+          files.push(`
+            <div class="contador-fila fila-nivell">
+              <span class="contador-etiqueta">Nivell ${nivell}:</span>
+              <div class="contador-dreta">
+                <div class="contador-caselles">${checkboxes}</div>
+                <span class="contador-dc-valor">${dcNivell}</span>
+              </div>
+            </div>
+          `);
+        }
+      }
+
+      const contingutFiles = files.length > 0
+        ? files.join("")
+        : `<div class="contador-fila"><span class="contador-etiqueta">Sense conjurs configurats</span><div class="contador-dreta"><div class="contador-caselles"></div><span class="contador-dc-valor">—</span></div></div>`;
+
+      return `
+        <div class="contraportada-contador">
+          <div class="contraportada-contador-capcalera">
+            <span class="contraportada-contador-titol">Conjurs al dia</span>
+            <span class="contraportada-dc-header">DC</span>
+          </div>
+          ${contingutFiles}
+        </div>
+        ${renderitzarContadorsAddicionals(contadorsAddicionals)}
+      `;
+    }
+
+    function obtenirRutesPortada(portadaId) {
+      const base = encodeURIComponent(String(portadaId || "grimori").trim());
+      return {
+        portadaUrl: `${PORTADES_BASE_URL}${base}.svg`,
+        contraUrl: `${PORTADES_BASE_URL}${base}_contra.svg`
+      };
+    }
+
+    function obtenirEtiquetaClasse(classeAngles) {
+      if (!classeAngles) return "";
+      const clauNorm = normalitzarTextCerca(classeAngles);
+      if (NOMS_CLASSES_CATALA[classeAngles]) {
+        return NOMS_CLASSES_CATALA[classeAngles];
+      }
+      const clauTrobada = Object.keys(NOMS_CLASSES_CATALA).find(
+        k => normalitzarTextCerca(k) === clauNorm
+      );
+      return clauTrobada ? NOMS_CLASSES_CATALA[clauTrobada] : classeAngles;
+    }
+
+    function normalitzarTextCerca(valor) {
+      return String(valor ?? "")
+        .trim()
+        .toLowerCase()
+        .replace(/l[·∙•·ŀ]l/g, "l")
+        .replace(/[·∙•·]/g, "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function obtenirSlugEscola(textEscola) {
+      const normalitzat = normalitzarTextCerca(textEscola);
+      if (!normalitzat) return null;
+
+      for (const escolaSlug of ESCOLES_CONEGUDES) {
+        if (
+          normalitzat === escolaSlug ||
+          normalitzat.startsWith(`${escolaSlug} `) ||
+          normalitzat.startsWith(`${escolaSlug}(`)
+        ) {
+          return escolaSlug;
+        }
+      }
+
+      for (const escolaSlug of ESCOLES_CONEGUDES) {
+        if (normalitzat.includes(escolaSlug)) {
+          return escolaSlug;
+        }
+      }
+
+      return normalitzat.split(/[\s(]/)[0] || null;
+    }
+
+    function obtenirColorEscola(escolaSlug) {
+      return ESCOLES[escolaSlug]?.color || "#3f3f46";
+    }
+
+    function renderitzarLlegendaDC() {
+      return `
+        <div class="llegenda-dc">
+          <div class="llegenda-dc-titol">Dificultat de salvació (DC)</div>
+          <div class="llegenda-dc-text">${escaparHTML(FORMULA_DC_LLEGENDA)}</div>
+        </div>
+      `;
+    }
+
+    function renderitzarLlegendaEscoles() {
+      const itemsHTML = ESCOLES_LLEGENDA.map((escola) => {
+        const color = obtenirColorEscola(escola.slug);
+        const rutaIcona = `${ESCOLES_BASE_URL}${encodeURIComponent(escola.slug)}.svg`;
+        return `
+          <div class="llegenda-escola-item" style="--color-escola-item: ${escaparHTML(color)};">
+            <img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escola.nom)}" class="llegenda-escola-icona" onerror="this.style.display='none'" />
+            <span class="llegenda-escola-nom">${escaparHTML(escola.nom)}</span>
+          </div>
+        `;
+      }).join("");
+
+      return `
+        <div class="llegenda-escoles">
+          <div class="llegenda-escoles-titol">Escoles de màgia</div>
+          <div class="llegenda-escoles-graella">${itemsHTML}</div>
+        </div>
+      `;
+    }
+
+    function renderitzarLlegendaComponents() {
+      const itemsHTML = COMPONENTS_LLEGENDA.map((comp) => `
+        <div class="llegenda-component-item">
+          <strong>${escaparHTML(comp.sigla)}:</strong> ${escaparHTML(comp.text)}
+        </div>
+      `).join("");
+
+      return `
+        <div class="llegenda-components">
+          <div class="llegenda-escoles-titol">Components</div>
+          <div class="llegenda-components-llista">${itemsHTML}</div>
+          <div class="llegenda-component-nota">${escaparHTML(NOTA_COMPONENTS_DOBLES)}</div>
+        </div>
+      `;
+    }
+
+    async function obtenirDadesConjurs() {
+      if (dadesConjursCache) {
+        return dadesConjursCache;
+      }
+
+      const resposta = await fetch(JSON_LOCAL_URL);
+      if (!resposta.ok) {
+        throw new Error(`No s'ha pogut carregar ${JSON_LOCAL_URL} (estat ${resposta.status})`);
+      }
+      dadesConjursCache = await resposta.json();
+      return dadesConjursCache;
+    }
+
+    function normalitzarLlistaConjurs(rawData) {
+      const arrayConjurs = Array.isArray(rawData)
+        ? rawData
+        : (rawData?.spells || rawData?.conjurs || rawData?.data || []);
+
+      return arrayConjurs.map((item, idx) => ({
+        id: item.s ?? item.id ?? idx,
+        nom: item.n ?? item.nom ?? item.name ?? "",
+        nomAngles: item.e ?? "",
+        escola: item.esc ?? "",
+        subescola: item.sub ?? "",
+        descriptors: Array.isArray(item.d) ? item.d : [],
+        font: item.f ?? "",
+        v: item.v ?? {}
+      }));
+    }
+
+    function ordenacioPerNivellINom(a, b) {
+      const numA = Number(a.nivell);
+      const numB = Number(b.nivell);
+      const esNumA = Number.isFinite(numA);
+      const esNumB = Number.isFinite(numB);
+
+      if (esNumA && esNumB && numA !== numB) {
+        return numA - numB;
+      }
+      if (esNumA !== esNumB) {
+        return esNumA ? -1 : 1;
+      }
+
+      const nomA = String(a.detall?.n || a.nom || a.id || "").trim();
+      const nomB = String(b.detall?.n || b.nom || b.id || "").trim();
+      const cmpNom = nomA.localeCompare(nomB, "ca", { sensitivity: "base" });
+      if (cmpNom !== 0) {
+        return cmpNom;
+      }
+
+      return String(a.id || "").localeCompare(String(b.id || ""), "ca", { sensitivity: "base" });
+    }
+
+    function comprovarConjurs(llistaConjurs, classeSeleccionada, liniesText) {
+      const termesBuscats = liniesText
+        .split(/\r?\n/)
+        .map(linia => linia.trim())
+        .filter(linia => linia.length > 0);
+
+      const classeClau = normalitzarTextCerca(classeSeleccionada);
+      const trobats = [];
+      const noTrobat = [];
+
+      for (const termeBuscat of termesBuscats) {
+        const termeNorm = normalitzarTextCerca(termeBuscat);
+
+        const conjurTrobat =
+          llistaConjurs.find(c => normalitzarTextCerca(c.id) === termeNorm) ||
+          llistaConjurs.find(c =>
+            normalitzarTextCerca(c.nom) === termeNorm ||
+            (c.nomAngles && normalitzarTextCerca(c.nomAngles) === termeNorm)
+          );
+
+        if (!conjurTrobat || !conjurTrobat.v || typeof conjurTrobat.v !== "object") {
+          noTrobat.push(termeBuscat);
+          continue;
+        }
+
+        const clauClasseReal = Object.keys(conjurTrobat.v).find(
+          k => normalitzarTextCerca(k) === classeClau
+        );
+
+        const nivellClasse = clauClasseReal !== undefined ? conjurTrobat.v[clauClasseReal] : undefined;
+
+        if (nivellClasse !== undefined && nivellClasse !== null) {
+          trobats.push({
+            ...conjurTrobat,
+            classe: classeSeleccionada,
+            nivell: nivellClasse
+          });
+        } else {
+          noTrobat.push(termeBuscat);
+        }
+      }
+
+      trobats.sort(ordenacioPerNivellINom);
+
+      return { nomsBuscats: termesBuscats, trobats, noTrobat };
+    }
+
+    async function obtenirDetallConjur(idConjur) {
+      const clau = String(idConjur).trim();
+      if (detallConjursCache.has(clau)) {
+        return detallConjursCache.get(clau);
+      }
+
+      const url = `${DETALL_CONJUR_BASE_URL}${encodeURIComponent(clau)}.json`;
+      const resposta = await fetch(url);
+      if (!resposta.ok) {
+        throw new Error(`Error ${resposta.status} en carregar ${url}`);
+      }
+
+      const dades = await resposta.json();
+      detallConjursCache.set(clau, dades);
+      return dades;
+    }
+
+    async function carregarDetallsConjurs(trobats) {
+      const resultatsAssolits = await Promise.allSettled(
+        trobats.map(async (item) => {
+          const detall = await obtenirDetallConjur(item.id);
+          return { ...item, detall };
+        })
+      );
+
+      return resultatsAssolits.map((res, idx) => {
+        if (res.status === "fulfilled") {
+          return { ok: true, dades: res.value };
+        }
+        return {
+          ok: false,
+          item: trobats[idx],
+          error: res.reason?.message || "Error desconegut"
+        };
+      });
+    }
+
+    function escaparHTML(text) {
+      const div = document.createElement("div");
+      div.textContent = String(text ?? "");
+      return div.innerHTML;
+    }
+
+    function formatarObjectiu(obj) {
+      if (Array.isArray(obj)) {
+        return obj.filter(Boolean).join(" — ");
+      }
+      return obj || "";
+    }
+
+    function crearCartaPortada(classeVisible, portadaId) {
+      const { portadaUrl } = obtenirRutesPortada(portadaId);
+
+      const front = document.createElement("article");
+      front.className = "carta carta-front carta-tapa-llibre";
+      front.innerHTML = `
+        <img src="${escaparHTML(portadaUrl)}" alt="Portada (${escaparHTML(classeVisible)})" class="tapa-imatge-svg" />
+        <div class="tapa-etiqueta-inferior">
+          <div class="tapa-classe-sola">${escaparHTML(classeVisible)}</div>
+        </div>
+      `;
+
+      const revers = document.createElement("article");
+      revers.className = "carta carta-revers carta-revers-tapa-interior";
+      revers.innerHTML = `
+        <div class="revers-tapa-contingut">
+          <div class="llegenda-inferior-tapa">
+            ${renderitzarLlegendaDC()}
+            ${renderitzarLlegendaEscoles()}
+            ${renderitzarLlegendaComponents()}
+          </div>
+        </div>
+      `;
+
+      return {
+        front,
+        revers,
+        unitatWeb: embolcallarUnitatGir(front.cloneNode(true), revers.cloneNode(true))
+      };
+    }
+
+    function crearCartaTapaFinal(
+      portadaId,
+      propietari,
+      nivellClasse,
+      slotsPerNivell,
+      bonusCaracteristica,
+      contadorsAddicionals = []
+    ) {
+      const { contraUrl } = obtenirRutesPortada(portadaId);
+      const propietariNet = String(propietari || "").trim();
+      const nivellClasseNet = String(nivellClasse || "").trim();
+
+      const front = document.createElement("article");
+      front.className = "carta carta-front carta-tapa-llibre";
+      front.innerHTML = `
+        <img src="${escaparHTML(contraUrl)}" alt="Contraportada" class="tapa-imatge-svg" />
+      `;
+
+      const revers = document.createElement("article");
+      revers.className = "carta carta-revers carta-revers-tapa-interior carta-revers-conjurs-diaris";
+      revers.innerHTML = `
+        <div class="revers-tapa-contingut">
+          ${(propietariNet || nivellClasseNet) ? `
+            <div class="revers-tapa-capcalera">
+              ${propietariNet ? `<div class="revers-tapa-propietari">${escaparHTML(propietariNet)}</div>` : ""}
+              ${nivellClasseNet ? `<div class="revers-tapa-nivell-classe">${escaparHTML(nivellClasseNet)}</div>` : ""}
+            </div>
+          ` : ""}
+          ${renderitzarContadorContraportada(slotsPerNivell, bonusCaracteristica, contadorsAddicionals)}
+        </div>
+      `;
+
+      return {
+        front,
+        revers,
+        unitatWeb: embolcallarUnitatGir(front.cloneNode(true), revers.cloneNode(true))
+      };
+    }
+
+    function crearElementCartaFront(dadesConjur, meta) {
+      const { nom, nomAngles, liniaEscola, escolaSlug, colorEscola, rutaIcona, objectiuText, idSlug, font, etiquetaClasse } = meta;
+      const article = document.createElement("article");
+      article.className = "carta carta-front";
+      article.style.setProperty("--color-escola", colorEscola);
+
+      article.innerHTML = `
+        <header class="carta-capcalera">
+          <div class="carta-titol-bloc">
+            ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
+            <div class="carta-titol-text">
+              <h2 class="carta-titol">${escaparHTML(nom)}</h2>
+              ${nomAngles ? `<div class="carta-subtitol">${escaparHTML(nomAngles)}</div>` : ""}
+            </div>
+          </div>
+          <span class="carta-nivell">
+            <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
+            <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
+          </span>
+        </header>
+
+        ${liniaEscola ? `<div class="carta-meta">${escaparHTML(liniaEscola)}</div>` : ""}
+
+        <div class="carta-camps">
+          ${meta.c.temps ? `<div><strong>Temps de llançament:</strong> ${escaparHTML(meta.c.temps)}</div>` : ""}
+          ${meta.c.components ? `<div><strong>Components:</strong> ${escaparHTML(meta.c.components)}</div>` : ""}
+          ${meta.c.abast ? `<div><strong>Abast:</strong> ${escaparHTML(meta.c.abast)}</div>` : ""}
+          ${objectiuText ? `<div><strong>Objectiu / Àrea:</strong> ${escaparHTML(objectiuText)}</div>` : ""}
+          ${meta.c.durada ? `<div><strong>Durada:</strong> ${escaparHTML(meta.c.durada)}</div>` : ""}
+          ${meta.c.tirada ? `<div><strong>Tirada de salvació:</strong> ${escaparHTML(meta.c.tirada)}</div>` : ""}
+          ${meta.c.resistencia ? `<div><strong>Resistència a la màgia:</strong> ${escaparHTML(meta.c.resistencia)}</div>` : ""}
+        </div>
+
+        <div class="carta-descripcio"></div>
+
+        <footer class="carta-peu">
+          <span>ID: <code>${escaparHTML(idSlug)}</code></span>
+          ${font ? `<span>Font: <code>${escaparHTML(font)}</code></span>` : ""}
+        </footer>
+      `;
+
+      return article;
+    }
+
+    function crearElementCartaReversText(dadesConjur, meta) {
+      const { nom, escolaSlug, colorEscola, rutaIcona, etiquetaClasse } = meta;
+      const article = document.createElement("article");
+      article.className = "carta carta-revers";
+      article.style.setProperty("--color-escola", colorEscola);
+
+      article.innerHTML = `
+        <header class="carta-capcalera">
+          <div class="carta-titol-bloc">
+            ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
+            <div class="carta-titol-text">
+              <h2 class="carta-titol">${escaparHTML(nom)}</h2>
+              <div class="carta-subtitol">Continuació (revers)</div>
+            </div>
+          </div>
+          <span class="carta-nivell">
+            <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
+            <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
+          </span>
+        </header>
+
+        <div class="carta-descripcio"></div>
+      `;
+
+      return article;
+    }
+
+    function crearElementCartaReversLogo(dadesConjur, meta) {
+      const { nom, escola, escolaSlug, colorEscola, rutaIcona } = meta;
+      const etiquetaEscola = escola || escolaSlug || "Escola";
+      const article = document.createElement("article");
+      article.className = "carta carta-revers carta-revers-logo";
+      article.style.setProperty("--color-escola", colorEscola);
+
+      article.innerHTML = `
+        <div class="revers-logo-contingut">
+          ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(etiquetaEscola)}" class="revers-logo-imatge" onerror="this.style.display='none'" />` : ""}
+          <div class="revers-logo-escola">${escaparHTML(etiquetaEscola)}</div>
+          <div class="revers-logo-sub">${escaparHTML(nom)} · Niv. ${escaparHTML(dadesConjur.nivell)}</div>
+        </div>
+      `;
+
+      return article;
+    }
+
+    function afegirIndicadorContinuacio(cartaFront) {
+      const peu = cartaFront.querySelector(".carta-peu");
+      if (!peu || cartaFront.querySelector(".indicador-continuacio")) return;
+
+      const indicador = document.createElement("span");
+      indicador.className = "indicador-continuacio";
+      indicador.textContent = "...";
+      indicador.title = "Continua al revers";
+      cartaFront.insertBefore(indicador, peu);
+    }
+
+    function crearCartaBuidaImpressio() {
+      const buida = document.createElement("div");
+      buida.className = "carta carta-buida";
+      return buida;
+    }
+
+    function embolcallarCellaImpressio(elementCarta) {
+      const cella = document.createElement("div");
+      cella.className = "cella-impressio";
+
+      for (const cantonada of ["tl", "tr", "bl", "br"]) {
+        const guia = document.createElement("span");
+        guia.className = `guia-tall guia-${cantonada}`;
+        cella.appendChild(guia);
+      }
+
+      cella.appendChild(elementCarta);
+      return cella;
+    }
+
+    function embolcallarUnitatGir(cartaFront, cartaRevers) {
+      const unitat = document.createElement("div");
+      unitat.className = "carta-unitat";
+      unitat.setAttribute("role", "button");
+      unitat.setAttribute("tabindex", "0");
+      unitat.setAttribute("aria-pressed", "false");
+      unitat.title = "Fes clic per girar la carta";
+
+      const escala = document.createElement("div");
+      escala.className = "carta-unitat-escala";
+
+      const interior = document.createElement("div");
+      interior.className = "carta-unitat-interior";
+      interior.appendChild(cartaFront);
+      if (cartaRevers) {
+        interior.appendChild(cartaRevers);
+      }
+
+      escala.appendChild(interior);
+      unitat.appendChild(escala);
+
+      const alternarGir = (event) => {
+        if (event && event.target && event.target.closest('input[type="checkbox"]')) {
+          return;
+        }
+        const girada = unitat.classList.toggle("girada");
+        unitat.setAttribute("aria-pressed", String(girada));
+      };
+
+      unitat.addEventListener("click", alternarGir);
+      unitat.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          alternarGir(event);
+        }
+      });
+
+      return unitat;
+    }
+
+    function ajustarTextPerCabre(descEl) {
+      let midaFont = 0.58;
+      let interlineat = 1.22;
+      descEl.style.setProperty("--desc-font", `${midaFont}rem`);
+      descEl.style.setProperty("--desc-lh", `${interlineat}`);
+
+      while (descEl.scrollHeight > descEl.clientHeight + 1 && midaFont > 0.43) {
+        midaFont = Number((midaFont - 0.02).toFixed(2));
+        interlineat = Number(Math.max(1.06, interlineat - 0.02).toFixed(2));
+        descEl.style.setProperty("--desc-font", `${midaFont}rem`);
+        descEl.style.setProperty("--desc-lh", `${interlineat}`);
+      }
+    }
+
+    function prepararConjur(dadesConjur) {
+      const d = dadesConjur.detall || {};
+      const c = d.c || {};
+
+      const nom = d.n || dadesConjur.nom || dadesConjur.id;
+      const nomAngles = d.e || dadesConjur.nomAngles || "";
+      const escola = d.esc || dadesConjur.escola || "";
+      const subescola = d.sub || dadesConjur.subescola || "";
+      const descriptors = Array.isArray(d.d) ? d.d : dadesConjur.descriptors || [];
+      const font = d.f || dadesConjur.font || "";
+      const idSlug = d.s || dadesConjur.id;
+      const etiquetaClasse = obtenirEtiquetaClasse(dadesConjur.classe);
+
+      const escolaSlug = obtenirSlugEscola(escola);
+      const colorEscola = obtenirColorEscola(escolaSlug);
+      const rutaIcona = escolaSlug ? `${ESCOLES_BASE_URL}${encodeURIComponent(escolaSlug)}.svg` : "";
+
+      const liniaEscola = [
+        escola,
+        subescola ? `(${subescola})` : "",
+        descriptors.length ? `[${descriptors.join(", ")}]` : ""
+      ]
+        .filter(Boolean)
+        .join(" ");
+
+      const objectiuText = formatarObjectiu(c.objectiu);
+      const descHTML = Array.isArray(d.desc) ? d.desc.join("") : escaparHTML(d.desc || "");
+
+      const meta = { c, nom, nomAngles, escola, liniaEscola, escolaSlug, colorEscola, rutaIcona, objectiuText, idSlug, font, etiquetaClasse };
+
+      const cartaFront = crearElementCartaFront(dadesConjur, meta);
+      const descFront = cartaFront.querySelector(".carta-descripcio");
+
+      const contenidorTemporal = document.createElement("div");
+      contenidorTemporal.innerHTML = descHTML;
+      const nodesRestants = Array.from(contenidorTemporal.childNodes).filter(n => {
+        return !(n.nodeType === Node.TEXT_NODE && n.textContent.trim() === "");
+      });
+
+      const cartesResultants = [cartaFront];
+      let cartaRevers = null;
+      let descRevers = null;
+
+      contenidorCartes.appendChild(cartaFront);
+
+      while (nodesRestants.length > 0) {
+        const node = nodesRestants[0];
+
+        if (!cartaRevers) {
+          const cloneFront = node.cloneNode(true);
+          descFront.appendChild(cloneFront);
+
+          if (descFront.scrollHeight > descFront.clientHeight + 1) {
+            descFront.removeChild(cloneFront);
+            cartaRevers = crearElementCartaReversText(dadesConjur, meta);
+            descRevers = cartaRevers.querySelector(".carta-descripcio");
+            cartesResultants.push(cartaRevers);
+            contenidorCartes.appendChild(cartaRevers);
+          } else {
+            nodesRestants.shift();
+            continue;
+          }
+        }
+
+        const cloneRevers = node.cloneNode(true);
+        descRevers.appendChild(cloneRevers);
+        nodesRestants.shift();
+      }
+
+      if (descRevers) {
+        afegirIndicadorContinuacio(cartaFront);
+        ajustarTextPerCabre(descRevers);
+      } else {
+        cartaRevers = crearElementCartaReversLogo(dadesConjur, meta);
+        cartesResultants.push(cartaRevers);
+      }
+
+      for (const el of cartesResultants) {
+        el.remove();
+      }
+
+      return {
+        front: cartaFront,
+        revers: cartaRevers,
+        unitatWeb: embolcallarUnitatGir(cartaFront.cloneNode(true), cartaRevers.cloneNode(true))
+      };
+    }
+
+    function construirPaginesImpressioVoraLlarga(parellesCartes) {
+      contenidorImpressio.innerHTML = "";
+
+      for (let i = 0; i < parellesCartes.length; i += CARTES_PER_PAGINA) {
+        const bloc = parellesCartes.slice(i, i + CARTES_PER_PAGINA);
+
+        const blocFront = document.createElement("section");
+        blocFront.className = "bloc-impressio bloc-front";
+
+        const blocRevers = document.createElement("section");
+        blocRevers.className = "bloc-impressio bloc-revers";
+
+        for (let fila = 0; fila < FILES_PAGINA; fila++) {
+          const iniciFila = fila * COLUMNES_PAGINA;
+          const filaItems = [];
+
+          for (let col = 0; col < COLUMNES_PAGINA; col++) {
+            filaItems.push(bloc[iniciFila + col] || null);
+          }
+
+          const filaFrontEl = document.createElement("div");
+          filaFrontEl.className = "fila-impressio";
+
+          for (let col = 0; col < COLUMNES_PAGINA; col++) {
+            const item = filaItems[col];
+            const cartaElement = item ? item.front.cloneNode(true) : crearCartaBuidaImpressio();
+            filaFrontEl.appendChild(embolcallarCellaImpressio(cartaElement));
+          }
+
+          blocFront.appendChild(filaFrontEl);
+
+          // En girar per la vora llarga, la fila del revers va d'esquerra a dreta en ordre invers
+          const filaReversEl = document.createElement("div");
+          filaReversEl.className = "fila-impressio";
+
+          for (let col = COLUMNES_PAGINA - 1; col >= 0; col--) {
+            const item = filaItems[col];
+            const cartaElement = item ? item.revers.cloneNode(true) : crearCartaBuidaImpressio();
+            filaReversEl.appendChild(embolcallarCellaImpressio(cartaElement));
+          }
+
+          blocRevers.appendChild(filaReversEl);
+        }
+
+        contenidorImpressio.appendChild(blocFront);
+        contenidorImpressio.appendChild(blocRevers);
+      }
+    }
+
+    function afegirTapesSiCal(
+      parellesCartes,
+      inclourePortada,
+      incloureContraportada,
+      classeVisible,
+      portadaId,
+      propietari,
+      nivellClassePropietari,
+      slotsPerNivell,
+      bonusCaracteristica,
+      contadorsAddicionals
+    ) {
+      if (inclourePortada) {
+        parellesCartes.unshift(crearCartaPortada(classeVisible, portadaId));
+      }
+
+      if (incloureContraportada) {
+        parellesCartes.push(
+          crearCartaTapaFinal(
+            portadaId,
+            propietari,
+            nivellClassePropietari,
+            slotsPerNivell,
+            bonusCaracteristica,
+            contadorsAddicionals
+          )
+        );
+      }
+    }
+
+    document.getElementById("formulari-conjurs").addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const classe = selectorClasse.value;
+      const inclourePortada = checkboxPortada.checked;
+      const incloureContraportada = checkboxContraportada.checked;
+      const portadaId = selectorPortada.value;
+      const propietari = campPropietari.value.trim();
+      const nivellClassePropietari = campNivellClassePropietari.value.trim();
+      const bonusCaracteristica = obtenirBonusCaracteristica();
+      const textConjurs = document.getElementById("conjurs").value;
+      const classeVisible = obtenirEtiquetaClasse(classe);
+      const slotsPerNivell = obtenirSlotsPerNivell();
+      const contadorsAddicionals = obtenirContadorsAddicionals();
+
+      CONFIG_LLIBRE.propietari = propietari;
+      CONFIG_LLIBRE.nivellClasse = nivellClassePropietari;
+      CONFIG_LLIBRE.bonusCaracteristica = bonusCaracteristica;
+      CONFIG_LLIBRE.contadorsAddicionals = contadorsAddicionals;
+
+      contenidorCartes.innerHTML = "";
+      contenidorImpressio.innerHTML = "";
+      btnImprimir.disabled = true;
+      contenidorEstat.innerHTML = "Carregant índex i comprovant conjurs...";
+
+      try {
+        const rawData = await obtenirDadesConjurs();
+        const llistaConjurs = normalitzarLlistaConjurs(rawData);
+        const { nomsBuscats, trobats, noTrobat } = comprovarConjurs(llistaConjurs, classe, textConjurs);
+
+        if (nomsBuscats.length === 0) {
+          const parellesTapes = [];
+          afegirTapesSiCal(
+            parellesTapes,
+            inclourePortada,
+            incloureContraportada,
+            classeVisible,
+            portadaId,
+            propietari,
+            nivellClassePropietari,
+            slotsPerNivell,
+            bonusCaracteristica,
+            contadorsAddicionals
+          );
+
+          for (const parella of parellesTapes) {
+            contenidorCartes.appendChild(parella.unitatWeb);
+          }
+
+          if (parellesTapes.length > 0) {
+            construirPaginesImpressioVoraLlarga(parellesTapes);
+            btnImprimir.disabled = false;
+            contenidorEstat.innerHTML = `
+              <p class="error">No has escrit cap conjur al quadre de text.</p>
+              <p class="ok">S'han preparat les tapes seleccionades per imprimir.</p>
+            `;
+          } else {
+            contenidorEstat.innerHTML = `<p class="error">No has escrit cap conjur al quadre de text.</p>`;
+          }
+          return;
+        }
+
+        let resumHTML = `<h2>Resultats per a <strong>${escaparHTML(classeVisible)}</strong></h2>`;
+        resumHTML += `<p class="ok"><strong>Conjurs vàlids:</strong> ${trobats.length}</p>`;
+
+        if (noTrobat.length > 0) {
+          resumHTML += `<p class="error"><strong>No trobats o no disponibles per a ${escaparHTML(classeVisible)} (${noTrobat.length}):</strong> ${noTrobat.map(escaparHTML).join(", ")}</p>`;
+        }
+
+        if (trobats.length === 0) {
+          const parellesTapes = [];
+          afegirTapesSiCal(
+            parellesTapes,
+            inclourePortada,
+            incloureContraportada,
+            classeVisible,
+            portadaId,
+            propietari,
+            nivellClassePropietari,
+            slotsPerNivell,
+            bonusCaracteristica,
+            contadorsAddicionals
+          );
+
+          for (const parella of parellesTapes) {
+            contenidorCartes.appendChild(parella.unitatWeb);
+          }
+
+          if (parellesTapes.length > 0) {
+            construirPaginesImpressioVoraLlarga(parellesTapes);
+            btnImprimir.disabled = false;
+            resumHTML += `<p class="ok">S'han preparat les tapes seleccionades per imprimir.</p>`;
+          }
+
+          contenidorEstat.innerHTML = resumHTML;
+          return;
+        }
+
+        contenidorEstat.innerHTML = resumHTML + "<p>Carregant els fitxers JSON de cada conjur...</p>";
+
+        const detallsCarregats = await carregarDetallsConjurs(trobats);
+        const cartesOK = detallsCarregats
+          .filter(e => e.ok)
+          .map(e => e.dades)
+          .sort(ordenacioPerNivellINom);
+        const cartesError = detallsCarregats.filter(e => !e.ok);
+
+        let estatFinal = resumHTML;
+        if (cartesError.length > 0) {
+          estatFinal += `<p class="error"><strong>Errors en carregar alguns conjurs:</strong></p><ul>`;
+          for (const err of cartesError) {
+            estatFinal += `<li>${escaparHTML(err.item.nom)} (<code>${escaparHTML(err.item.id)}</code>): ${escaparHTML(err.error)}</li>`;
+          }
+          estatFinal += `</ul>`;
+        }
+
+        contenidorEstat.innerHTML = estatFinal;
+
+        const cartesConjurs = cartesOK.map(dadesConjur => prepararConjur(dadesConjur));
+        const parellesCartes = [...cartesConjurs];
+
+        afegirTapesSiCal(
+          parellesCartes,
+          inclourePortada,
+          incloureContraportada,
+          classeVisible,
+          portadaId,
+          propietari,
+          nivellClassePropietari,
+          slotsPerNivell,
+          bonusCaracteristica,
+          contadorsAddicionals
+        );
+
+        for (const parella of parellesCartes) {
+          contenidorCartes.appendChild(parella.unitatWeb);
+        }
+
+        construirPaginesImpressioVoraLlarga(parellesCartes);
+
+        if (parellesCartes.length > 0) {
+          btnImprimir.disabled = false;
+        }
+      } catch (error) {
+        contenidorEstat.innerHTML = `
+          <p class="error"><strong>Error:</strong> ${escaparHTML(error.message)}</p>
+          <p>Revisa que <code>./dades-conjurs/index.json</code> existeixi i que facis servir un servidor local.</p>
+        `;
+      }
+    });
+  </script>
+</body>
+</html>

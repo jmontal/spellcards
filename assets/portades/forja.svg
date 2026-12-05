@@ -1,0 +1,26 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ferroForja" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151" />
+      <stop offset="50%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="coureForja" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdba74" />
+      <stop offset="50%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#7c2d12" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#ferroForja)" stroke="#090d14" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#coureForja)" stroke-width="1.8" />
+
+  
+  <path d="M 120 84 L 176 112 L 166 196 C 160 226, 140 246, 120 258 C 100 246, 80 226, 74 196 L 64 112 Z" fill="#111827" stroke="url(#coureForja)" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M 120 96 L 164 118 L 155 190 C 150 215, 135 232, 120 242 C 105 232, 90 215, 85 190 L 76 118 Z" fill="none" stroke="#9ca3af" stroke-width="0.9" opacity="0.55" />
+
+  
+  <line x1="120" y1="116" x2="120" y2="222" stroke="url(#coureForja)" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M 120 132 L 142 150 L 120 168 L 98 150 Z" fill="none" stroke="url(#coureForja)" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 120 180 L 138 196 M 120 180 L 102 196" stroke="url(#coureForja)" stroke-width="2" stroke-linecap="round" />
+</svg>

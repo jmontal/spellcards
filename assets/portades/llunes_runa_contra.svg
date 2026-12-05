@@ -1,0 +1,16 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsLlunesC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1d21" />
+      <stop offset="100%" stop-color="#0e0f12" />
+    </linearGradient>
+    <linearGradient id="plataLlunesC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="228" height="328" rx="14" fill="url(#fonsLlunesC)" stroke="#050507" stroke-width="3" />
+  <rect x="14" y="14" width="212" height="312" rx="10" fill="none" stroke="url(#plataLlunesC)" stroke-width="1.5" />
+  <circle cx="120" cy="170" r="26" fill="none" stroke="url(#plataLlunesC)" stroke-width="1.5" />
+  <path d="M 114 156 A 14 14 0 1 0 130 180 A 11 11 0 1 1 114 156 Z" fill="url(#plataLlunesC)" />
+</svg>

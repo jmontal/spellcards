@@ -1,0 +1,21 @@
+<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fonsAlquimiaContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162e2d" />
+      <stop offset="55%" stop-color="#0d1d1c" />
+      <stop offset="100%" stop-color="#071110" />
+    </linearGradient>
+    <linearGradient id="llautóAlquimiaContra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#ca8a04" />
+      <stop offset="100%" stop-color="#713f12" />
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#fonsAlquimiaContra)" stroke="#040a0a" stroke-width="3" />
+  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#llautóAlquimiaContra)" stroke-width="1.7" />
+
+  <circle cx="120" cy="170" r="44" fill="none" stroke="url(#llautóAlquimiaContra)" stroke-width="1.5" />
+  <polygon points="120,132 154,190 86,190" fill="none" stroke="url(#llautóAlquimiaContra)" stroke-width="1.5" />
+  <polygon points="120,208 154,150 86,150" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.75" />
+</svg>
