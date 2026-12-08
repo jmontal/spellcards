@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Generador de cartes de conjurs</title>
+  <title>Generador de cartes de conjurs — Orientació vertical o apaïsat</title>
+  <style id="estil-pagina-dinamic">
+    @page {
+      size: A4 landscape;
+      margin: 0.9cm;
+    }
+  </style>
   <style>
     :root {
       --bg: #f1f5f9;
@@ -16,14 +22,19 @@
       --negre-trencat: #3f3f46;
       --carta-ample: 6.3cm;
       --carta-alt: 8.8cm;
-      --marge-blanc-carta: 0.15cm;
-      --escala-carta: 1.42;
+      --marge-blanc-carta: 0.25cm;
+      --escala-carta: 1.35;
       --gruix-vora-escola: 2.5px;
+      --compensacio-revers-x: 0mm;
+      --compensacio-revers-y: 0mm;
+      --escala-impressio: 1;
+      --cols-impressio: 4;
+      --files-impressio: 2;
     }
 
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      max-width: 1260px;
+      max-width: 1280px;
       margin: 2rem auto;
       padding: 0 1rem 3rem;
       line-height: 1.45;
@@ -92,6 +103,29 @@
       grid-template-columns: minmax(0, 1fr) 11.5rem;
       gap: 0.85rem;
       align-items: start;
+    }
+
+    .fila-calibratge-impressio {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      align-items: end;
+      margin-top: 0.35rem;
+    }
+
+    .fila-orientacio-impressio {
+      display: grid;
+      grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+      gap: 0.75rem;
+      align-items: end;
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 680px) {
+      .fila-calibratge-impressio,
+      .fila-orientacio-impressio {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 560px) {
@@ -280,12 +314,15 @@
     .slot-camp {
       display: flex;
       flex-direction: column;
+      justify-content: flex-end;
       gap: 0.25rem;
       margin-bottom: 0;
       font-size: 0.84rem;
+      line-height: 1.2;
     }
 
-    .slot-camp input[type="number"] {
+    .slot-camp input[type="number"],
+    .slot-camp select {
       width: 100%;
       padding: 0.4rem 0.5rem;
       font-size: 0.92rem;
@@ -293,6 +330,16 @@
       border-radius: 6px;
       box-sizing: border-box;
       background: #fff;
+    }
+
+    .resum-orientacio-badge {
+      font-size: 0.82rem;
+      color: #334155;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 0.42rem 0.6rem;
+      line-height: 1.25;
     }
 
     .btn-nivells-alts {
@@ -371,9 +418,21 @@
 
     .accions {
       display: flex;
+      justify-content: space-between;
+      align-items: center;
       gap: 0.75rem;
       flex-wrap: wrap;
       margin-top: 0.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .accions-esquerra,
+    .accions-dreta {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: center;
     }
 
     button {
@@ -399,6 +458,14 @@
       background-color: #1e293b;
     }
 
+    button.calibratge {
+      background-color: #0f766e;
+    }
+
+    button.calibratge:hover {
+      background-color: #115e59;
+    }
+
     button:disabled {
       opacity: 0.5;
       cursor: not-allowed;
@@ -421,7 +488,7 @@
     .ok { color: #15803d; }
     .error { color: #b91c1c; }
 
-    /* Graella de cartes (63 × 88 mm amb 1,5 mm de marge blanc exterior) */
+    /* Graella de cartes (63 × 88 mm amb marge blanc exterior) */
     .graella-cartes {
       display: flex;
       flex-wrap: wrap;
@@ -437,9 +504,15 @@
     @media screen {
       .graella-cartes {
         display: grid;
-        grid-template-columns: repeat(3, max-content);
+        grid-template-columns: repeat(4, max-content);
         justify-content: center;
-        gap: 1.35rem;
+        gap: 1.2rem;
+      }
+
+      @media (max-width: 1180px) {
+        .graella-cartes {
+          grid-template-columns: repeat(3, max-content);
+        }
       }
 
       @media (max-width: 900px) {
@@ -502,7 +575,6 @@
         transform: rotateY(180deg);
       }
 
-      /* Vora grisa i fons de marge destacats a la vista web per veure bé el marge blanc de 1,5 mm */
       .carta {
         border: 1.5px solid #64748b;
         background: #e2e8f0;
@@ -514,7 +586,7 @@
       }
     }
 
-    /* Contenidor exterior de 63 × 88 mm amb marge blanc de 1,5 mm a tot el voltant */
+    /* Contenidor exterior de 63 × 88 mm amb marc de color endinsat 1 mm i interior intacte */
     .carta {
       --color-escola: #3f3f46;
       position: relative;
@@ -532,11 +604,11 @@
       page-break-inside: avoid;
     }
 
-    /* Marc interior on va la vora de color de l'escola (1,5 mm cap a dins) */
     .marc-interior-carta {
       box-sizing: border-box;
-      width: 100%;
-      height: 100%;
+      width: auto;
+      height: auto;
+      margin: -0.1cm;
       flex: 1;
       min-height: 0;
       overflow: hidden;
@@ -549,7 +621,6 @@
       gap: 0.2rem;
     }
 
-    /* Portada i contraportada (SVG extern dins el marge blanc exterior) */
     .carta-tapa-llibre {
       --color-escola: #292524;
       padding: var(--marge-blanc-carta);
@@ -688,7 +759,6 @@
       flex-shrink: 0;
     }
 
-    /* Caselles consumibles (nivells 1 a 9 i contadors addicionals) */
     .casella-nivell {
       appearance: none;
       -webkit-appearance: none;
@@ -708,7 +778,6 @@
       border-color: #0f172a;
     }
 
-    /* Indicador diferenciador per a Cantrips (a voluntat, no consumible) */
     .indicador-cantrip {
       width: 10px;
       height: 10px;
@@ -721,7 +790,6 @@
       flex-shrink: 0;
     }
 
-    /* Bloc de contadors addicionals a la contraportada */
     .contraportada-extra-bloc {
       display: flex;
       flex-direction: column;
@@ -793,7 +861,6 @@
       background: #ffffff;
     }
 
-    /* Ajustos de capçalera per a la contraportada de conjurs diaris sobre fons net */
     .carta-revers-conjurs-diaris .revers-tapa-contingut {
       gap: 0.24rem;
       padding-top: 0.08rem;
@@ -1280,10 +1347,94 @@
       background: transparent;
     }
 
-    /* Estils específics per imprimir (cartes juntes i marques als marges exteriors) */
-    @page {
-      size: A4 portrait;
-      margin: 0.75cm;
+    /* Estils per a la prova de calibratge d'impressió */
+    .carta-calibratge {
+      background: #ffffff;
+      border: 0.4pt dashed #94a3b8;
+    }
+
+    .carta-calibratge .marc-interior-carta {
+      border: 1.2pt solid #0f172a;
+      background: #ffffff;
+      padding: 0.18cm;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .calibratge-info {
+      font-size: 0.56rem;
+      line-height: 1.25;
+      color: #0f172a;
+      width: 100%;
+    }
+
+    .calibratge-titol {
+      font-weight: 800;
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .calibratge-sub {
+      font-size: 0.52rem;
+      color: #334155;
+    }
+
+    .calibratge-quadrat-5cm {
+      width: 5cm;
+      height: 5cm;
+      border: 1pt solid #0f172a;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.56rem;
+      line-height: 1.25;
+      position: relative;
+    }
+
+    .calibratge-creu {
+      position: relative;
+      width: 1.4cm;
+      height: 1.4cm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .calibratge-creu::before,
+    .calibratge-creu::after {
+      content: "";
+      position: absolute;
+      background: #0f172a;
+    }
+
+    .calibratge-creu::before {
+      width: 100%;
+      height: 0.7pt;
+      left: 0;
+      top: 50%;
+    }
+
+    .calibratge-creu::after {
+      height: 100%;
+      width: 0.7pt;
+      top: 0;
+      left: 50%;
+    }
+
+    .svg-regles-calibratge {
+      position: absolute;
+      top: -0.52cm;
+      left: -0.52cm;
+      width: calc(var(--carta-ample) * var(--cols-impressio) + 1.04cm);
+      height: calc(var(--carta-alt) * var(--files-impressio) + 1.04cm);
+      pointer-events: none;
+      z-index: 60;
+      overflow: visible;
     }
 
     @media print {
@@ -1305,12 +1456,17 @@
 
       .bloc-impressio {
         position: relative;
-        width: calc(var(--carta-ample) * 3);
-        height: calc(var(--carta-alt) * 3);
-        margin: 0.55cm auto 0;
+        width: calc(var(--carta-ample) * var(--cols-impressio));
+        height: calc(var(--carta-alt) * var(--files-impressio));
+        margin: 0.45cm auto 0;
         overflow: visible;
         break-inside: avoid;
         page-break-inside: avoid;
+        zoom: var(--escala-impressio);
+      }
+
+      .bloc-impressio.bloc-revers {
+        transform: translate(var(--compensacio-revers-x), var(--compensacio-revers-y));
       }
 
       .bloc-impressio + .bloc-impressio {
@@ -1322,8 +1478,8 @@
         position: absolute;
         top: -0.45cm;
         left: -0.45cm;
-        width: calc(var(--carta-ample) * 3 + 0.9cm);
-        height: calc(var(--carta-alt) * 3 + 0.9cm);
+        width: calc(var(--carta-ample) * var(--cols-impressio) + 0.9cm);
+        height: calc(var(--carta-alt) * var(--files-impressio) + 0.9cm);
         pointer-events: none;
         z-index: 50;
         overflow: visible;
@@ -1364,6 +1520,10 @@
         border: 0.4pt dashed #e2e8f0;
       }
 
+      .cella-impressio .carta-calibratge {
+        border: 0.4pt dashed #94a3b8;
+      }
+
       .cella-impressio .carta-revers:not(.carta-revers-logo) .marc-interior-carta {
         border-style: dashed;
       }
@@ -1372,7 +1532,7 @@
 </head>
 <body>
   <div class="panell-control no-imprimir">
-    <h1>Generador de cartes de conjurs</h1>
+    <h1>Generador de cartes de conjurs · Orientació vertical o apaïsat</h1>
 
     <form id="formulari-conjurs">
       <div class="formulari-dues-columnes">
@@ -1406,7 +1566,7 @@
 
           <div class="camp camp-conjurs-creixent">
             <label for="conjurs">Identificador o nom dels conjurs (un a cada línia)</label>
-            <textarea id="conjurs" name="conjurs"  placeholder="Ex.: 
+            <textarea id="conjurs" name="conjurs" placeholder="Ex.: 
 detectar-magia
 llegir-magia
 ma-del-mag
@@ -1607,12 +1767,53 @@ so-fantasmal</textarea>
               </div>
             </div>
           </fieldset>
+
+          <fieldset class="slots-conjurs-fieldset" id="fieldset-compensacio-revers">
+            <legend>Orientació, escala i compensació del revers en imprimir</legend>
+
+            <div class="fila-orientacio-impressio">
+              <label class="slot-camp">
+                <span>Orientació del full A4</span>
+                <select id="orientacio-impressio" name="orientacio-impressio">
+                  <option value="landscape" selected>Apaïsat (4×2 · 8 cartes)</option>
+                  <option value="portrait">Vertical (2×3 · 6 cartes)</option>
+                </select>
+              </label>
+
+              <div class="resum-orientacio-badge" id="resum-orientacio">
+                <strong>Apaïsat:</strong> 4 columnes × 2 files (25,2 × 17,6 cm) · Mirall horitzontal.
+              </div>
+            </div>
+
+            <div class="fila-calibratge-impressio">
+              <label class="slot-camp">
+                <span>Escala d'impressió (%)</span>
+                <input type="number" id="escala-impressio" step="any" min="70" max="130" value="104.2" />
+              </label>
+
+              <label class="slot-camp">
+                <span>Revers X <br/> (mm, − esq. / + dreta)</span>
+                <input type="number" id="compensacio-x" step="any" min="-20" max="20" value="0" />
+              </label>
+
+              <label class="slot-camp">
+                <span>Revers Y <br/> (mm, − amunt / + avall)</span>
+                <input type="number" id="compensacio-y" step="any" min="-20" max="20" value="0" />
+              </label>
+            </div>
+            <div class="ajuda">Pots escriure qualsevol decimal (amb punt o coma). Si 5,0 cm surten de 4,8 cm, <code>104.2</code>% (5,0 ÷ 4,8) ho ajusta.</div>
+          </fieldset>
         </div>
       </div>
 
       <div class="accions">
-        <button type="submit">Generar cartes</button>
-        <button type="button" id="btn-imprimir" class="secundari" disabled>Imprimir cartes</button>
+        <div class="accions-esquerra">
+          <button type="submit">Generar cartes</button>
+        </div>
+        <div class="accions-dreta">
+          <button type="button" id="btn-imprimir-guies" class="calibratge">Imprimir guies de calibratge</button>
+          <button type="button" id="btn-imprimir" class="secundari" disabled>Imprimir cartes</button>
+        </div>
       </div>
     </form>
   </div>
@@ -1630,46 +1831,80 @@ so-fantasmal</textarea>
 
     const PORTADES_BASE_URL = "./assets/portades/";
     const ESCOLES_BASE_URL = "./assets/escoles/";
-    const COLUMNES_PAGINA = 3;
-    const FILES_PAGINA = 3;
-    const CARTES_PER_PAGINA = COLUMNES_PAGINA * FILES_PAGINA;
     const MAX_CONJURS_PER_NIVELL_BASE = 10;
     const MAX_CONTADORS_ADDICIONALS = 3;
     const MAX_CASELLES_EXTRA = 12;
     const PAS_CASELLA_PX = 16.0; // 14px casella + 2px gap
 
-    let maxSlotsAdaptat = 7;
+    const CONFIG_GRAELLES_ORIENTACIO = {
+      landscape: {
+        cols: 4,
+        files: 2,
+        etiqueta: "Apaïsat",
+        tipusGir: "Mirall horitzontal",
+        midesGraellaText: "25,2 × 17,6 cm",
+        lletresCol: ["C1", "C2", "C3", "C4"],
+        nomsPosicio: [
+          ["Dalt C1", "Dalt C2", "Dalt C3", "Dalt C4"],
+          ["Baix C1", "Baix C2", "Baix C3", "Baix C4"]
+        ]
+      },
+      portrait: {
+        cols: 2,
+        files: 3,
+        etiqueta: "Vertical",
+        tipusGir: "Mirall horitzontal",
+        midesGraellaText: "12,6 × 26,4 cm",
+        lletresCol: ["C1", "C2"],
+        nomsPosicio: [
+          ["Dalt C1", "Dalt C2"],
+          ["Mig C1", "Mig C2"],
+          ["Baix C1", "Baix C2"]
+        ]
+      }
+    };
 
-    // Nom base sense extensió: la portada és <id>.svg i la contraportada <id>_contra.svg
+    let orientacioActual = "landscape";
+    let columnesPagina = 4;
+    let filesPagina = 2;
+    let cartesPerPagina = 8;
+
+    let maxSlotsAdaptat = 7;
+    let darreresParellesCartes = [];
+    let modeImpressioActual = "cartes"; // "cartes" | "calibratge"
+
     const PORTADES_DISPONIBLES = [
-    { id: "abisme", nom: "Abisme" },
-    { id: "alquimia", nom: "Alquímia i Laboratori" },
-    { id: "bard", nom: "Bards i Escaldos" },
-    { id: "naturalesa", nom: "Bosc i arrels druídiques" },
-    { id: "arcana", nom: "Cercle arcà i estrelles" },
-    { id: "enrolats", nom: "Enrolats" },
-    { id: "familiar_feli", nom: "Familiar felí i botànic" },
-    { id: "llunes_runa", nom: "Fases lunars i runa" },
-    { id: "abisme", nom: "Fosc / Astral Profund" },
-    { id: "forja", nom: "Forja i runes marcials" },
-    { id: "ametista_estel", nom: "Gemma morada i estel" },
-    { id: "grimori", nom: "Grimori" },
-    { id: "grimori2", nom: "Grimori 2" },
-    { id: "icosaedre_ambre", nom: "Icosaedre ambre" },
-    { id: "icosaedre_blau", nom: "Icosaedre blau reial" },
-    { id: "icosaedre_carmi", nom: "Icosaedre carmí" },
-    { id: "icosaedre_maragda", nom: "Icosaedre maragda" },
-    { id: "icosaedre_violeta", nom: "Icosaedre violeta" },
-    { id: "nigromancia", nom: "Nigromància i Arts Ombrívoles" },
-    { id: "serp_sol_lluna", nom: "Serp, sol i lluna" },
-    { id: "tom_pentacle", nom: "Tom alquímic i pentacle" },
+      { id: "alquimia", nom: "Alquímia i Laboratori" },
+      { id: "bard", nom: "Bards i Escaldos" },
+      { id: "naturalesa", nom: "Bosc i arrels druídiques" },
+      { id: "arcana", nom: "Cercle arcà i estrelles" },
+      { id: "enrolats", nom: "Enrolats" },
+      { id: "familiar_feli", nom: "Familiar felí i botànic" },
+      { id: "llunes_runa", nom: "Fases lunars i runa" },
+      { id: "abisme", nom: "Fosc / Astral Profund" },
+      { id: "forja", nom: "Forja i runes marcials" },
+      { id: "ametista_estel", nom: "Gemma morada i estel" },
+      { id: "grimori", nom: "Grimori" },
+      { id: "grimori2", nom: "Grimori 2" },
+      { id: "icosaedre_ambre", nom: "Icosaedre ambre" },
+      { id: "icosaedre_blau", nom: "Icosaedre blau reial" },
+      { id: "icosaedre_carmi", nom: "Icosaedre carmí" },
+      { id: "icosaedre_maragda", nom: "Icosaedre maragda" },
+      { id: "icosaedre_violeta", nom: "Icosaedre violeta" },
+      { id: "nigromancia", nom: "Nigromància i Arts Ombrívoles" },
+      { id: "serp_sol_lluna", nom: "Serp, sol i lluna" },
+      { id: "tom_pentacle", nom: "Tom alquímic i pentacle" },
     ];
 
     const CONFIG_LLIBRE = {
       propietari: "",
       nivellClasse: "",
       bonusCaracteristica: 0,
-      contadorsAddicionals: []
+      contadorsAddicionals: [],
+      compensacioReversX: 0,
+      compensacioReversY: 0,
+      escalaImpressioPercent: 104.2,
+      orientacioImpressio: "landscape"
     };
 
     const NOMS_CLASSES_CATALA = {
@@ -1742,11 +1977,17 @@ so-fantasmal</textarea>
     let dadesConjursCache = null;
     const detallConjursCache = new Map();
 
+    const estilPaginaDinamic = document.getElementById("estil-pagina-dinamic");
+    const selectorOrientacio = document.getElementById("orientacio-impressio");
+    const resumOrientacio = document.getElementById("resum-orientacio");
     const selectorClasse = document.getElementById("classe");
     const selectorPortada = document.getElementById("portada");
     const campPropietari = document.getElementById("propietari");
     const campNivellClassePropietari = document.getElementById("nivell-classe-propietari");
     const campBonusCaracteristica = document.getElementById("bonus-caracteristica");
+    const campEscalaImpressio = document.getElementById("escala-impressio");
+    const campCompensacioX = document.getElementById("compensacio-x");
+    const campCompensacioY = document.getElementById("compensacio-y");
     const checkboxPortada = document.getElementById("incloure-portada");
     const checkboxContraportada = document.getElementById("incloure-contraportada");
     const fieldsetSlotsConjurs = document.getElementById("fieldset-slots-conjurs");
@@ -1755,6 +1996,7 @@ so-fantasmal</textarea>
     const btnNivellsAlts = document.getElementById("btn-nivells-alts");
     const slotsGraellaAlts = document.getElementById("slots-graella-alts");
     const btnImprimir = document.getElementById("btn-imprimir");
+    const btnImprimirGuies = document.getElementById("btn-imprimir-guies");
     const contenidorEstat = document.getElementById("estat");
     const contenidorCartes = document.getElementById("cartes");
     const contenidorImpressio = document.getElementById("impressio-pagines");
@@ -1776,6 +2018,116 @@ so-fantasmal</textarea>
       optionEl.textContent = opcio.nom;
       selectorPortada.appendChild(optionEl);
     }
+
+    function obtenirConfigOrientacio(orientacio) {
+      return orientacio === "portrait"
+        ? CONFIG_GRAELLES_ORIENTACIO.portrait
+        : CONFIG_GRAELLES_ORIENTACIO.landscape;
+    }
+
+    function obtenirOrigenAnversDesDeRevers(filaRev, colRev, orientacio) {
+      return {
+        filaFront: filaRev,
+        colFront: columnesPagina - 1 - colRev
+      };
+    }
+
+    function aplicarOrientacioImpressio(orientacio) {
+      const clau = orientacio === "portrait" ? "portrait" : "landscape";
+      const cfg = obtenirConfigOrientacio(clau);
+
+      orientacioActual = clau;
+      columnesPagina = cfg.cols;
+      filesPagina = cfg.files;
+      cartesPerPagina = cfg.cols * cfg.files;
+      CONFIG_LLIBRE.orientacioImpressio = clau;
+
+      document.documentElement.style.setProperty("--cols-impressio", String(cfg.cols));
+      document.documentElement.style.setProperty("--files-impressio", String(cfg.files));
+
+      if (estilPaginaDinamic) {
+        estilPaginaDinamic.textContent = `
+          @page {
+            size: A4 ${clau};
+            margin: 0.85cm;
+          }
+        `;
+      }
+
+      if (resumOrientacio) {
+        resumOrientacio.innerHTML =
+          `<strong>${escaparHTML(cfg.etiqueta)}:</strong> ${cfg.cols} columnes × ${cfg.files} files (${cartesPerPagina} cartes/full · ${escaparHTML(cfg.midesGraellaText)}) · ${escaparHTML(cfg.tipusGir)}.`;
+      }
+    }
+
+    function parsejarDecimalInput(valorRaw, perDefecte = 0) {
+      const net = String(valorRaw ?? "").trim().replace(",", ".");
+      if (net === "" || net === "-" || net === ".") {
+        return perDefecte;
+      }
+      const num = parseFloat(net);
+      return Number.isFinite(num) ? num : perDefecte;
+    }
+
+    function normalitzarCampDecimal(inputEl, min, max, perDefecte, forcarFormat = false) {
+      if (!inputEl) return perDefecte;
+      const cru = String(inputEl.value ?? "").trim();
+      if (cru === "" || cru === "-" || cru === "." || cru === ",") {
+        if (forcarFormat) {
+          inputEl.value = String(perDefecte);
+        }
+        return perDefecte;
+      }
+      const val = parsejarDecimalInput(cru, perDefecte);
+      const limitat = Math.max(min, Math.min(max, val));
+      const arrodonit = Number(limitat.toFixed(3));
+      if (forcarFormat) {
+        inputEl.value = String(arrodonit);
+      }
+      return arrodonit;
+    }
+
+    function obtenirEscalaImpressio(forcarFormat = false) {
+      const percent = normalitzarCampDecimal(campEscalaImpressio, 70, 130, 100, forcarFormat);
+      return { percent, factor: Number((percent / 100).toFixed(5)) };
+    }
+
+    function obtenirCompensacioRevers(forcarFormat = false) {
+      const x = normalitzarCampDecimal(campCompensacioX, -20, 20, 0, forcarFormat);
+      const y = normalitzarCampDecimal(campCompensacioY, -20, 20, 0, forcarFormat);
+      return { x, y };
+    }
+
+    function aplicarAjustosImpressioCSS(forcarFormat = false) {
+      const { x, y } = obtenirCompensacioRevers(forcarFormat);
+      const { percent, factor } = obtenirEscalaImpressio(forcarFormat);
+      CONFIG_LLIBRE.compensacioReversX = x;
+      CONFIG_LLIBRE.compensacioReversY = y;
+      CONFIG_LLIBRE.escalaImpressioPercent = percent;
+      document.documentElement.style.setProperty("--compensacio-revers-x", `${x}mm`);
+      document.documentElement.style.setProperty("--compensacio-revers-y", `${y}mm`);
+      document.documentElement.style.setProperty("--escala-impressio", String(factor));
+    }
+
+    function refrescarVistaImpressioSegonsMode(forcarFormat = false) {
+      aplicarOrientacioImpressio(selectorOrientacio?.value || orientacioActual);
+      aplicarAjustosImpressioCSS(forcarFormat);
+      if (modeImpressioActual === "calibratge") {
+        construirPaginesCalibratge();
+      } else if (darreresParellesCartes.length > 0) {
+        construirPaginesImpressio(darreresParellesCartes);
+      }
+    }
+
+    selectorOrientacio.addEventListener("change", () => refrescarVistaImpressioSegonsMode(false));
+
+    for (const camp of [campEscalaImpressio, campCompensacioX, campCompensacioY]) {
+      camp.addEventListener("input", () => refrescarVistaImpressioSegonsMode(false));
+      camp.addEventListener("change", () => refrescarVistaImpressioSegonsMode(true));
+      camp.addEventListener("blur", () => refrescarVistaImpressioSegonsMode(true));
+    }
+    aplicarOrientacioImpressio(selectorOrientacio.value);
+    aplicarAjustosImpressioCSS(true);
 
     function calcularMaximSlotsPerAmplada() {
       const sondeig = document.createElement("div");
@@ -1931,7 +2283,25 @@ so-fantasmal</textarea>
     });
 
     btnImprimir.addEventListener("click", () => {
+      modeImpressioActual = "cartes";
+      aplicarOrientacioImpressio(selectorOrientacio.value);
+      aplicarAjustosImpressioCSS(true);
+      if (darreresParellesCartes.length > 0) {
+        construirPaginesImpressio(darreresParellesCartes);
+      }
       window.print();
+    });
+
+    btnImprimirGuies.addEventListener("click", () => {
+      modeImpressioActual = "calibratge";
+      aplicarOrientacioImpressio(selectorOrientacio.value);
+      aplicarAjustosImpressioCSS(true);
+      construirPaginesCalibratge();
+      window.print();
+    });
+
+    window.addEventListener("afterprint", () => {
+      refrescarVistaImpressioSegonsMode(true);
     });
 
     function obtenirBonusCaracteristica() {
@@ -2525,8 +2895,8 @@ so-fantasmal</textarea>
     }
 
     function afegirMarquesMargeABloc(blocEl) {
-      const ampleTotal = 18.9; // 3 * 6.3 cm
-      const altTotal = 26.4;   // 3 * 8.8 cm
+      const ampleTotal = columnesPagina * 6.3;
+      const altTotal = filesPagina * 8.8;
       const marge = 0.45;
       const llargMarca = 0.32;
 
@@ -2536,8 +2906,8 @@ so-fantasmal</textarea>
       svg.setAttribute("viewBox", `${-marge} ${-marge} ${ampleTotal + marge * 2} ${altTotal + marge * 2}`);
       svg.setAttribute("preserveAspectRatio", "none");
 
-      const xs = [0, 6.3, 12.6, 18.9];
-      const ys = [0, 8.8, 17.6, 26.4];
+      const xs = Array.from({ length: columnesPagina + 1 }, (_, i) => Number((i * 6.3).toFixed(2)));
+      const ys = Array.from({ length: filesPagina + 1 }, (_, i) => Number((i * 8.8).toFixed(2)));
 
       const afegirLinia = (x1, y1, x2, y2) => {
         const line = document.createElementNS(svgNS, "line");
@@ -2550,19 +2920,184 @@ so-fantasmal</textarea>
         svg.appendChild(line);
       };
 
-      // Marques superiors i inferiors per cada columna
       for (const x of xs) {
         afegirLinia(x, -marge + 0.05, x, -marge + 0.05 + llargMarca);
         afegirLinia(x, altTotal + marge - 0.05 - llargMarca, x, altTotal + marge - 0.05);
       }
 
-      // Marques esquerres i dretes per cada fila
       for (const y of ys) {
         afegirLinia(-marge + 0.05, y, -marge + 0.05 + llargMarca, y);
         afegirLinia(ampleTotal + marge - 0.05 - llargMarca, y, ampleTotal + marge - 0.05, y);
       }
 
       blocEl.appendChild(svg);
+    }
+
+    function crearCartaCalibratge(cara, fila, col, escalaPercent = 100) {
+      const cfg = obtenirConfigOrientacio(orientacioActual);
+      const posLabel = cfg.nomsPosicio[fila]?.[col] || "";
+      const esCentre = fila === 0 && col === 0;
+      const midaEsperadaCm = ((5 * escalaPercent) / 100).toFixed(2);
+
+      const carta = document.createElement("div");
+      carta.className = "carta carta-calibratge";
+
+      const centreHTML = esCentre
+        ? `
+          <div class="calibratge-quadrat-5cm">
+            <div class="calibratge-creu"></div>
+            <strong>Quadrat 5,0 × 5,0 cm</strong>
+            <span>Escala CSS: ${escaparHTML(escalaPercent)}%</span>
+            <span class="calibratge-sub">(Sortirà ~${escaparHTML(midaEsperadaCm)} cm)</span>
+          </div>
+        `
+        : `
+          <div class="calibratge-creu"></div>
+        `;
+
+      carta.innerHTML = `
+        <div class="marc-interior-carta">
+          <div class="calibratge-info">
+            <div class="calibratge-titol">${escaparHTML(cara)} · F${fila + 1}-C${col + 1}</div>
+            <div class="calibratge-sub">${escaparHTML(posLabel)}</div>
+          </div>
+          ${centreHTML}
+          <div class="calibratge-info">
+            <div>Carta: <strong>6,3 × 8,8 cm</strong></div>
+            <div class="calibratge-sub">Marge blanc: 2,5 mm · Marc endinsat 1 mm</div>
+          </div>
+        </div>
+      `;
+      return carta;
+    }
+
+    function afegirReglesCalibratgeABloc(blocEl, etiquetesColumnes, escalaPercent = 100) {
+      const cfg = obtenirConfigOrientacio(orientacioActual);
+      const ampleTotal = columnesPagina * 6.3;
+      const altTotal = filesPagina * 8.8;
+      const marge = 0.52;
+
+      const svgNS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("class", "svg-regles-calibratge");
+      svg.setAttribute("viewBox", `${-marge} ${-marge} ${ampleTotal + marge * 2} ${altTotal + marge * 2}`);
+      svg.setAttribute("preserveAspectRatio", "none");
+
+      const crearText = (x, y, text, ancoratge = "middle", rotacio = null) => {
+        const t = document.createElementNS(svgNS, "text");
+        t.setAttribute("x", String(x));
+        t.setAttribute("y", String(y));
+        t.setAttribute("font-size", "0.26");
+        t.setAttribute("font-family", "system-ui, sans-serif");
+        t.setAttribute("font-weight", "700");
+        t.setAttribute("fill", "#0f172a");
+        t.setAttribute("text-anchor", ancoratge);
+        if (rotacio) {
+          t.setAttribute("transform", rotacio);
+        }
+        t.textContent = text;
+        return t;
+      };
+
+      const crearLinia = (x1, y1, x2, y2, gruix = "0.03") => {
+        const l = document.createElementNS(svgNS, "line");
+        l.setAttribute("x1", String(x1));
+        l.setAttribute("y1", String(y1));
+        l.setAttribute("x2", String(x2));
+        l.setAttribute("y2", String(y2));
+        l.setAttribute("stroke", "#0f172a");
+        l.setAttribute("stroke-width", gruix);
+        return l;
+      };
+
+      const yRegle = -0.22;
+      svg.appendChild(crearLinia(0, yRegle, ampleTotal, yRegle, "0.035"));
+      for (let i = 0; i <= columnesPagina; i++) {
+        const x = i * 6.3;
+        svg.appendChild(crearLinia(x, yRegle - 0.14, x, yRegle + 0.14, "0.035"));
+      }
+      etiquetesColumnes.forEach((nomCol, idx) => {
+        const cx = idx * 6.3 + 3.15;
+        svg.appendChild(crearText(cx, yRegle - 0.08, `${nomCol} · 6,3 cm`));
+      });
+      svg.appendChild(
+        crearText(
+          ampleTotal / 2,
+          altTotal + 0.36,
+          `Graella: ${cfg.midesGraellaText} (${columnesPagina} × 6,3 cm) · Escala CSS: ${escalaPercent}% · A4 ${cfg.etiqueta.toLowerCase()} · ${cfg.tipusGir}`
+        )
+      );
+
+      const xRegle = -0.22;
+      svg.appendChild(crearLinia(xRegle, 0, xRegle, altTotal, "0.035"));
+      for (let j = 0; j <= filesPagina; j++) {
+        const y = j * 8.8;
+        svg.appendChild(crearLinia(xRegle - 0.14, y, xRegle + 0.14, y, "0.035"));
+      }
+      for (let fila = 0; fila < filesPagina; fila++) {
+        const cy = fila * 8.8 + 4.4;
+        svg.appendChild(
+          crearText(xRegle - 0.08, cy, `F${fila + 1} · 8,8 cm`, "middle", `rotate(-90 ${xRegle - 0.08} ${cy})`)
+        );
+      }
+      svg.appendChild(
+        crearText(
+          ampleTotal + 0.32,
+          altTotal / 2,
+          `Alçada total graella: ${(filesPagina * 8.8).toFixed(1).replace(".", ",")} cm (${filesPagina} × 8,8 cm)`,
+          "middle",
+          `rotate(90 ${ampleTotal + 0.32} ${altTotal / 2})`
+        )
+      );
+
+      blocEl.appendChild(svg);
+    }
+
+    function construirPaginesCalibratge() {
+      aplicarOrientacioImpressio(selectorOrientacio.value);
+      aplicarAjustosImpressioCSS(false);
+      const cfg = obtenirConfigOrientacio(orientacioActual);
+      const { percent } = obtenirEscalaImpressio(false);
+      contenidorImpressio.innerHTML = "";
+
+      const blocFront = document.createElement("section");
+      blocFront.className = "bloc-impressio bloc-front";
+
+      const blocRevers = document.createElement("section");
+      blocRevers.className = "bloc-impressio bloc-revers";
+
+      for (let fila = 0; fila < filesPagina; fila++) {
+        const filaFrontEl = document.createElement("div");
+        filaFrontEl.className = "fila-impressio";
+
+        for (let col = 0; col < columnesPagina; col++) {
+          const cartaFront = crearCartaCalibratge("ANVERS", fila, col, percent);
+          filaFrontEl.appendChild(embolcallarCellaImpressio(cartaFront));
+        }
+        blocFront.appendChild(filaFrontEl);
+      }
+
+      for (let filaRev = 0; filaRev < filesPagina; filaRev++) {
+        const filaReversEl = document.createElement("div");
+        filaReversEl.className = "fila-impressio";
+
+        for (let colRev = 0; colRev < columnesPagina; colRev++) {
+          const { filaFront, colFront } = obtenirOrigenAnversDesDeRevers(filaRev, colRev, orientacioActual);
+          const cartaRevers = crearCartaCalibratge("REVERS", filaFront, colFront, percent);
+          filaReversEl.appendChild(embolcallarCellaImpressio(cartaRevers));
+        }
+        blocRevers.appendChild(filaReversEl);
+      }
+
+      const etiquetesRevers = [...cfg.lletresCol].reverse();
+
+      afegirMarquesMargeABloc(blocFront);
+      afegirMarquesMargeABloc(blocRevers);
+      afegirReglesCalibratgeABloc(blocFront, cfg.lletresCol, percent);
+      afegirReglesCalibratgeABloc(blocRevers, etiquetesRevers, percent);
+
+      contenidorImpressio.appendChild(blocFront);
+      contenidorImpressio.appendChild(blocRevers);
     }
 
     function embolcallarUnitatGir(cartaFront, cartaRevers) {
@@ -2707,42 +3242,44 @@ so-fantasmal</textarea>
       };
     }
 
-    function construirPaginesImpressioVoraLlarga(parellesCartes) {
+    function construirPaginesImpressio(parellesCartes) {
+      aplicarOrientacioImpressio(selectorOrientacio.value);
+      aplicarAjustosImpressioCSS(false);
       contenidorImpressio.innerHTML = "";
 
-      for (let i = 0; i < parellesCartes.length; i += CARTES_PER_PAGINA) {
-        const bloc = parellesCartes.slice(i, i + CARTES_PER_PAGINA);
+      for (let i = 0; i < parellesCartes.length; i += cartesPerPagina) {
+        const bloc = parellesCartes.slice(i, i + cartesPerPagina);
+
+        const graellaFront = Array.from({ length: filesPagina }, (_, fila) =>
+          Array.from({ length: columnesPagina }, (_, col) => bloc[fila * columnesPagina + col] || null)
+        );
 
         const blocFront = document.createElement("section");
         blocFront.className = "bloc-impressio bloc-front";
 
-        const blocRevers = document.createElement("section");
-        blocRevers.className = "bloc-impressio bloc-revers";
-
-        for (let fila = 0; fila < FILES_PAGINA; fila++) {
-          const iniciFila = fila * COLUMNES_PAGINA;
-          const filaItems = [];
-
-          for (let col = 0; col < COLUMNES_PAGINA; col++) {
-            filaItems.push(bloc[iniciFila + col] || null);
-          }
-
+        for (let fila = 0; fila < filesPagina; fila++) {
           const filaFrontEl = document.createElement("div");
           filaFrontEl.className = "fila-impressio";
 
-          for (let col = 0; col < COLUMNES_PAGINA; col++) {
-            const item = filaItems[col];
+          for (let col = 0; col < columnesPagina; col++) {
+            const item = graellaFront[fila][col];
             const cartaElement = item ? item.front.cloneNode(true) : crearCartaBuidaImpressio();
             filaFrontEl.appendChild(embolcallarCellaImpressio(cartaElement));
           }
 
           blocFront.appendChild(filaFrontEl);
+        }
 
+        const blocRevers = document.createElement("section");
+        blocRevers.className = "bloc-impressio bloc-revers";
+
+        for (let filaRev = 0; filaRev < filesPagina; filaRev++) {
           const filaReversEl = document.createElement("div");
           filaReversEl.className = "fila-impressio";
 
-          for (let col = COLUMNES_PAGINA - 1; col >= 0; col--) {
-            const item = filaItems[col];
+          for (let colRev = 0; colRev < columnesPagina; colRev++) {
+            const { filaFront, colFront } = obtenirOrigenAnversDesDeRevers(filaRev, colRev, orientacioActual);
+            const item = graellaFront[filaFront]?.[colFront] || null;
             const cartaElement = item ? item.revers.cloneNode(true) : crearCartaBuidaImpressio();
             filaReversEl.appendChild(embolcallarCellaImpressio(cartaElement));
           }
@@ -2791,6 +3328,8 @@ so-fantasmal</textarea>
     document.getElementById("formulari-conjurs").addEventListener("submit", async (event) => {
       event.preventDefault();
 
+      aplicarOrientacioImpressio(selectorOrientacio.value);
+
       const classe = selectorClasse.value;
       const inclourePortada = checkboxPortada.checked;
       const incloureContraportada = checkboxContraportada.checked;
@@ -2798,6 +3337,8 @@ so-fantasmal</textarea>
       const propietari = campPropietari.value.trim();
       const nivellClassePropietari = campNivellClassePropietari.value.trim();
       const bonusCaracteristica = obtenirBonusCaracteristica();
+      const { x: compX, y: compY } = obtenirCompensacioRevers(true);
+      const { percent: escalaPercent } = obtenirEscalaImpressio(true);
       const textConjurs = document.getElementById("conjurs").value;
       const classeVisible = obtenirEtiquetaClasse(classe);
       const slotsPerNivell = obtenirSlotsPerNivell();
@@ -2807,9 +3348,14 @@ so-fantasmal</textarea>
       CONFIG_LLIBRE.nivellClasse = nivellClassePropietari;
       CONFIG_LLIBRE.bonusCaracteristica = bonusCaracteristica;
       CONFIG_LLIBRE.contadorsAddicionals = contadorsAddicionals;
+      CONFIG_LLIBRE.compensacioReversX = compX;
+      CONFIG_LLIBRE.compensacioReversY = compY;
+      CONFIG_LLIBRE.escalaImpressioPercent = escalaPercent;
+      aplicarAjustosImpressioCSS(true);
 
       contenidorCartes.innerHTML = "";
       contenidorImpressio.innerHTML = "";
+      darreresParellesCartes = [];
       btnImprimir.disabled = true;
       contenidorEstat.innerHTML = "Carregant índex i comprovant conjurs...";
 
@@ -2838,7 +3384,9 @@ so-fantasmal</textarea>
           }
 
           if (parellesTapes.length > 0) {
-            construirPaginesImpressioVoraLlarga(parellesTapes);
+            darreresParellesCartes = parellesTapes;
+            modeImpressioActual = "cartes";
+            construirPaginesImpressio(parellesTapes);
             btnImprimir.disabled = false;
             contenidorEstat.innerHTML = `
               <p class="error">No has escrit cap conjur al quadre de text.</p>
@@ -2877,7 +3425,9 @@ so-fantasmal</textarea>
           }
 
           if (parellesTapes.length > 0) {
-            construirPaginesImpressioVoraLlarga(parellesTapes);
+            darreresParellesCartes = parellesTapes;
+            modeImpressioActual = "cartes";
+            construirPaginesImpressio(parellesTapes);
             btnImprimir.disabled = false;
             resumHTML += `<p class="ok">S'han preparat les tapes seleccionades per imprimir.</p>`;
           }
@@ -2926,7 +3476,9 @@ so-fantasmal</textarea>
           contenidorCartes.appendChild(parella.unitatWeb);
         }
 
-        construirPaginesImpressioVoraLlarga(parellesCartes);
+        darreresParellesCartes = parellesCartes;
+        modeImpressioActual = "cartes";
+        construirPaginesImpressio(parellesCartes);
 
         if (parellesCartes.length > 0) {
           btnImprimir.disabled = false;
