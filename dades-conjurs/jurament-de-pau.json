@@ -1,0 +1,28 @@
+{
+  "s": "jurament-de-pau",
+  "n": "Jurament de pau",
+  "e": "Oath of Peace",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Demanant ajuda a la teva deïtat, fas un jurament de pau temporal que et concedeix defenses superiors però fa que no puguis atacar mentre duri el jurament. Mentre estiguis subjecte a aquest conjur, guanyes un bonificador sagrat de +5 a la CA i a les tirades de salvació, a més de RD 10/malvat. Si fas un atac directe o indirecte o mostres qualsevol hostilitat envers qualsevol criatura, el conjur s'acaba immediatament.</p>"
+  ]
+}

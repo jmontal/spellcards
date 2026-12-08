@@ -1,0 +1,39 @@
+{
+  "s": "arma-retornant",
+  "n": "Arma retornant",
+  "e": "Returning Weapon",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "bloodrager": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "cleric/oracle": 2,
+    "hunter": 1,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una arma que es pot llançar"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mentre dura el conjur, l'arma objectiu actua com si tingués l'habilitat especial d'arma retornant.</p>",
+    "<p>Aquest conjur es pot fer servir com a requisit previ per a l'habilitat especial d'arma retornant.</p>"
+  ]
+}

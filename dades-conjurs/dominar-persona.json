@@ -1,0 +1,44 @@
+{
+  "s": "dominar-persona",
+  "n": "Dominar persona",
+  "e": "Dominate Person",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un humanoide"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "slavery 5"
+  },
+  "desc": [
+    "<p>Pots controlar les accions de qualsevol criatura humanoide mitjançant un vincle telepàtic que estableixes amb la ment del subjecte.</p>",
+    "<p>Si tu i el subjecte teniu un idioma comú, generalment pots obligar el subjecte a actuar com desitges, dins dels límits de les seves habilitats. Si no hi ha cap idioma comú, només pots comunicar ordres bàsiques, com «Vine aquí», «Ves-hi», «Lluita» i «Queda't quiet». Saps què experimenta el subjecte, però no reps una entrada sensorial directa seva, ni ell es pot comunicar amb tu telepàticament.</p>",
+    "<p>Un cop has donat una ordre a una criatura dominada, aquesta continua intentant complir-la amb l'exclusió de totes les altres activitats, tret de les necessàries per a la supervivència diària (com dormir, menjar, etc.). Per aquest marge limitat d'activitat, una prova d'Esbrinar intencions contra CD 15 (en lloc de CD 25) pot determinar que el comportament del subjecte està influït per un efecte d'encantament (vegeu la descripció de l'habilitat Intuïció).</p>",
+    "<p>Canviar les teves ordres o donar una nova ordre a una criatura dominada és una acció de moviment.</p>",
+    "<p>Concentrant-te totalment en el conjur (una acció estàndard), pots rebre una entrada sensorial completa tal com la interpreta la ment del subjecte, tot i que aquest encara no es pot comunicar amb tu. En realitat no pots veure a través dels ulls del subjecte, de manera que no és tan bo com ser-hi tu mateix, però igualment te'n fas una bona idea de què passa.</p>",
+    "<p>Els subjectes resisteixen aquest control, i qualsevol subjecte obligat a actuar contra la seva naturalesa rep una nova tirada de salvació amb un bonificador de +2. Òbviament, les ordres autodestructives no s'executen. Un cop establert el control, l'abast al qual es pot exercir és il·limitat, sempre que tu i el subjecte sigueu al mateix pla. No cal que vegis el subjecte per controlar-lo.</p>",
+    "<p>Si no dediques almenys 1 assalt a concentrar-te en el conjur cada dia, el subjecte rep una nova tirada de salvació per desfer-se del domini.</p>",
+    "<p><i>Protecció contra el mal</i> o un conjur semblant pot impedir que exerceixis el control o facis servir el vincle telepàtic mentre el subjecte està així protegit, però aquest efecte no dissipa automàticament el conjur.</p>"
+  ]
+}

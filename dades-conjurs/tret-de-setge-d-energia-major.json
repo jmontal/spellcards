@@ -1,0 +1,31 @@
+{
+  "s": "tret-de-setge-d-energia-major",
+  "n": "Tret de setge d'energia major",
+  "e": "Energy Siege Shot, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "variable"
+  ],
+  "f": "uc",
+  "v": {
+    "summoner": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una bola de quitrà)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un enginy de setge de qualsevol mida"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>tret de setge d'energia</i>, excepte que pot afectar enginys de setge de qualsevol mida, no només enginys de setge Grans.</p>"
+  ]
+}

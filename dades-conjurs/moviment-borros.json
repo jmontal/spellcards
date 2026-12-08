@@ -1,0 +1,37 @@
+{
+  "s": "moviment-borros",
+  "n": "Moviment borrós",
+  "e": "Blurred Movement",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "shadow 1"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>difuminar</i>, excepte que el difuminat només es produeix quan et mous almenys 10 peus en el teu torn i cessa al final del teu moviment. Per això s'usa sobretot per protegir-te dels atacs durant el teu torn, com els atacs d'oportunitat. Si et mous almenys el doble de la teva velocitat en el teu torn, el difuminat dura fins a l'inici del teu torn següent.</p>"
+  ]
+}

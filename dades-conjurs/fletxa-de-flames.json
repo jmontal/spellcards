@@ -1,0 +1,34 @@
+{
+  "s": "fletxa-de-flames",
+  "n": "Fletxa de flames",
+  "e": "Flame Arrow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota d'oli i un tros petit de sílex)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "cinquanta projectils, tots els quals han d'estar junts en el moment del llançament"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "fire 3"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet convertir munició (com fletxes, virots de ballesta, shuriken i pedres de fona) en projectils de foc. Cada peça de munició causa 1d6 punts addicionals de dany de foc a qualsevol objectiu que colpegi. Un projectil en flames pot encendre fàcilment un objecte o una estructura inflamable, però no encén la criatura que colpegi.</p>"
+  ]
+}

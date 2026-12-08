@@ -1,0 +1,40 @@
+{
+  "s": "enviament",
+  "n": "Enviament",
+  "e": "Sending",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "spiritualist": 5,
+    "investigator": 5,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M/FD (fil de coure fi)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 5",
+    "Mystery": "intrigue 4"
+  },
+  "desc": [
+    "<p>Contactes amb una criatura concreta que coneixes i li envies un missatge curt de 25 paraules o menys. El subjecte et reconeix si et coneix. Pot respondre de la mateixa manera immediatament. Una criatura amb una puntuació d'Intel·ligència tan baixa com 1 pot entendre l'<i>enviament</i>, tot i que la capacitat de reacció del subjecte queda limitada, com és normal, per la seva Intel·ligència. Fins i tot si l'<i>enviament</i> es rep, el subjecte no té cap obligació d'actuar-hi de cap manera.</p>",
+    "<p>Si la criatura en qüestió no és al mateix pla d'existència que tu, hi ha un 5% de probabilitat que l'<i>enviament</i> no arribi. (Les condicions locals d'altres plans poden empitjorar aquesta probabilitat considerablement.)</p>"
+  ]
+}

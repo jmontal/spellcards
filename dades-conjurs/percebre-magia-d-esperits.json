@@ -1,0 +1,28 @@
+{
+  "s": "percebre-magia-d-esperits",
+  "n": "Percebre màgia d'esperits",
+  "e": "Sense Spirit Magic",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "shaman": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "24 hores",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obtens una sensibilitat més gran a la màgia associada al teu esperit primari i als teus esperits errants (qualsevol conjur de les llistes de conjurs de màgia d'esperits d'aquests esperits, així com les aptituds sortílegues que dupliquen els efectes d'aquests conjurs). Obtens un bonificador de circumstància de +10 a les proves de Saber (Màgia) per identificar aquests conjurs si es llancen dins l'àrea, i un bonificador de circumstància de +2 a les tirades de salvació per resistir-ne els efectes. Si algun d'aquests conjurs requereix una tirada d'atac, mai no et consideren desprevingut davant d'aquests atacs.</p>"
+  ]
+}

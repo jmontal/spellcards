@@ -1,0 +1,42 @@
+{
+  "s": "vol-a-camp-traves",
+  "n": "Vol a camp través",
+  "e": "Overland Flight",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "magus": 5,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "spiritualist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "void 5",
+    "Subdomain": "trade 5",
+    "Bloodline": "arcane 5",
+    "Elemental School": "air 5",
+    "Mystery": "heavens 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com un conjur de <i>volar</i>, excepte que pots volar a una velocitat de 40 peus (30 peus si portes armadura mitjana o pesada, o si portes una càrrega mitjana o pesada) amb un bonificador a les proves de l'habilitat Volar igual a la meitat del teu nivell de llançador. Quan fas servir aquest conjur per a desplaçaments de llarga distància, pots accelerar sense patir dany no letal (una marxa forçada continua requerint proves de Constitució). Això vol dir que pots cobrir 64 milles en un període de vol de 8 hores (o 48 milles a una velocitat de 30 peus).</p>",
+    "<p>Vegeu Dany per caiguda si passa res de dolent!</p>"
+  ]
+}

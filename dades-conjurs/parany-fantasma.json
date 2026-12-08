@@ -1,0 +1,30 @@
+{
+  "s": "parany-fantasma",
+  "n": "Parany fantasma",
+  "e": "Phantom Trap",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2,
+    "spiritualist": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols especial per valor de 50 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "permanent (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que un pany o un altre mecanisme petit sembli parat com una trampa a qualsevol que pugui detectar trampes. Col·loques el conjur sobre qualsevol mecanisme o dispositiu petit, com ara un pany, una frontissa, un tancall, un tap, una tapa o un trinquet. Qualsevol personatge capaç de detectar trampes, o que faci servir algun conjur o dispositiu que permeti detectar-les, té la certesa que hi ha una trampa real. És clar que l'efecte és il·lusori i no passa res si la trampa es «dispara»; la seva finalitat principal és espantar els lladres o fer-los perdre un temps preciós.</p>",
+    "<p>Si hi ha un altre <i>parany fantasma</i> actiu dins de 50 peus quan es llança el conjur, el llançament falla.</p>"
+  ]
+}

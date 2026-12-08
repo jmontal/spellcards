@@ -1,0 +1,33 @@
+{
+  "s": "lletania-de-rectitud",
+  "n": "Lletania de rectitud",
+  "e": "Litany of Righteousness",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo",
+    "depèn de l'idioma"
+  ],
+  "f": "uc",
+  "v": {
+    "inquisitor": 3,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En invocar una lletania d'anatema, fas que un ésser malvat sigui més vulnerable als atacs de criatures bones. Si l'objectiu és malvat, rep el doble de dany dels atacs fets per criatures amb una aura bona (per una aptitud de classe o per ser una criatura amb el subtipus bo). Si l'objectiu també té el subtipus malvat, quan és colpejat per atacs fets per criatures amb una aura bona, també queda enlluernat durant 1d4 assalts. Si aquest conjur té com a objectiu una criatura que no és malvada (o que no té el subtipus malvat), no té cap efecte i el conjur es malbarata.</p>",
+    "<p>Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

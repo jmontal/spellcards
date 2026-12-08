@@ -1,0 +1,39 @@
+{
+  "s": "condemna",
+  "n": "Condemna",
+  "e": "Doom",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "demon (chaos, evil) 1"
+  },
+  "desc": [
+    "<p>Aquest conjur omple un únic subjecte d'una sensació de por horrible que el fa quedar esporuguit.</p>"
+  ]
+}

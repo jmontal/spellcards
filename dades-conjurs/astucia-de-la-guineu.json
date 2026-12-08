@@ -1,0 +1,33 @@
+{
+  "s": "astucia-de-la-guineu",
+  "n": "Astúcia de la guineu",
+  "e": "Fox’s Cunning",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pèls o excrements d'una guineu)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu esdevé més llest. El conjur atorga un bonificador de millora de +4 a la Intel·ligència, afegint els beneficis habituals a les proves d'habilitat basades en la Intel·ligència i altres usos del modificador d'Intel·ligència. Els mags (i altres llançadors de conjurs que depenen de la Intel·ligència) afectats per aquest conjur no guanyen cap conjur addicional per l'augment d'Intel·ligència, però les CD de les tirades de salvació dels conjurs que llancin sota l'efecte d'aquest conjur sí que augmenten. Aquest conjur no atorga rangs d'habilitat addicionals.</p>"
+  ]
+}

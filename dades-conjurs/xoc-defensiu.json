@@ -1,0 +1,36 @@
+{
+  "s": "xoc-defensiu",
+  "n": "Xoc defensiu",
+  "e": "Defensive Shock",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una esfera metàl·lica buida)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "metal 2"
+  },
+  "desc": [
+    "<p>L'energia elèctrica inunda el teu cos i electrocuta la propera criatura que et toqui. Qualsevol criatura que et colpegi amb el seu cos o amb una arma de mà pateix 1d6 punts de dany d'electricitat per cada dos nivells de llançador (màxim 6d6). Si l'atacant té resistència a conjurs, s'aplica contra aquest dany. Cada vegada que el conjur es descarrega, el nombre de daus de dany que causa es redueix a la meitat (arrodonit cap avall); quan els daus de dany del conjur arriben a 0, el conjur s'acaba.</p>"
+  ]
+}

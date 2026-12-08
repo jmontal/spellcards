@@ -1,0 +1,29 @@
+{
+  "s": "atrapar-esperit",
+  "n": "Atrapar esperit",
+  "e": "Entrap Spirit",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un mirall petit de plata)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "criatura incorpòria o aparició"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Atrapes l'objectiu al mirall utilitzat com a focus del conjur. L'objectiu no pot ser afectat per cap mitjà mentre és dins del mirall.</p>",
+    "<p>Si el mirall es destrueix, qualsevol criatura incorpòria que hi hagi dins queda alliberada immediatament i qualsevol aparició que hi hagi dins torna a la seva ubicació original. Les criatures que han adoptat forma incorpòria mitjançant un conjur o altres mitjans continuen sent incorpòries mentre estan atrapades, encara que s'acabi la durada de l'efecte que les va fer incorpòries. Si el teu mirall focus pertanyia a l'objectiu, l'objectiu pateix un penalitzador de -2 a la seva tirada de salvació.</p>"
+  ]
+}

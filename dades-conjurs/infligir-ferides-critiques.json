@@ -1,0 +1,35 @@
+{
+  "s": "infligir-ferides-critiques",
+  "n": "Infligir ferides crítiques",
+  "e": "Inflict Critical Wounds",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "witch": 5,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "destruction 4"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir ferides lleus</i>, excepte que causes 4d8 punts de dany + 1 punt per nivell de llançador (màxim +20).</p>"
+  ]
+}

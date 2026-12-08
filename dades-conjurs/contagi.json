@@ -1,0 +1,40 @@
+{
+  "s": "contagi",
+  "n": "Contagi",
+  "e": "Contagion",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia",
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bloodrager": 4,
+    "cleric/oracle": 3,
+    "druid": 3,
+    "sorcerer/wizard": 4,
+    "hunter": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "decay 3",
+    "Bloodline": "daemon 4"
+  },
+  "desc": [
+    "<p>El subjecte contrau una de les malalties següents: ceguesa, pesta bubònica, febre del cacareig, febre de la porqueria, lepra, foc mental, dolor roig, tremolors o perdició llefiscosa. La malaltia es contrau immediatament (el període d'incubació no s'aplica). Fes servir la freqüència i la CD de salvació de la malaltia indicades per determinar els efectes posteriors. Per a més informació, vegeu Malalties.</p>"
+  ]
+}

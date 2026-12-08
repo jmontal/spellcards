@@ -1,0 +1,43 @@
+{
+  "s": "ira",
+  "n": "Ira",
+  "e": "Rage",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 2,
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva voluntària per cada tres nivells, entre les quals no hi pot haver dues a més de 30 peus de distància"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "destruction 3, madness 3",
+    "Subdomain": "demon (chaos, evil), ferocity 3",
+    "Bloodline": "abyssal 3, boreal 2",
+    "Mystery": "lunar 3"
+  },
+  "desc": [
+    "<p>Cada criatura afectada obté un bonificador de moral +2 a la Força i a la Constitució, un bonificador de moral +1 a les tirades de salvació de Voluntat i un penalitzador -2 a la CA. L'efecte és idèntic al de la ira d'un bàrbar, excepte que els subjectes no queden fatigats quan la ira s'acaba.</p>"
+  ]
+}

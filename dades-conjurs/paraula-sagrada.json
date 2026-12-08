@@ -1,0 +1,42 @@
+{
+  "s": "paraula-sagrada",
+  "n": "Paraula sagrada",
+  "e": "Holy Word",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "inquisitor": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "criatures no bones en una expansió de 40 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "good 7"
+  },
+  "desc": [
+    "<table><thead><tr><th>DC</th><th>Efecte</th></tr></thead><tbody><tr><td>Igual al nivell de llançador</td><td>Ensordit</td></tr><tr><td>Fins a nivell de llançador -1</td><td>Encegat, sord</td></tr><tr><td>Fins a nivell de llançador -5</td><td>Paralitzat, encegat, sord</td></tr><tr><td>Fins a nivell de llançador -10</td><td>Mort, paralitzat, encegat, sord</td></tr></tbody></table>",
+    "<p>Qualsevol criatura no bona dins de l'àrea d'un conjur de <i>paraula sagrada</i> pateix els efectes nocius següents.</p>",
+    "<p>Els efectes són acumulatius i simultanis. Una tirada de salvació de Voluntat reeixida redueix o elimina aquests efectes. Les criatures afectades per múltiples efectes fan una sola tirada de salvació i n'apliquen el resultat a tots els efectes.</p>",
+    "<p><i>Ensordit</i>: la criatura queda sorda durant 1d4 assalts. La tirada de salvació ho anul·la.</p>",
+    "<p><i>Encegat</i>: la criatura queda encegada durant 2d4 assalts. La tirada de salvació redueix l'efecte d'encegament a 1d4 assalts.</p>",
+    "<p><i>Paralitzat</i>: la criatura queda paralitzada i indefensa durant 1d10 minuts. La tirada de salvació redueix l'efecte de paràlisi a 1 assalt.</p>",
+    "<p><i>Mort</i>: les criatures vives moren. Les criatures mortes vivents queden destruïdes. La tirada de salvació ho anul·la. Si la tirada de salvació té èxit, la criatura pateix en canvi 3d6 punts de dany +1 punt per nivell de llançador (màxim +25).</p>",
+    "<p>A més, si ets al teu pla d'origen quan llances aquest conjur, les criatures extraplanars no bones de l'àrea són desterrades a l'instant als seus plans d'origen. Les criatures així desterrades no poden tornar durant almenys 24 hores. Aquest efecte es produeix tant si les criatures senten la <i>paraula sagrada</i> com si no. L'efecte de desterrament permet una tirada de salvació de Voluntat (amb un penalitzador de -4) per anul·lar-lo.</p>",
+    "<p>Les criatures amb Daus de Cop (DC) superiors al teu nivell de llançador no queden afectades per la <i>paraula sagrada</i>.</p>"
+  ]
+}

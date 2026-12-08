@@ -1,0 +1,43 @@
+{
+  "s": "curar-ferides-lleus",
+  "n": "Curar ferides lleus",
+  "e": "Cure Light Wounds",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 2,
+    "shaman": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu); vegeu el text",
+    "resistencia": "sí (inofensiu); vegeu el text"
+  },
+  "x": {
+    "Domain": "healing 1"
+  },
+  "desc": [
+    "<p>En posar la mà sobre una criatura viva, canalitzes energia positiva que cura 1d8 punts de dany, més 1 punt per nivell de llançador (màxim +5). Com que els morts vivents s'alimenten d'energia negativa, aquest conjur els causa dany en comptes de curar-los. Un mort viu pot aplicar resistència a conjurs i intentar una tirada de salvació de Voluntat per rebre només la meitat del dany.</p>"
+  ]
+}

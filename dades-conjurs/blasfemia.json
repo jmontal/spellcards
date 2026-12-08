@@ -1,0 +1,42 @@
+{
+  "s": "blasfemia",
+  "n": "Blasfèmia",
+  "e": "Blasphemy",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "inquisitor": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "criatures no malvades en un escampament de 40 peus de radi centrat en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "evil 7"
+  },
+  "desc": [
+    "<p>Qualsevol criatura no malvada dins l'àrea d'un conjur de <i>blasfèmia</i> pateix els efectes nocius següents:</p>",
+    "<table><thead><tr><th>DC</th><th>Efecte</th></tr></thead><tbody><tr><td>Igual al nivell de llançador</td><td>Estabornit</td></tr><tr><td>Fins al nivell de llançador -1</td><td>Afeblit, estabornit</td></tr><tr><td>Fins al nivell de llançador -5</td><td>Paralitzat, afeblit, estabornit</td></tr><tr><td>Fins al nivell de llançador -10</td><td>Mort, paralitzat, afeblit, estabornit</td></tr></tbody></table>",
+    "<p>Els efectes són acumulatius i simultanis. Una tirada de salvació de Voluntat reeixida redueix o elimina aquests efectes. Les criatures afectades per múltiples efectes fan una sola salvació i apliquen el resultat a tots els efectes.</p>",
+    "<p><b><i>Estabornit</i></b>: la criatura no pot fer cap acció durant 1 assalt, tot i que es defensa amb normalitat. La salvació ho anul·la.</p>",
+    "<p><b><i>Afeblit</i></b>: la puntuació de Força de la criatura disminueix en 2d6 punts durant 2d4 assalts. La salvació ho redueix a la meitat.</p>",
+    "<p><b><i>Paralitzat</i></b>: la criatura queda paralitzada i indefensa durant 1d10 minuts. La salvació redueix l'efecte de paràlisi a 1 assalt.</p>",
+    "<p><b><i>Mort</i></b>: les criatures vives moren. Els morts vivents són destruïts. La salvació ho anul·la. Si la salvació té èxit, la criatura rep en canvi 3d6 punts de dany + 1 punt per nivell de llançador (màxim +25).</p>",
+    "<p>A més, si ets al teu pla d'origen quan llances aquest conjur, les criatures extraplanars no malvades dins l'àrea són bandejades a l'instant als seus plans d'origen. Les criatures així bandejades no poden tornar durant almenys 24 hores. Aquest efecte es produeix tant si les criatures senten la <i>blasfèmia</i> com si no. L'efecte de bandejament permet una tirada de salvació de Voluntat (amb un penalitzador de -4) per anul·lar-lo.</p>",
+    "<p>Les criatures amb més Daus de Cop que el teu nivell de llançador no queden afectades per la <i>blasfèmia</i>.</p>"
+  ]
+}

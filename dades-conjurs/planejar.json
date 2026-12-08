@@ -1,0 +1,37 @@
+{
+  "s": "planejar",
+  "n": "Planejar",
+  "e": "Glide",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "ranger": 1,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una fulla)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "fins a l'aterratge o 1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "air 2",
+    "Mystery": "ascetic 2"
+  },
+  "desc": [
+    "<p>No pateixes dany per caigudes (com amb <i>caiguda de ploma</i>). A més, et pots moure fins a 5 peus en qualsevol direcció horitzontal per cada 1 peu que caiguis, a una velocitat de 60 peus per assalt. No pots fer servir aquest conjur per guanyar alçada realment, només per planar en altres direccions mentre caus. Si estàs subjecte a un vent fort o a qualsevol altre efecte que et faci pujar, ho pots aprofitar per augmentar la distància que pots planar. El conjur s'acaba tan bon punt els teus peus toquen el terra, sigui quina sigui la durada que quedi. Si el conjur expira quan encara ets a l'aire, caus la distància restant amb normalitat.</p>"
+  ]
+}

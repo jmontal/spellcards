@@ -1,0 +1,60 @@
+{
+  "s": "invocar-aliat-de-la-natura-i",
+  "n": "Invocar aliat de la natura I",
+  "e": "Summon Nature’s Ally",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una criatura invocada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur invoca al teu costat una criatura natural (típicament un animal, una fada, una bèstia màgica, un foraner amb el subtipus elemental o un gegant). L'aliat invocat apareix on tu designes i actua immediatament, en el teu torn. Ataca els teus oponents el millor que pot. Si pots comunicar-te amb la criatura, li pots ordenar que no ataqui, que ataqui enemics concrets o que faci altres accions segons les teves ordres.</p>",
+    "<p>Un monstre invocat no pot invocar ni convocar d'altra manera una altra criatura, ni pot fer servir cap capacitat de teleportació o de viatge planar. No es poden invocar criatures en un entorn que no les pugui sostenir. Les criatures invocades amb aquest conjur no poden fer servir conjurs ni capacitats semblants a conjurs que dupliquin conjurs que tenen components materials cars (com <i>desig</i>).</p>",
+    "<p>El conjur convoca una de les criatures de la llista de 1r nivell de la <b>Taula: Aliat de la natura</b>. Tu tries quin tipus de criatura invocar, i pots canviar aquesta elecció cada vegada que llances el conjur. Totes les criatures de la taula són neutrals tret que s'indiqui el contrari.</p>",
+    "<p>Quan fas servir un conjur d'invocació per invocar una criatura amb un subtipus d'alineament o d'element, és un conjur d'aquell tipus. Totes les criatures invocades amb aquest conjur sense subtipus d'alineament tenen un alineament que coincideix amb el teu, sigui quin sigui el seu alineament habitual. Invocar aquestes criatures fa que el tipus del conjur d'invocació coincideixi amb el teu alineament.</p>",
+    "<h4>Invocar aliat de la natura II</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 2, explorador 2, xaman 2</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que invoques una criatura de 2n nivell o 1d3 criatures de 1r nivell del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura III</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 3, explorador 3, xaman 3</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 3r nivell, 1d3 criatures de 2n nivell del mateix tipus o 1d4+1 criatures de 1r nivell del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura IV</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 4, explorador 4, xaman 4; <b>Domini</b> animal 4; <b>Subdomini</b> saurià 4</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 4t nivell, 1d3 criatures de 3r nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura V</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 5, xaman 5</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 5è nivell, 1d3 criatures de 4t nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura VI</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 6, xaman 6</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 6è nivell, 1d3 criatures de 5è nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura VII</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 7, xaman 7; <b>Subdomini</b> saurià 7; <b>Misteri</b> juju(PZO9436) 7</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 7è nivell, 1d3 criatures de 6è nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura VIII</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 8, xaman 8; <b>Domini</b> animal 8</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 8è nivell, 1d3 criatures de 7è nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>Invocar aliat de la natura IX</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> druida 9, xaman 9</p>",
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 9è nivell, 1d3 criatures de 8è nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>",
+    "<h4>*Opcions alternatives d'invocació</h4>",
+    "<p>Les opcions d'invocació alternatives que es presenten aquí <b>no</b> són en absolut regles «bàsiques», ja que només es proporcionen com a opcions en diversos Camins d'Aventura de Paizo. En la majoria de casos, les opcions estan lligades a tipus concrets de déus, cultes o grups on els tipus de criatures són apropiats. Per exemple, els clergues d'un déu serp obtenen diverses serps com a opcions d'invocació alternatives. En la majoria de casos, aquestes alternatives haurien de tenir un poder relativament semblant al d'altres opcions estàndard. La columna <b>Font</b> indica quin Camí d'Aventura o llibre concret va incloure aquella criatura com a opció d'invocació alternativa. Consulta el teu màster per determinar si aquestes opcions alternatives estan disponibles a la seva campanya.</p>",
+    "<table><caption>Taula: Invocar aliat de la natura</caption><thead><tr><th>1r nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Rata terrible</td><td>—</td></tr><tr><td>Gos</td><td>—</td></tr><tr><td>Dofí</td><td>—</td></tr><tr><td>Àguila</td><td>—</td></tr><tr><td>Centpeus gegant</td><td>—</td></tr><tr><td>Escarabat de foc</td><td>—</td></tr><tr><td>Mite (gremlin)</td><td>—</td></tr><tr><td>Granota verinosa</td><td>—</td></tr><tr><td>Pònei (cavall)</td><td>—</td></tr><tr><td>Stirge</td><td>—</td></tr><tr><td>Escurçó (serp)</td><td>—</td></tr></tbody><thead><tr><th>2n nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Formiga gegant (obrera)</td><td>—</td></tr><tr><td>Elemental (petit)</td><td>Elemental</td></tr><tr><td>Granota gegant</td><td>—</td></tr><tr><td>Aranya gegant</td><td>—</td></tr><tr><td>Gos goblin</td><td>—</td></tr><tr><td>Cavall</td><td>—</td></tr><tr><td>Hiena</td><td>—</td></tr><tr><td>Pop</td><td>—</td></tr><tr><td>Calamar</td><td>—</td></tr><tr><td>Llop</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 2n nivell</th><th>Font</th></tr></thead><tbody><tr><td>Bec de destral</td><td>AP75</td></tr><tr><td>Alce celestial</td><td>AP32</td></tr><tr><td>Teixó terrible</td><td>AP75</td></tr><tr><td>Porc espí gegant</td><td>AP75</td></tr><tr><td>Serp verinosa*</td><td>AP42</td></tr></tbody><thead><tr><th>3r nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Formiga gegant (soldat)</td><td>—</td></tr><tr><td>Simi</td><td>—</td></tr><tr><td>Uro (animal de ramat)</td><td>—</td></tr><tr><td>Senglar</td><td>—</td></tr><tr><td>Guepard</td><td>—</td></tr><tr><td>Serp constrictora</td><td>—</td></tr><tr><td>Cocodril</td><td>—</td></tr><tr><td>Ratpenat terrible</td><td>—</td></tr><tr><td>Anguila elèctrica</td><td>—</td></tr><tr><td>Cranc gegant</td><td>—</td></tr><tr><td>Lleopard (felí)</td><td>—</td></tr><tr><td>Varà</td><td>—</td></tr><tr><td>Tauró</td><td>—</td></tr><tr><td>Gloton</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 3r nivell</th><th>Font</th></tr></thead><tbody><tr><td>Senglar terrible celestial</td><td>AP32</td></tr></tbody><thead><tr><th>4t nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Formiga gegant (mascle)</td><td>—</td></tr><tr><td>Bisó (animal de ramat)</td><td>—</td></tr><tr><td>Deinonychus (dinosaure)</td><td>—</td></tr><tr><td>Simi terrible</td><td>—</td></tr><tr><td>Senglar terrible</td><td>—</td></tr><tr><td>Llop terrible</td><td>—</td></tr><tr><td>Elemental (mitjà)</td><td>Elemental</td></tr><tr><td>Escorpí gegant</td><td>—</td></tr><tr><td>Escarabat cérvol gegant</td><td>—</td></tr><tr><td>Vespa gegant</td><td>—</td></tr><tr><td>Grifó</td><td>—</td></tr><tr><td>Ós grizzly</td><td>—</td></tr><tr><td>Lleó</td><td>—</td></tr><tr><td>Mefit (qualsevol)</td><td>Elemental</td></tr><tr><td>Ós mussol</td><td>—</td></tr><tr><td>Pteranodon (dinosaure)</td><td>—</td></tr><tr><td>Rinoceront</td><td>—</td></tr><tr><td>Sàtir</td><td>—</td></tr><tr><td>Tigre</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 4t nivell</th><th>Font</th></tr></thead><tbody><tr><td>Amfisbena</td><td>AP42</td></tr><tr><td>Llangardaix camaleó gegant</td><td>AP75</td></tr><tr><td>Mofeta gegant</td><td>AP75</td></tr><tr><td>Leshy d'algues</td><td>AP75</td></tr><tr><td>Voltor gegant</td><td>AP75</td></tr></tbody><thead><tr><th>5è nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Ankylosaurus (dinosaure)</td><td>—</td></tr><tr><td>Cíclop</td><td>—</td></tr><tr><td>Lleó terrible</td><td>—</td></tr><tr><td>Elemental (gran)</td><td>Elemental</td></tr><tr><td>Ettin</td><td>—</td></tr><tr><td>Morena gegant</td><td>—</td></tr><tr><td>Girallon</td><td>—</td></tr><tr><td>Orca (dofí)</td><td>—</td></tr><tr><td>Mantícora</td><td>—</td></tr><tr><td>Rinoceront llanut</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 5è nivell</th><th>Font</th></tr></thead><tbody><tr><td>Cobra imperial*</td><td>AP42</td></tr><tr><td>Mussol gegant</td><td>AP75</td></tr><tr><td>Gar gegant</td><td>AP75</td></tr><tr><td>Merrow d'aigua salada (NM)</td><td>AP55</td></tr></tbody><thead><tr><th>6è nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Bulette</td><td>—</td></tr><tr><td>Ós terrible</td><td>—</td></tr><tr><td>Tigre terrible</td><td>—</td></tr><tr><td>Elasmosaurus (dinosaure)</td><td>—</td></tr><tr><td>Elemental (enorme)</td><td>Elemental</td></tr><tr><td>Elefant</td><td>—</td></tr><tr><td>Pop gegant</td><td>—</td></tr><tr><td>Gegant de turó</td><td>—</td></tr><tr><td>Stegosaurus (dinosaure)</td><td>—</td></tr><tr><td>Gegant de pedra</td><td>Terra</td></tr><tr><td>Triceratops (dinosaure)</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 6è nivell</th><th>Font</th></tr></thead><tbody><tr><td>Munt ambulant</td><td>AP75</td></tr><tr><td>Tylosaurus (dinosaure) (N)</td><td>AP55</td></tr></tbody><thead><tr><th>7è nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Brachiosaurus (dinosaure)</td><td>—</td></tr><tr><td>Cocodril terrible</td><td>—</td></tr><tr><td>Tauró terrible</td><td>—</td></tr><tr><td>Elemental (major)</td><td>Elemental</td></tr><tr><td>Gegant de foc</td><td>Foc</td></tr><tr><td>Gegant de gel</td><td>Fred</td></tr><tr><td>Calamar gegant</td><td>—</td></tr><tr><td>Mastodont (elefant)</td><td>—</td></tr><tr><td>Roc</td><td>—</td></tr><tr><td>Tyrannosaurus (dinosaure)</td><td>—</td></tr></tbody><thead><tr><th>Alternatives de 7è nivell</th><th>Font</th></tr></thead><tbody><tr><td>Anaconda gegant*</td><td>AP42</td></tr><tr><td>Atrapamosques gegant</td><td>AP75</td></tr><tr><td>Tortuga mossegadora gegant</td><td>AP75</td></tr></tbody><thead><tr><th>8è nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Gegant dels núvols</td><td>Aire</td></tr><tr><td>Elemental (ancià)</td><td>Elemental</td></tr><tr><td>Cuc porpra</td><td>—</td></tr></tbody><thead><tr><th>9è nivell</th><th>Subtipus</th></tr></thead><tbody><tr><td>Pixie (amb ball irresistible i fletxes de son)</td><td>—</td></tr><tr><td>Gegant de la tempesta</td><td>—</td></tr></tbody></table>"
+  ]
+}

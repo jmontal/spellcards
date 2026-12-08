@@ -1,0 +1,33 @@
+{
+  "s": "boira-de-sang",
+  "n": "Boira de sang",
+  "e": "Blood Mist",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessic d'algues vermelles seques)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "radi de 60 peus"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "lunar 8"
+  },
+  "desc": [
+    "<p>Aquest conjur fa sorgir un núvol boirós d'algues tòxiques de color vermell rovell. Qualsevol criatura dins de la boira en queda coberta i adopta el mateix color vermellós. Tots els objectius dins de la boira obtenen dissimulació. Qualsevol criatura dins de la boira ha de superar una salvació o patir 1d4 punts de dany a la Saviesa i quedar enfurismada, i atacar qualsevol criatura que detecti a prop (com el resultat «atacar la criatura més propera» de la condició de confús). Una criatura enfurismada continua així mentre el conjur sigui en vigor. Una criatura només ha de fer la salvació una vegada cada cop que és dins de la boira (tot i que sortir-ne i tornar-hi requereix una altra salvació).</p>"
+  ]
+}

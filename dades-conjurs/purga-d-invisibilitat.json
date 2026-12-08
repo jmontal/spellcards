@@ -1,0 +1,32 @@
+{
+  "s": "purga-d-invisibilitat",
+  "n": "Purga d'invisibilitat",
+  "e": "Invisibility Purge",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>T'envoltes d'una esfera de poder amb un radi de 5 peus per nivell de llançador que anul·la totes les formes d'invisibilitat.</p>",
+    "<p>Tot el que és invisible esdevé visible mentre és dins de l'àrea.</p>"
+  ]
+}

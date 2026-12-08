@@ -1,0 +1,32 @@
+{
+  "s": "regal-seductor",
+  "n": "Regal seductor",
+  "e": "Beguiling Gift",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (l'objecte que s'ha d'oferir)",
+    "abast": "5 peus",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Ofereixes un objecte a una criatura adjacent i la temptes perquè faci servir o consumeixi l'objecte ofert. Si l'objectiu falla la tirada de salvació de Voluntat, agafa immediatament l'objecte ofert, deixant caure un objecte que ja tingués a la mà si cal. En el seu torn següent, consumeix o es posa l'objecte, segons correspongui a l'objecte en qüestió. Per exemple, una poma se la menjaria, una poció se la beuria, un anell se'l posaria al dit i una espasa l'empunyaria amb una mà lliure. Si l'objectiu és físicament incapaç d'acceptar l'objecte, el conjur falla. El subjecte no té cap obligació de continuar consumint o fent servir l'objecte un cop ha expirat la durada del conjur, tot i que pot ser que li costi desfer-se d'un objecte maleït.</p>"
+  ]
+}

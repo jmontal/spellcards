@@ -1,0 +1,33 @@
+{
+  "s": "veilla-de-morts",
+  "n": "Veilla de morts",
+  "e": "Deathwatch",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "repose 1",
+    "Mystery": "apocalypse 1"
+  },
+  "desc": [
+    "<p>Fent servir els poders de la nigromància, pots determinar l'estat de les criatures properes a la mort dins de l'abast del conjur. Saps a l'instant si cada criatura dins de l'àrea és morta, fràgil (viva i ferida, amb 3 o menys punts de vida restants), lluitant contra la mort (viva amb 4 o més punts de vida), sana, morta viva, o ni viva ni morta (com un constructe). La <i>veilla de morts</i> veu a través de qualsevol conjur o capacitat que permeti a les criatures fingir la mort.</p>"
+  ]
+}

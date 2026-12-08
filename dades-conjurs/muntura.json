@@ -1,0 +1,35 @@
+{
+  "s": "muntura",
+  "n": "Muntura",
+  "e": "Mount",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una mica de pèl de cavall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una muntura"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Convoques un cavall lleuger o un poni (a tria teva) perquè et serveixi de muntura. La muntura serveix de bon grat i amb eficàcia. La muntura ve amb un mos, una brida i una sella de muntar.</p>",
+    "<h4>Muntura, comunal</h4>",
+    "<p><b>Nivell</b> magus 2, fetiller/mag 2, convocador/convocador desencadenat 2, bruixa 2<br/> <b>Efecte</b> fins a sis munturas</p>",
+    "<p>Aquest conjur funciona com <i>muntura</i>, excepte que pots convocar fins a sis cavalls lleugers o ponis, i divideixes la durada en increments de 2 hores entre les muntures convocades.</p>"
+  ]
+}

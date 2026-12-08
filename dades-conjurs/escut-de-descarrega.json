@@ -1,0 +1,35 @@
+{
+  "s": "escut-de-descarrega",
+  "n": "Escut de descàrrega",
+  "e": "Shock Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "electricitat",
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea un escut invisible semblant al del conjur <i>escut</i>, però no tan fort. Aquest escut flota davant teu i anul·la els atacs de <i>projectil màgic</i> dirigits contra tu. El disc proporciona un bonificador d'escut de +2 a la CA. Aquest bonificador s'aplica contra atacs de contacte incorporis. En qualsevol moment, com a acció gratuïta, pots descartar l'escut, i llavors causa 1d6 punts de dany elèctric a totes les criatures dins d'una explosió de 5 peus, inclòs tu. Una tirada de salvació de Reflexos redueix el dany a la meitat.</p>"
+  ]
+}

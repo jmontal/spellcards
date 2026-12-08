@@ -1,0 +1,35 @@
+{
+  "s": "greix",
+  "n": "Greix",
+  "e": "Grease",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (mantega)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte o un quadrat de 10 peus"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 1"
+  },
+  "desc": [
+    "<p>Un conjur de <i>greix</i> cobreix una superfície sòlida amb una capa de greix relliscós. Qualsevol criatura dins de l'àrea quan es llança el conjur ha de superar una tirada de salvació de Reflexos o caure. Una criatura pot caminar dins o a través de l'àrea de greix a la meitat de la velocitat normal amb una prova d'Acrobàcies de CD 10. El fracàs vol dir que no es pot moure aquell assalt (i després ha de fer una tirada de salvació de Reflexos o caure), mentre que un fracàs per 5 o més vol dir que cau (vegeu l'habilitat d'Acrobàcies per als detalls). Les criatures que no es mouen en el seu torn no han de fer aquesta prova i no es consideren desprevingudes.</p>",
+    "<p>El conjur també es pot fer servir per crear una capa greixosa en un objecte. Els objectes materials que no s'estan fent servir sempre es veuen afectats per aquest conjur, mentre que un objecte empunyat o usat per una criatura requereix que qui el porta faci una tirada de salvació de Reflexos per evitar l'efecte. Si la tirada de salvació inicial falla, la criatura deixa caure l'objecte immediatament. Cal fer una tirada de salvació cada assalt que la criatura intenta recollir o fer servir l'objecte <i>greixat</i>. Una criatura que porta armadura o roba <i>greixada</i> guanya un bonificador de circumstància de +10 a les proves d'Escapisme i a les proves de maniobra de combat fetes per escapar d'una presa, i a la seva DMC per evitar ser agafada.</p>"
+  ]
+}

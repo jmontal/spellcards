@@ -1,0 +1,33 @@
+{
+  "s": "espasa-sagrada",
+  "n": "Espasa sagrada",
+  "e": "Holy Sword",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma cos a cos tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "glory 7"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet canalitzar poder sagrat cap a la teva espasa, o cap a qualsevol altra arma cos a cos que triïs. L'arma actua com una <i>arma sagrada +5</i> (bonificador de millora de +5 a les tirades d'atac i de dany, 2d6 de dany addicional contra oponents malvats). També emet un efecte de <i>cercle màgic contra el mal</i> (com el conjur). Si el cercle màgic s'acaba, l'espasa en crea un de nou en el teu torn com a acció gratuïta. El conjur es cancel·la automàticament 1 assalt després que l'arma surti de la teva mà. No pots tenir més d'una <i>espasa sagrada</i> alhora.</p>",
+    "<p>Si aquest conjur es llança sobre una arma màgica, els poders del conjur substitueixen els que l'arma tingui normalment, de manera que el bonificador de millora i els poders habituals de l'arma queden inoperants durant la durada del conjur. Aquest conjur no és acumulatiu amb <i>beneir arma</i> ni amb cap altre conjur que pugui modificar l'arma de qualsevol manera. Aquest conjur no funciona sobre artefactes. El bonificador d'atac d'una arma d'obra mestra no s'acumula amb un bonificador de millora a l'atac.</p>"
+  ]
+}

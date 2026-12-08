@@ -1,0 +1,48 @@
+{
+  "s": "llengues",
+  "n": "Llengües",
+  "e": "Tongues",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 2,
+    "cleric/oracle": 4,
+    "inquisitor": 2,
+    "shaman": 4,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3,
+    "skald": 2,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (un model d'argila d'un zigurat)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "agathion 3, language 3",
+    "Bloodline": "aberrant 3",
+    "Elemental School": "wood 3",
+    "Mystery": "dark tapestry 3, lore 2"
+  },
+  "desc": [
+    "<p>Aquest conjur atorga a la criatura tocada la capacitat de parlar i entendre l'idioma de qualsevol criatura intel·ligent, ja sigui una llengua racial o un dialecte regional. El subjecte només pot parlar un idioma alhora, tot i que pot ser capaç d'entendre'n diversos. <i>Llengües</i> no permet que el subjecte parli amb criatures que no parlen. El subjecte es pot fer entendre fins on arribi la seva veu. Aquest conjur no predisposa de cap manera cap criatura a la qual s'adreci envers el subjecte.</p>",
+    "<p><i>Llengües</i> es pot fer permanent amb el conjur <i>permanència</i>.</p>",
+    "<h4>Llengües, comunal</h4>",
+    "<p><b>Nivell</b> alquimista 4, bard 3, clergue 5, mesmerista 3, psíquic 4, fetiller/mag 4, convocador/convocador desencadenat 4, bruixa 4<br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>llengües</i>, tret que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

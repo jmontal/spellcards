@@ -1,0 +1,33 @@
+{
+  "s": "crear-fossa",
+  "n": "Crear fossa",
+  "e": "Create Pit",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una pala en miniatura que costi 10 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "forat de 10 peus per 10 peus, de 10 peus de fondària per cada 2 nivells"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "caves 2",
+    "Elemental School": "earth 2"
+  },
+  "desc": [
+    "<p>Crees un forat extradimensional de 10 peus per 10 peus amb una fondària de 10 peus per cada dos nivells de llançador (màxim 30 peus). Has de crear la fossa sobre una superfície horitzontal prou gran. Com que s'estén cap a una altra dimensió, la fossa no té pes i no desplaça d'altra manera el material que hi ha a sota. Pots crear la fossa a la coberta d'un vaixell tan fàcilment com al terra d'una masmorra o a la terra d'un bosc. Qualsevol criatura que es trobi a l'àrea on has conjurat la fossa ha de fer una tirada de salvació de Reflexos per saltar a lloc segur a l'espai lliure més proper. A més, les vores de la fossa són inclinades, i qualsevol criatura que acabi el seu torn en una casella adjacent a la fossa ha de fer una tirada de salvació de Reflexos amb un bonificador de +2 per evitar caure-hi. Les criatures sotmeses a un efecte destinat a empènyer-les cap a la fossa (com ara una empenta) no tenen tirada de salvació per evitar caure-hi si l'efecte d'empenta les afecta.</p>",
+    "<p>Les criatures que cauen a la fossa pateixen dany per caiguda amb normalitat. Les parets de pedra aspra de la fossa tenen una CD d'Escalar de 25. Quan s'acaba la durada del conjur, les criatures que són dins del forat s'eleven amb el fons de la fossa fins que es troben dretes sobre la superfície, al llarg d'un sol assalt.</p>"
+  ]
+}

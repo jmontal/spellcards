@@ -1,0 +1,33 @@
+{
+  "s": "suggestio-activada",
+  "n": "Suggestió activada",
+  "e": "Triggered Suggestion",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "1 dia/nivell o fins que es compleixi",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>suggestió</i>, tret que només el pots fer servir per especificar una condició que activa una activitat especial, i el subjecte no recorda que li has fet la suggestió. Per exemple, podries fer servir <i>suggestió activada</i> amb un guàrdia de palau per fer que ataqui el rei la propera vegada que ell i el rei estiguin sols, i el guàrdia no recordaria la suggestió de fer-ho fins que es produís l'activador.</p>"
+  ]
+}

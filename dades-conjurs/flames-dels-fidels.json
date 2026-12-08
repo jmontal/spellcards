@@ -1,0 +1,31 @@
+{
+  "s": "flames-dels-fidels",
+  "n": "Flames dels fidels",
+  "e": "Flames of the Faithful",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (objecte, inofensiu)",
+    "resistencia": "sí (objecte, inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un toc, fas aparèixer una runa lluminosa sobre una sola arma, que concedeix a l'arma la propietat <i>flamígera</i> (i li permet causar 1d6 punts addicionals de dany de foc quan colpeja). Si fas servir la capacitat de classe de judici, la teva arma guanya la propietat <i>flamígera explosiva</i> en lloc d'aquesta.</p>",
+    "<p>El conjur només funciona amb armes que empunyis. Si l'arma surt de la teva mà per qualsevol motiu, l'efecte del conjur s'acaba. Els efectes d'aquest conjur no s'acumulen amb cap propietat d'arma <i>flamígera</i> o <i>flamígera explosiva</i> que l'arma objectiu ja pugui tenir.</p>"
+  ]
+}

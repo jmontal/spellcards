@@ -1,0 +1,30 @@
+{
+  "s": "final-revitalitzant",
+  "n": "Final revitalitzant",
+  "e": "Reviving Finale",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "20 peus",
+    "objectiu": [
+      "Àrea",
+      "una explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una interpretació de bard en efecte per llançar aquest conjur.</p>",
+    "<p>Amb un floriment, acabes immediatament la teva interpretació de bard, i els aliats dins de l'àrea del conjur recuperen 2d6 punts de vida. Aquest conjur no té cap efecte sobre els morts vius.</p>"
+  ]
+}

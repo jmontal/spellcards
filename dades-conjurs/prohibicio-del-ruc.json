@@ -1,0 +1,31 @@
+{
+  "s": "prohibicio-del-ruc",
+  "n": "Prohibició del ruc",
+  "e": "Fool’s Forbiddance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un anell de claus)",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació esfèrica de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "concentració",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mitjançant les teves bufonades i la teva actuació, crees una àrea de protecció que afecta negativament tots els enemics que s'atreveixin a entrar-hi. Quan una criatura enemiga entra a l'àrea, ha de fer immediatament una tirada de salvació de Voluntat. Si la falla, la criatura queda confusa mentre sigui a l'àrea i durant 1 assalt després de sortir-ne. Si la supera, la criatura queda trontollada mentre sigui a l'àrea i durant 1 assalt després de sortir-ne.</p>"
+  ]
+}

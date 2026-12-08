@@ -1,0 +1,29 @@
+{
+  "s": "truc-de-la-corda",
+  "n": "Truc de la corda",
+  "e": "Rope Trick",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (blat de moro en pols i un llaç de pergamí retorçat)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un tros de corda tocat d'entre 5 i 30 peus de llarg"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan aquest conjur es llança sobre un tros de corda d'entre 5 i 30 peus de llarg, un extrem de la corda s'eleva a l'aire fins que tota la corda penja perpendicular al terra, com si estigués fixada per l'extrem superior. L'extrem superior està, de fet, fixat a un espai extradimensional que és fora del multivers habitual d'espais extradimensionals. Les criatures de l'espai extradimensional queden amagades, fora de l'abast dels conjurs (incloses les endevinacions), tret que aquests conjurs funcionin a través dels plans. L'espai té cabuda per a fins a vuit criatures (de qualsevol mida). La corda no es pot retirar ni amagar. La corda pot suportar fins a 16.000 lliures. Un pes superior pot deslligar la corda.</p>",
+    "<p>No es poden llançar conjurs a través de la interfície extradimensional, ni els efectes d'àrea la poden travessar. Els qui són a l'espai extradimensional poden veure l'exterior com si hi hagués una finestra de 3 peus per 5 peus centrada a la corda. La finestra és invisible, i ni tan sols les criatures que poden veure la finestra poden mirar-hi a través. Tot el que hi ha dins de l'espai extradimensional cau fora quan el conjur acaba. Només una persona alhora pot pujar per la corda. El conjur de <i>truc de la corda</i> permet als qui pugen arribar a un lloc normal si no pugen fins a l'espai extradimensional.</p>"
+  ]
+}

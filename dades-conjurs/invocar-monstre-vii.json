@@ -1,0 +1,33 @@
+{
+  "s": "invocar-monstre-vii",
+  "n": "Invocar monstre VII",
+  "e": "Summon Monster VII",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "summoner": 5,
+    "witch": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 7è nivell, 1d3 criatures del mateix tipus de la llista de 6è nivell o 1d4+1 criatures del mateix tipus d'una llista de nivell inferior.</p>"
+  ]
+}

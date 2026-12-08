@@ -1,0 +1,30 @@
+{
+  "s": "esfera-resistent",
+  "n": "Esfera resistent",
+  "e": "Resilient Sphere",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una esfera de cristall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "esfera d'1 peu de diàmetre/nivell, centrada al voltant d'una criatura"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un globus de força resplendent tanca una criatura, sempre que la criatura sigui prou petita per cabre dins del diàmetre de l'esfera. L'esfera conté el seu subjecte mentre duri el conjur. L'esfera funciona com un <i>mur de força</i>, excepte que <i>dissipar màgia</i> la pot anul·lar. Un subjecte dins de l'esfera pot respirar amb normalitat. L'esfera no es pot moure físicament ni per part de les persones de fora ni pels esforços dels qui són a dins.</p>"
+  ]
+}

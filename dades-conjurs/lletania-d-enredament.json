@@ -1,0 +1,32 @@
+{
+  "s": "lletania-d-enredament",
+  "n": "Lletania d'enredament",
+  "e": "Litany of Entanglement",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 3,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva lletania convoca cadenes d'energia que s'enfilen des del terra i dificulten el moviment de l'objectiu. L'objectiu queda enredat. Aquest conjur no té cap efecte sobre criatures que volen ni sobre criatures que no es troben sobre terra sòlida. Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

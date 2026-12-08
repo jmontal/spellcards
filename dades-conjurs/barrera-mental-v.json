@@ -1,0 +1,26 @@
+{
+  "s": "barrera-mental-v",
+  "n": "Barrera mental V",
+  "e": "Mental Barrier V",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Funciona com <i>barrera mental III</i>, però si reps un cop crític o un atac furtiu, hi ha un 50% de probabilitat que el dany addicional quedi anul·lat (com amb <i>fortificació</i> moderada). Això no s'acumula amb efectes semblants que anul·lin el dany addicional d'un cop crític o d'un atac furtiu. A més, ets immune a <i>estocada mental I</i>, <i>II</i> i <i>III</i>, i reps la meitat del dany de <i>estocada mental IV</i>, <i>V</i> i <i>VI</i> (reduït a una quarta part si superes una tirada de salvació de Voluntat). Aquest conjur es pot llançar a un nivell inferior.</p>"
+  ]
+}

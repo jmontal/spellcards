@@ -1,0 +1,33 @@
+{
+  "s": "simbol-de-bogeria",
+  "n": "Símbol de bogeria",
+  "e": "Symbol of Insanity",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 5.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures dins del radi del <i>símbol de bogeria</i> es tornen permanentment boges (com amb el conjur <i>bogeria</i>).</p>",
+    "<p>A diferència del <i>símbol de mort</i>, el <i>símbol de bogeria</i> no té límit de punts de vida; un cop activat, un <i>símbol de bogeria</i> simplement continua actiu durant 10 minuts per nivell de llançador.</p>"
+  ]
+}

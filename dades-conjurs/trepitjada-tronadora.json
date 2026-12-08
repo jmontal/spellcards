@@ -1,0 +1,35 @@
+{
+  "s": "trepitjada-tronadora",
+  "n": "Trepitjada tronadora",
+  "e": "Thunderstomp",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "acg",
+  "v": {
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Piques de peu o colpeges amb l'arma el terra o el paviment, i crees una ona de poder que pots fer servir per fer ensopegar una criatura. Fes la prova de maniobra de combat per fer ensopegar l'objectiu, però en lloc del teu bonificador base d'atac pots fer servir el teu nivell de llançador, i en lloc del teu modificador de Força pots fer servir el modificador de la teva característica de llançament (Intel·ligència per als magus i els mags; Saviesa per als druides i els exploradors; Carisma per als rabiosos de sang i els fetillers). Això no provoca un atac d'oportunitat. Aquest conjur no té cap efecte si no pots arribar al terra o al paviment, o si el teu objectiu no està en contacte amb el terra o el paviment.</p>"
+  ]
+}

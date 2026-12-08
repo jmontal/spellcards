@@ -1,0 +1,36 @@
+{
+  "s": "ancora-dimensional",
+  "n": "Àncora dimensional",
+  "e": "Dimensional Anchor",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 3,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Subdomain": "wards 4"
+  },
+  "desc": [
+    "<p>Un raig verd surt de la teva mà. Has d'encertar un atac de contacte a distància per colpejar l'objectiu. Qualsevol criatura o objecte colpejat pel raig queda cobert per un camp maragda i centellejant que bloqueja del tot el viatge extradimensional. Les formes de moviment vedades per una <i>àncora dimensional</i> inclouen <i>projecció astral</i>, <i>parpelleig</i>, <i>porta dimensional</i>, <i>excursió etèria</i>, <i>etereïtat</i>, <i>portal</i>, <i>laberint</i>, <i>canvi de pla</i>, <i>caminar per l'ombra</i>, <i>teleportació</i> i habilitats semblants a conjurs. El conjur també impedeix l'ús d'un <i>portal</i> o d'un <i>cercle de teleportació</i> mentre dura el conjur.</p>",
+    "<p>Una <i>àncora dimensional</i> no interfereix amb el moviment de les criatures que ja són en forma etèria o astral quan es llança el conjur, ni bloqueja les formes de percepció o d'atac extradimensionals. A més, <i>àncora dimensional</i> no impedeix que les criatures invocades desapareguin al final d'un conjur d'invocació.</p>"
+  ]
+}

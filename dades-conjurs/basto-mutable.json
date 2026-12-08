@@ -1,0 +1,30 @@
+{
+  "s": "basto-mutable",
+  "n": "Bastó mutable",
+  "e": "Changestaff",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 7
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, F (un bastó que ha estat tallat i polit durant 28 dies)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "el teu bastó tocat"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "wood 8"
+  },
+  "desc": [
+    "<p>Canvies un bastó preparat especialment en una criatura Enorme semblant a un treant, d'uns 24 peus d'alçada. Quan claves l'extrem del bastó a terra i pronuncies una ordre especial per concloure el llançament del conjur, el teu bastó es transforma en una criatura que té l'aspecte d'un treant i lluita igual que ell. El bastó-treant et defensa i obeeix qualsevol ordre parlada. Tanmateix, no és de cap manera un treant de debò: no pot conversar amb treants autèntics ni controlar arbres. Si el bastó-treant queda reduït a 0 o menys punts de vida, s'esmicola en pols i el bastó queda destruït. En cas contrari, el bastó torna a la seva forma normal quan s'acaba la durada del conjur (o quan el descartes), i es pot fer servir com a focus per a un altre llançament del conjur. El bastó-treant sempre té tota la seva força quan és creat, malgrat les ferides que pogués haver patit l'última vegada que va aparèixer.</p>"
+  ]
+}

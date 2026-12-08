@@ -1,0 +1,30 @@
+{
+  "s": "confessio-carmesi",
+  "n": "Confessió carmesí",
+  "e": "Crimson Confession",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu o àrea",
+      "objecte tocat o fins a 1 peu quadrat"
+    ],
+    "durada": "permanent i 1 hora/nivell (vegeu el text)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Protegeixes un objecte o una àrea amb la teva runa o marca personal. Pots decidir que l'escriptura sigui visible o invisible, i no fa mal al material sobre el qual es col·loca. Un conjur de <i>detectar màgia</i> fa que una marca invisible resplendeixi i es pugui veure. Si qualsevol criatura que no siguis tu toca l'objecte o l'àrea protegits i falla una tirada de salvació de Fortalesa, la seva pell es torna d'un vermell intens durant 1 hora per nivell. Aquesta coloració no es pot rentar, però es pot dissipar.</p>",
+    "<p><i>Veure l'invisible</i>, <i>visió veritable</i>, una <i>gemma de la visió</i> o una <i>túnica d'ulls</i> també permeten a qui les fa servir veure una marca invisible. Un conjur de <i>llegir màgia</i> en revela les paraules, si n'hi ha. La protecció no es pot dissipar, però la pot eliminar el llançador o un conjur d'<i>esborrar</i>.</p>"
+  ]
+}

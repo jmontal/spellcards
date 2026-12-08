@@ -1,0 +1,41 @@
+{
+  "s": "guarir",
+  "n": "Guarir",
+  "e": "Heal",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "cleric/oracle": 6,
+    "druid": 7,
+    "inquisitor": 6,
+    "shaman": 7,
+    "witch": 7,
+    "spiritualist": 6,
+    "investigator": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "healing 6",
+    "Mystery": "life 6"
+  },
+  "desc": [
+    "<p><i>Guarir</i> et permet canalitzar energia positiva cap a una criatura per esborrar-ne les ferides i les afliccions. Posa fi immediatament a totes les condicions adverses següents que afectin l'objectiu: dany a puntuacions de característica, encegat, confós, estabornit, enlluernat, sord, malalt, exhaust, fatigat, dèbil mental, bogeria, nauseat, enverinat, indisposat i atordit. També cura 10 punts de vida de dany per nivell del llançador, fins a un màxim de 150 punts al nivell 15.</p>",
+    "<p><i>Guarir</i> no elimina nivells negatius ni restaura punts de puntuació de característica drenats de manera permanent.</p>",
+    "<p>Si s'utilitza contra una criatura morta viva, <i>guarir</i> actua en canvi com <i>fer mal</i>.</p>"
+  ]
+}

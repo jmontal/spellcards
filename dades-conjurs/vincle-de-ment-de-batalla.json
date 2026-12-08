@@ -1,0 +1,37 @@
+{
+  "s": "vincle-de-ment-de-batalla",
+  "n": "Vincle de ment de batalla",
+  "e": "Battlemind Link",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "inquisitor": 4,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal i curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "tu i 1 aliat"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "wood 6"
+  },
+  "desc": [
+    "<p>Fusiones els teus pensaments amb els d'un aliat, cosa que us permet lluitar en tàndem, perfectament coordinats. Tu i l'aliat tireu iniciativa en combat i feu servir el resultat més alt del dau abans d'afegir els modificadors. Això té tres efectes.</p>",
+    "<p><b>Cos a cos</b>: si tots dos feu atacs cos a cos contra la mateixa criatura, tots dos feu tirades d'atac i tots dos feu servir el més alt dels dos daus per a les vostres tirades d'atac (més els bonificadors).</p>",
+    "<p><b>A distància</b>: si tots dos feu atacs a distància contra la mateixa criatura, tots dos feu tirades d'atac i tots dos feu servir el més alt dels dos daus per a la vostra tirada d'atac (més els bonificadors).</p>",
+    "<p><b>Conjur</b>: si tots dos llanceu conjurs i escolliu com a objectiu la mateixa àrea o la mateixa criatura, les criatures afectades pateixen un penalitzador de -2 a la tirada de salvació contra els conjurs.</p>",
+    "<p>Tu i l'objectiu perdeu aquests beneficis si no us podeu veure l'un a l'altre o si tu o l'objectiu esteu inconscients o indefensos.</p>"
+  ]
+}

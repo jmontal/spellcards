@@ -1,0 +1,35 @@
+{
+  "s": "llacuna-de-memoria",
+  "n": "Llacuna de memòria",
+  "e": "Memory Lapse",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "memory 2",
+    "Mystery": "time 1"
+  },
+  "desc": [
+    "<p>Fas que l'objectiu oblidi el que va passar des del moment de llançar el conjur fins a l'inici del seu darrer torn. Això pot permetre repetir una prova de Persuadir, d'Intimidar o una prova d'habilitat oposada, però només pel que fa a l'objectiu, no a altres criatures que hi puguin ser presents.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "teranyina-fantasmal",
+  "n": "Teranyina fantasmal",
+  "e": "Phantasmal Web",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat descreença, i després Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "insanity 6"
+  },
+  "desc": [
+    "<p>Implantes a la ment dels teus objectius la il·lusió que són envoltats per teranyines enredades plenes d'eixams d'aranyes minúscules. Els qui no aconsegueixen descreure la <i>teranyina fantasmal</i> són tractats com si fossin dins d'un conjur de <i>teranyina</i>, però també han de fer una tirada de salvació de Fortalesa al principi de cada torn o quedar nauseats durant aquell assalt a causa de les aranyes fantasmals.</p>",
+    "<p>Com que la <i>teranyina fantasmal</i> només existeix a la ment dels objectius, no es pot cremar ni destruir, i no ofereix cobertura (tot i que sí que ofereix dissimulació) contra els atacs que facin els objectius. Els objectius no poden escapar de la <i>teranyina fantasmal</i> movent-se, ni tan sols per teleportació. <i>Llibertat de moviment</i> permet un moviment sense obstacles però no anul·la els efectes de dissimulació ni de nàusea.</p>",
+    "<p>Els objectius del conjur perceben que tots els altres que tenen al voltant estan envoltats de teranyines i eixams d'aranyes, però el conjur no té cap efecte visible per a les altres criatures (que poden ajudar els aliats a descreure l'efecte).</p>"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s": "simbol-de-mort",
+  "n": "Símbol de mort",
+  "e": "Symbol of Death",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor de 5.000 mo cadascun)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "rune 8"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet gravar una runa de poder potent sobre una superfície. Quan s'activa, un <i>símbol de mort</i> mata una o més criatures a 60 peus o menys del símbol (tracta-ho com una explosió) els punts de vida actuals combinats de les quals no superin 150. El <i>símbol de mort</i> afecta primer les criatures més properes, saltant-se les que tenen massa punts de vida per ser afectades. Un cop activat, el símbol passa a estar actiu i brilla, i dura 10 minuts per nivell de llançador o fins que ha afectat 150 punts de vida de criatures, el que passi primer. Una criatura que entri a l'àrea mentre el <i>símbol de mort</i> és actiu està subjecta al seu efecte, tant si aquesta criatura era a l'àrea quan es va activar com si no. Una criatura només ha de fer la tirada de salvació contra el símbol una vegada mentre es mantingui dins de l'àrea, tot i que si surt de l'àrea i hi torna mentre el símbol encara és actiu, ha de tornar a fer la tirada.</p>",
+    "<p>Fins que s'activa, el <i>símbol de mort</i> és inactiu (tot i que és visible i llegible a una distància de 60 peus). Per ser eficaç, un <i>símbol de mort</i> s'ha de col·locar sempre a la vista i en un lloc destacat. Cobrir o amagar la runa fa que el <i>símbol de mort</i> sigui ineficaç, tret que una criatura retiri la coberta, i en aquest cas el <i>símbol de mort</i> funciona amb normalitat.</p>",
+    "<p>Per defecte, un <i>símbol de mort</i> s'activa cada vegada que una criatura fa una o més de les coses següents, segons tries: mira la runa; llegeix la runa; toca la runa; passa per sobre de la runa; o travessa un portal que porta la runa. Independentment del mètode o mètodes d'activació triats, una criatura a més de 60 peus d'un <i>símbol de mort</i> no el pot activar (fins i tot si compleix una o més de les condicions d'activació, com ara llegir la runa). Un cop llançat el conjur, les condicions d'activació d'un <i>símbol de mort</i> no es poden canviar.</p>",
+    "<p>En aquest cas, «llegir» la runa significa qualsevol intent d'estudiar-la, identificar-la o desxifrar-ne el significat. Llançar una coberta sobre un <i>símbol de mort</i> per deixar-lo inoperatiu l'activa si el símbol reacciona al contacte. No pots fer servir un <i>símbol de mort</i> de manera ofensiva; per exemple, un <i>símbol de mort</i> activat per contacte continua sense activar-se si un objecte que porta el <i>símbol de mort</i> s'utilitza per tocar una criatura. De la mateixa manera, un <i>símbol de mort</i> no es pot col·locar en una arma i establir-lo perquè s'activi quan l'arma colpegi un enemic.</p>",
+    "<p>També pots establir limitacions especials d'activació pròpies. Poden ser tan simples o elaborades com vulguis. Les condicions especials per activar un <i>símbol de mort</i> poden basar-se en el nom, la identitat o l'alineament d'una criatura, però per la resta s'han de basar en accions o qualitats observables. Els intangibles com el nivell, la classe, els Daus de Cop i els punts de vida no hi compten.</p>",
+    "<p>En gravar un <i>símbol de mort</i>, pots especificar una contrasenya o frase que impedeixi que una criatura que l'utilitzi activi l'efecte del símbol. Qualsevol que utilitzi la contrasenya continua immune als efectes d'aquella runa concreta mentre la criatura es mantingui a 60 peus o menys de la runa. Si la criatura surt del radi i hi torna més tard, ha de tornar a fer servir la contrasenya.</p>",
+    "<p>També pots sintonitzar qualsevol nombre de criatures amb el <i>símbol de mort</i>, però fer-ho pot allargar el temps de llançament. Sintonitzar una o dues criatures requereix un temps negligible, i sintonitzar un grup petit (fins a 10 criatures) allarga el temps de llançament a 1 hora. Sintonitzar un grup gran (fins a 25 criatures) triga 24 hores. Sintonitzar grups més grans triga 24 hores addicionals per cada 25 criatures. Qualsevol criatura sintonitzada amb un <i>símbol de mort</i> no el pot activar i és immune als seus efectes, fins i tot si és dins del seu radi quan s'activa. Es considera que estàs automàticament sintonitzat amb els teus propis <i>símbols de mort</i>, i per tant sempre n'ignores els efectes i no els pots activar per descuit.</p>",
+    "<p><i>Llegir màgia</i> et permet identificar un símbol amb una prova de Saber (Màgia) (CD 10 + el nivell del conjur del símbol). Evidentment, si el símbol està establert per activar-se en llegir-lo, això l'activarà.</p>",
+    "<p>Un <i>símbol de mort</i> es pot eliminar amb un <i>dissipar màgia</i> reeixit dirigit únicament a la runa. Un conjur d'<i>esborrar</i> no té cap efecte sobre un <i>símbol de mort</i>. La destrucció de la superfície on s'ha inscrit un <i>símbol de mort</i> destrueix el símbol però també l'activa.</p>"
+  ]
+}

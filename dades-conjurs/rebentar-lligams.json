@@ -1,0 +1,29 @@
+{
+  "s": "rebentar-lligams",
+  "n": "Rebentar lligams",
+  "e": "Burst Bonds",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte o criatura que et reté"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa la meitat (objecte)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Destrosses les teves lligadures amb ira divina, causant 1d6 punts de dany per nivell de llançador a l'objecte objectiu (màxim 5d6), ignorant una duresa de 10 o menys. Una tirada de salvació de Fortalesa redueix el dany a la meitat, tot i que només les lligadures màgiques tenen dret a una tirada de salvació.</p>",
+    "<p>També pots triar com a objectiu del conjur una criatura que t'estigui agafant o reten d'una altra manera (per exemple amb un adhesiu o amb l'aptitud d'empassar sencer). No cal que facis un atac de contacte per fer servir <i>rebentar lligams</i> contra una criatura, i pots llançar aquest conjur sense fer una prova de concentració mentre estàs agafat o immobilitzat. La criatura no rep dany com s'ha descrit més amunt. Si estàs agafat i el teu objectiu falla la tirada de salvació, pots fer un intent immediat de desfer-te de la presa (però no d'invertir-la) com a acció gratuïta, amb un bonificador de sort de +1 al teu BMC per nivell de llançador (màxim +5). Si la criatura objectiu falla la tirada de salvació i estàs retingut per una aptitud que originalment permetia una tirada de salvació, <i>rebentar lligams</i> permet una nova tirada de salvació amb un bonificador de sort de +1 per cada dos nivells de llançador (màxim +5).</p>"
+  ]
+}

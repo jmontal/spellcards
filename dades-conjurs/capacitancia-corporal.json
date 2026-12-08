@@ -1,0 +1,32 @@
+{
+  "s": "capacitancia-corporal",
+  "n": "Capacitància corporal",
+  "e": "Body Capacitance",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bobina de ferro)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell o fins que es descarregui (vegeu el text)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Si reps dany d'electricitat mentre aquest conjur és actiu, part de l'energia s'emmagatzema a la teva pell, com quan es manté la càrrega d'un conjur de contacte. Pots alliberar aquesta electricitat emmagatzemada amb un atac de contacte cos a cos. Guanyes un bonificador de +3 a la tirada d'atac si el teu oponent porta una armadura de metall, porta una arma de metall o és de metall. L'objectiu del teu atac de contacte rep dany d'electricitat igual a la meitat del dany d'electricitat que vas rebre després de llançar aquest conjur (per exemple, si vas fer la salvació per rebre la meitat del dany d'un <i>llamp</i> i només vas rebre 15 punts de dany d'electricitat, el teu següent atac de contacte causa 7 punts de dany d'electricitat). Aquest conjur es descarrega tan bon punt encertes amb un atac de contacte cos a cos per transmetre'n el dany. Si reps dany d'electricitat diverses vegades mentre aquest conjur és actiu, fes servir la quantitat més gran de dany d'electricitat que vas rebre per determinar el dany del teu atac de contacte.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "animar-plantes",
+  "n": "Animar plantes",
+  "e": "Animate Plants",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 7,
+    "shaman": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una planta Gran per cada tres nivells de llançador o totes les plantes dins de l'abast; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell o 1 hora/nivell; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 7"
+  },
+  "desc": [
+    "<p>Dones mobilitat i una aparença de vida a plantes inanimades. Cada planta animada ataca immediatament qui o què hagis designat inicialment, com si fos un objecte animat de la categoria de mida corresponent. Pots animar una planta Gran o més petita, o un nombre de plantes més grans de la manera següent: una planta Enorme compta com dues plantes Grans o més petites, una planta Gegantina com quatre i una planta Colossal com vuit. Pots canviar l'objectiu o els objectius designats com a acció de moviment, com si dirigissis un conjur actiu.</p>",
+    "<p>Fes servir les estadístiques dels objectes animats, excepte que les plantes més petites que Gran no tenen duresa.</p>",
+    "<p><i>Animar plantes</i> no pot afectar criatures vegetals, ni tampoc afecta el material vegetal no viu.</p>",
+    "<p><i>Enredar</i>: alternativament, pots dotar totes les plantes dins de l'abast d'un cert grau de mobilitat, cosa que els permet entortolligar-se al voltant de les criatures de l'àrea. Aquest ús del conjur duplica l'efecte del conjur <i>enredar</i>. La resistència a conjurs no evita que les criatures quedin enredades. Aquest efecte dura 1 hora per nivell de llançador.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "setge-d-arbres-major",
+  "n": "Setge d'arbres major",
+  "e": "Siege of Trees, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una planta Gegantina, Enorme o Gran per cada tres nivells de llançador"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Com <i>setge d'arbres</i>, però pots afectar plantes de mida més gran. Cada planta actua com una catapulta de la seva mida.</p>"
+  ]
+}

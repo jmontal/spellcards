@@ -1,0 +1,32 @@
+{
+  "s": "crit-primigeni",
+  "n": "Crit primigeni",
+  "e": "Primal Scream",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Deixes anar un crit poderós des del fons de la teva ànima, que et revigoritza i dissipa els efectes d'encantament i de paràlisi. Això funciona com <i>trencar encanteri</i>, excepte que només t'afecta a tu i només t'allibera dels efectes d'encantament i de paràlisi. Si la prova de nivell de llançador per trencar l'efecte hostil té èxit, fas sentir el teu crit i el conjur fa efecte amb normalitat; si no, aquest conjur falla sense cap altre efecte. Pots llançar aquest conjur fins i tot paralitzat o incapaç de parlar a causa d'un efecte d'encantament, però no en una àrea de silenci, si no pots parlar per motius diferents dels encantaments o la paràlisi (per exemple, si estàs emmordassat), ni en un entorn on no es pot parlar.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "de-seda-a-acer",
+  "n": "De seda a acer",
+  "e": "Silk to Steel",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una bufanda"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 2"
+  },
+  "desc": [
+    "<p>Impregnes una bufanda corrent (o una peça de roba semblant) amb la resistència de l'acer sense alterar-ne el pes ni la flexibilitat. Cada assalt, en el teu torn, pots decidir fer servir la bufanda per defensar-te (i obtenir un bonificador d'escut de +2 a la CA) o per atacar com si la bufanda fos un fuet.</p>"
+  ]
+}

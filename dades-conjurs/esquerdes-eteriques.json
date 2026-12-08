@@ -1,0 +1,33 @@
+{
+  "s": "esquerdes-eteriques",
+  "n": "Esquerdes etèriques",
+  "e": "Etheric Shards",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "oa",
+  "v": {
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M (vidre trencat)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "un cub de 10 peus/nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Reflexos parcial o Reflexos anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Endureixes la substància etèria interpenetrada en fulles transdimensionals mortals que són invisibles a la vista normal.</p>",
+    "<p>El moviment a través d'una àrea d'<i>esquerdes etèriques</i> es redueix a la meitat, fins i tot per a les criatures incorpòries, i les criatures que entren en un cub de 5 peus ple d'<i>esquerdes etèriques</i> reben 1d8 punts de dany perforant i tallant i han de superar una tirada de salvació de Reflexos o rebre 1 punt de dany per sagnat. Aquest dany per sagnat s'acumula amb si mateix i amb altres fonts de dany per sagnat. Una criatura que es troba dins d'una àrea d'<i>esquerdes etèriques</i> no rep dany mentre es mantingui completament immòbil, però fins i tot els moviments menors que comporta atacar o defensar-se en combat obliguen una criatura estàtica a fer una tirada de salvació de Reflexos. Si una criatura estàtica supera aquesta tirada de salvació, evita completament el dany aquell assalt, però si la falla, rep dany als punts de vida i dany per sagnat com si s'hagués mogut per la casella.</p>",
+    "<p>Una criatura que es mou per força a través d'una àrea d'<i>esquerdes etèriques</i>, com amb una maniobra de combat d'empenta o d'arrossegar, pateix un penalitzador de -4 a la seva tirada de salvació, però una criatura capaç de veure objectes invisibles o etèris obté un bonificador de +4, i el dany que rep s'anul·la completament si supera la tirada de salvació de Reflexos.</p>",
+    "<p>Les <i>esquerdes etèriques</i> es consideren un parany màgic, i una criatura amb detecció de paranys pot fer servir Percepció per trobar-les. La CD d'aquesta prova és igual a 25 + el nivell del conjur. Les <i>esquerdes etèriques</i> no es poden desactivar amb l'habilitat Mecanismes.</p>"
+  ]
+}

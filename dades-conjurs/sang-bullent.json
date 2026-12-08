@@ -1,0 +1,35 @@
+{
+  "s": "sang-bullent",
+  "n": "Sang bullent",
+  "e": "Boiling Blood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura per cada tres nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La sang de les criatures objectiu comença a bullir. Si un objectiu falla la salvació, pateix 1 punt de dany de foc per assalt. Aquest conjur no té cap efecte sobre criatures que no tenen sang.</p>",
+    "<p>Si un objectiu té el subtipus orc, no pateix dany de foc i en canvi obté un bonificador de moral de +2 a la Força.</p>"
+  ]
+}

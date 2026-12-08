@@ -1,0 +1,32 @@
+{
+  "s": "cacofonia-distractora",
+  "n": "Cacofonia distractora",
+  "e": "Distracting Cacophony",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "escampament de 20 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'aire s'omple d'un soroll fort i discordant que dificulta la concentració. Llançar un conjur dins d'aquesta àrea de cacofonia requereix una prova de concentració (CD 15 + el nivell del conjur que es llança). Qualsevol altra prova de concentració a l'àrea té la CD augmentada en 5. La CD de les proves de Percepció que impliquin l'oïda també augmenta en 5.</p>"
+  ]
+}

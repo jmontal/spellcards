@@ -1,0 +1,33 @@
+{
+  "s": "bandejar-aparenca",
+  "n": "Bandejar aparença",
+  "e": "Banish Seeming",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un clau de ferro fred)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "instantània i 1 assalt/nivell; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "revelation 3"
+  },
+  "desc": [
+    "<p>Amb un atac de contacte cos a cos pots dissipar una il·lusió o fer que una criatura torni a la seva forma natural. Això funciona com <i>dissipar màgia</i> dirigit a l'efecte en qüestió, excepte que reps un bonificador de millora de +2 a la teva prova de dissipació i només pots dissipar il·lusions o canvis de forma creats per efectes sobrenaturals o per conjurs. Si diversos efectes estan canviant l'aparença de la criatura, pots dissipar un d'aquests efectes per cada quatre nivells de llançador que tinguis, començant pels conjurs de nivell de llançador més alt i continuant pels de nivell de llançador més baix.</p>",
+    "<p>El nivell de llançador de les aptituds sobrenaturals com ara canviar de forma és igual als Daus de Cop de la criatura objectiu. Una criatura que <i>bandejar aparença</i> ha fet tornar a la seva forma natural no pot tornar a canviar de forma durant un nombre d'assalts igual al teu nivell de llançador.</p>",
+    "<p><i>Bandejar aparença</i> no té cap efecte sobre els mitjans no màgics de canviar l'aparença, com ara els que proporciona una disfressa o una aptitud extraordinària.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "martell-contra-l-enemic",
+  "n": "Martell contra l'enemic",
+  "e": "Enemy Hammer",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (fils de titella)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Agafes una criatura amb <i>telecinesi</i> i l'utilitzes per copejar oponents o objectes propers. Quan llances el conjur has de triar una criatura concreta com a objectiu i, un cop l'has triada, no pots canviar a una altra. Cada assalt, com a acció estàndard, pots intentar llançar l'objectiu contra qualsevol criatura o objecte que sigui a 30 peus o menys d'ell. Has de fer una tirada d'atac cada cop que facis servir l'objectiu com a arma. El bonificador d'atac d'aquest atac és igual al teu nivell de llançador més el teu modificador d'Intel·ligència o de Carisma (el que sigui més alt). Si colpeges amb èxit el nou objectiu amb la criatura, tant ell com la criatura reben dany segons la mida de la criatura.</p>",
+    "<table><thead><tr><th>Mida de la criatura</th><th>Dany causat</th></tr></thead><tbody><tr><td>Minúscula</td><td>1d4</td></tr><tr><td>Diminuta</td><td>1d6</td></tr><tr><td>Menuda</td><td>1d8</td></tr><tr><td>Petita</td><td>1d10</td></tr><tr><td>Mitjana</td><td>2d6</td></tr><tr><td>Gran</td><td>2d8</td></tr><tr><td>Enorme</td><td>2d10</td></tr><tr><td>Gegantina</td><td>3d6</td></tr><tr><td>Colossal</td><td>3d8</td></tr></tbody></table>",
+    "<p>La criatura objectiu pot fer una tirada de salvació de Fortalesa cada cop que intentis fer-la servir com a arma. Si la supera, pot actuar amb normalitat, però si la falla perd totes les accions de l'assalt i acaba el seu torn a terra en una casella adjacent a l'objectiu del teu atac. Tanmateix, si la criatura decideix resistir els teus esforços per moure-la, sense fer cap altra acció aquell assalt, obté un bonificador de circumstància de +4 a la seva tirada de salvació. El conjur s'acaba immediatament si la criatura objectiu mor o és destruïda.</p>"
+  ]
+}

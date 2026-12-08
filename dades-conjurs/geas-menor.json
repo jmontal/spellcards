@@ -1,0 +1,40 @@
+{
+  "s": "geas-menor",
+  "n": "Geas menor",
+  "e": "Geas, Lesser",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "maledicció",
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "witch": 4,
+    "sorcerer/wizard": 4,
+    "inquisitor": 4,
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva amb 7 DC o menys"
+    ],
+    "durada": "1 dia/nivell o fins que es descarregui (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una <i>geas menor</i> imposa una ordre màgica a una criatura perquè dugui a terme algun servei o s'abstingui d'alguna acció o activitat, tal com tu desitgis. La criatura ha de tenir 7 DC o menys i poder entendre't. Tot i que una geas no pot obligar una criatura a matar-se ni a fer actes que li causarien la mort segura, pot provocar gairebé qualsevol altre curs d'activitat.</p>",
+    "<p>La criatura afectada per la <i>geas</i> ha de seguir les instruccions donades fins que la <i>geas</i> es compleixi, per molt de temps que calgui.</p>",
+    "<p>Si les instruccions comporten alguna tasca oberta que el receptor no pot completar per mitjà de les seves pròpies accions, el conjur continua actiu durant un màxim d'1 dia per nivell de llançador. Un receptor astut pot capgirar algunes instruccions.</p>",
+    "<p>Si s'impedeix al subjecte obeir la <i>geas menor</i> durant 24 hores, pateix un penalitzador de -2 a cadascuna de les seves puntuacions de característica. Cada dia s'acumula un altre penalitzador de -2, fins a un total de -8. Cap puntuació de característica no es pot reduir a menys d'1 amb aquest efecte. Els penalitzadors a les puntuacions de característica s'eliminen 24 hores després que el subjecte torni a obeir la <i>geas menor</i>.</p>",
+    "<p>Una <i>geas menor</i> (i tots els penalitzadors a les puntuacions de característica) es pot acabar amb <i>trencar encanteri</i>, <i>desig limitat</i>, <i>eliminar maledicció</i>, <i>miracle</i> o <i>desig</i>. <i>Dissipar màgia</i> no afecta una <i>geas menor</i>.</p>"
+  ]
+}

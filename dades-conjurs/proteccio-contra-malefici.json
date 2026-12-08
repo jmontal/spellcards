@@ -1,0 +1,30 @@
+{
+  "s": "proteccio-contra-malefici",
+  "n": "Protecció contra malefici",
+  "e": "Hex Ward",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "inquisitor": 1,
+    "shaman": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dónes a l'objectiu un bonificador de resistència de +4 a les tirades de salvació contra els malificis de bruixa.</p>"
+  ]
+}

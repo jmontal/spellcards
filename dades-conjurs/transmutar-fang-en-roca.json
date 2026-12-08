@@ -1,0 +1,36 @@
+{
+  "s": "transmutar-fang-en-roca",
+  "n": "Transmutar fang en roca",
+  "e": "Transmute Mud to Rock",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "sorcerer/wizard": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (sorra, calç i aigua)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "fins a dos cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "permanent",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 5"
+  },
+  "desc": [
+    "<p>Aquest conjur transforma permanentment fang normal o sorres movedisses de qualsevol profunditat en pedra tova (gres o un mineral semblant).</p>",
+    "<p>Qualsevol criatura que sigui al fang pot fer una tirada de salvació de Reflexos per escapar abans que l'àrea s'endureixi en pedra.</p>",
+    "<p><i>Transmutar fang en roca</i> contraresta i dissipa <i>transmutar roca en fang</i>.</p>"
+  ]
+}

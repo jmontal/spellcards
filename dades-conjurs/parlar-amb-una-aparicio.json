@@ -1,0 +1,36 @@
+{
+  "s": "parlar-amb-una-aparicio",
+  "n": "Parlar amb una aparició",
+  "e": "Speak With Haunt",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "acg",
+  "v": {
+    "shaman": 3,
+    "witch": 4,
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "10 peus (vegeu el text)",
+    "objectiu": [
+      "Objectiu",
+      "una aparició"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Desperes en una aparició un sentit limitat de lucidesa i de consciència, cosa que li permet respondre preguntes. L'abast del conjur ha d'arribar a qualsevol quadrat situat a 10 peus o menys de l'àrea de l'aparició. Has de ser conscient de l'aparició abans de llançar el conjur, i llançar el conjur no activa l'aparició. Pots fer una pregunta per cada 2 nivells de llançador. El coneixement de l'aparició es limita al que la criatura original sabia en vida, incloent-hi els idiomes que parlava. Una aparició sovint recorda les circumstàncies que van portar a la seva existència (tot i que aquest record podria ser des de la perspectiva de la víctima original i, per tant, no ser objectiu), què l'activa i com es pot fer descansar (destruir-la). Les respostes són breus, enigmàtiques o repetitives, sobretot si l'aparició està enfadada i és venjativa.</p>",
+    "<p>Si l'alineament de l'aparició és a més d'un pas del teu, l'aparició pot fer una tirada de salvació de Voluntat per resistir el conjur. El modificador de Voluntat d'una aparició és igual a 3 + el VD de l'aparició. Si la tirada de salvació té èxit, l'aparició pot negar-se a respondre les teves preguntes o intentar enganyar-te (fent servir Enganyar). El modificador d'Enganyar d'una aparició és igual al seu VD (mínim +0) o el pot determinar el màster segons la víctima original. L'aparició només pot parlar del que sabia en vida i de les circumstàncies en què es va convertir en aparició. No pot respondre cap pregunta que tingui a veure amb fets ocorreguts després que fos creada. Una aparició neutral o bona podria cooperar amb criatures d'alineament semblant per acabar amb el seu sofriment.</p>",
+    "<p>Si una aparició ha estat objecte d'aquest conjur durant l'última setmana, un nou llançament d'aquest conjur sobre ella falla. Pots llançar aquest conjur sobre una aparició que hagi mort fa qualsevol quantitat de temps. A diferència d'un cadàver afectat per <i>parlar amb els morts</i>, una aparició vol expressar-se, encara que només sigui per compartir el seu dolor o per fer malifetes.</p>"
+  ]
+}

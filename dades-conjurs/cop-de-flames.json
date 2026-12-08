@@ -1,0 +1,39 @@
+{
+  "s": "cop-de-flames",
+  "n": "Cop de flames",
+  "e": "Flame Strike",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 4,
+    "inquisitor": 5,
+    "shaman": 5,
+    "hunter": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (10 peus de radi, 40 peus d'alt)"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "sun 5, war 5",
+    "Subdomain": "arson 7",
+    "Bloodline": "celestial 5"
+  },
+  "desc": [
+    "<p>Un <i>cop de flames</i> evoca una columna vertical de foc diví. El conjur causa 1d6 punts de dany per nivell de llançador (màxim 15d6). La meitat del dany és de foc, però l'altra meitat prové directament del poder diví i, per tant, no es pot reduir amb la resistència als atacs basats en el foc.</p>"
+  ]
+}

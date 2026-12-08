@@ -1,0 +1,35 @@
+{
+  "s": "enredar",
+  "n": "Enredar",
+  "e": "Entangle",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "plantes en una expansió de 40 peus de radi"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Reflexos parcial; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 1",
+    "Bloodline": "fey 1",
+    "Elemental School": "wood 2"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que l'herba alta, les males herbes i altres plantes s'enrotllin al voltant de les criatures de l'àrea d'efecte o de les que hi entren. Les criatures que fallen la tirada de salvació obtenen la condició d'enredat. Les criatures que superen la salvació es poden moure amb normalitat, però les que es queden a l'àrea han de fer una altra salvació al final del teu torn. Les criatures que es mouen cap a l'àrea han de fer la salvació immediatament. Les que fallen han d'acabar el seu moviment i obtenen la condició d'enredat. Les criatures enredades poden intentar alliberar-se com a acció de moviment, fent una prova de Força o d'Escapisme. La CD d'aquesta prova és igual a la CD del conjur. Tota l'àrea d'efecte es considera terreny difícil mentre duri l'efecte.</p>",
+    "<p>Si les plantes de l'àrea estan cobertes d'espines, els qui hi són reben 1 punt de dany cada vegada que fallen una tirada de salvació contra <i>enredar</i> o fallen una prova feta per alliberar-se. Altres efectes, segons les plantes locals, podrien ser possibles a criteri del màster.</p>"
+  ]
+}

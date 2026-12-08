@@ -1,0 +1,35 @@
+{
+  "s": "festi-de-cendres",
+  "n": "Festí de cendres",
+  "e": "Feast of Ashes",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessic de cendra)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "2 dies/nivell (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ghoul 2"
+  },
+  "desc": [
+    "<p>Maledeixes l'objectiu amb una fam que cap aliment no pot calmar. Si falla la tirada de salvació, l'objectiu comença a patir fam. Els efectes d'aquest conjur no poden infligir més dany no letal que els punts de vida de l'objectiu. Cap quantitat de menjar no pot contrarestar l'efecte i, a més, fins i tot intentar menjar fa que l'objectiu quedi nauseat durant 1 assalt tret que superi una tirada de salvació de Fortalesa CD 12. L'objectiu continua experimentant els altres efectes normals de qualsevol cosa que consumeixi (com ara verins o pocions).</p>",
+    "<p><i>Festí de cendres</i> es pot eliminar amb un conjur de <i>trencar encanteri</i>, <i>desig limitat</i>, <i>miracle</i>, <i>eliminar maledicció</i> o <i>desig</i>, però els efectes patits a causa de la fam s'han de curar per mitjans normals.</p>"
+  ]
+}

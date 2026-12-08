@@ -1,0 +1,35 @@
+{
+  "s": "anatomia-de-mort-viu-ii",
+  "n": "Anatomia de mort viu II",
+  "e": "Undead Anatomy II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "magus": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>anatomia de mort viu I</i>, excepte que també et permet adoptar la forma d'una criatura corpòria Menuda o Gran del tipus mort viu. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 60 peus, volar 60 peus (maniobrabilitat bona), nedar 60 peus, visió en la foscor 60 peus, visió amb poca llum, absorció de sang, RD 5/contundent, olfacte, congelar, agafar, mimetisme, abalançar-se, sense ombra, mimetisme de sons i ensopegada.</p>",
+    "<p>En aquesta forma, guanyes un bonificador de +4 a les tirades de salvació contra efectes que afecten la ment, malaltia, verí, son i atordiment. Si la forma és vulnerable a un atac (com la llum del sol), guanyes aquesta vulnerabilitat.</p>",
+    "<p><i>Mort viu Menut</i>: si la forma que prens és la d'un mort viu Menut, guanyes un bonificador de mida de +4 a la Destresa, un penalitzador de -2 a la Força i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Mort viu Gran</i>: si la forma que prens és la d'un mort viu Gran, guanyes un bonificador de mida de +4 a la Força, un penalitzador de -2 a la Destresa i un bonificador d'armadura natural de +4.</p>"
+  ]
+}

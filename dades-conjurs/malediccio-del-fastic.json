@@ -1,0 +1,35 @@
+{
+  "s": "malediccio-del-fastic",
+  "n": "Maledicció del fàstic",
+  "e": "Curse of Disgust",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "maledicció",
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances una maledicció sobre una criatura, que fa que eviti la visió d'un desencadenant concret, que és un tipus de criatura, d'objecte o de condició designat per tu. Quan l'objectiu és a 30 peus o menys d'un desencadenant i en té coneixement, obté la condició d'indisposat i sent un impuls d'allunyar-se'n. Una salvació de Voluntat reeixida anul·la l'impuls d'allunyar-se'n, però la condició d'indisposat persisteix mentre l'objectiu sigui a 30 peus o menys d'un desencadenant i en tingui coneixement. Alguns exemples de desencadenants són els captaires, la roba bruta, les criatures malaltes, el rei, la sang, les aranyes, les rates, els cadàvers i les aigües residuals.</p>"
+  ]
+}

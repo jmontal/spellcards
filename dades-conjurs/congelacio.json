@@ -1,0 +1,35 @@
+{
+  "s": "congelacio",
+  "n": "Congelació",
+  "e": "Frostbite",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "shaman": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu atac de contacte cos a cos causa 1d6 punts de dany no letal de fred + 1 punt per nivell, i l'objectiu queda fatigat. L'estat de fatigat s'acaba quan l'objectiu es recupera del dany no letal. Aquest conjur no pot fer que una criatura quedi exhausta encara que ja estigui fatigada. Pots fer servir aquest atac de contacte cos a cos fins a un cop per nivell.</p>"
+  ]
+}

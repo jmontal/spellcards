@@ -1,0 +1,34 @@
+{
+  "s": "fletxa-d-acid",
+  "n": "Fletxa d'àcid",
+  "e": "Acid Arrow",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una fulla de ruibarb i un estómac d'escurçó), F (un dard)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "una fletxa d'àcid"
+    ],
+    "durada": "1 assalt + 1 assalt per cada tres nivells",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 2"
+  },
+  "desc": [
+    "<p>Una fletxa d'àcid surt de la teva mà i vola cap al seu objectiu. Has d'encertar un atac de contacte a distància per colpejar-lo. La fletxa causa 2d4 punts de dany d'àcid, sense dany d'esquitx. Per cada tres nivells de llançador que tinguis, l'àcid, si no és neutralitzat, dura un assalt més (fins a un màxim de 6 assalts addicionals al nivell 18), i causa 2d4 punts de dany més a cada assalt.</p>"
+  ]
+}

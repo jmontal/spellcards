@@ -1,0 +1,36 @@
+{
+  "s": "pluja-de-foc",
+  "n": "Pluja de foc",
+  "e": "Firefall",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una font de foc)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una font de foc, de fins a un cub de 20 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la i Reflexos anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "fire 4"
+  },
+  "desc": [
+    "<p><i>Pluja de foc</i> fa que un foc esclati en un guèiser de flama líquida enlluernadorament brillant. El conjur fa servir una font de foc, que s'apaga a l'instant. Un foc més gran que un cub de 20 peus només s'apaga en part. Els focs màgics no s'apaguen, però una criatura del subtipus foc que s'utilitzi com a font rep 1 punt de dany per nivell de llançador (sense tirada de salvació).</p>",
+    "<p>La pluja centellejant de foc omple una explosió hemisfèrica amb un radi de 60 peus. Totes les criatures i objectes de l'àrea reben 5d6 punts de dany de foc i prenen foc.</p>",
+    "<p>Les criatures que superin les tirades de salvació de Reflexos reben la meitat del dany i no prenen foc. Les criatures a 120 peus o menys de la font de foc original queden cegues durant 1d4+1 assalts (Voluntat anul·la).</p>"
+  ]
+}

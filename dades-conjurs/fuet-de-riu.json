@@ -1,0 +1,33 @@
+{
+  "s": "fuet-de-riu",
+  "n": "Fuet de riu",
+  "e": "River Whip",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "acg",
+  "v": {
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "fuet d'aigua"
+    ],
+    "durada": "1 minut/nivell (D) o fins que es descarregui (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una espira d'aigua dolça corrent, que funciona com un fuet adequat a la teva mida, tret que fas un atac de contacte cos a cos en lloc d'un atac normal. Tot el que colpegis amb el fuet pateix dany i queda banyat amb 1 pinta d'aigua. Una criatura amb el subtipus de foc pateix 1d6 punts de dany addicionals. Si l'objectiu està en flames, obté un bonificador de +2 a la seva propera tirada de salvació per apagar el foc.</p>",
+    "<p>Després d'haver encertat amb el fuet una criatura un nombre de vegades igual al teu nivell de llançador, l'aigua s'esgota i el conjur es descarrega. Per la resta, l'aigua creada per aquest conjur és idèntica a la que produeix <i>crear aigua</i>.</p>"
+  ]
+}

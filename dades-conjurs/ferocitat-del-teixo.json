@@ -1,0 +1,33 @@
+{
+  "s": "ferocitat-del-teixo",
+  "n": "Ferocitat del teixó",
+  "e": "Badger’s Ferocity",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "druid": 3,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una arma/3 nivells"
+    ],
+    "durada": "concentració",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>tall afilat</i>, excepte que afecta diverses armes i requereix la teva concentració. Tries les armes que seran afectades, i només pots afectar una arma per criatura. Si l'arma d'una criatura supera l'abast del conjur, el conjur s'acaba per a aquella arma.</p>"
+  ]
+}

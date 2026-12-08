@@ -1,0 +1,28 @@
+{
+  "s": "invocar-cuc-ancestral",
+  "n": "Invocar cuc ancestral",
+  "e": "Summon Elder Worm",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 9
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una criatura invocada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura VIII</i>, excepte que invoques un cuc porpra amb la plantilla simple de criatura gegant.</p>"
+  ]
+}

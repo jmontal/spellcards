@@ -1,0 +1,30 @@
+{
+  "s": "teleportar-objecte",
+  "n": "Teleportar objecte",
+  "e": "Teleport Object",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat de fins a 50 lliures/nivell i 3 peus cúbics/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>teleportació</i>, tret que teleporta un objecte, no tu. Les criatures i les forces màgiques no es poden teleportar.</p>",
+    "<p>Si ho desitges, l'objecte objectiu es pot enviar a una ubicació llunyana del Pla Etereal. En aquest cas, el punt des del qual l'objecte ha estat teleportat continua feblement màgic fins que es recupera l'objecte. Un <i>dissipar màgia</i> dirigit i reeixit llançat sobre aquest punt retorna l'objecte desaparegut del Pla Etereal.</p>"
+  ]
+}

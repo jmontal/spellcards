@@ -1,0 +1,37 @@
+{
+  "s": "bogeria",
+  "n": "Bogeria",
+  "e": "Insanity",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 7, madness 7",
+    "Subdomain": "dark tapestry 7",
+    "Bloodline": "accursed 7",
+    "Mystery": "dark tapestry 7"
+  },
+  "desc": [
+    "<p>La criatura afectada pateix un efecte de confusió contínua, com el conjur.</p>",
+    "<p><i>Eliminar maledicció</i> no elimina la <i>bogeria</i>. <i>Restauració major</i>, <i>guarir</i>, <i>desig limitat</i>, <i>miracle</i> o <i>desig</i> poden restaurar la criatura.</p>"
+  ]
+}

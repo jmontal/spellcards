@@ -1,0 +1,43 @@
+{
+  "s": "guardies-i-proteccions",
+  "n": "Guàrdies i proteccions",
+  "e": "Guards and Wards",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "30 minuts",
+    "components": "V, S, M (encens cremant, una petita quantitat de sofre i oli, un cordill nuat i una mica de sang), F (una vareta de plata petita)",
+    "abast": "qualsevol lloc dins de l'àrea que s'ha de protegir",
+    "objectiu": [
+      "Àrea",
+      "fins a 200 peus quadrats/nivell (S)"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Subdomain": "greed 6, home 7, wards 6"
+  },
+  "desc": [
+    "<p>Aquest poderós conjur es fa servir sobretot per defensar una fortalesa o castell creant un nombre de proteccions i efectes màgics. La protecció cobreix 200 peus quadrats per nivell de llançador. L'àrea protegida pot arribar a 20 peus d'alçada i tenir la forma que desitgis. Pots protegir diversos pisos d'una fortalesa dividint-ne l'àrea entre ells; has d'estar en algun lloc de l'àrea que s'ha de protegir per llançar el conjur. El conjur crea els efectes màgics següents dins l'àrea protegida.</p>",
+    "<p><i>Boira</i>: La boira omple tots els corredors, i oculta tota la visió, inclosa la visió en la foscor, més enllà de 5 peus. Una criatura a 5 peus o menys té dissimulació (els atacs tenen un 20% de probabilitat de fallar). Les criatures més allunyades tenen dissimulació total (50% de probabilitat de fallar, i l'atacant no pot fer servir la vista per localitzar l'objectiu). <b>Tirada de salvació</b>: cap. <b>Resistència a conjurs</b>: no.</p>",
+    "<p><i>Panys arcans</i>: Totes les portes de l'àrea protegida queden tancades amb un <i>pany arcà</i>. <b>Tirada de salvació</b>: cap. <b>Resistència a conjurs</b>: no.</p>",
+    "<p><i>Teranyines</i>: Les teranyines omplen totes les escales de dalt a baix. Aquests fils són idèntics als creats pel conjur de <i>teranyina</i>, excepte que tornen a créixer en 10 minuts si es cremen o s'arrenquen mentre dura el conjur de <i>guàrdies i proteccions</i>. <b>Tirada de salvació</b>: Reflexos anul·la; vegeu el text de <i>teranyina</i>. <b>Resistència a conjurs</b>: no.</p>",
+    "<p><i>Confusió</i>: Allà on hi ha opcions de direcció (com una intersecció de corredors o un passatge lateral), un efecte menor de tipus confusió funciona de manera que hi ha un 50% de probabilitat que els intrusos creguin que van en la direcció contrària a la que realment han triat. Això és un efecte que afecta la ment. <b>Tirada de salvació</b>: cap. <b>Resistència a conjurs</b>: sí.</p>",
+    "<p><i>Portes perdudes</i>: Una porta per nivell de llançador queda coberta per una <i>imatge silenciosa</i> perquè sembli una paret llisa. <b>Tirada de salvació</b>: Voluntat descreença (si s'hi interactua). <b>Resistència a conjurs</b>: no.</p>",
+    "<p>A més, pots col·locar un dels cinc efectes màgics següents a la teva elecció.</p>",
+    "<p><i>Llums ballarins</i> en quatre corredors. Pots designar un programa simple que fa que les llums es repeteixin mentre duri el conjur de <i>guàrdies i proteccions</i>. <b>Tirada de salvació</b>: cap. <b>Resistència a conjurs</b>: no.</p>",
+    "<p>Una <i>boca màgica</i> en dos llocs. <b>Tirada de salvació</b>: cap. <b>Resistència a conjurs</b>: no.</p>",
+    "<p>Un <i>núvol pudent</i> en dos llocs. Els vapors apareixen als llocs que designis; tornen en 10 minuts si el vent els dispersa mentre dura el conjur de <i>guàrdies i proteccions</i>. <b>Tirada de salvació</b>: Fortalesa anul·la; vegeu el text de <i>núvol pudent</i>. <b>Resistència a conjurs</b>: no.</p>",
+    "<p>Una <i>ràfega de vent</i> en un corredor o una sala. <b>Tirada de salvació</b>: Fortalesa anul·la. <b>Resistència a conjurs</b>: sí.</p>",
+    "<p>Una <i>suggestió</i> en un lloc. Selecciones una àrea de fins a 5 peus de costat, i qualsevol criatura que entri o passi per l'àrea rep la suggestió mentalment. <b>Tirada de salvació</b>: Voluntat anul·la. <b>Resistència a conjurs</b>: sí.</p>",
+    "<p>Tota l'àrea protegida irradia màgia forta de l'escola d'abjuració. Un <i>dissipar màgia</i> llançat sobre un efecte concret, si té èxit, elimina només aquest efecte. Una <i>disjunció del mag</i> reeixida destrueix tot l'efecte de <i>guàrdies i proteccions</i>.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "fang-alentidor",
+  "n": "Fang alentidor",
+  "e": "Slowing Mud",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 4,
+    "shaman": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (terra i aigua)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, sense que n'hi hagi dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell (vegeu el text)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Cobreixes els objectius amb un fang gruixut i enganxifós. El fang actua com un conjur d'<i>alentir</i> i, a més, encega els objectius. Una criatura pot gastar una acció estàndard per treure's el fang dels ulls o treure'l dels ulls d'una criatura adjacent, i així acaba la condició de cec per a aquest individu. Treure prou fang per acabar amb l'efecte d'alentiment és una acció d'assalt complet. Saltar a un llac o ser objecte d'un efecte que creï molta aigua (com <i>crear aigua</i> o <i>empenta hidràulica</i>) elimina tot el fang en 1 assalt.</p>",
+    "<p>Un efecte de <i>pressa</i> llançat sobre una criatura alentida pel fang li permet actuar amb normalitat mentre duri la <i>pressa</i>. <i>Alentir</i> no s'acumula amb els efectes de <i>fang alentidor</i>. Aquest conjur no pot contrarestar ni dissipar <i>pressa</i>.</p>"
+  ]
+}

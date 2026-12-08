@@ -1,0 +1,39 @@
+{
+  "s": "encisar-persona",
+  "n": "Encisar persona",
+  "e": "Charm Person",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 1",
+    "Subdomain": "slavery 1",
+    "Elemental School": "wood 1",
+    "Mystery": "intrigue 1"
+  },
+  "desc": [
+    "<p>Aquest encís fa que una criatura humanoide et consideri el seu amic i aliat de confiança (tracta l'actitud de l'objectiu com a amistosa). Tanmateix, si tu o els teus aliats l'esteu amenaçant o atacant en aquell moment, rep un bonificador de +5 a la seva tirada de salvació.</p>",
+    "<p>El conjur no et permet controlar la persona encisada com si fos un autòmat, però ella percep les teves paraules i accions de la manera més favorable. Pots intentar donar-li ordres, però has de guanyar una prova oposada de Carisma per convèncer-la de fer qualsevol cosa que normalment no faria (no es permeten reintents). Una criatura afectada mai no obeeix ordres suïcides o clarament perjudicials, però es pot deixar convèncer que val la pena fer una cosa molt perillosa. Qualsevol acte teu o dels teus aparents aliats que amenaci la persona encisada trenca el conjur. Has de parlar l'idioma de la persona per comunicar-li les ordres, o bé ser bo fent mímica.</p>"
+  ]
+}

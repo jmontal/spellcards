@@ -1,0 +1,34 @@
+{
+  "s": "aura-magica",
+  "n": "Aura màgica",
+  "e": "Magic Aura",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un petit quadrat de seda que s'ha de passar per damunt de l'objecte que rep l'aura)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat de fins a 5 lliures/nivell"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "arcane 1"
+  },
+  "desc": [
+    "<p>Alteres l'aura d'un objecte de manera que registri als conjurs de <i>detectar</i> (i als conjurs amb capacitats semblants) com si fos no màgic, o un objecte màgic d'una mena que especifiquis, o el subjecte d'un conjur que especifiquis. Si l'objecte que porta <i>aura màgica</i> és objecte d'<i>identificar</i> o d'un examen semblant, qui l'examina reconeix que l'aura és falsa i detecta les qualitats reals de l'objecte si supera una tirada de salvació de Voluntat. Si no, es creu l'aura i cap prova no li revela quina és la màgia veritable.</p>",
+    "<p>Si l'aura pròpia de l'objecte és excepcionalment poderosa (si és un artefacte, per exemple), <i>aura màgica</i> no funciona.</p>",
+    "<p><i>Nota</i>: una arma màgica, un escut o una armadura han de ser objectes d'obra mestra, de manera que una espasa de factura mitjana, per exemple, sembla sospitosa si té una aura màgica.</p>"
+  ]
+}

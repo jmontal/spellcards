@@ -1,0 +1,34 @@
+{
+  "s": "diagnosticar-malaltia",
+  "n": "Diagnosticar malaltia",
+  "e": "Diagnose Disease",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "druid": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "witch": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu o àrea",
+      "una criatura, un objecte o un cub de 5 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Determines si una criatura, un objecte o una àrea porta qualsevol mena de malaltia o infestació (incloent-hi floridures, llims i perills semblants), o qualsevol efecte excepcional o sobrenatural que provoqui els efectes d'indisposat o de nauseat. Si hi ha una malaltia present, saps quina és i quins efectes té. Si l'objectiu és una criatura, guanyes un bonificador de +4 a les proves de Primers Auxilis per tractar la malaltia de la criatura. El conjur pot penetrar moltes barreres, però 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o de terra el bloquegen.</p>"
+  ]
+}

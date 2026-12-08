@@ -1,0 +1,29 @@
+{
+  "s": "supurar",
+  "n": "Supurar",
+  "e": "Fester",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (carn podrida)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell o 1 assalt; vegeu el text",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'energia necròtica impregna l'objectiu i bloqueja les habilitats de curació. El subjecte guanya resistència a conjurs igual a 12 + el teu nivell de llançador contra els efectes que restauren punts de vida o concedeixen punts de vida temporals. A més, qualsevol curació proporcionada per efectes que ignoren la resistència a conjurs (com la curació ràpida, la regeneració i alguns conjurs) es redueix a la meitat. Si l'objectiu supera una tirada de salvació de Fortalesa, <i>supurar</i> dura només un assalt.</p>"
+  ]
+}

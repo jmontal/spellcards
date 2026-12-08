@@ -1,0 +1,34 @@
+{
+  "s": "reprimenda",
+  "n": "Reprimenda",
+  "e": "Rebuke",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "20 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "judgment 4"
+  },
+  "desc": [
+    "<p>Les teves paraules furioses causen dany físic als teus enemics.</p>",
+    "<p>Els teus enemics reben 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) i queden trontollats durant 1 assalt. La meitat d'aquest dany és dany sònic, però l'altra meitat prové directament del poder diví i, per tant, no es pot reduir amb la resistència als atacs sònics. La <i>reprimenda</i> és especialment devastadora per als enemics que adoren el teu déu: els causa 1d6 punts de dany per nivell de llançador (màxim 10d6) i els atordeix durant 1d4 assalts. Una tirada de salvació de Fortalesa reeixida redueix el dany a la meitat i anul·la l'efecte de trontollament o d'atordiment.</p>",
+    "<p>Els enemics no necessiten sentir una <i>reprimenda</i> per rebre'n el dany, però el silenci màgic l'anul·la.</p>"
+  ]
+}

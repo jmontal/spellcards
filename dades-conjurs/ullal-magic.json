@@ -1,0 +1,36 @@
+{
+  "s": "ullal-magic",
+  "n": "Ullal màgic",
+  "e": "Magic Fang",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "scalykind 1",
+    "Subdomain": "cannibalism 1, fur 1"
+  },
+  "desc": [
+    "<p><i>Ullal màgic</i> dona a una arma natural o a un cop sense armes del subjecte un bonificador de millora de +1 a les tirades d'atac i de dany. El conjur pot afectar un atac d'embat, un puny, una mossegada o una altra arma natural. El conjur no canvia el dany d'un cop sense armes de dany no letal a dany letal.</p>",
+    "<p><i>Ullal màgic</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

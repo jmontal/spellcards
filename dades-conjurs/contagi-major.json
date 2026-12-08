@@ -1,0 +1,36 @@
+{
+  "s": "contagi-major",
+  "n": "Contagi major",
+  "e": "Contagion, Greater",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia",
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "witch": 5,
+    "druid": 5,
+    "sorcerer/wizard": 6,
+    "cleric/oracle": 5,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>contagi</i>, excepte que la víctima no pot superar la malaltia sense màgia: fer el nombre necessari de tirades de salvació no la cura. La CD per eliminar la malaltia amb màgia és igual a la CD de la tirada de salvació + 5.</p>"
+  ]
+}

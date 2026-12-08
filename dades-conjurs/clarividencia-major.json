@@ -1,0 +1,34 @@
+{
+  "s": "clarividencia-major",
+  "n": "Clarividència major",
+  "e": "Scrying, Greater",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "core",
+  "v": {
+    "witch": 7,
+    "druid": 7,
+    "sorcerer/wizard": 7,
+    "cleric/oracle": 7,
+    "bard": 6,
+    "shaman": 7,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "sensor màgic"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>clarividència</i>, excepte com s'indica més amunt. A més, tots els conjurs següents funcionen de manera fiable a través del sensor: <i>detectar caos</i>, <i>detectar mal</i>, <i>detectar bé</i>, <i>detectar llei</i>, <i>detectar màgia</i>, <i>missatge</i>, <i>llegir màgia</i> i <i>llengües</i>.</p>"
+  ]
+}

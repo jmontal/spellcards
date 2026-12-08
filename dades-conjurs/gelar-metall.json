@@ -1,0 +1,40 @@
+{
+  "s": "gelar-metall",
+  "n": "Gelar metall",
+  "e": "Chill Metal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "equip de metall d'una criatura per cada dos nivells, cap parella dels quals pot estar separada per més de 30 peus; o 25 lliures de metall/nivell, cap de les quals pot estar a més de 30 peus de qualsevol de les altres"
+    ],
+    "durada": "7 assalts",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Elemental School": "metal 3"
+  },
+  "desc": [
+    "<p><i>Gelar metall fa que el metall esdevingui extremadament fred.</i></p>",
+    "<p>Té els efectes següents:</p>",
+    "<ul>\n<li>El metall no màgic i desatès no obté cap tirada de salvació.</li>\n<li>El metall màgic té dret a una tirada de salvació contra el conjur.</li>\n<li>Un objecte en possessió d'una criatura (no «desatès») fa servir el bonificador de salvació de la criatura, tret que el propi sigui superior.</li>\n</ul>",
+    "<p>Una criatura pateix dany de fred si el seu equip queda gelat. Pateix el dany complet si queda afectada la seva armadura, escut o arma. La criatura pateix el dany mínim (1 punt o 2 punts; vegeu la taula) si no porta ni empunya cap objecte d'aquesta mena.</p>",
+    "<p>En el primer assalt del conjur, el metall es torna fred i incòmode de tocar, però no causa dany. El mateix efecte es produeix també en l'últim assalt de la durada del conjur. Durant el segon assalt (i també el penúltim), el fred glacial causa dolor i dany. En el tercer, quart i cinquè assalt, el metall està gelat i causa més dany, tal com mostra la taula següent.</p>",
+    "<p>Qualsevol calor prou intensa per fer mal a la criatura anul·la el dany de fred del conjur (i viceversa), punt per punt. Sota l'aigua, <i>gelar metall</i> no causa dany, però immediatament es forma gel al voltant del metall afectat, cosa que fa que floti si ningú no el vigila.</p>",
+    "<p><i>Gelar metall</i> contraresta i dissipa <i>escalfar metall</i>.</p>",
+    "<table><caption>Taula: dany de gelar metall</caption><thead><tr><th>Assalt</th><th>Temperatura del metall</th><th>Dany</th></tr></thead><tbody><tr><td>1</td><td>Fred</td><td>Cap</td></tr><tr><td>2</td><td>Glacial</td><td>1d4</td></tr><tr><td>3-5</td><td>Gelat</td><td>2d4</td></tr><tr><td>6</td><td>Glacial</td><td>1d4</td></tr><tr><td>7</td><td>Fred</td><td>Cap</td></tr></tbody></table>"
+  ]
+}

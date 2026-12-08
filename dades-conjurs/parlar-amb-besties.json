@@ -1,0 +1,31 @@
+{
+  "s": "parlar-amb-besties",
+  "n": "Parlar amb bèsties",
+  "e": "Beastspeak",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "shaman": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan ets en forma d'animal (com quan fas servir la forma salvatge o t'afecta un efecte de polimorfisme), pots parlar amb normalitat, també quan llances conjurs amb components verbals, i quan parles sona la teva veu de sempre. Pots llançar aquest conjur mentre ets en forma d'animal, fent servir components somàtics adequats a l'animal.</p>"
+  ]
+}

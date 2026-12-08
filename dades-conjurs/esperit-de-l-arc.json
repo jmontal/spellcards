@@ -1,0 +1,33 @@
+{
+  "s": "esperit-de-l-arc",
+  "n": "Esperit de l'arc",
+  "e": "Bow Spirit",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Un <i>esperit de l'arc</i> és una força sense forma que plana al teu voltant, agafa munició del teu buirac i la dispara. Mentre duri l'<i>esperit de l'arc</i>, pots gastar una acció ràpida per ordenar-li que dispari una fletxa o un virot contra un objectiu que triïs, com si l'<i>esperit de l'arc</i> disparés l'arma a distància necessària. L'<i>esperit de l'arc</i> fa servir el teu bonificador base d'atac més el teu modificador de Destresa, així com qualsevol bonificador i efecte dels dots que tinguis que afectin els atacs a distància, o els bonificadors de la munició que faci servir.</p>",
+    "<p>Els atacs d'un <i>esperit de l'arc</i> no provoquen atacs d'oportunitat.</p>",
+    "<p>Ha d'haver-hi munició disponible perquè l'<i>esperit de l'arc</i> la faci servir, i la gasta com si l'haguessis fet servir tu.</p>",
+    "<p>Un <i>esperit de l'arc</i> ocupa el teu espai i es mou amb tu.</p>",
+    "<p>No se'l pot atacar ni ferir amb atacs físics, però el poden afectar <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i>. La CA d'un <i>esperit de l'arc</i> contra atacs de contacte és 10 + el teu modificador de Destresa.</p>"
+  ]
+}

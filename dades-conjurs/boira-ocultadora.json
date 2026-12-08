@@ -1,0 +1,42 @@
+{
+  "s": "boira-ocultadora",
+  "n": "Boira ocultadora",
+  "e": "Obscuring Mist",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "druid": 1,
+    "magus": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "20 peus",
+    "objectiu": [
+      "Efecte",
+      "núvol que s'estén en un radi de 20 peus des de tu, de 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "air 1, darkness 1, water 1, weather 1",
+    "Bloodline": "ectoplasm 1",
+    "Elemental School": "water 1"
+  },
+  "desc": [
+    "<p>Un vapor boirós s'alça al teu voltant. És estacionari. El vapor oculta tota la visió, inclosa la visió en la foscor, més enllà de 5 peus. Una criatura a 5 peus té dissimulació (els atacs tenen un 20% de probabilitat de fallar). Les criatures més allunyades tenen dissimulació total (50% de probabilitat de fallar, i l'atacant no pot fer servir la vista per localitzar l'objectiu).</p>",
+    "<p>Un vent moderat (11+ mph), com el d'un conjur de <i>ràfega de vent</i>, dispersa la boira en 4 assalts. Un vent fort (21+ mph) dispersa la boira en 1 assalt. Una <i>bola de foc</i>, un <i>cop de flames</i> o un conjur semblant crema la boira a l'àrea del conjur explosiu o ardent. Un <i>mur de foc</i> crema la boira a l'àrea on causa dany.</p>",
+    "<p>Aquest conjur no funciona sota l'aigua.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "final-mortal",
+  "n": "Final mortal",
+  "e": "Deadly Finale",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "1 criatura per cada 3 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una interpretació de bard en curs per llançar aquest conjur.</p>",
+    "<p>Amb un floreig, poses fi immediatament a la teva interpretació i causes 2d8 punts de dany sònic a cada objectiu. A més, cada objectiu pateix 3d6 punts de dany de sagnat durant 1d6 assalts. Una salvació anul·la el dany de sagnat, però no el dany sònic.</p>"
+  ]
+}

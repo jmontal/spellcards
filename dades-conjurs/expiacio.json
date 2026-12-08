@@ -1,0 +1,40 @@
+{
+  "s": "expiacio",
+  "n": "Expiació",
+  "e": "Atonement",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "inquisitor": 5,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (encens encès), F (un joc de comptes d'oració o un altre instrument d'oració valorat en almenys 500 mo), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "purity 5, redemption 5"
+  },
+  "desc": [
+    "<p>Aquest conjur lleva del subjecte la càrrega de les malifetes. La criatura que busca l'expiació ha d'estar veritablement penedida i desitjar rectificar les seves malifetes. Si la criatura que expia va cometre l'acte malvat sense saber-ho o sota alguna forma de compulsió, l'<i>expiació</i> funciona amb normalitat sense cap cost per a tu. Tanmateix, en el cas d'una criatura que expia malifetes deliberades, has d'intercedir davant la teva deïtat (cosa que et requereix gastar 2.500 mo en encens rar i ofrenes). L'<i>expiació</i> es pot llançar amb diverses finalitats, segons la versió escollida.</p>",
+    "<p><i>Revertir un canvi màgic d'alineament</i>: si una criatura ha vist canviar el seu alineament per mitjans màgics, l'<i>expiació</i> el retorna a l'estat original sense cap cost addicional.</p>",
+    "<p><i>Restaurar la classe</i>: un paladí, o un personatge d'una altra classe, que hagi perdut les seves habilitats de classe per haver violat les restriccions d'alineament de la seva classe pot recuperar-les amb aquest conjur.</p>",
+    "<p><i>Restaurar els poders de conjurs de clergue o druida</i>: un clergue o druida que hagi perdut la capacitat de llançar conjurs per haver provocat la ira de la seva deïtat pot recuperar aquesta capacitat buscant l'<i>expiació</i> d'un altre clergue de la mateixa deïtat o d'un altre druida. Si la transgressió va ser intencionada, el clergue que llança el conjur ha de gastar 2.500 mo en encens rar i ofrenes per a la intercessió del seu déu.</p>",
+    "<p><i>Redempció o temptació</i>: pots llançar aquest conjur sobre una criatura d'un alineament oposat per oferir-li l'oportunitat de canviar el seu alineament perquè coincideixi amb el teu. El possible subjecte ha de ser present durant tot el procés de llançament. Un cop completat el conjur, el subjecte tria lliurement si manté el seu alineament original o accepta la teva oferta i canvia al teu alineament. Cap coacció, compulsió ni influència màgica pot obligar el subjecte a aprofitar l'oportunitat que se li ofereix si no vol abandonar el seu antic alineament. Aquest ús del conjur no funciona amb foraners ni amb cap criatura incapaç de canviar el seu alineament de manera natural.</p>",
+    "<p>Tot i que la descripció del conjur parla d'actes malvats, l'<i>expiació</i> es pot fer servir amb qualsevol criatura que hagi dut a terme actes contraris al seu alineament, sigui quin sigui l'alineament en qüestió.</p>",
+    "<p><b>Nota</b>: normalment, canviar d'alineament depèn del jugador. Aquest ús de l'<i>expiació</i> ofereix un mètode perquè un personatge canviï el seu alineament de manera dràstica, sobtada i definitiva.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "trencador-de-trencs",
+  "n": "Trencador de trencs",
+  "e": "Sunder Breaker",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 1,
+    "magus": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 minut/nivell (D) o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu) i vegeu el text",
+    "resistencia": "sí (inofensiu) i vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Col·loques una protecció invisible sobre l'objectiu. La propera vegada que una criatura superi una maniobra de combat de trencar contra l'objectiu, l'arma de l'atacant pateix 1d6 punts de dany per nivell de llançador (màxim 10d6). Si l'atacant ha fet servir una arma natural per trencar, l'atacant pateix la meitat d'aquest dany. La resistència a conjurs s'aplica a aquest dany. L'atacant pot intentar una tirada de salvació de Fortalesa per reduir aquest dany a la meitat.</p>",
+    "<p>La protecció de l'objectiu compta com un parany màgic i es pot detectar i desactivar com a tal.</p>"
+  ]
+}

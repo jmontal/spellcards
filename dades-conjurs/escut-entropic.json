@@ -1,0 +1,32 @@
+{
+  "s": "escut-entropic",
+  "n": "Escut entròpic",
+  "e": "Entropic Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "entropy 1",
+    "Mystery": "dark tapestry 1"
+  },
+  "desc": [
+    "<p>Un camp màgic apareix al teu voltant, brillant amb una explosió caòtica de tonalitats multicolors. Aquest camp desvia fletxes, raigs i altres atacs a distància que rebis. Cada atac a distància dirigit contra tu per al qual l'atacant ha de fer una tirada d'atac té un 20% de probabilitat de fallar (semblant als efectes de la dissimulació). Els altres atacs que simplement funcionen a distància no són afectats.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "barrera-atordidora",
+  "n": "Barrera atordidora",
+  "e": "Stunning Barrier",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "paladin": 1,
+    "sorcerer/wizard": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "cap i Voluntat anul·la (vegeu el text)",
+    "resistencia": "no i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Estàs envoltat de prop per un camp màgic gairebé invisible. El camp dona un bonificador de desviació de +1 a la CA i un bonificador de resistència de +1 a les tirades de salvació. Qualsevol criatura que et colpegi amb un atac cos a cos queda atordida durant 1 assalt (Voluntat anul·la). Un cop el camp ha atordit un oponent, el conjur es descarrega.</p>"
+  ]
+}

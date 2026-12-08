@@ -1,0 +1,32 @@
+{
+  "s": "ruixat-prismatic",
+  "n": "Ruixat prismàtic",
+  "e": "Prismatic Spray",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "heavens 7"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que set raigs de llum centellejants i multicolors surtin disparats de la teva mà. Cada raig té un poder diferent. Les criatures dins de l'àrea del conjur amb 8 DC o menys queden cegues automàticament durant 2d4 assalts. Cada criatura dins de l'àrea és colpejada a l'atzar per un o més raigs, que tenen efectes addicionals.</p>",
+    "<table><thead><tr><th>1d8</th><th>Color del raig</th><th>Efecte</th></tr></thead><tbody><tr><td>1</td><td>Vermell</td><td>20 punts de dany de foc (Reflexos la meitat)</td></tr><tr><td>2</td><td>Taronja</td><td>40 punts de dany d'àcid (Reflexos la meitat)</td></tr><tr><td>3</td><td>Groc</td><td>80 punts de dany d'electricitat (Reflexos la meitat)</td></tr><tr><td>4</td><td>Verd</td><td>Verí (<b>Freqüència</b> 1/ass. durant 6 ass.; <b>Efecte inicial</b> mort; <b>Efecte secundari</b> 1 Con/ass.; <b>Cura</b> 2 tirades de Fort. consecutives)*</td></tr><tr><td>5</td><td>Blau</td><td>Carn a pedra (Fortalesa anul·la)</td></tr><tr><td>6</td><td>Indi</td><td>Boig, com amb el conjur <i>bogeria</i> (Voluntat anul·la)</td></tr><tr><td>7</td><td>Violeta</td><td>Enviat a un altre pla (Voluntat anul·la)</td></tr><tr><td>8</td><td>Colpejat per dos raigs</td><td>Tira dues vegades més, ignorant qualsevol resultat de «8»</td></tr></tbody></table>",
+    "<p>* Vegeu <i>verí</i>.</p>"
+  ]
+}

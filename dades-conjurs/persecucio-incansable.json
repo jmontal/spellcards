@@ -1,0 +1,29 @@
+{
+  "s": "persecucio-incansable",
+  "n": "Persecució incansable",
+  "e": "Tireless Pursuit",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 1,
+    "ranger": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una galeta dura)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectius",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Endureixes el teu cos davant l'estrès dels viatges llargs. Redueixes a la meitat el dany causat per la marxa a pas ràpid i per la marxa forçada. A més, mentre duri el conjur ignores qualsevol fatiga causada per aquests viatges. Un cop s'acaba el conjur, si encara tens dany no letal causat per la marxa a pas ràpid o la marxa forçada, quedes fatigat, o exhaust si ja estaves fatigat.</p>"
+  ]
+}

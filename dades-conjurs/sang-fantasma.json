@@ -1,0 +1,33 @@
+{
+  "s": "sang-fantasma",
+  "n": "Sang fantasma",
+  "e": "Phantom Blood",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Reforces la teva energia vital. Si la pèrdua de punts de vida al final d'un efecte temporal que modifica la teva Constitució (com la fúria del bàrbar o la fúria de sang del rabiós de sang) et deixés inconscient o et matés, obtens punts de vida temporals iguals al teu nivell de llançador (màxim 10). Cada llançament d'aquest conjur et dona punts de vida temporals només una vegada.</p>"
+  ]
+}

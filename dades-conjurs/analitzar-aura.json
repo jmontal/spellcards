@@ -1,0 +1,29 @@
+{
+  "s": "analitzar-aura",
+  "n": "Analitzar aura",
+  "e": "Analyze Aura",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "concentració, fins a 1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Observes l'aura d'una criatura o objecte objectiu i obtens informació valuosa sobre el seu estat i la seva naturalesa. Cada assalt, tries una de les quatre auras de l'objectiu. Aquest conjur funciona de manera semblant al desbloqueig d'habilitat oculta de llegir aura, però no requereix proves i dona resultats sobre totes les auras de l'objectiu a l'instant.</p>",
+    "<ul>\n<li><b>Aura d'alineament</b>: Estudies la naturalesa espiritual de l'objectiu per determinar-ne l'alineament. També descobreixes el tipus i la potència de la seva aura d'alineament, com amb <i>detectar mal</i>.</li>\n<li><b>Aura d'emoció</b>: Els colors que juguen dins de l'aura de l'objectiu en revelen l'estat emocional i et donen una visió valuosa de la seva psique. Obtens un resum general de la disposició actual de l'objectiu, així com de la seva actitud envers qualsevol altra criatura que es trobi a 30 peus o menys d'ell. Mentre duri el conjur i durant 1 hora després, obtens un bonificador de circumstància de +2 a les proves d'Enganyar, Persuadir, Intimidar i Esbrinar intencions que facis contra l'objectiu. Els objectes no tenen auras d'emoció, tret de les armes intel·ligents i altres rareses semblants dotades de consciència.</li>\n<li><b>Aura de salut</b>: El flux de força vital que anima l'objectiu es fa clarament visible i et dona una idea de la seva condició física. Saps si l'objectiu està il·lès o ferit, si està enverinat o malalt, i si té alguna de les condicions següents: confús, incapacitat, moribund, nauseat, aterrit, trontollat, atordit o inconscient. A més, la teva visió de la força global de la força vital de l'objectiu revela el nombre total de punts disponibles a la seva reserva de <i>ki</i>, a la seva reserva de coratge o a un recurs semblant. Els objectes i la majoria de criatures mortes vivents no tenen auras de salut.</li>\n<li><b>Aura màgica</b>: Determines el nombre i la potència de totes les auras màgiques de l'objectiu (com amb <i>detectar màgia</i> per determinar la potència d'una aura màgica), així com l'escola de cada aura. Pots fer proves de Saber (Màgia) per determinar l'escola o identificar les propietats d'un objecte màgic, com és habitual. Si es llança sobre un objecte, <i>analitzar aura</i> traspassa l'ocultació del conjur <i>aura màgica</i>.</li>\n</ul>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "fuet-fantasmal",
+  "n": "Fuet fantasmal",
+  "e": "Ghost Whip",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "inquisitor": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2,
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "fuet d'ectoplasma flexible"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ectoplasm 2"
+  },
+  "desc": [
+    "<p>Una tralla blanca de 15 peus de llarg d'evanescència fantasmal apareix a la teva mà. Aquesta arma es tracta com un fuet amb la propietat de toc fantasmal (ghost touch) sense bonificador de millora. Pots esgrimir-la com un fuet com si en tinguessis competència. Els atacs amb un <i>fuet fantasmal</i> es resolen com a atacs de contacte incorporis. El fuet només afecta les criatures que ataques amb ell, i travessa els objectes i les altres criatures que té al camí, de manera que et permet ignorar la cobertura entre tu i el teu objectiu. Quan un atac de <i>fuet fantasmal</i> travessa cobertura total, es considera que l'objectiu té dissimulació total (50% de probabilitat de fallar). Contra criatures incorpòries i mortes vivents, un <i>fuet fantasmal</i> causa dany letal i es pot fer servir per fer maniobres de combat d'arrossegar o reposicionar (a més de les maniobres de desarmar i ensopegada habituals d'un fuet). Un <i>fuet fantasmal</i> no es pot desarmar ni trencar.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "invocar-aliat-de-la-natura-ii",
+  "n": "Invocar aliat de la natura II",
+  "e": "Summon Nature’s Ally II",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "shaman": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-aliat-de-la-natura-i",
+  "bn": "Invocar aliat de la natura I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que invoques una criatura de 2n nivell o 1d3 criatures de 1r nivell del mateix tipus.</p>"
+  ]
+}

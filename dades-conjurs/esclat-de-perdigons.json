@@ -1,0 +1,31 @@
+{
+  "s": "esclat-de-perdigons",
+  "n": "Esclat de perdigons",
+  "e": "Pellet Blast",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 3,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat de perdigons de metall o un grapat de perdigons de ferro fred, plata o adamant; vegeu les descripcions per al cost)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea una explosió de perdigons de metall conjurats, que colpegen tot el que hi ha a la seva àrea i causen 1d8 punts de dany perforant per cada dos nivells de llançador, amb un màxim de 5d8. Aquest dany està subjecte a la reducció de dany. Si el component material és de ferro fred (amb un cost de 50 mo), plata (amb un cost de 20 mo) o adamant (amb un cost de 100 mo), l'explosió resultant pot superar la reducció de dany del tipus corresponent. Els perdigons desapareixen després de llançar el conjur i causar el dany.</p>"
+  ]
+}

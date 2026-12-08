@@ -1,0 +1,39 @@
+{
+  "s": "motes-d-estel-errant",
+  "n": "Motes d'estel errant",
+  "e": "Wandering Star Motes",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "llum",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pessic de pólvora de flaix)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva i especial; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "astral 4",
+    "Elemental School": "void 4"
+  },
+  "desc": [
+    "<p>Crees motes de llum brillants i espurnejants que surten disparades cap a l'objectiu i giravolten al seu voltant formant un patró complex. El patró en delimita clarament el contorn i irradia llum com una barra solar, i anul·la qualsevol dissimulació de l'objectiu. L'objectiu ha de superar una tirada de salvació de Voluntat. Si l'objectiu falla la tirada, queda estabornit durant 1 assalt i ha de fer una altra tirada en el seu torn següent o quedar estabornit un altre assalt. L'objectiu ha de continuar fent tirades de Voluntat cada assalt. Si un objectiu supera la tirada de Voluntat, les <i>motes d'estel errant</i> salten a l'enemic més proper a 30 peus o menys, que ara ha de fer tirades de Voluntat cada assalt o quedar estabornit. Cada cop que un objectiu supera la tirada de Voluntat, les <i>motes d'estel errant</i> salten al següent enemic més proper a 30 peus o menys.</p>",
+    "<p>Una criatura determinada només pot ser afectada per les <i>motes d'estel errant</i> un cop; quan un objectiu ha superat amb èxit la tirada de salvació contra el conjur, no pot tornar a ser afectat. Si no hi ha nous objectius a 30 peus o menys d'un objectiu que hagi superat la tirada, el conjur s'acaba immediatament. El conjur només afecta criatures enemigues; els teus aliats no queden afectats.</p>"
+  ]
+}

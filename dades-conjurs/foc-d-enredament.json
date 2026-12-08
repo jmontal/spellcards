@@ -1,0 +1,28 @@
+{
+  "s": "foc-d-enredament",
+  "n": "Foc d'enredament",
+  "e": "Fire of Entanglement",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "especial; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La propera criatura que ataquis amb la teva habilitat de classe de càstig del mal queda envoltada de flames que obstaculitzen el seu moviment. Fins al final de la durada del conjur, l'objectiu queda enredat. Si l'objectiu comença el seu torn en una casella adjacent a tu, es considera que està enredat a un objecte immòbil (tu) i no es pot moure. Un objectiu que superi la tirada de salvació contra aquest conjur és afectat només durant 1 assalt.</p>"
+  ]
+}

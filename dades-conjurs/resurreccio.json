@@ -1,0 +1,35 @@
+{
+  "s": "resurreccio",
+  "n": "Resurrecció",
+  "e": "Resurrection",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "shaman": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S, M (un diamant valorat en 10.000 mo), FD",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "divine 7, resurrection 7"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ressuscitar els morts</i>, excepte que pots retornar la vida i la força completa a qualsevol criatura morta.</p>",
+    "<p>L'estat de les restes no és un factor. Mentre existeixi alguna petita part del cos de la criatura, es pot ressuscitar, però la part que rep el conjur ha d'haver format part del cos de la criatura en el moment de la mort. (Les restes d'una criatura colpejada per un conjur de <i>desintegrar</i> compten com una petita part del seu cos.) La criatura no pot haver estat morta més de 10 anys per nivell de llançador.</p>",
+    "<p>En acabar el conjur, la criatura queda restaurada a l'instant amb tots els seus punts de vida, vigor i salut, sense perdre cap conjur preparat. El subjecte del conjur obté un nivell negatiu permanent quan és ressuscitat, igual que si l'hagués colpejat una criatura que drena energia. Si el subjecte és de nivell 1, pateix 2 punts de dren de Constitució en comptes d'això (si això reduís la seva Con a 0 o menys, no es pot ressuscitar).</p>",
+    "<p>Pots ressuscitar algú mort per un efecte de mort o algú que ha estat convertit en un mort viu i després destruït. No pots ressuscitar algú que hagi mort de vellesa. Els constructes, els elementals, els foraners i els morts vivents no es poden ressuscitar.</p>"
+  ]
+}

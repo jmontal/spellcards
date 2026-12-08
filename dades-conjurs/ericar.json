@@ -1,0 +1,30 @@
+{
+  "s": "ericar",
+  "n": "Eriçar",
+  "e": "Bristle",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dones a una criatura la capacitat de redirigir una part de la seva duresa innata de la seva pròpia defensa cap al dany que causa amb atacs naturals. Cada assalt, com a acció ràpida al començament del seu torn, la criatura pot triar reduir una part o la totalitat del seu bonificador d'armadura natural a la CA i obtenir un bonificador de millora a totes les tirades de dany dels atacs naturals igual a aquesta quantitat. La reducció de l'armadura natural, i per tant el bonificador de millora a les tirades de dany, no pot superar 1 punt per cada 3 nivells de llançador, fins a un penalitzador/bonificador màxim de -5/+5 al nivell 15. Una criatura no pot reduir el seu bonificador d'armadura natural a menys de 0 amb aquest conjur.</p>",
+    "<p>Tots els atacs dirigits contra la criatura fan servir la seva CA ajustada fins al començament del seu torn següent, moment en què pot triar modificar la seva CA de nou o mantenir-la al nivell actual. Les criatures prenen aquesta decisió sense necessitat de cap pensament ni reflexió conscients; fins i tot les criatures sense puntuació d'Intel·ligència es poden beneficiar d'aquest conjur, tot i que sempre opten per la reducció i el bonificador màxims possibles, sense tenir en compte cap avantatge tàctic que puguin perdre.</p>"
+  ]
+}

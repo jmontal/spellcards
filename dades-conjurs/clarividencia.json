@@ -1,0 +1,45 @@
+{
+  "s": "clarividencia",
+  "n": "Clarividència",
+  "e": "Scrying",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "cleric/oracle": 5,
+    "druid": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 5,
+    "hunter": 4,
+    "skald": 3,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M/FD (un toll d'aigua), F (un mirall de plata valorat en 1.000 mo)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "sensor màgic"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "occult 4"
+  },
+  "desc": [
+    "<p>Pots observar una criatura a qualsevol distància. Si el subjecte supera una tirada de salvació de Voluntat, el conjur falla. La dificultat de la tirada depèn de com de bé coneixes el subjecte i de quin tipus de connexió física (si n'hi ha) tens amb aquesta criatura. A més, si el subjecte és en un altre pla, obté un bonificador de +5 a la seva tirada de salvació de Voluntat.</p>",
+    "<table><thead><tr><th>Coneixement</th><th>Modificador a la salvació de Voluntat</th></tr></thead><tbody><tr><td>Cap*</td><td>+10</td></tr><tr><td>De segona mà (has sentit a parlar del subjecte)</td><td>+5</td></tr><tr><td>De primera mà (has conegut el subjecte)</td><td>+0</td></tr><tr><td>Familiar (coneixes bé el subjecte)</td><td>-5</td></tr></tbody></table>",
+    "<p>*Has de tenir algun tipus de connexió (vegeu a continuació) amb una criatura de la qual no tinguis cap coneixement.</p>",
+    "<table><thead><tr><th>Connexió</th><th>Modificador a la salvació de Voluntat</th></tr></thead><tbody><tr><td>Retrat o imatge</td><td>-2</td></tr><tr><td>Possessió o peça de roba</td><td>-4</td></tr><tr><td>Part del cos, manyoc de cabells, tros d'ungla, etc.</td><td>-10</td></tr></tbody></table>",
+    "<p>Si el subjecte falla la tirada, pots veure i sentir el subjecte i el seu entorn (aproximadament 10 peus en totes les direccions al voltant del subjecte). Si el subjecte es mou, el sensor el segueix a una velocitat de fins a 150 peus.</p>",
+    "<p>Com amb tots els conjurs d'endevinació (clarividència), el sensor té la teva agudesa visual completa, incloent-hi qualsevol efecte màgic. A més, els conjurs següents tenen un 5% de probabilitat per nivell de llançador de funcionar a través del sensor: <i>detectar caos</i>, <i>detectar mal</i>, <i>detectar bé</i>, <i>detectar llei</i>, <i>detectar màgia</i> i <i>missatge</i>.</p>",
+    "<p>Si el subjecte supera la tirada, no pots tornar a intentar observar aquest subjecte durant almenys 24 hores.</p>"
+  ]
+}

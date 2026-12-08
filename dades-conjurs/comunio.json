@@ -1,0 +1,32 @@
+{
+  "s": "comunio",
+  "n": "Comunió",
+  "e": "Commune",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "shaman": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (aigua beneita o profana i encens que valen 500 mo), FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Contactes amb la teva deïtat (o amb agents seus) i fas preguntes que es poden respondre amb un simple sí o no. (Un clergue sense cap deïtat concreta contacta amb una deïtat aliada filosòficament.) Tens dret a una pregunta d'aquesta mena per nivell de llançador. Les respostes donades són correctes dins dels límits del coneixement de l'entitat. «No és clar» és una resposta legítima, perquè els éssers poderosos dels Plans Exteriors no són necessàriament omniscients. En els casos en què una resposta d'una sola paraula seria enganyosa o contrària als interessos de la deïtat, es pot donar en comptes una frase breu (de cinc paraules o menys).</p>",
+    "<p>El conjur, en el millor dels casos, proporciona informació per ajudar les decisions dels personatges. Les entitats contactades estructuren les seves respostes per afavorir els seus propis propòsits. Si et demores, discuteixes les respostes o te'n vas a fer qualsevol altra cosa, el conjur s'acaba.</p>"
+  ]
+}

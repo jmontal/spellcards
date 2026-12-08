@@ -1,0 +1,32 @@
+{
+  "s": "transmutar-metall-en-fusta",
+  "n": "Transmutar metall en fusta",
+  "e": "Transmute Metal to Wood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "tots els objectes de metall dins d'una explosió de 40 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí (objecte; vegeu el text)"
+  },
+  "x": {
+    "Elemental School": "wood 8",
+    "Mystery": "wood 7"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet canviar tots els objectes de metall de la seva àrea en fusta. També s'afecten les armes, les armadures i altres objectes de metall que portin les criatures. Un objecte màgic fet de metall té, a efectes pràctics, una resistència a conjurs igual a 20 + el seu nivell de llançador contra aquest conjur. Els artefactes no es poden transmutar. Les armes convertides de metall a fusta pateixen un penalitzador de -2 a les tirades d'atac i de dany. El bonificador d'armadura de qualsevol armadura convertida de metall a fusta es redueix en 2. Les armes canviades per aquest conjur s'estellen i es trenquen amb qualsevol tirada d'atac natural d'1 o 2, i l'armadura canviada per aquest conjur perd un punt addicional de bonificador d'armadura cada cop que és colpejada amb una tirada d'atac natural de 19 o 20.</p>",
+    "<p>Només <i>desig limitat</i>, <i>miracle</i>, <i>desig</i> o una màgia semblant poden restaurar un objecte transmutat al seu estat metàl·lic.</p>"
+  ]
+}

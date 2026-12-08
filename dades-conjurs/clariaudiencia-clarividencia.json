@@ -1,0 +1,35 @@
+{
+  "s": "clariaudiencia-clarividencia",
+  "n": "Clariaudiència/clarividència",
+  "e": "Clairaudience-Clairvoyance",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, F/FD (una banya petita o un ull de vidre)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "sensor màgic"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "void 3",
+    "Mystery": "occult 3"
+  },
+  "desc": [
+    "<p>La <i>clariaudiència/clarividència</i> crea un sensor màgic invisible en un lloc concret que et permet sentir o veure (a tria teva) gairebé com si hi fossis. No necessites línia de visió ni línia d'efecte, però has de conèixer el lloc (un indret que et sigui familiar o evident). Un cop has triat el lloc, el sensor no es mou, però el pots fer girar en totes direccions per veure l'àrea com vulguis. A diferència d'altres conjurs de clarividència, aquest conjur no permet que hi funcionin els sentits millorats de manera màgica o sobrenatural. Si el lloc triat és fosc per màgia, no veus res. Si és completament negre de manera natural, pots veure en un radi de 10 peus al voltant del centre de l'efecte del conjur. La <i>clariaudiència/clarividència</i> només funciona al pla d'existència on et trobes en aquell moment.</p>"
+  ]
+}

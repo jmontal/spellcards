@@ -1,0 +1,41 @@
+{
+  "s": "desconsagrar",
+  "n": "Desconsagrar",
+  "e": "Unhallow",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "inquisitor": 5,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "24 hores",
+    "components": "V, S, M (herbes, olis i encens per un valor d'almenys 1.000 mo, més 1.000 mo per cada nivell del conjur que s'hagi de lligar a l'àrea desconsagrada)",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "radi de 40 peus emanant del punt tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Desconsagrar</i> converteix un lloc, edifici o estructura concrets en un lloc profà. Això té tres efectes principals.</p>",
+    "<p><b>Primer</b>, el lloc o l'estructura queda protegit per un efecte de <i>cercle màgic contra el bé</i>.</p>",
+    "<p><b>Segon</b>, la CD per resistir l'energia negativa canalitzada dins de l'àrea d'efecte del conjur obté un bonificador sagrat de +4 i la CD per resistir l'energia positiva es redueix en 4. La resistència a conjurs no s'aplica a aquest efecte. Aquesta disposició no s'aplica a la versió del conjur per a druides.</p>",
+    "<p><b>Finalment</b>, pots optar per fixar un únic efecte de conjur al lloc <i>desconsagrat</i>. L'efecte del conjur dura 1 any i funciona a tot el lloc, sigui quina sigui la seva durada normal i la seva àrea o efecte. Pots designar si l'efecte s'aplica a totes les criatures, a les criatures que comparteixin la teva fe o alineament, o a les criatures que professin una altra fe o alineament. Al final de l'any, l'efecte escollit s'acaba, però es pot renovar o substituir simplement tornant a llançar <i>desconsagrar</i>.</p>",
+    "<p>Els efectes de conjur que es poden lligar a un lloc <i>desconsagrat</i> inclouen <i>ajuda</i>, <i>perdició</i>, <i>beneir</i>, <i>causar por</i>, <i>foscor</i>, <i>llum del dia</i>, <i>protecció contra la mort</i>, <i>foscor més profunda</i>, <i>detectar màgia</i>, <i>detectar bé</i>, <i>àncora dimensional</i>, <i>discernir mentides</i>, <i>dissipar màgia</i>, <i>suportar els elements</i>, <i>llibertat de moviment</i>, <i>purga d'invisibilitat</i>, <i>protecció contra l'energia</i>, <i>eliminar por</i>, <i>resistir energia</i>, <i>silenci</i>, <i>llengües</i> i <i>zona de veritat</i>.</p>",
+    "<p>Les tirades de salvació i la resistència a conjurs poden aplicar-se als efectes d'aquests conjurs. (Vegeu les descripcions de cada conjur per als detalls.)</p>",
+    "<p>Una àrea només pot rebre un conjur de <i>desconsagrar</i> (i el seu efecte de conjur associat) alhora.</p>",
+    "<p><i>Desconsagrar</i> contraresta però no dissipa <i>santificar</i>.</p>"
+  ]
+}

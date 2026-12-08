@@ -1,0 +1,33 @@
+{
+  "s": "aura-de-l-arcont",
+  "n": "Aura de l'arcont",
+  "e": "Archon’s Aura",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo",
+    "legal"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "paladin": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "20 peus",
+    "objectiu": [
+      "Àrea",
+      "radi de 20 peus centrat en tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obtens una aura poderosa, semblant a l'aura d'amenaça d'un arcont. Qualsevol criatura hostil en un radi de 20 peus al teu voltant ha de fer una salvació de Voluntat per resistir els efectes d'aquesta aura. Si la criatura falla, pateix un penalitzador de -2 a les tirades d'atac, a les tirades de salvació i a la CA durant la durada d'aquest conjur, o fins que et colpegi amb èxit amb un atac. Una criatura que hagi resistit o trencat l'efecte no pot tornar a ser afectada per aquest llançament concret d'<i>aura de l'arcont</i>.</p>"
+  ]
+}

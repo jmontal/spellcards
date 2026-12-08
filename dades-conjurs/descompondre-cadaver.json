@@ -1,0 +1,34 @@
+{
+  "s": "descompondre-cadaver",
+  "n": "Descompondre cadàver",
+  "e": "Decompose Corpse",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "witch": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessic de bolet verinós sec)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un cadàver o un mort viu corpori"
+    ],
+    "durada": "instantània o 1 minut; vegeu el text",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquest conjur, el llançador descompon ràpidament la carn d'un únic cadàver de mida Enorme o inferior i deixa un esquelet perfectament net. Si es llança sobre un mort viu corpori no esquelètic, la criatura pateix un penalitzador de -2 a totes les tirades i a la seva CA i DMC durant 1 minut.</p>"
+  ]
+}

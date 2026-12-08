@@ -1,0 +1,42 @@
+{
+  "s": "gueiser",
+  "n": "Guèiser",
+  "e": "Geyser",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "foc",
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros de roca de lava)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un doll d'aigua bullent que omple una casella de 5 peus i s'enlaira 10 peus per cada 2 nivells"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "Reflexos parcial (vegeu més avall)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "aquatic 4",
+    "Elemental School": "fire 5, water 5",
+    "Mystery": "volcano 5, waves 5"
+  },
+  "desc": [
+    "<p>Fas brollar una columna d'aigua bullent des de qualsevol superfície horitzontal, que fa caure les criatures que hi ha just a sobre i exposa les criatures properes a gotes abrasadores quan la ruixada torna a caure a terra.</p>",
+    "<p>Qualsevol criatura que entri al <i>guèiser</i>, o que ocupi la casella on apareix, ha de fer una tirada de salvació de Reflexos per evitar ser llançada a l'aire i després llançada a terra. Si la criatura falla la tirada de salvació, pateix 3d6 punts de dany de foc per l'aigua bullent i també pateix dany per caiguda segons l'alçada del <i>guèiser</i> (per exemple, si el <i>guèiser</i> fa 50 peus d'alçada, la criatura pateix 5d6 de dany per caiguda), i queda a terra en una casella adjacent al <i>guèiser</i> triada a l'atzar. Una tirada de salvació superada redueix el dany a la meitat i anul·la el dany per caiguda, i la criatura és desplaçada a la casella més propera adjacent al <i>guèiser</i> (les criatures de mida Gran o més grans són desplaçades el just perquè no quedin a sobre del <i>guèiser</i> però continuïn adjacents).</p>",
+    "<p>Aquest moviment no provoca atacs d'oportunitat i no compta per al moviment normal de la criatura.</p>",
+    "<p>A més, el <i>guèiser</i> esquitxa aigua bullent en una emanació hemisfèrica al voltant de la seva casella. El radi d'aquesta emanació és igual a la meitat de l'alçada del <i>guèiser</i> (per exemple, un <i>guèiser</i> de 50 peus té una emanació de 25 peus de radi). Qualsevol criatura dins d'aquesta àrea, tu inclòs, pateix 1d6 punts de dany de foc cada assalt mentre li cauen al damunt gotes d'aigua bullent.</p>",
+    "<p>Pots decidir fer un <i>guèiser</i> més petit del que permet el teu nivell si una obstrucció impedeix que arribi a la seva alçada màxima, o si simplement vols crear una ruixada d'aigua bullent més reduïda que la que crearia un conjur de <i>guèiser</i> a alçada completa.</p>"
+  ]
+}

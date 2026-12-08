@@ -1,0 +1,38 @@
+{
+  "s": "vent-xiuxiuejant",
+  "n": "Vent xiuxiuejant",
+  "e": "Whispering Wind",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "1 milla/nivell",
+    "objectiu": [
+      "Àrea",
+      "expansió de 10 peus de radi"
+    ],
+    "durada": "com a màxim 1 hora/nivell o fins que es descarregui (s'arriba a la destinació)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "wind 1",
+    "Elemental School": "air 2, wood 2"
+  },
+  "desc": [
+    "<p>Envies un missatge o un so amb el vent cap a un lloc designat. El <i>vent xiuxiuejant</i> viatja a una ubicació concreta dins de l'abast que et sigui familiar, sempre que pugui trobar el camí fins al lloc. Un <i>vent xiuxiuejant</i> és tan suau i passa tan desapercebut com un zèfir fins que arriba al lloc. Llavors lliura el seu missatge o altre so en un xiuxiueig. Tingues en compte que el missatge es lliura tant si hi ha algú present per sentir-lo com si no. Després el vent es dissipa.</p>",
+    "<p>Pots preparar el conjur perquè porti un missatge de no més de 25 paraules, fer que el conjur lliuri altres sons durant 1 assalt, o simplement fer que el <i>vent xiuxiuejant</i> sembli una feble agitació de l'aire. Igualment pots fer que el <i>vent xiuxiuejant</i> es mogui tan lentament com 1 milla per hora o tan ràpidament com 1 milla per 10 minuts.</p>",
+    "<p>Quan el conjur arriba al seu objectiu, remolineja i es queda al lloc fins que el missatge és lliurat. Igual que amb <i>boca màgica</i>, el <i>vent xiuxiuejant</i> no pot pronunciar components verbals, fer servir paraules d'ordre ni activar efectes màgics.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "castigar",
+  "n": "Castigar",
+  "e": "Castigate",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "por",
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell o 1 assalt; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "judgment 2"
+  },
+  "desc": [
+    "<p>Obligues l'objectiu a implorar perdó. Si falla la salvació, l'objectiu s'arrauleix de por. Si la supera, queda esporuguit durant 1 assalt. Cada assalt, en el seu torn, un subjecte arraulit pot intentar una nova salvació per posar fi a l'efecte. Una criatura que adora el mateix déu que tu pateix un penalitzador de -2 a la seva tirada de salvació.</p>"
+  ]
+}

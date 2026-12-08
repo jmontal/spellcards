@@ -1,0 +1,28 @@
+{
+  "s": "foc-del-judici",
+  "n": "Foc del judici",
+  "e": "Fire of Judgment",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "especial; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Després de llançar aquest conjur, la propera criatura que ataquis amb la teva habilitat de classe de càstig del mal queda engolida per flames d'energia positiva. A l'inici del seu torn, l'objectiu rep 1d6 punts de dany, i rep 1d6 punts de dany addicionals cada cop que ataca una criatura que no siguis tu. Si la criatura és un foraner amb el subtipus malvat, un drac d'alineament malvat o un mort viu, aquest dany augmenta a 1d10. Amb una tirada de salvació reeixida, una criatura és afectada per aquest conjur només durant 1 assalt. Aquest dany és de naturalesa divina i supera qualsevol RD que tingui la criatura.</p>"
+  ]
+}

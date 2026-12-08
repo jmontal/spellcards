@@ -1,0 +1,30 @@
+{
+  "s": "llibertat",
+  "n": "Llibertat",
+  "e": "Freedom",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells) o vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "liberation 9"
+  },
+  "desc": [
+    "<p>El subjecte queda alliberat dels conjurs i efectes que restringeixen el moviment, incloent-hi <i>lligam</i>, <i>enredar</i>, la presa, <i>empresonament</i>, <i>laberint</i>, la paràlisi, la petrificació, la immobilització, <i>son</i>, <i>alentir</i>, l'atordiment, <i>estasi temporal</i> i <i>teranyina</i>. Per alliberar una criatura de l'<i>empresonament</i> o del <i>laberint</i>, n'has de saber el nom i els antecedents, i has de llançar aquest conjur al lloc on va ser sepultada o desterrada al laberint.</p>"
+  ]
+}

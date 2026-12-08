@@ -1,0 +1,33 @@
+{
+  "s": "guardia-de-la-fe",
+  "n": "Guardià de la fe",
+  "e": "Guardian of Faith",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "see text"
+  ],
+  "f": "acg",
+  "v": {
+    "paladin": 4,
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pergamí amb un text sagrat escrit)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un aliat"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu guanya el benefici d'<i>escut de la fe</i> i del que triïs entre <i>protecció contra el caos</i>, <i>contra el mal</i>, <i>contra el bé</i> o <i>contra la llei</i>. Com a acció de moviment, l'objectiu pot transferir aquest conjur a un aliat tocat, que passa a ser el nou objectiu del conjur.</p>",
+    "<p>El descriptor d'alineament d'aquest conjur coincideix amb el descriptor d'alineament del conjur de protecció que has triat en llançar-lo. Per exemple, concedir a l'objectiu <i>protecció contra el mal</i> dóna a aquest conjur el descriptor bo.</p>"
+  ]
+}

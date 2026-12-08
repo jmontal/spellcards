@@ -1,0 +1,31 @@
+{
+  "s": "superar-l-afliccio",
+  "n": "Superar l'aflicció",
+  "e": "Surmount Affliction",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Superes temporalment una condició perjudicial. Això no posa fi a l'efecte que causa la condició; només en suspèn els efectes mentre dura el conjur. Pots superar qualsevol de les condicions següents: cec, confús, estabornit, enlluernat, sord, fatigat, espantat, paralitzat, esporuguit o indisposat.</p>"
+  ]
+}

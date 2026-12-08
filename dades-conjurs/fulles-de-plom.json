@@ -1,0 +1,32 @@
+{
+  "s": "fulles-de-plom",
+  "n": "Fulles de plom",
+  "e": "Lead Blades",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "contacte"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "metal 1"
+  },
+  "desc": [
+    "<p><i>Fulles de plom</i> augmenta l'impuls i la densitat de les teves armes cos a cos just quan colpegen un enemic. Totes les armes cos a cos que portis quan es llança el conjur causen dany com si fossin d'una categoria de mida més gran del que són realment. Per exemple, una espasa llarga Mitjana causa normalment 1d8 punts de dany, però en causaria 2d6 si es beneficiés de <i>fulles de plom</i> (vegeu la taula següent). Només tu et pots beneficiar d'aquest conjur. Si qualsevol altra persona fa servir una de les teves armes per atacar, causa el dany normal per a la seva mida.</p>",
+    "<table><caption>Taula: conversió del dany d'arma segons la mida</caption><thead><tr><th>Dany d'arma Menut</th><th>Dany d'arma Petit</th><th>Dany d'arma Mitjà</th><th>Dany d'arma Gran</th><th>Dany d'arma Enorme</th></tr></thead><tbody><tr><td>—</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td></tr><tr><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td></tr><tr><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td></tr><tr><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td></tr><tr><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>3d6</td></tr><tr><td>1d6</td><td>1d8</td><td>1d10</td><td>2d8</td><td>3d8</td></tr><tr><td>1d8</td><td>1d10</td><td>1d12</td><td>3d6</td><td>4d6</td></tr><tr><td>1d4</td><td>1d6</td><td>2d4</td><td>2d6</td><td>3d6</td></tr><tr><td>1d8</td><td>1d10</td><td>2d6</td><td>3d6</td><td>4d6</td></tr><tr><td>1d10</td><td>2d6</td><td>2d8</td><td>3d8</td><td>4d8</td></tr><tr><td>2d6</td><td>2d8</td><td>2d10</td><td>4d8</td><td>6d8</td></tr></tbody></table>"
+  ]
+}

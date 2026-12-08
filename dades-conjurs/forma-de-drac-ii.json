@@ -1,0 +1,28 @@
+{
+  "s": "forma-de-drac-ii",
+  "n": "Forma de drac II",
+  "e": "Form of the Dragon II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata del tipus de drac que penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "vegeu més avall",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de drac I</i>, excepte que també et permet adoptar la forma d'un drac cromàtic o metàl·lic Gran. Obtens les habilitats següents: un bonificador de mida de +6 a la Força, un bonificador de mida de +4 a la Constitució, un bonificador d'armadura natural de +6, vol 90 peus (pobra), visió en la foscor 60 peus, una arma de buf, RD 5/màgia i resistència a un element. També obtens una mossegada (2d6), dues urpes (1d8), dos atacs d'ala (1d6) i un atac de cop de cua (1d8). Només pots fer servir l'arma de buf dues vegades per cada llançament d'aquest conjur, i has d'esperar 1d4 assalts entre cada ús. Totes les armes de buf causen 8d8 punts de dany i permeten una tirada de salvació de Reflexos per reduir el dany a la meitat. Les armes de buf en línia augmenten a línies de 80 peus i les de con augmenten a cons de 40 peus.</p>"
+  ]
+}

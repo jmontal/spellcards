@@ -1,0 +1,36 @@
+{
+  "s": "festi-d-herois",
+  "n": "Festí d'herois",
+  "e": "Heroes’ Feast",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "skald": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "festí per a una criatura/nivell"
+    ],
+    "durada": "1 hora més 12 hores; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "community 6",
+    "Subdomain": "resolve 6, revelry 6"
+  },
+  "desc": [
+    "<p>Fas aparèixer un gran festí, amb una taula magnífica, cadires, vaixella, menjar i beguda. El festí triga 1 hora a consumir-se, i els efectes beneficiosos no comencen fins que ha passat aquesta hora. Cada criatura que participa en el festí queda curada de tota malaltia i nàusea, rep els beneficis de <i>neutralitzar verí</i> i d'<i>eliminar malaltia</i>, i guanya 1d8 punts de vida temporals + 1 punt per cada dos nivells de llançador (màxim +10) després de beure la beguda semblant al nèctar que forma part del festí. El menjar ambrosíac concedeix a cada criatura que en pren un bonificador de moral de +1 a les tirades d'atac i a les salvacions de Voluntat i un bonificador de moral de +4 a les tirades de salvació contra verí i efectes de por durant 12 hores.</p>",
+    "<p>Si el festí s'interromp per qualsevol motiu, el conjur es malmet i tots els seus efectes queden anul·lats.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "riu-de-vent",
+  "n": "Riu de vent",
+  "e": "River of Wind",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 4,
+    "druid": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "120 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 120 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "air 4, wood 4",
+    "Mystery": "wind 4"
+  },
+  "desc": [
+    "<p>Invocant el poder de la tempesta, dirigeixes un corrent de vents violents allà on vols. Aquest conjur crea una línia de vent de 5 peus de diàmetre; la direcció del vent s'allunya de la teva posició quan llances el conjur i es manté constant en aquesta direcció mentre dura el conjur. Les criatures atrapades en un <i>riu de vent</i> reben 4d6 de dany no letal i cauen a terra. Una tirada de salvació de Fortalesa reeixida redueix el dany a la meitat i evita caure a terra.</p>",
+    "<p>Una criatura que comença el seu torn totalment o parcialment dins d'un <i>riu de vent</i> ha de fer una tirada de salvació de Fortalesa o ser empesa 20 peus en la direcció del flux del vent, rebre 2d6 de dany no letal i caure a terra; si supera la tirada de salvació de Fortalesa, la criatura només rep 1d6 de dany no letal. Les criatures sota l'efecte de <i>llibertat de moviment</i> i les criatures amb el subtipus aire no queden afectades per un <i>riu de vent</i>.</p>"
+  ]
+}

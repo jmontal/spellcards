@@ -1,0 +1,39 @@
+{
+  "s": "entrenament-animal-amb-proposit",
+  "n": "Entrenament animal amb propòsit",
+  "e": "Animal Purpose Training",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "witch": 1,
+    "antipaladin": 1,
+    "druid": 2,
+    "paladin": 1,
+    "ranger": 1,
+    "inquisitor": 1,
+    "bard": 2,
+    "shaman": 2,
+    "hunter": 1,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un tros de tela negra)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal indiferent o amistós"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Inculques a l'animal objectiu un propòsit general (vegeu l'habilitat Animals), que pot ser qualsevol propòsit tret de l'entrenament de combat (lluita, vigilància, treball pesat, caça, espectacle o muntura). Aquest propòsit substitueix el propòsit entrenat anterior de l'animal i qualsevol truc que conegui. Quan el conjur s'acaba, l'animal torna al seu propòsit entrenat anterior i als trucs que coneixia.</p>"
+  ]
+}

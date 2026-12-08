@@ -1,0 +1,32 @@
+{
+  "s": "canco-de-discordia",
+  "n": "Cançó de discòrdia",
+  "e": "Song of Discord",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures dins d'una expansió de 20 peus de radi"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que els qui són dins de l'àrea es tornin els uns contra els altres en comptes d'atacar els seus enemics. Cada criatura afectada té un 50% de probabilitat d'atacar l'objectiu més proper a cada assalt. (Tira per determinar el comportament de cada criatura a cada assalt, al començament del seu torn.) Una criatura que no ataqui el veí més proper és lliure d'actuar amb normalitat durant aquell assalt. Les criatures obligades per una <i>cançó de discòrdia</i> a atacar els seus companys fan servir tots els mètodes de què disposen, triant els seus conjurs més mortals i les tàctiques de combat més avantatjoses. Això sí, no fan mal als objectius que han caigut inconscients.</p>"
+  ]
+}

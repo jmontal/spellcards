@@ -1,0 +1,36 @@
+{
+  "s": "epidemia",
+  "n": "Epidèmia",
+  "e": "Epidemic",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia",
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 6,
+    "druid": 6,
+    "sorcerer/wizard": 7,
+    "witch": 6,
+    "hunter": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu contrau una de les malalties següents: ceguesa, pesta bubònica, febre del cacareig, febre de la porqueria, lepra, foc mental, dolor roig, tremolors o perdició llefiscosa (Llibre bàsic 557), com amb el conjur <i>contagi</i>. Tanmateix, la malaltia és altament contagiosa, i qualsevol criatura que toqui l'objectiu infectat, sigui tocada per l'objectiu o passi més d'una hora en un espai tancat amb ell ha de fer una tirada de salvació contra la CD normal de la malaltia (no la CD del conjur) o contraurà la malaltia. Si l'objectiu inicial venç la malaltia fent el nombre necessari de tirades de salvació, continua sent portador de la malaltia durant un període igual a la freqüència de la malaltia, i durant aquest temps pot continuar infectant d'altres criatures.</p>"
+  ]
+}

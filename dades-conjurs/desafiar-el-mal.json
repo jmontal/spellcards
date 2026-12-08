@@ -1,0 +1,30 @@
+{
+  "s": "desafiar-el-mal",
+  "n": "Desafiar el mal",
+  "e": "Challenge Evil",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura malvada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Reptes una criatura malvada a plantar-te cara o patir les conseqüències. Obtens un bonificador sagrat de +2 a tots els atacs cos a cos contra el subjecte del conjur. Al final del seu torn, si l'objectiu no t'ha fet almenys un atac, queda indisposat. Si t'allunyes de l'objectiu, el conjur s'acaba.</p>"
+  ]
+}

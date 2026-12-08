@@ -1,0 +1,32 @@
+{
+  "s": "arma-de-gel-profa",
+  "n": "Arma de gel profà",
+  "e": "Unholy Ice Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred",
+    "malvat",
+    "aigua"
+  ],
+  "f": "acg",
+  "v": {
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S, M (un flascó d'aigua profana o 5 lliures de plata en pols valorades en 25 mo)",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>arma de gel sagrat</i>, tret que l'arma està feta d'aigua profana congelada i, en lloc d'això, causa dany addicional a les criatures que són vulnerables a l'aigua profana.</p>"
+  ]
+}

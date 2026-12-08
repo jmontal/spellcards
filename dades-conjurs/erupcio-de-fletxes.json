@@ -1,0 +1,30 @@
+{
+  "s": "erupcio-de-fletxes",
+  "n": "Erupció de fletxes",
+  "e": "Arrow Eruption",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una fletxa o un virot de ballesta)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees duplicats exactes de la fletxa o el virot de ballesta amb què vas matar una criatura l'assalt anterior i en llances un contra les criatures enemigues que hi hagi dins d'un radi de 30 peus del cadàver. Pots triar com a objectiu una criatura per nivell de llançador (màxim 15) dins de l'abast de l'explosió, i has de fer una sola tirada d'atac i aplicar-la a cada fletxa. Aquestes fletxes duplicades posseeixen totes les propietats màgiques intrínseques de la fletxa que va matar la criatura original, així com les que li va transmetre el teu arc. També gaudeixen de tot el benefici de qualsevol bonificador o modificador que hagis aplicat a l'atac procedent d'altres objectes màgics, dots i aptituds de classe o racials. Tanmateix, aquest conjur no pot reproduir cap conjur ni altres efectes màgics d'ús limitat que haguessis fet servir per potenciar aquell atac concret. Això inclou efectes com el conjur <i>cop encertat</i>, així com qualsevol conjur d'àrea que haguessis col·locat a la fletxa mitjançant l'aptitud de classe d'imbuir fletxa de l'arquer arcà.</p>"
+  ]
+}

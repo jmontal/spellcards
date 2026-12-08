@@ -1,0 +1,28 @@
+{
+  "s": "restaurar-eidolon",
+  "n": "Restaurar eidolon",
+  "e": "Restore Eidolon",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "um",
+  "v": {
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (pols de diamant valorada en 100 mo o 1.000 mo, vegeu el text)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "eidolon tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>restauració</i>, excepte que només afecta un eidolon.</p>"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "s": "arma-magica",
+  "n": "Arma màgica",
+  "e": "Magic Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "paladin": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Domain": "war 1",
+    "Elemental School": "metal 1"
+  },
+  "desc": [
+    "<p><i>Arma màgica</i> dona a una arma un bonificador de millora de +1 a les tirades d'atac i de dany. Un bonificador de millora no s'acumula amb el bonificador de +1 a les tirades d'atac d'una arma d'obra mestra.</p>",
+    "<p>No pots llançar aquest conjur sobre una arma natural, com un cop sense armes (per a això, vegeu <i>ullal màgic</i>). El cop sense armes d'un monjo es considera una arma, i per tant aquest conjur la pot millorar.</p>"
+  ]
+}

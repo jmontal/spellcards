@@ -1,0 +1,28 @@
+{
+  "s": "castell-del-rei",
+  "n": "Castell del rei",
+  "e": "King’s Castle",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet intercanviar el lloc amb un aliat. Quan llances aquest conjur, tria un únic aliat dins de l'abast. Et <i>teleportes</i> a l'espai del teu aliat mentre que el teu aliat es teleporta al teu espai anterior.</p>"
+  ]
+}

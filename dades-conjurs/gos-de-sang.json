@@ -1,0 +1,32 @@
+{
+  "s": "gos-de-sang",
+  "n": "Gos de sang",
+  "e": "Bloodhound",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "inquisitor": 2,
+    "ranger": 2,
+    "hunter": 2,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de sang i una pessigada de canyella)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Obtens la qualitat especial olfacte, incloent-hi la capacitat de seguir rastres per l'olor. Reps un bonificador de competència de +8 a les proves de Percepció que impliquin l'olfacte i un bonificador de competència de +4 a les proves de Supervivència per seguir rastres fent servir l'olfacte. Pateixes un penalitzador de -4 a les tirades de salvació contra efectes relacionats amb les olors, com l'aptitud de pudor i <i>núvol pudent</i>. Una criatura sota els efectes de <i>gos de sang</i> pot detectar verí per l'olor amb una prova de Percepció de CD 20.</p>"
+  ]
+}

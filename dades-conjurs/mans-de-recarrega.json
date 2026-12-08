@@ -1,0 +1,31 @@
+{
+  "s": "mans-de-recarrega",
+  "n": "Mans de recàrrega",
+  "e": "Reloading Hands",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "magus": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma de projectils tocada"
+    ],
+    "durada": "1 assalt/nivell de llançador (D)",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un cop per assalt, unes mans fantasma carreguen una sola arma a distància o arma de foc amb munició conjurada. Aquesta munició compta com a màgica per superar la reducció de dany i per atacar criatures incorpòries, però és l'estàndard del seu tipus (una bala normal, o perdigons i pólvora negra en el cas de les armes de foc). La munició conjurada deixa d'existir 1 assalt després de ser treta de l'arma, o al final de la durada, el que passi primer.</p>"
+  ]
+}

@@ -14,6 +14,9 @@
       --primary: #2563eb;
       --primary-hover: #1d4ed8;
       --negre-trencat: #3f3f46;
+      --carta-ample: 6.3cm;
+      --carta-alt: 8.8cm;
+      --marge-blanc-carta: 0.15cm;
       --escala-carta: 1.42;
       --gruix-vora-escola: 2.5px;
     }
@@ -191,7 +194,7 @@
     .preview-tapa-marc {
       position: relative;
       width: 112px;
-      height: calc(112px * 8.5 / 6);
+      height: calc(112px * 8.8 / 6.3);
       border-radius: 6px;
       border: 2px solid #1c1917;
       background: #231f1e;
@@ -418,7 +421,7 @@
     .ok { color: #15803d; }
     .error { color: #b91c1c; }
 
-    /* Graella de cartes (proporció exacta 6cm × 8.5cm) */
+    /* Graella de cartes (63 × 88 mm amb 1,5 mm de marge blanc exterior) */
     .graella-cartes {
       display: flex;
       flex-wrap: wrap;
@@ -447,8 +450,8 @@
 
       .carta-unitat {
         position: relative;
-        width: calc(6cm * var(--escala-carta));
-        height: calc(8.5cm * var(--escala-carta));
+        width: calc(var(--carta-ample) * var(--escala-carta));
+        height: calc(var(--carta-alt) * var(--escala-carta));
         cursor: pointer;
         perspective: 1200px;
       }
@@ -461,8 +464,8 @@
 
       .carta-unitat-interior {
         position: relative;
-        width: 6cm;
-        height: 8.5cm;
+        width: var(--carta-ample);
+        height: var(--carta-alt);
         transform-style: preserve-3d;
         transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
       }
@@ -472,15 +475,19 @@
       }
 
       .carta-unitat:hover .carta {
-        box-shadow: 0 8px 18px rgba(15, 23, 42, 0.16);
+        border-color: #475569;
+      }
+
+      .carta-unitat:hover .marc-interior-carta {
+        box-shadow: 0 6px 14px rgba(15, 23, 42, 0.14);
       }
 
       .carta-unitat-interior > .carta {
         position: absolute;
         top: 0;
         left: 0;
-        width: 6cm;
-        height: 8.5cm;
+        width: var(--carta-ample);
+        height: var(--carta-alt);
         backface-visibility: hidden;
         -webkit-backface-visibility: hidden;
       }
@@ -494,32 +501,66 @@
         display: flex;
         transform: rotateY(180deg);
       }
+
+      /* Vora grisa i fons de marge destacats a la vista web per veure bé el marge blanc de 1,5 mm */
+      .carta {
+        border: 1.5px solid #64748b;
+        background: #e2e8f0;
+        box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12);
+      }
+
+      .carta-tapa-llibre {
+        background: #e2e8f0;
+      }
     }
 
+    /* Contenidor exterior de 63 × 88 mm amb marge blanc de 1,5 mm a tot el voltant */
     .carta {
       --color-escola: #3f3f46;
       position: relative;
       box-sizing: border-box;
-      width: 6cm;
-      height: 8.5cm;
+      width: var(--carta-ample);
+      height: var(--carta-alt);
       overflow: hidden;
-      background: var(--card-bg);
-      border: var(--gruix-vora-escola) solid var(--color-escola);
-      border-radius: 7px;
-      padding: 0.38rem 0.45rem;
+      background: #ffffff;
+      border: none;
+      border-radius: 0;
+      padding: var(--marge-blanc-carta);
       display: flex;
       flex-direction: column;
-      gap: 0.24rem;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
-    /* Portada i contraportada (SVG extern) */
+    /* Marc interior on va la vora de color de l'escola (1,5 mm cap a dins) */
+    .marc-interior-carta {
+      box-sizing: border-box;
+      width: 100%;
+      height: 100%;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+      background: var(--card-bg);
+      border: var(--gruix-vora-escola) solid var(--color-escola);
+      border-radius: 6px;
+      padding: 0.26rem 0.34rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    /* Portada i contraportada (SVG extern dins el marge blanc exterior) */
     .carta-tapa-llibre {
       --color-escola: #292524;
+      padding: var(--marge-blanc-carta);
+      background: #ffffff;
+    }
+
+    .carta-tapa-llibre .marc-interior-carta {
       padding: 0;
       border-color: #1c1917;
       background: #231f1e;
+      position: relative;
     }
 
     .tapa-imatge-svg {
@@ -531,9 +572,9 @@
 
     .tapa-etiqueta-inferior {
       position: absolute;
-      bottom: 0.78rem;
-      left: 0.55rem;
-      right: 0.55rem;
+      bottom: 0.72rem;
+      left: 0.45rem;
+      right: 0.45rem;
       text-align: center;
       pointer-events: none;
       z-index: 2;
@@ -742,20 +783,20 @@
       overflow-wrap: anywhere;
     }
 
-    .carta-revers-tapa-interior {
+    .carta-revers-tapa-interior .marc-interior-carta {
       border-style: solid;
       border-color: #292524;
       justify-content: space-between;
       align-items: center;
       text-align: center;
-      padding: 0.52rem 0.42rem 0.36rem;
+      padding: 0.42rem 0.34rem 0.3rem;
       background: #ffffff;
     }
 
     /* Ajustos de capçalera per a la contraportada de conjurs diaris sobre fons net */
     .carta-revers-conjurs-diaris .revers-tapa-contingut {
       gap: 0.24rem;
-      padding-top: 0.1rem;
+      padding-top: 0.08rem;
     }
 
     .carta-revers-conjurs-diaris .revers-tapa-capcalera {
@@ -973,12 +1014,12 @@
       overflow-wrap: anywhere;
     }
 
-    .carta-revers {
+    .carta-revers .marc-interior-carta {
       border-style: dashed;
       gap: 0.16rem;
     }
 
-    .carta-revers-logo {
+    .carta-revers-logo .marc-interior-carta {
       border-style: solid;
       justify-content: center;
       align-items: center;
@@ -1026,21 +1067,21 @@
       align-items: flex-start;
       gap: 0.28rem;
       border-bottom: 1.5px solid var(--color-escola);
-      padding-bottom: 0.25rem;
+      padding-bottom: 0.22rem;
       flex-shrink: 0;
       width: 100%;
     }
 
     .carta-revers:not(.carta-revers-logo) .carta-capcalera {
       border-bottom-width: 1px;
-      padding-bottom: 0.16rem;
+      padding-bottom: 0.15rem;
       gap: 0.22rem;
     }
 
     .carta-titol-bloc {
       display: flex;
       align-items: flex-start;
-      gap: 0.3rem;
+      gap: 0.28rem;
       flex: 1;
       min-width: 0;
     }
@@ -1051,52 +1092,51 @@
     }
 
     .icona-escola-gran {
-      width: 26px;
-      height: 26px;
+      width: 25px;
+      height: 25px;
       object-fit: contain;
       flex-shrink: 0;
-      margin-top: 0.04rem;
+      margin-top: 0.03rem;
     }
 
     .carta-revers:not(.carta-revers-logo) .icona-escola-gran {
-      width: 19px;
-      height: 19px;
+      width: 18px;
+      height: 18px;
       margin-top: 0.02rem;
     }
 
     .carta-titol {
       margin: 0;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       line-height: 1.12;
       overflow-wrap: anywhere;
     }
 
     .carta-revers:not(.carta-revers-logo) .carta-titol {
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       line-height: 1.08;
     }
 
     .carta-subtitol {
-      font-size: 0.62rem;
+      font-size: 0.6rem;
       color: var(--muted);
       font-style: italic;
       overflow-wrap: anywhere;
       line-height: 1.1;
-      margin-top: 0.06rem;
+      margin-top: 0.05rem;
     }
 
     .carta-revers:not(.carta-revers-logo) .carta-subtitol {
-      font-size: 0.5rem;
+      font-size: 0.49rem;
       line-height: 1.05;
       margin-top: 0.03rem;
     }
 
     .carta-nivell {
-      background: var(--negre-trencat);
-      color: #f4f4f5;
-      padding: 0.16rem 0.28rem;
+      color: var(--negre-trencat);
+      padding: 0.15rem 0.26rem;
       border-radius: 4px;
-      max-width: 68px;
+      max-width: 66px;
       white-space: normal;
       overflow-wrap: anywhere;
       text-transform: uppercase;
@@ -1105,20 +1145,19 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 0.04rem;
+      gap: 0.03rem;
     }
 
     .carta-revers:not(.carta-revers-logo) .carta-nivell {
-      padding: 0.11rem 0.22rem;
-      max-width: 60px;
+      padding: 0.1rem 0.2rem;
+      max-width: 58px;
       gap: 0.02rem;
     }
 
     .carta-nivell-classe {
-      font-size: 0.46rem;
+      font-size: 0.45rem;
       font-weight: 600;
       line-height: 1.05;
-      color: #e4e4e7;
       letter-spacing: 0.01em;
     }
 
@@ -1128,23 +1167,22 @@
     }
 
     .carta-nivell-valor {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 800;
       line-height: 1.05;
-      color: #fafafa;
     }
 
     .carta-revers:not(.carta-revers-logo) .carta-nivell-valor {
-      font-size: 0.64rem;
+      font-size: 0.62rem;
       line-height: 1.02;
     }
 
     .carta-meta {
-      font-size: 0.6rem;
+      font-size: 0.59rem;
       line-height: 1.15;
       color: #334155;
       background: rgba(248, 250, 252, 0.88);
-      padding: 0.18rem 0.32rem;
+      padding: 0.16rem 0.3rem;
       border-radius: 4px;
       border: 1px solid color-mix(in srgb, var(--color-escola) 35%, #e2e8f0);
       flex-shrink: 0;
@@ -1153,11 +1191,11 @@
     .carta-camps {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0.06rem;
-      font-size: 0.58rem;
-      line-height: 1.15;
+      gap: 0.05rem;
+      font-size: 0.57rem;
+      line-height: 1.14;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 0.22rem;
+      padding-bottom: 0.18rem;
       flex-shrink: 0;
     }
 
@@ -1166,8 +1204,8 @@
     }
 
     .carta-descripcio {
-      --desc-font: 0.58rem;
-      --desc-lh: 1.22;
+      --desc-font: 0.57rem;
+      --desc-lh: 1.2;
       font-size: var(--desc-font);
       line-height: var(--desc-lh);
       flex: 1;
@@ -1177,7 +1215,7 @@
     }
 
     .carta-descripcio p {
-      margin: 0 0 0.18rem;
+      margin: 0 0 0.16rem;
     }
 
     .carta-descripcio p:last-child {
@@ -1188,40 +1226,40 @@
       width: 100%;
       border-collapse: collapse;
       font-size: calc(var(--desc-font) * 0.86);
-      margin: 0.18rem 0;
+      margin: 0.16rem 0;
       background: rgba(255, 255, 255, 0.82);
     }
 
     .carta-descripcio th,
     .carta-descripcio td {
       border: 1px solid #94a3b8;
-      padding: 0.07rem 0.12rem;
+      padding: 0.06rem 0.11rem;
       text-align: center;
     }
 
     .carta-descripcio caption {
       font-weight: 600;
-      margin-bottom: 0.08rem;
+      margin-bottom: 0.07rem;
       text-align: left;
       font-size: calc(var(--desc-font) * 0.9);
     }
 
     .indicador-continuacio {
       align-self: flex-end;
-      font-size: 0.65rem;
+      font-size: 0.64rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       line-height: 1;
       color: var(--color-escola);
-      margin-top: -0.06rem;
+      margin-top: -0.05rem;
       flex-shrink: 0;
     }
 
     .carta-peu {
       margin-top: auto;
-      padding-top: 0.18rem;
+      padding-top: 0.16rem;
       border-top: 1px dashed #cbd5e1;
-      font-size: 0.52rem;
+      font-size: 0.51rem;
       line-height: 1.1;
       color: var(--muted);
       display: flex;
@@ -1238,14 +1276,14 @@
     }
 
     .carta-buida {
-      border: 1px dashed #cbd5e1;
+      border: none;
       background: transparent;
     }
 
-    /* Estils específics per imprimir */
+    /* Estils específics per imprimir (cartes juntes i marques als marges exteriors) */
     @page {
       size: A4 portrait;
-      margin: 0.6cm;
+      margin: 0.75cm;
     }
 
     @media print {
@@ -1266,6 +1304,11 @@
       }
 
       .bloc-impressio {
+        position: relative;
+        width: calc(var(--carta-ample) * 3);
+        height: calc(var(--carta-alt) * 3);
+        margin: 0.55cm auto 0;
+        overflow: visible;
         break-inside: avoid;
         page-break-inside: avoid;
       }
@@ -1275,54 +1318,53 @@
         break-before: page;
       }
 
+      .svg-marques-tall {
+        position: absolute;
+        top: -0.45cm;
+        left: -0.45cm;
+        width: calc(var(--carta-ample) * 3 + 0.9cm);
+        height: calc(var(--carta-alt) * 3 + 0.9cm);
+        pointer-events: none;
+        z-index: 50;
+        overflow: visible;
+      }
+
       .fila-impressio {
         display: flex;
-        justify-content: center;
-        gap: 0.25cm;
-        margin-bottom: 0.22cm;
+        justify-content: flex-start;
+        gap: 0;
+        margin-bottom: 0;
         break-inside: avoid;
         page-break-inside: avoid;
       }
 
-      .fila-impressio:last-child {
-        margin-bottom: 0;
-      }
-
       .cella-impressio {
         position: relative;
-        width: 6cm;
-        height: 8.5cm;
-        flex: 0 0 6cm;
+        width: var(--carta-ample);
+        height: var(--carta-alt);
+        flex: 0 0 var(--carta-ample);
         box-sizing: border-box;
       }
-
-      /* Guies de tall discretes a les cantonades */
-      .guia-tall {
-        position: absolute;
-        width: 0.22cm;
-        height: 0.22cm;
-        pointer-events: none;
-        z-index: 10;
-      }
-
-      .guia-tl { top: -0.08cm; left: -0.08cm; border-top: 0.5pt solid #64748b; border-left: 0.5pt solid #64748b; }
-      .guia-tr { top: -0.08cm; right: -0.08cm; border-top: 0.5pt solid #64748b; border-right: 0.5pt solid #64748b; }
-      .guia-bl { bottom: -0.08cm; left: -0.08cm; border-bottom: 0.5pt solid #64748b; border-left: 0.5pt solid #64748b; }
-      .guia-br { bottom: -0.08cm; right: -0.08cm; border-bottom: 0.5pt solid #64748b; border-right: 0.5pt solid #64748b; }
 
       .cella-impressio .carta {
         position: static;
         transform: none;
         backface-visibility: visible;
         -webkit-backface-visibility: visible;
-        width: 6cm;
-        height: 8.5cm;
+        width: var(--carta-ample);
+        height: var(--carta-alt);
+        background: #ffffff;
+        border: none;
         box-shadow: none;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
 
-      .cella-impressio .carta-revers:not(.carta-revers-logo):not(.carta-revers-tapa-interior) {
+      .cella-impressio .carta-buida {
+        border: 0.4pt dashed #e2e8f0;
+      }
+
+      .cella-impressio .carta-revers:not(.carta-revers-logo) .marc-interior-carta {
         border-style: dashed;
       }
     }
@@ -1585,6 +1627,7 @@ so-fantasmal</textarea>
   <script>
     const JSON_LOCAL_URL = "./dades-conjurs/index.json";
     const DETALL_CONJUR_BASE_URL = "./dades-conjurs/";
+
     const PORTADES_BASE_URL = "./assets/portades/";
     const ESCOLES_BASE_URL = "./assets/escoles/";
     const COLUMNES_PAGINA = 3;
@@ -1599,17 +1642,19 @@ so-fantasmal</textarea>
 
     // Nom base sense extensió: la portada és <id>.svg i la contraportada <id>_contra.svg
     const PORTADES_DISPONIBLES = [
+    { id: "abisme", nom: "Abisme" },
     { id: "alquimia", nom: "Alquímia i Laboratori" },
     { id: "bard", nom: "Bards i Escaldos" },
     { id: "naturalesa", nom: "Bosc i arrels druídiques" },
     { id: "arcana", nom: "Cercle arcà i estrelles" },
+    { id: "enrolats", nom: "Enrolats" },
     { id: "familiar_feli", nom: "Familiar felí i botànic" },
     { id: "llunes_runa", nom: "Fases lunars i runa" },
     { id: "abisme", nom: "Fosc / Astral Profund" },
     { id: "forja", nom: "Forja i runes marcials" },
     { id: "ametista_estel", nom: "Gemma morada i estel" },
-    { id: "grimori2", nom: "Grimori temps" },
-    { id: "grimori", nom: "Grimori ull arcà" },
+    { id: "grimori", nom: "Grimori" },
+    { id: "grimori2", nom: "Grimori 2" },
     { id: "icosaedre_ambre", nom: "Icosaedre ambre" },
     { id: "icosaedre_blau", nom: "Icosaedre blau reial" },
     { id: "icosaedre_carmi", nom: "Icosaedre carmí" },
@@ -1740,13 +1785,15 @@ so-fantasmal</textarea>
       sondeig.style.top = "0";
       sondeig.style.visibility = "hidden";
       sondeig.innerHTML = `
-        <div class="revers-tapa-contingut">
-          <div class="contraportada-contador">
-            <div class="contador-fila">
-              <span class="contador-etiqueta">Nivell 9:</span>
-              <div class="contador-dreta">
-                <div class="contador-caselles"></div>
-                <span class="contador-dc-valor">19</span>
+        <div class="marc-interior-carta">
+          <div class="revers-tapa-contingut">
+            <div class="contraportada-contador">
+              <div class="contador-fila">
+                <span class="contador-etiqueta">Nivell 9:</span>
+                <div class="contador-dreta">
+                  <div class="contador-caselles"></div>
+                  <span class="contador-dc-valor">19</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1976,7 +2023,6 @@ so-fantasmal</textarea>
     function renderitzarContadorContraportada(slotsPerNivell, bonusCaracteristica, contadorsAddicionals = []) {
       const files = [];
 
-      // 1a línia: Cantrips (nivell 0) amb indicador no consumible diferenciador i DC a la dreta
       if (slotsPerNivell[0] > 0) {
         const dcCantrip = calcularDC(0, bonusCaracteristica);
         const indicadors = Array.from({ length: slotsPerNivell[0] }, (_, idx) =>
@@ -1993,7 +2039,6 @@ so-fantasmal</textarea>
         `);
       }
 
-      // Línies per a cada nivell de 1 a 9 amb checkbox per a cada conjur disponible i DC a la dreta
       for (let nivell = 1; nivell <= 9; nivell++) {
         const quantitat = slotsPerNivell[nivell] || 0;
         if (quantitat > 0) {
@@ -2287,20 +2332,24 @@ so-fantasmal</textarea>
       const front = document.createElement("article");
       front.className = "carta carta-front carta-tapa-llibre";
       front.innerHTML = `
-        <img src="${escaparHTML(portadaUrl)}" alt="Portada (${escaparHTML(classeVisible)})" class="tapa-imatge-svg" />
-        <div class="tapa-etiqueta-inferior">
-          <div class="tapa-classe-sola">${escaparHTML(classeVisible)}</div>
+        <div class="marc-interior-carta">
+          <img src="${escaparHTML(portadaUrl)}" alt="Portada (${escaparHTML(classeVisible)})" class="tapa-imatge-svg" />
+          <div class="tapa-etiqueta-inferior">
+            <div class="tapa-classe-sola">${escaparHTML(classeVisible)}</div>
+          </div>
         </div>
       `;
 
       const revers = document.createElement("article");
       revers.className = "carta carta-revers carta-revers-tapa-interior";
       revers.innerHTML = `
-        <div class="revers-tapa-contingut">
-          <div class="llegenda-inferior-tapa">
-            ${renderitzarLlegendaDC()}
-            ${renderitzarLlegendaEscoles()}
-            ${renderitzarLlegendaComponents()}
+        <div class="marc-interior-carta">
+          <div class="revers-tapa-contingut">
+            <div class="llegenda-inferior-tapa">
+              ${renderitzarLlegendaDC()}
+              ${renderitzarLlegendaEscoles()}
+              ${renderitzarLlegendaComponents()}
+            </div>
           </div>
         </div>
       `;
@@ -2327,20 +2376,24 @@ so-fantasmal</textarea>
       const front = document.createElement("article");
       front.className = "carta carta-front carta-tapa-llibre";
       front.innerHTML = `
-        <img src="${escaparHTML(contraUrl)}" alt="Contraportada" class="tapa-imatge-svg" />
+        <div class="marc-interior-carta">
+          <img src="${escaparHTML(contraUrl)}" alt="Contraportada" class="tapa-imatge-svg" />
+        </div>
       `;
 
       const revers = document.createElement("article");
       revers.className = "carta carta-revers carta-revers-tapa-interior carta-revers-conjurs-diaris";
       revers.innerHTML = `
-        <div class="revers-tapa-contingut">
-          ${(propietariNet || nivellClasseNet) ? `
-            <div class="revers-tapa-capcalera">
-              ${propietariNet ? `<div class="revers-tapa-propietari">${escaparHTML(propietariNet)}</div>` : ""}
-              ${nivellClasseNet ? `<div class="revers-tapa-nivell-classe">${escaparHTML(nivellClasseNet)}</div>` : ""}
-            </div>
-          ` : ""}
-          ${renderitzarContadorContraportada(slotsPerNivell, bonusCaracteristica, contadorsAddicionals)}
+        <div class="marc-interior-carta">
+          <div class="revers-tapa-contingut">
+            ${(propietariNet || nivellClasseNet) ? `
+              <div class="revers-tapa-capcalera">
+                ${propietariNet ? `<div class="revers-tapa-propietari">${escaparHTML(propietariNet)}</div>` : ""}
+                ${nivellClasseNet ? `<div class="revers-tapa-nivell-classe">${escaparHTML(nivellClasseNet)}</div>` : ""}
+              </div>
+            ` : ""}
+            ${renderitzarContadorContraportada(slotsPerNivell, bonusCaracteristica, contadorsAddicionals)}
+          </div>
         </div>
       `;
 
@@ -2358,38 +2411,40 @@ so-fantasmal</textarea>
       article.style.setProperty("--color-escola", colorEscola);
 
       article.innerHTML = `
-        <header class="carta-capcalera">
-          <div class="carta-titol-bloc">
-            ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
-            <div class="carta-titol-text">
-              <h2 class="carta-titol">${escaparHTML(nom)}</h2>
-              ${nomAngles ? `<div class="carta-subtitol">${escaparHTML(nomAngles)}</div>` : ""}
+        <div class="marc-interior-carta">
+          <header class="carta-capcalera">
+            <div class="carta-titol-bloc">
+              ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
+              <div class="carta-titol-text">
+                <h2 class="carta-titol">${escaparHTML(nom)}</h2>
+                ${nomAngles ? `<div class="carta-subtitol">${escaparHTML(nomAngles)}</div>` : ""}
+              </div>
             </div>
+            <span class="carta-nivell">
+              <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
+              <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
+            </span>
+          </header>
+
+          ${liniaEscola ? `<div class="carta-meta">${escaparHTML(liniaEscola)}</div>` : ""}
+
+          <div class="carta-camps">
+            ${meta.c.temps ? `<div><strong>Temps de llançament:</strong> ${escaparHTML(meta.c.temps)}</div>` : ""}
+            ${meta.c.components ? `<div><strong>Components:</strong> ${escaparHTML(meta.c.components)}</div>` : ""}
+            ${meta.c.abast ? `<div><strong>Abast:</strong> ${escaparHTML(meta.c.abast)}</div>` : ""}
+            ${objectiuText ? `<div><strong>Objectiu / Àrea:</strong> ${escaparHTML(objectiuText)}</div>` : ""}
+            ${meta.c.durada ? `<div><strong>Durada:</strong> ${escaparHTML(meta.c.durada)}</div>` : ""}
+            ${meta.c.tirada ? `<div><strong>Tirada de salvació:</strong> ${escaparHTML(meta.c.tirada)}</div>` : ""}
+            ${meta.c.resistencia ? `<div><strong>Resistència a la màgia:</strong> ${escaparHTML(meta.c.resistencia)}</div>` : ""}
           </div>
-          <span class="carta-nivell">
-            <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
-            <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
-          </span>
-        </header>
 
-        ${liniaEscola ? `<div class="carta-meta">${escaparHTML(liniaEscola)}</div>` : ""}
+          <div class="carta-descripcio"></div>
 
-        <div class="carta-camps">
-          ${meta.c.temps ? `<div><strong>Temps de llançament:</strong> ${escaparHTML(meta.c.temps)}</div>` : ""}
-          ${meta.c.components ? `<div><strong>Components:</strong> ${escaparHTML(meta.c.components)}</div>` : ""}
-          ${meta.c.abast ? `<div><strong>Abast:</strong> ${escaparHTML(meta.c.abast)}</div>` : ""}
-          ${objectiuText ? `<div><strong>Objectiu / Àrea:</strong> ${escaparHTML(objectiuText)}</div>` : ""}
-          ${meta.c.durada ? `<div><strong>Durada:</strong> ${escaparHTML(meta.c.durada)}</div>` : ""}
-          ${meta.c.tirada ? `<div><strong>Tirada de salvació:</strong> ${escaparHTML(meta.c.tirada)}</div>` : ""}
-          ${meta.c.resistencia ? `<div><strong>Resistència a la màgia:</strong> ${escaparHTML(meta.c.resistencia)}</div>` : ""}
+          <footer class="carta-peu">
+            <span>ID: <code>${escaparHTML(idSlug)}</code></span>
+            ${font ? `<span>Font: <code>${escaparHTML(font)}</code></span>` : ""}
+          </footer>
         </div>
-
-        <div class="carta-descripcio"></div>
-
-        <footer class="carta-peu">
-          <span>ID: <code>${escaparHTML(idSlug)}</code></span>
-          ${font ? `<span>Font: <code>${escaparHTML(font)}</code></span>` : ""}
-        </footer>
       `;
 
       return article;
@@ -2402,21 +2457,23 @@ so-fantasmal</textarea>
       article.style.setProperty("--color-escola", colorEscola);
 
       article.innerHTML = `
-        <header class="carta-capcalera">
-          <div class="carta-titol-bloc">
-            ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
-            <div class="carta-titol-text">
-              <h2 class="carta-titol">${escaparHTML(nom)}</h2>
-              <div class="carta-subtitol">Continuació (revers)</div>
+        <div class="marc-interior-carta">
+          <header class="carta-capcalera">
+            <div class="carta-titol-bloc">
+              ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(escolaSlug)}" class="icona-escola-gran" onerror="this.style.display='none'" />` : ""}
+              <div class="carta-titol-text">
+                <h2 class="carta-titol">${escaparHTML(nom)}</h2>
+                <div class="carta-subtitol">Continuació (revers)</div>
+              </div>
             </div>
-          </div>
-          <span class="carta-nivell">
-            <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
-            <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
-          </span>
-        </header>
+            <span class="carta-nivell">
+              <span class="carta-nivell-classe">${escaparHTML(etiquetaClasse)}</span>
+              <span class="carta-nivell-valor">Niv. ${escaparHTML(dadesConjur.nivell)}</span>
+            </span>
+          </header>
 
-        <div class="carta-descripcio"></div>
+          <div class="carta-descripcio"></div>
+        </div>
       `;
 
       return article;
@@ -2430,10 +2487,12 @@ so-fantasmal</textarea>
       article.style.setProperty("--color-escola", colorEscola);
 
       article.innerHTML = `
-        <div class="revers-logo-contingut">
-          ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(etiquetaEscola)}" class="revers-logo-imatge" onerror="this.style.display='none'" />` : ""}
-          <div class="revers-logo-escola">${escaparHTML(etiquetaEscola)}</div>
-          <div class="revers-logo-sub">${escaparHTML(nom)} · Niv. ${escaparHTML(dadesConjur.nivell)}</div>
+        <div class="marc-interior-carta">
+          <div class="revers-logo-contingut">
+            ${rutaIcona ? `<img src="${escaparHTML(rutaIcona)}" alt="${escaparHTML(etiquetaEscola)}" class="revers-logo-imatge" onerror="this.style.display='none'" />` : ""}
+            <div class="revers-logo-escola">${escaparHTML(etiquetaEscola)}</div>
+            <div class="revers-logo-sub">${escaparHTML(nom)} · Niv. ${escaparHTML(dadesConjur.nivell)}</div>
+          </div>
         </div>
       `;
 
@@ -2441,14 +2500,15 @@ so-fantasmal</textarea>
     }
 
     function afegirIndicadorContinuacio(cartaFront) {
+      const marc = cartaFront.querySelector(".marc-interior-carta");
       const peu = cartaFront.querySelector(".carta-peu");
-      if (!peu || cartaFront.querySelector(".indicador-continuacio")) return;
+      if (!marc || !peu || cartaFront.querySelector(".indicador-continuacio")) return;
 
       const indicador = document.createElement("span");
       indicador.className = "indicador-continuacio";
       indicador.textContent = "...";
       indicador.title = "Continua al revers";
-      cartaFront.insertBefore(indicador, peu);
+      marc.insertBefore(indicador, peu);
     }
 
     function crearCartaBuidaImpressio() {
@@ -2460,15 +2520,49 @@ so-fantasmal</textarea>
     function embolcallarCellaImpressio(elementCarta) {
       const cella = document.createElement("div");
       cella.className = "cella-impressio";
-
-      for (const cantonada of ["tl", "tr", "bl", "br"]) {
-        const guia = document.createElement("span");
-        guia.className = `guia-tall guia-${cantonada}`;
-        cella.appendChild(guia);
-      }
-
       cella.appendChild(elementCarta);
       return cella;
+    }
+
+    function afegirMarquesMargeABloc(blocEl) {
+      const ampleTotal = 18.9; // 3 * 6.3 cm
+      const altTotal = 26.4;   // 3 * 8.8 cm
+      const marge = 0.45;
+      const llargMarca = 0.32;
+
+      const svgNS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("class", "svg-marques-tall");
+      svg.setAttribute("viewBox", `${-marge} ${-marge} ${ampleTotal + marge * 2} ${altTotal + marge * 2}`);
+      svg.setAttribute("preserveAspectRatio", "none");
+
+      const xs = [0, 6.3, 12.6, 18.9];
+      const ys = [0, 8.8, 17.6, 26.4];
+
+      const afegirLinia = (x1, y1, x2, y2) => {
+        const line = document.createElementNS(svgNS, "line");
+        line.setAttribute("x1", String(x1));
+        line.setAttribute("y1", String(y1));
+        line.setAttribute("x2", String(x2));
+        line.setAttribute("y2", String(y2));
+        line.setAttribute("stroke", "#0f172a");
+        line.setAttribute("stroke-width", "0.035");
+        svg.appendChild(line);
+      };
+
+      // Marques superiors i inferiors per cada columna
+      for (const x of xs) {
+        afegirLinia(x, -marge + 0.05, x, -marge + 0.05 + llargMarca);
+        afegirLinia(x, altTotal + marge - 0.05 - llargMarca, x, altTotal + marge - 0.05);
+      }
+
+      // Marques esquerres i dretes per cada fila
+      for (const y of ys) {
+        afegirLinia(-marge + 0.05, y, -marge + 0.05 + llargMarca, y);
+        afegirLinia(ampleTotal + marge - 0.05 - llargMarca, y, ampleTotal + marge - 0.05, y);
+      }
+
+      blocEl.appendChild(svg);
     }
 
     function embolcallarUnitatGir(cartaFront, cartaRevers) {
@@ -2512,8 +2606,8 @@ so-fantasmal</textarea>
     }
 
     function ajustarTextPerCabre(descEl) {
-      let midaFont = 0.58;
-      let interlineat = 1.22;
+      let midaFont = 0.57;
+      let interlineat = 1.2;
       descEl.style.setProperty("--desc-font", `${midaFont}rem`);
       descEl.style.setProperty("--desc-lh", `${interlineat}`);
 
@@ -2644,7 +2738,6 @@ so-fantasmal</textarea>
 
           blocFront.appendChild(filaFrontEl);
 
-          // En girar per la vora llarga, la fila del revers va d'esquerra a dreta en ordre invers
           const filaReversEl = document.createElement("div");
           filaReversEl.className = "fila-impressio";
 
@@ -2656,6 +2749,9 @@ so-fantasmal</textarea>
 
           blocRevers.appendChild(filaReversEl);
         }
+
+        afegirMarquesMargeABloc(blocFront);
+        afegirMarquesMargeABloc(blocRevers);
 
         contenidorImpressio.appendChild(blocFront);
         contenidorImpressio.appendChild(blocRevers);

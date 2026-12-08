@@ -1,0 +1,31 @@
+{
+  "s": "raig-verinos",
+  "n": "Raig verinós",
+  "e": "Venomous Bolt",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "apg",
+  "v": {
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Objectiu",
+      "una fletxa o un virot"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Infuses amb verí natural una única fletxa o un virot de ballesta mentre el dispares. A més del seu dany normal, qualsevol que sigui colpejat per aquesta fletxa o aquest virot queda afectat com pel conjur <i>verí</i>. Si la fletxa no es dispara immediatament, el conjur s'acaba sense cap efecte.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "aura-sagrada",
+  "n": "Aura sagrada",
+  "e": "Holy Aura",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un reliquiari minúscul de 500 mo de valor)",
+    "abast": "20 peus",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell en una explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "glory 8, good 8"
+  },
+  "desc": [
+    "<p>Un resplendor diví brillant envolta els subjectes, protegint-los dels atacs, concedint-los resistència als conjurs llançats per criatures malvades i fent que les criatures malvades quedin encegades quan els ataquen. Aquesta abjuració té quatre efectes.</p>",
+    "<ul><li>Primer, cada criatura protegida obté un bonificador de desviació de +4 a la CA i un bonificador de resistència de +4 a les tirades de salvació. A diferència de <i>protecció contra el mal</i>, aquest benefici s'aplica contra tots els atacs, no només contra els atacs de criatures malvades.</li><li>Segon, cada criatura protegida obté resistència a conjurs 25 contra els conjurs malvats i els conjurs llançats per criatures malvades.</li><li>Tercer, l'abjuració protegeix el receptor de la possessió i de la influència mental, igual que <i>protecció contra el mal</i>.</li><li>Finalment, si una criatura malvada encerta un atac cos a cos contra una criatura protegida per una <i>aura sagrada</i>, l'atacant infractor queda encegat (la tirada de salvació de Fortalesa ho anul·la, com <i>ceguesa/sordesa</i>, però contra la CD de salvació de l'<i>aura sagrada</i>).</li></ul>"
+  ]
+}

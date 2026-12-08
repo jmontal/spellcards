@@ -1,0 +1,32 @@
+{
+  "s": "xiscle-penetrant",
+  "n": "Xiscle penetrant",
+  "e": "Piercing Shriek",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "dolor",
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emets un xiscle esquinçador que només pot sentir l'objectiu d'aquest conjur; la resta d'observadors només et veuen cridar en silenci. L'objectiu pateix un dolor esgarrifós a causa del xiscle i adquireix la condició de trontollat. Aquest conjur no té cap efecte sobre les criatures sordes i no pot penetrar en una àrea de silenci.</p>"
+  ]
+}

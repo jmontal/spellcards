@@ -1,0 +1,37 @@
+{
+  "s": "crear-aigua",
+  "n": "Crear aigua",
+  "e": "Create Water",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "paladin": 1,
+    "shaman": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "fins a 2 galons d'aigua/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur genera aigua sana i potable, igual que aigua de pluja neta. L'aigua es pot crear en una àrea tan petita com calgui per contenir realment el líquid, o en una àrea tres vegades més gran (possiblement creant un xàfec o omplint molts recipients petits). Aquesta aigua desapareix al cap d'1 dia si no es consumeix.</p>",
+    "<p><b><i>Nota</i></b>: els conjurs de conjuració no poden crear substàncies ni objectes dins d'una criatura. L'aigua pesa unes 8 lliures per galó. Un peu cúbic d'aigua conté aproximadament 8 galons i pesa unes 60 lliures.</p>"
+  ]
+}

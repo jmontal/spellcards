@@ -1,0 +1,30 @@
+{
+  "s": "immunitat-als-conjurs-comunal",
+  "n": "Immunitat als conjurs comunal",
+  "e": "Spell Immunity, Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immunitat als conjurs</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

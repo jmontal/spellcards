@@ -1,0 +1,37 @@
+{
+  "s": "imbuir-de-capacitat-de-conjur",
+  "n": "Imbuir de capacitat de conjur",
+  "e": "Imbue with Spell Ability",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "shaman": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada; vegeu el text"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "community 4, magic 4"
+  },
+  "desc": [
+    "<table><thead><tr><th>DC del receptor</th><th>Conjurs infosos</th></tr></thead><tbody><tr><td>2 o menys</td><td>Un conjur de 1r nivell</td></tr><tr><td>3-4</td><td>Un o dos conjurs de 1r nivell</td></tr><tr><td>5 o més</td><td>Un o dos conjurs de 1r nivell i un conjur de 2n nivell</td></tr></tbody></table>",
+    "<p>Transfereixes alguns dels teus conjurs preparats actualment, i la capacitat de llançar-los, a una altra criatura. Només una criatura amb una puntuació d'Intel·ligència d'almenys 5 i una de Saviesa d'almenys 9 pot rebre aquest do. Només es poden transferir conjurs de clergue de les escoles d'abjuració, endevinació i conjuració (curació). El nombre i el nivell de conjurs que es poden concedir al subjecte depèn dels seus Daus de Cop; ni tan sols diversos llançaments d'<i>imbuir de capacitat de conjur</i> poden superar aquest límit.</p>",
+    "<p>Les característiques variables del conjur transferit (abast, durada, àrea i semblants) funcionen segons el teu nivell, no segons el nivell del receptor.</p>",
+    "<p>Un cop llances <i>imbuir de capacitat de conjur</i>, no pots preparar un conjur nou de 4t nivell per substituir-lo fins que el receptor faci servir els conjurs infosos o sigui mort, o fins que descartis el conjur d'<i>imbuir de capacitat de conjur</i>. Mentrestant, continues sent responsable davant la teva deïtat o els teus principis de l'ús que es faci del conjur. Si el nombre de conjurs de 4t nivell que pots llançar disminueix, i aquest nombre cau per sota del nombre actual de conjurs d'<i>imbuir de capacitat de conjur</i> actius, els conjurs infosos llançats més recentment es dissipen.</p>",
+    "<p>Per llançar un conjur amb component verbal, el subjecte ha de poder parlar. Per llançar un conjur amb component somàtic, ha de poder moure's lliurement. Per llançar un conjur amb component material o focus, ha de tenir els materials o el focus.</p>"
+  ]
+}

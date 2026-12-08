@@ -1,0 +1,31 @@
+{
+  "s": "embolcall-eteric",
+  "n": "Embolcall etèric",
+  "e": "Ethereal Envelope",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M (una caixa de cristall buida)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Et poses en un estat meditatiu catalèptic i et transportes al Pla Etèric, on el teu cos queda embolcallat dins d'una ondulació plegada d'espai boirós, amb cobertura total contra les criatures del Pla Etèric. Mentre ets dins del teu embolcall etèric, se't tracta com si dormissis per a la majoria d'efectes.</p>",
+    "<p>En llançar aquest conjur, pots triar una quantitat de temps dins de la durada, i el conjur es descarta automàticament quan transcorre aquest temps. El teu embolcall etèric compta com un objecte de la teva mida amb CA 10, duresa 5 i punts de vida iguals al doble del teu nivell, i és immune al dany contundent. Un atacant ha de ser al Pla Etèric o tenir una manera de veure objectes etèris per detectar el teu embolcall etèric. L'embolcall també es pot obrir per la força amb una prova de Força superada amb una CD igual a 15 + el teu nivell de llançador (fins a una CD màxima de 30). Si l'embolcall etèric es destrueix, el conjur s'acaba immediatament.</p>",
+    "<p>Quan el conjur s'acaba, continues adormit sense la protecció de l'embolcall durant 1 assalt. Al final d'aquest assalt, tornes al Pla Material a la ubicació on vas llançar el conjur, i quedes trontollat durant 1 assalt mentre et reorientes al Pla Material. No pots fer servir aquest conjur per viatjar des de la teva ubicació al Pla Etèric.</p>",
+    "<p>Si l'espai que ocupaves ara està ocupat per una altra criatura o objecte, vas a parar a l'espai lliure més proper i reps 1d10 punts de dany.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "narcisisme-pretensios",
+  "n": "Narcisisme pretensiós",
+  "e": "Smug Narcissism",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un fragment minúscul d'un mirall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que l'objectiu quedi aclaparat per la seva pròpia importància, els seus talents i el seu atractiu. L'objectiu no pot evitar mirar-se a si mateix en totes les superfícies reflectants a la primera ocasió que té. En situacions socials, l'objectiu sempre intenta comentar com d'atractiu és ell o com de lleig és algú altre en comparació. L'objectiu es manté constantment distret, buscant sempre una superfície reflectant on contemplar-se (com un mirall, un toll d'aigua, un escut polit, etc.). La distracció li causa un penalitzador de -2 a totes les proves d'habilitat. En combat, l'objectiu es preocupa que els enemics li facin malbé l'aspecte, i es concentra en la defensa en lloc de l'atac (llançant conjurs defensius en lloc de conjurs ofensius, fent servir l'acció de lluitar a la defensiva o de defensa total, etc.).</p>"
+  ]
+}

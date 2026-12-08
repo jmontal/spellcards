@@ -1,0 +1,38 @@
+{
+  "s": "eliminar-ceguesa-sordesa",
+  "n": "Eliminar ceguesa/sordesa",
+  "e": "Remove Blindness/Deafness",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "cleric/oracle": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "witch": 3,
+    "spiritualist": 3,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "purity 3"
+  },
+  "desc": [
+    "<p><i>Eliminar ceguesa/sordesa</i> cura la ceguesa o la sordesa (a elecció teva), tant si l'efecte és de naturalesa normal com màgica. El conjur no restaura les orelles o els ulls que s'hagin perdut, però els repara si estan danyats.</p>",
+    "<p><i>Eliminar ceguesa/sordesa</i> contraresta i dissipa <i>ceguesa/sordesa</i>.</p>"
+  ]
+}

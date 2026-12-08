@@ -1,0 +1,37 @@
+{
+  "s": "vents-abrasius",
+  "n": "Vents abrasius",
+  "e": "Scouring Winds",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire",
+    "terra"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "tempesta de sorra de 20 peus de radi i 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí (vegeu el text)"
+  },
+  "x": {
+    "Elemental School": "wood 7"
+  },
+  "desc": [
+    "<p>Aquest conjur fa aparèixer una tempesta de vent amb sorra punyent que bloqueja tota la visió. Pots moure la tempesta fins a 30 peus cada assalt com a acció de moviment.</p>",
+    "<p>Qualsevol criatura de l'àrea pateix 3d6 punts de dany perforant cada assalt. L'àrea es considera una tempesta de vent (vegeu la Taula: Efectes del vent).</p>",
+    "<p>Si una criatura amb resistència a conjurs resisteix amb èxit aquest conjur, no queda afectada pels vents ni la sorra, però continua sense poder veure dins de l'àrea del conjur.</p>"
+  ]
+}

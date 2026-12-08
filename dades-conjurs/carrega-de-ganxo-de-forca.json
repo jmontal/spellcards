@@ -1,0 +1,33 @@
+{
+  "s": "carrega-de-ganxo-de-forca",
+  "n": "Càrrega de ganxo de força",
+  "e": "Force Hook Charge",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte a l'abast i tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un ganxo de força que colpeja l'objectiu i t'arrossega fins a una casella adjacent a ell. Fes un atac de contacte a distància contra l'objectiu; si l'atac de contacte té èxit, l'objectiu pateix 1 punt de dany de força per nivell de llançador. Tant si l'atac de contacte encerta com si no, el ganxo de força t'arrossega en línia recta fins a una casella adjacent a l'objectiu. Aquest moviment provoca atacs d'oportunitat amb normalitat. El ganxo que t'estira t'impedeix caure durant aquest moviment; per tant, el pots fer servir per travessar un pou o un precipici, o per arribar a una altura més alta o més baixa. Si la línia d'efecte de tu a l'objectiu passa per una àrea massa petita perquè hi càpiga el teu cos (com un rastell o una espitllera), el ganxo t'arrossega fins a aquell lloc i pateixes dany com si haguessis caigut la distància des del teu punt de partida fins a aquell lloc. Si estàs immobilitzat, per exemple encadenat a una paret, el ganxo t'arrossega fins al límit màxim de les teves cadenes però no les trenca.</p>",
+    "<p>Si el teu desplaçament fins a la destinació no queda bloquejat, aterres dret, sense que et faci mal el moviment sobtat. Tanmateix, el conjur no et garanteix un lloc segur on aterrar quan arribis. Per exemple, si el teu objectiu vola o és en una cornisa sense espai perquè hi puguis estar dempeus, un cop el ganxo t'ha portat adjacent a l'objectiu, comences a caure.</p>",
+    "<p>Si fas servir aquest conjur amb la teva habilitat de classe de combat amb conjurs, pots fer el teu atac cos a cos des de la posició inicial o des de la posició final.</p>"
+  ]
+}

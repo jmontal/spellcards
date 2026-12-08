@@ -1,0 +1,37 @@
+{
+  "s": "alterar-els-vents",
+  "n": "Alterar els vents",
+  "e": "Alter Winds",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació immòbil de 10 peus de radi"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "air 1, wood 1",
+    "Mystery": "wind 1"
+  },
+  "desc": [
+    "<p>Reforces o afeblexes subtilment els efectes dels vents naturals dins de l'àrea del conjur, que és una emanació immòbil al voltant d'un punt que toques en el moment de llançar el conjur. Dins de l'àrea, els efectes de vent naturals (però no els màgics) augmenten o disminueixen un grau d'intensitat. La força màxima de vent que pots afectar amb aquest conjur depèn del teu nivell de llançador, com es mostra a la taula següent. <i>Alterar els vents</i> no té cap efecte sobre els efectes de vent màgics.</p>",
+    "<table><thead><tr><th>Nivell de llançador</th><th>Força del vent</th></tr></thead><tbody><tr><td>1r a 3r</td><td>Lleuger</td></tr><tr><td>4t a 9è</td><td>Moderat</td></tr><tr><td>10è a 15è</td><td>Fort</td></tr><tr><td>16è o superior</td><td>Intens</td></tr></tbody></table>"
+  ]
+}

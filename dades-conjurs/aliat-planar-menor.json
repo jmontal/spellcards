@@ -1,0 +1,39 @@
+{
+  "s": "aliat-planar-menor",
+  "n": "Aliat planar menor",
+  "e": "Planar Ally, Lesser",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "see text"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "shaman": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (ofrenes per valor de 500 mo més el pagament, vegeu el text), FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un foraner cridat de 6 DC o menys"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, demanes a la teva deïtat que t'enviï un foraner (de 6 DC o menys) de la seva elecció. Si no serveixes cap deïtat en concret, el conjur és una súplica general a la qual respon una criatura que comparteixi el teu alineament filosòfic. Si coneixes el nom d'una criatura concreta, pots demanar-la a ella pronunciant-ne el nom durant el conjur (tot i que potser te'n vindrà una altra igualment).</p>",
+    "<p>Pots demanar a la criatura que faci una tasca a canvi d'un pagament teu. Les tasques poden anar de les més senzilles a les més complexes. Has de poder comunicar-te amb la criatura cridada per poder negociar els seus serveis.</p>",
+    "<p>La criatura cridada exigeix un pagament pels seus serveis. Aquest pagament pot adoptar formes ben diverses: des de fer donació d'or o d'objectes màgics a un temple aliat, fins a un regal fet directament a la criatura, o alguna altra acció de la teva part que s'adigui amb l'alineament i els objectius de la criatura. En qualsevol cas, aquest pagament s'ha de fer abans que la criatura accepti fer cap servei. La negociació dura almenys 1 assalt, de manera que qualsevol acció de la criatura comença l'assalt següent al de la seva arribada.</p>",
+    "<p>Una tasca que duri fins a 1 minut per nivell de llançador requereix un pagament de 100 mo per DC de la criatura cridada. Per a una tasca que duri fins a 1 hora per nivell de llançador, la criatura exigeix un pagament de 500 mo per DC. Una tasca de llarga durada, que requereixi fins a 1 dia per nivell de llançador, exigeix un pagament de 1.000 mo per DC.</p>",
+    "<p>Una tasca que no comporti cap perill només requereix la meitat del pagament indicat, mentre que una tasca especialment perillosa pot exigir un regal més gran. Poques criatures, si n'hi ha cap, acceptaran una tasca que sembli suïcida (recorda que una criatura cridada mor de debò quan la maten, a diferència d'una criatura invocada). Tanmateix, si la tasca s'ajusta molt a l'ètica de la criatura, aquesta pot reduir el pagament a la meitat o fins i tot perdonar-lo del tot.</p>",
+    "<p>Quan acaba la seva tasca, o quan expira la durada negociada, la criatura torna al seu pla d'origen (després d'informar-te, si escau i és possible).</p>",
+    "<p>Nota: quan fas servir un conjur de crida que crida una criatura d'aire, caòtica, de terra, malvada, de foc, bona, legal o d'aigua, el conjur és d'aquest tipus.</p>",
+    "<p>A causa de les restriccions d'alineament dels conjurs dels clergues, si un clergue amb un subdomini de foraner volgués crear un diagrama de crida per millorar les seves possibilitats, podria demanar l'ajuda d'un altre llançador perquè llancés el conjur <i>cercle màgic</i> necessari.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "boirina-crepuscular",
+  "n": "Boirina crepuscular",
+  "e": "Twilight Haze",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "foscor",
+    "ombra"
+  ],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "boira que s'escampa en un radi de 20 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una boirina grisa que obstrueix la vista (com <i>núvol de boira</i>) i fa que el nivell d'il·luminació al seu interior baixi un graó (com <i>foscor</i>). Com que aquest conjur produeix una il·lusió i no una boira física de debò, el vent no l'afecta i es pot llançar sota l'aigua.</p>"
+  ]
+}

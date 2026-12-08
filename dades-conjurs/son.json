@@ -1,0 +1,34 @@
+{
+  "s": "son",
+  "n": "Son",
+  "e": "Sleep",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "witch": 1,
+    "sorcerer/wizard": 1,
+    "bard": 1,
+    "shaman": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (sorra fina, pètals de rosa o un grill viu)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "una o més criatures vives dins d'una explosió de 10 peus de radi"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un conjur de <i>son</i> provoca un son màgic sobre 4 DC de criatures. Les criatures amb menys DC són afectades primer. Entre les criatures amb els mateixos DC, les més properes al punt d'origen del conjur són afectades primer. Els DC que no són suficients per afectar una criatura es perden. Les criatures adormides són indefenses. Una bufetada o una ferida desperta una criatura afectada, però el soroll normal no. Despertar una criatura és una acció estàndard (una aplicació de l'acció d'ajudar un altre). <i>Son</i> no afecta criatures inconscients, constructes ni morts vivents.</p>"
+  ]
+}

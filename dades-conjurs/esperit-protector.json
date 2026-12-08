@@ -1,0 +1,30 @@
+{
+  "s": "esperit-protector",
+  "n": "Esperit protector",
+  "e": "Protective Spirit",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Un <i>esperit protector</i> és una força invisible, sense ment i sense forma que plana al teu voltant i et defensa d'atacs inesperats. Quan una criatura fa un atac d'oportunitat contra tu, l'<i>esperit protector</i> fa immediatament un atac fent servir el teu bonificador d'atac base més el teu modificador de Destresa. Si encerta, l'esperit no causa cap dany, però fa que l'atac d'oportunitat falli automàticament. Un <i>esperit protector</i> pot defensar-te d'un nombre d'atacs d'oportunitat igual al teu bonificador de Destresa (mínim 1) per assalt.</p>",
+    "<p>Un <i>esperit protector</i> ocupa el teu espai i es mou amb tu. No pot ser atacat ni ferit per atacs físics, però el pot afectar <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i>. La CA d'un <i>esperit protector</i> contra atacs de contacte és 10 + el teu modificador de Destresa.</p>"
+  ]
+}

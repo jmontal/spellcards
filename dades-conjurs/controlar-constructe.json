@@ -1,0 +1,30 @@
+{
+  "s": "controlar-constructe",
+  "n": "Controlar constructe",
+  "e": "Control Construct",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un constructe"
+    ],
+    "durada": "concentració",
+    "tirada": "cap (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 7"
+  },
+  "desc": [
+    "<p>Arrabasses el control d'un constructe al seu amo. Mentre et concentris, pots controlar el constructe com si en fossis l'amo. Has de fer una prova de Saber (Màgia) cada assalt per mantenir el control. La CD de la prova de Saber (Màgia) és (10 + els DC del constructe). Si el creador o l'amo del constructe és present i intenta controlar-lo, tots dos heu de fer proves oposades de Saber (Màgia) cada assalt per controlar el constructe.</p>"
+  ]
+}

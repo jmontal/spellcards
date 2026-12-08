@@ -1,0 +1,36 @@
+{
+  "s": "contacte-glacat",
+  "n": "Contacte glaçat",
+  "e": "Chill Touch",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "spiritualist": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatura o criatures tocades (fins a una per nivell)"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial o Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "reaper 1"
+  },
+  "desc": [
+    "<p>Un contacte de la teva mà, que brilla amb energia blava, altera la força vital de les criatures vives. Cada contacte canalitza energia negativa que causa 1d6 punts de dany. La criatura tocada també pateix 1 punt de dany de Força tret que superi una tirada de salvació de Fortalesa. Pots fer servir aquest atac de contacte cos a cos fins a una vegada per nivell.</p>",
+    "<p>Un mort viu que toquis no pateix cap dels dos tipus de dany, però ha de superar una tirada de salvació de Voluntat o fugir com si estigués aterrit durant 1d4 assalts + 1 assalt per nivell de llançador.</p>"
+  ]
+}

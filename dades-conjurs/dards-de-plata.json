@@ -1,0 +1,31 @@
+{
+  "s": "dards-de-plata",
+  "n": "Dards de plata",
+  "e": "Silver Darts",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una agulla de plata)",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Et surt de la mà un con de dards de plata. Aquests dards actuen com una arma de plata que causa 1d6 punts de dany perforant per nivell de llançador (màxim 10d6). Qualsevol criatura amb un bonificador d'armadura superior a +4 o un bonificador d'armadura natural superior a +4 pateix un 50% menys de dany.</p>"
+  ]
+}

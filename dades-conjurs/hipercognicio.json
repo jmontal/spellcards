@@ -1,0 +1,33 @@
+{
+  "s": "hipercognicio",
+  "n": "Hipercognició",
+  "e": "Hypercognition",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "sorcerer/wizard": 4,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Cataloges i ordenes ràpidament totes les dades disponibles sobre una persona, un lloc, una cosa o un esdeveniment, evocant fragments de memòria i reunint pistes en un ordre lògic i sistemàtic.</p>",
+    "<p>Immediatament després de llançar el conjur, pots començar a dedicar el temps necessari a fer una prova d'Intel·ligència, una prova de Lingüística per detectar una falsificació o desxifrar un missatge ocult, o una prova de Saber. Si la prova requereix almenys 3 assalts, la pots fer cinc vegades més de pressa (mínim 1 assalt). Si la prova requeria menys de 3 assalts, la pots fer a l'instant. En qualsevol cas, guanyes un bonificador de perspicàcia a la prova igual al teu nivell de llançador (bonificador màxim +10), però aquest bonificador no pot fer que el teu resultat superi el que hauries pogut aconseguir amb un 20 natural.</p>"
+  ]
+}

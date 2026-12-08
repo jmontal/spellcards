@@ -1,0 +1,36 @@
+{
+  "s": "hipnotisme",
+  "n": "Hipnotisme",
+  "e": "Hypnotism",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "diverses criatures vives, cap parell de les quals pot estar a més de 30 peus"
+    ],
+    "durada": "2d4 assalts (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus gestos i la teva lletania monòtona fascinen les criatures properes, fent que s'aturin i et mirin amb la mirada perduda. A més, pots aprofitar la seva atenció absorta perquè els teus suggeriments i peticions semblin més plausibles. Tira 2d4 per veure quants Daus de Cop (DC) totals de criatures afectes. Les criatures amb menys DC queden afectades abans que les criatures amb més DC. Només queden afectades les criatures que et poden veure o sentir, però no necessiten entendre't per quedar fascinades.</p>",
+    "<p>Si fas servir aquest conjur en combat, cada objectiu obté un bonificador de +2 a la seva tirada de salvació. Si el conjur només afecta una sola criatura que en aquell moment no és en combat, la tirada de salvació té un penalitzador de -2.</p>",
+    "<p>Mentre el subjecte està fascinat per aquest conjur, reacciona com si la seva actitud fos dos graus més amistosa. Això et permet fer una sola petició a la criatura afectada (sempre que hi puguis comunicar). La petició ha de ser breu i raonable. Fins i tot després que el conjur s'acabi, la criatura conserva la seva nova actitud cap a tu, però només pel que fa a aquella petició concreta.</p>",
+    "<p>Una criatura que falla la seva tirada de salvació no recorda que li has llançat un conjur.</p>"
+  ]
+}

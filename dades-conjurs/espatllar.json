@@ -1,0 +1,29 @@
+{
+  "s": "espatllar",
+  "n": "Espatllar",
+  "e": "Bungle",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un humanoide"
+    ],
+    "durada": "concentració + 2 assalts o fins que s'activi",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu pateix un penalitzador de -20 a la seva propera tirada d'atac o prova que requereixi una tirada de d20. L'acció ha de ser una que l'objectiu faci deliberadament en el seu torn. Les criatures amb més de 10 DC no són afectades per aquest conjur.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "conducte-de-vida",
+  "n": "Conducte de vida",
+  "e": "Life Conduit",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "summoner": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Utilitzes <i>conducte de vida</i> per compartir punts de vida amb el teu eidolon. Mentre aquest conjur és actiu, pots gastar una acció ràpida per transferir 1d6 punts de vida entre tu i el teu eidolon, ja sigui rebent tu mateix dany i curant el teu eidolon o curant-te tu mateix i danyant el teu eidolon. Si el teu eidolon es mou a més de 50 peus de tu, aquest conjur s'acaba.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "lectura-psiquica",
+  "n": "Lectura psíquica",
+  "e": "Psychic Reading",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 1,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "1 assalt",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots llegir els pensaments superficials d'una persona i interpretar-ne l'aspecte, el llenguatge corporal i la manera de parlar per deduir-ne molta informació, fins i tot si aquesta persona va disfressada (incloent-hi efectes de polimorfisme). En llançar el conjur, fes una prova d'Esbrinar intencions CD 20 amb un bonificador igual al teu nivell de llançador.</p>",
+    "<p>Una prova d'habilitat reeixida et revela una de les informacions següents, a la teva elecció, més una informació addicional per cada 5 punts pels quals el resultat de la teva prova superi 20: edat, alineament, classe†, dots†, gènere, llengua materna, lloc d'origen, raça o ètnia, trets racials†, religió, orientació sexual, o formació en una habilitat d'Artesania, Interpretar o Professió. Per als elements marcats amb una creu (†), si l'objectiu té més d'una d'aquestes característiques, cadascuna que descobreixis compta com una informació.</p>",
+    "<p>Hi ha un 70% de probabilitat que tota la informació que rebis sigui correcta. Aquesta tirada es fa en secret. En cas contrari, amb una tirada de 71 a 80 reps una informació falsa, amb una tirada de 81 a 90 en reps dues i amb una tirada de 91 a 100 en reps tres. No pots obtenir més informació falsa que el nombre total d'informacions que descobreixis.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "parlar-amb-animals",
+  "n": "Parlar amb animals",
+  "e": "Speak with Animals",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "juju(PAP39/PZO9039) 1, juju(PZO9436) 1"
+  },
+  "desc": [
+    "<p>Pots fer preguntes als animals i rebre'n respostes, però el conjur no els fa més amistosos del que són normalment. Els animals desconfiats i astuts probablement seran breus i evasius, mentre que els més estúpids fan comentaris insignificants. Si un animal és amistós amb tu, pot fer-te algun favor o servei.</p>"
+  ]
+}

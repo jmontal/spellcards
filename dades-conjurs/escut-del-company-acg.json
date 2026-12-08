@@ -1,0 +1,34 @@
+{
+  "s": "escut-del-company-acg",
+  "n": "Escut del company (ACG)",
+  "e": "Shield Companion (ACG)",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "paladin": 2,
+    "ranger": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "la teva criatura company"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea una connexió mística especial entre tu i la teva criatura company (company animal, muntura vinculada, eidòlon o familiar), que et permet transferir-te les seves ferides. La criatura obté un bonificador de desviació de +1 a la CA i un bonificador de resistència de +1 a les tirades de salvació. Com a acció immediata quan el teu company pateix dany, pots assumir tu aquest dany per evitar que el teu company surti ferit (de manera semblant a <i>escudar un altre</i>, tret que el dany no es reparteix entre tu i l'objectiu). Les formes de dany que no impliquen la pèrdua de punts de vida, com els efectes d'encís, el dany temporal a les característiques, el drenatge de nivell i els efectes de mort, no es veuen afectades. Si la criatura pateix una reducció de punts de vida per una puntuació de Constitució reduïda, no pots assumir aquest dany en nom de la teva criatura company perquè no és dany en punts de vida. Quan s'acaba el conjur, el dany que el conjur t'ha dirigit a tu no es torna a assignar al subjecte.</p>",
+    "<p>Si tu i el teu company us allunyeu fins a quedar fora de l'abast l'un de l'altre, el conjur s'acaba.</p>"
+  ]
+}

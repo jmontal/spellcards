@@ -1,0 +1,30 @@
+{
+  "s": "simbol-de-reflex",
+  "n": "Símbol de reflex",
+  "e": "Symbol of Mirroring",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 100 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat parcial (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que en canvi crea un duplicat il·lusori de cada criatura a 60 peus o menys del símbol. Aquests duplicats funcionen com <i>imatge mirall</i>, es mouen amb les criatures originals i n'imiten exactament els moviments, els sons i les accions. Si es destrueix un doble il·lusori, en apareix un de nou en el torn de la criatura. Les imatges duren mentre una criatura es mantingui a 60 peus o menys del símbol, i 1 assalt/nivell després. Un cop activat, el símbol continua actiu durant 10 minuts per nivell de llançador.</p>",
+    "<p>El <i>símbol de reflex</i> es pot fer permanent amb el conjur <i>permanència</i> si el llançador és de nivell 10 o superior, pel cost de 5.000 mo.</p>"
+  ]
+}

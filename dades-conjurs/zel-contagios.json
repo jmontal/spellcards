@@ -1,0 +1,38 @@
+{
+  "s": "zel-contagios",
+  "n": "Zel contagiós",
+  "e": "Contagious Zeal",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu obté un bonificador de moral de +2 a les tirades d'atac i de dany amb armes, 1d6 punts de vida temporals i un bonificador de moral de +4 a les tirades de salvació contra efectes de por i a la CD de les proves d'Intimidar que s'intentin contra ella. Un cop per assalt, l'objectiu pot triar una altra criatura perquè obtingui també aquest bonificador.</p>",
+    "<p>La criatura triada no pot ser més lluny de l'objectiu que 25 peus + 5 peus per cada 2 nivells de llançador que tinguis, i una criatura no es pot triar més d'una vegada d'aquesta manera. Aquests aliats només obtenen els bonificadors i els punts de vida temporals; no continuen estenent-los a altres criatures. Els bonificadors i els punts de vida temporals de les criatures addicionals comparteixen la durada del conjur original, de manera que, quan aquesta durada s'acaba, totes les criatures afectades perden els bonificadors i els punts de vida temporals que els quedin d'aquest conjur.</p>"
+  ]
+}

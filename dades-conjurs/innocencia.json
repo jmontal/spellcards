@@ -1,0 +1,29 @@
+{
+  "s": "innocencia",
+  "n": "Innocència",
+  "e": "Innocence",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Et rodeges d'una aura d'innocència i de fiabilitat. Obtens un bonificador de competència de +10 a les proves d'habilitat d'Enganyar per convèncer els altres de la teva innocència. Els costa de creure que siguis capaç de cap malifeta. Aquest bonificador no s'aplica a altres usos de l'habilitat d'Enganyar, com ara fintar en combat, crear una distracció per amagar-te o comunicar missatges secrets mitjançant al·lusions, ni tampoc a cap ús de l'habilitat per convèncer ningú de res que no sigui la teva innocència i irreprotxabilitat completes.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "final-purificador",
+  "n": "Final purificador",
+  "e": "Purging Finale",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una interpretació de bard en efecte per llançar aquest conjur. Amb un floriment, acabes immediatament la teva interpretació de bard i elimines una de les condicions següents d'una criatura que sigui a l'abast i estigui afectada per la teva interpretació de bard: arraulit, enlluernat, exhaust, paralitzat, esporuguit o atordit.</p>"
+  ]
+}

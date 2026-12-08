@@ -1,0 +1,41 @@
+{
+  "s": "reprovacio",
+  "n": "Reprovació",
+  "e": "Reprobation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció",
+    "see text"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "inquisitor": 4,
+    "paladin": 4,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura de la teva fe"
+    ],
+    "durada": "permanent",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Expulses l'objectiu de la teva religió com a maledicció i càstig per actes o malifetes contra els principis de la teva fe. Això té tres efectes.</p>",
+    "<p><i>Primer</i>, l'objectiu queda marcat amb un símbol màgic visible només per als membres de la teva fe. Aquest símbol indica que l'objectiu ha transgredit i que els fidels no l'han d'ajudar. Així mateix, l'objectiu no ha de ser perseguit a causa de la marca (tot i que això no impediria que els membres d'una fe legal empresonessin un criminal conegut si se sabia que aquests crims havien tingut lloc després que obtingués la marca).</p>",
+    "<p><i>Segon</i>, l'objectiu ja no és afectat pels conjurs beneficiosos llançats pels fidels i sempre és tractat com un enemic a efectes dels altres conjurs llançats pels de la teva fe. Per exemple, <i>curar ferides lleus</i> llançat per un membre de la teva fe no té cap efecte sobre l'objectiu. Si l'objectiu viatgés amb un clergue de la teva fe que llancés <i>oració</i>, aquest conjur penalitzaria l'objectiu en lloc d'ajudar-lo, malgrat l'amistat de l'objectiu amb el clergue.</p>",
+    "<p><i>Tercer</i>, si l'objectiu és un llançador de conjurs diví, un membre d'una classe de prestigi de la teva fe o té alguna habilitat pel fet de pertànyer a la teva fe, no pot fer servir aquestes habilitats mentre la marca romangui al seu lloc. Per exemple, un paladí de la teva fe no podria llançar conjurs de paladí ni fer servir la imposició de mans ni altres habilitats de classe. L'objectiu pot unir-se a una altra fe per recuperar l'ús d'aquestes habilitats, però la marca continua visible per als de la teva fe, encara que els de la nova fe acceptin l'objectiu.</p>",
+    "<p>Aquest conjur poderós sense tirada de salvació s'utilitza per castigar transgressions greus que no mereixen la mort o quan prefereixes ser misericordiós en lloc d'aplicar un càstig més sever. Tanmateix, el conjur té un inconvenient que n'evita l'abús. Si l'objectiu no va cometre cap acte ni malifeta contra la teva fe, el conjur no l'afecta sinó que t'afecta a tu, encara que siguis innocent de les acusacions. Aquest possible retrocés impedeix les inquisicions dirigides per membres corruptes de la fe, i fa que la majoria d'acusacions de mala conducta siguin investigades amb cura (i normalment verificades amb màgia) abans que es dicti aquesta sentència.</p>",
+    "<p>Aquesta marca es pot eliminar com qualsevol altre efecte de maledicció. A més, un membre de la teva fe pot fer servir <i>expiació</i> per trencar la maledicció si fa una prova de nivell de llançador contra el teu nivell de llançador; <i>eliminar maledicció</i> també requereix un llançador de la teva fe i una prova de nivell de llançador per acabar amb la <i>reprovació</i>.</p>"
+  ]
+}

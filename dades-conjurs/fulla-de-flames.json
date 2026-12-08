@@ -1,0 +1,32 @@
+{
+  "s": "fulla-de-flames",
+  "n": "Fulla de flames",
+  "e": "Flame Blade",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "feix en forma d'espasa"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un feix de foc roent, flamejant i de 3 peus de llarg brolla de la teva mà. Empunyes aquest feix en forma de fulla com si fos una cimitarra. Els atacs amb la <i>fulla de flames</i> són atacs de contacte cos a cos. La fulla causa 1d8 punts de dany de foc + 1 punt per cada dos nivells de llançador (màxim +10). Com que la fulla és immaterial, el teu modificador de Força no s'aplica al dany. Una <i>fulla de flames</i> pot encendre materials combustibles com el pergamí, la palla, els bastons secs i la roba.</p>"
+  ]
+}

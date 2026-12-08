@@ -1,0 +1,33 @@
+{
+  "s": "parla-amagada",
+  "n": "Parla amagada",
+  "e": "Hidden Speech",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "inquisitor": 3,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un xifrat escrit en un tros de pergamí)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "tu més una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Millores enormement la capacitat dels subjectes per comunicar-se missatges amagats entre ells. Cada objectiu obté un bonificador de competència de +10 a les proves d'Enganyar per enviar missatges secrets als altres receptors. Els qui facin servir proves oposades d'Esbrinar intencions per desxifrar aquests missatges reben un penalitzador de -5. Tots els subjectes afectats pel conjur han de compartir un idioma per poder-se passar missatges.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "exili-de-la-natura",
+  "n": "Exili de la natura",
+  "e": "Nature’s Exile",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur maleeix la criatura tocada, fent-la hostil al món natural. Tots els animals tenen una actitud inicial hostil envers l'objectiu. Els familiars, en ser bèsties màgiques, no queden afectats per aquest conjur, però els companys animals sí. Si tens un company animal, no es torna hostil, però mentre continuïs maleït, el teu company animal pateix un penalitzador de -2 a totes les tirades d'atac, proves d'habilitat i tirades de salvació. L'objectiu també pateix un penalitzador de -10 a les proves d'habilitat de Supervivència, ja que el temps i l'entorn mateixos semblen conspirar per causar-li problemes.</p>",
+    "<p><i>Exili de la natura</i> es pot eliminar amb <i>trencar encanteri</i>, <i>desig limitat</i>, <i>miracle</i>, <i>eliminar maledicció</i> o <i>desig</i>.</p>"
+  ]
+}

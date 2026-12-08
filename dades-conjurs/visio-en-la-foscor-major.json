@@ -1,0 +1,33 @@
+{
+  "s": "visio-en-la-foscor-major",
+  "n": "Visió en la foscor major",
+  "e": "Darkvision, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "antipaladin": 4,
+    "ranger": 4,
+    "sorcerer/wizard": 4,
+    "hunter": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pessic de pastanaga seca o una àgata)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>visió en la foscor</i>, excepte que la visió en la foscor de l'objectiu té un abast de 120 peus.</p>"
+  ]
+}

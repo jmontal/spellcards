@@ -1,0 +1,37 @@
+{
+  "s": "visio-de-l-infern",
+  "n": "Visió de l'infern",
+  "e": "Vision of Hell",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [
+    "malvat",
+    "por"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M (una pessic de sofre)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "emanació de 50 peus de radi"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Superposes una il·lusió realista d'un paisatge infernal aterridor sobre una àrea. Les estructures, l'equip i les criatures dins de l'àrea no queden amagats, però els elements de l'entorn adopten un aspecte infernal. Mentre que tu estàs preparat per a aquestes imatges i no t'afecten, qualsevol altra criatura dins de l'àrea ha de fer una tirada de salvació de Voluntat o quedar esporuguida i patir també un penalitzador de -2 a les tirades de salvació contra efectes de por; la por i el penalitzador persisteixen mentre la criatura es mantingui a l'àrea. Els diables i qualsevol criatura d'alineament legal malvat no pateixen cap efecte negatiu d'aquest conjur.</p>"
+  ]
+}

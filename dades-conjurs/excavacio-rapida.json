@@ -1,0 +1,38 @@
+{
+  "s": "excavacio-rapida",
+  "n": "Excavació ràpida",
+  "e": "Expeditious Excavation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 1,
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pala minúscula)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "terra en un cub de 5 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "deep earth 1",
+    "Elemental School": "earth 1"
+  },
+  "desc": [
+    "<p>Pots excavar i desplaçar terra, pols i sorra fins a la mida d'un cub de 5 peus. Si estàs enterrat, pots obrir un cub de 5 peus al teu voltant, però el conjur no es pot fer servir per fer túnels.</p>",
+    "<p>A més de les seves aplicacions corrents, pots obrir una fossa de 5 peus de fondària als peus d'una criatura. Una criatura Mitjana o més petita cau a terra a la fossa tret que superi una tirada de salvació de Reflexos. Si la supera, pot triar aterrar sense fer-se mal dreta a la fossa o saltar a una casella adjacent; aquest moviment no provoca atacs d'oportunitat. Una criatura pot escapar d'una fossa de 5 peus de fondària amb una prova d'Escalar CD 5. Les criatures més grans poden ignorar les fosses més petites que la seva mida.</p>",
+    "<p>La terra excavada per aquest conjur es distribueix normalment de manera inofensiva per l'abast del conjur, però pots optar per llançar una ràfega de sorra i runa quan caves una fossa. Aquest núvol de runa proporciona dissimulació a qualsevol criatura de la casella afectada i de totes les caselles adjacents durant 1 assalt. <i>Excavació ràpida</i> no té cap efecte sobre la roca sòlida ni sobre les criatures de terra.</p>"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "s": "alarma",
+  "n": "Alarma",
+  "e": "Alarm",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "inquisitor": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (una campaneta i un tros de fil de plata molt fi)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en un punt de l'espai"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "ambush 1, home 1",
+    "Bloodline": "destined 1"
+  },
+  "desc": [
+    "<p><i>Alarma</i> crea una protecció subtil sobre una àrea que tries. Un cop el conjur és actiu, fa sonar una alarma mental o audible cada vegada que una criatura de mida Menuda o més gran entra a l'àrea protegida o la toca. Una criatura que pronuncia la contrasenya (que determines tu en el moment de llançar el conjur) no activa l'<i>alarma</i>. Decideixes en el moment de llançar el conjur si l'<i>alarma</i> serà de naturalesa mental o audible.</p>",
+    "<p><i>Alarma mental</i>: una <i>alarma</i> mental t'avisa a tu (i només a tu) mentre et mantinguis a menys d'1 milla de l'àrea protegida. Notes un únic «toc» mental que et desperta del son normal però que no et destorba la concentració d'altra manera. El conjur <i>silenci</i> no té cap efecte sobre una <i>alarma</i> mental.</p>",
+    "<p><i>Alarma audible</i>: una <i>alarma</i> audible produeix el so d'una campana de mà, i qualsevol que sigui a menys de 60 peus de l'àrea protegida la pot sentir clarament. Redueix la distància en 10 peus per cada porta tancada que s'interposi i en 20 peus per cada paret substancial que s'interposi.</p>",
+    "<p>En condicions de tranquil·litat, el tintineig es pot sentir feblement fins a 180 peus de distància. El so dura 1 assalt. Les criatures dins d'un conjur de <i>silenci</i> no poden sentir el tintineig.</p>",
+    "<p>Les criatures etèries o astrals no activen l'<i>alarma</i>.</p>",
+    "<p>L'<i>alarma</i> es pot fer permanent amb el conjur <i>permanència</i>.</p>"
+  ]
+}

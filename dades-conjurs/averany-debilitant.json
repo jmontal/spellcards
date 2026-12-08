@@ -1,0 +1,34 @@
+{
+  "s": "averany-debilitant",
+  "n": "Averany debilitant",
+  "e": "Debilitating Portent",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "witch": 4,
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D), vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu queda envoltat per una aura verda lluminosa de mal averany.</p>",
+    "<p>Cada vegada que el subjecte del conjur fa un atac o llança un conjur, ha de superar una tirada de salvació de Voluntat amb una CD = 10 + 1/2 del nivell de llançador + Carisma (en el cas dels oracles), Intel·ligència (en el cas de les bruixes) o Saviesa (en el cas dels clergues). Si falla la tirada de salvació, l'atac o el conjur causa la meitat del dany. Pots descartar aquest conjur com a acció immediata quan l'objectiu confirma un cop crític; fer-ho anul·la el cop crític. L'atac que has anul·lat encara impacta, però només causa la meitat del dany.</p>"
+  ]
+}

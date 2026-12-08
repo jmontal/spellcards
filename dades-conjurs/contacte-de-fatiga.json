@@ -1,0 +1,31 @@
+{
+  "s": "contacte-de-fatiga",
+  "n": "Contacte de fatiga",
+  "e": "Touch of Fatigue",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "witch": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de suor)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canalitzes energia negativa a través del teu contacte, fatigant l'objectiu. Has de superar un atac de contacte per colpejar un objectiu. El subjecte queda fatigat immediatament durant la durada del conjur.</p>",
+    "<p>Aquest conjur no té cap efecte sobre una criatura que ja és fatigada. A diferència de la fatiga normal, l'efecte s'acaba tan bon punt expira la durada del conjur.</p>"
+  ]
+}

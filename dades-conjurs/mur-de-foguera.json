@@ -1,0 +1,40 @@
+{
+  "s": "mur-de-foguera",
+  "n": "Mur de foguera",
+  "e": "Campfire Wall",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc",
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 3,
+    "hunter": 2,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (cendra feta d'espines cremades)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "esfera de 20 peus de radi centrada en la font de foc"
+    ],
+    "durada": "2 hores/nivell; vegeu a continuació (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 3"
+  },
+  "desc": [
+    "<p>Pots crear una barrera al voltant d'un foc d'almenys la mida d'una foguera que protegeix tothom qui hi és a dins mentre el foc continuï cremant. La barrera apareix com una esfera crepitant de llum i foc ben visible, que proporciona tanta il·luminació com una torxa.</p>",
+    "<p>La barrera bloqueja la línia de visió, i atorga a les criatures de qualsevol dels dos costats de la barrera dissimulació total respecte de les criatures de l'altre costat. Qualsevol objecte o criatura que travessi la barrera des de fora rep 1d6 punts de dany de foc i queda també delineat amb una llum equivalent a la d'una torxa, durant 1d6 minuts. Les criatures delineades d'aquesta manera són perfectament visibles sigui quina sigui la il·luminació i no gaudeixen de cap mena de dissimulació, màgica o no. La llum no és prou brillant per tenir cap efecte especial sobre els morts vivents ni sobre les criatures vulnerables a la llum.</p>",
+    "<p>Les criatures a l'interior de la barrera en poden sortir sense penalització, però si intenten tornar-hi pateixen les mateixes conseqüències que qualsevol altre. Si la font de foc al centre de la barrera s'apaga o es mou, el conjur s'acaba.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "horror-oniric",
+  "n": "Horror oníric",
+  "e": "Oneiric Horror",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que el subjecte cregui que l'ataca una criatura sortida dels seus malsons. Cada assalt, el subjecte fa una acció d'atac complet contra la criatura. Una criatura voladora encara pot intentar una prova de Volar per mantenir-se suspesa a l'aire. Cada assalt, en el seu torn, després de fer un atac complet contra la criatura imaginària, el subjecte pot intentar una nova tirada de salvació per posar fi a l'efecte. El subjecte queda fatigat durant 1 minut un cop s'acaba el conjur.</p>"
+  ]
+}

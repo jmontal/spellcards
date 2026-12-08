@@ -1,0 +1,29 @@
+{
+  "s": "ritme-natural",
+  "n": "Ritme natural",
+  "e": "Natural Rhythm",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat de còdols deixats caure un a un a terra)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Potencies la capacitat d'una criatura per fer mal a un oponent segons el nombre de vegades que ja l'ha ferit amb un atac natural. Cada cop que la criatura colpeja amb èxit un oponent amb un atac natural, el subjecte obté un bonificador acumulatiu de +1 a les tirades de dany contra aquell oponent quan faci atacs naturals (bonificador màxim de +5). Si un atac falla, el bonificador de dany de tots els atacs es restableix a +0.</p>"
+  ]
+}

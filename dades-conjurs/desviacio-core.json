@@ -1,0 +1,32 @@
+{
+  "s": "desviacio-core",
+  "n": "Desviació",
+  "e": "Misdirection",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte, de fins a un cub de 10 peus"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap o Voluntat anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mitjançant aquest conjur, desvies la informació dels conjurs d'endevinació que revelen auras (<i>detectar mal, detectar màgia, discernir mentides</i> i semblants). En llançar el conjur, tries un altre objecte dins de l'abast. Mentre duri el conjur, el subjecte de la <i>desviació</i> es detecta com si fos l'altre objecte. Ni el subjecte ni l'altre objecte tenen tirada de salvació contra aquest efecte. Els conjurs de detecció donen informació basada en el segon objecte en comptes de l'objectiu real de la detecció, tret que el llançador de la detecció superi una tirada de salvació de Voluntat. Per exemple, et podries fer detectar com un arbre si n'hi hagués un dins de l'abast en el moment del llançament: no malvat, no mentider, no màgic, d'alineament neutral, etc. Aquest conjur no afecta altres tipus de màgia d'endevinació (<i>auguri, detectar pensaments, clariaudiència/clarividència</i> i semblants).</p>"
+  ]
+}

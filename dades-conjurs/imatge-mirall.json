@@ -1,0 +1,36 @@
+{
+  "s": "imatge-mirall",
+  "n": "Imatge mirall",
+  "e": "Mirror Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "deception 2"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un nombre de dobles il·lusoris teus que ocupen la teva casella. Aquests dobles dificulten que els enemics et localitzin i t'ataquin amb precisió.</p>",
+    "<p>Quan es llança <i>imatge mirall</i>, es creen 1d4 imatges més una imatge per cada tres nivells de llançador (màxim vuit imatges en total). Aquestes imatges es queden al teu espai i es mouen amb tu, imitant exactament els teus moviments, sons i accions. Cada cop que t'ataquen o ets l'objectiu d'un conjur que requereix una tirada d'atac, hi ha la possibilitat que l'atac tingui per objectiu una de les teves imatges. Si l'atac encerta, tira a l'atzar per veure si l'objectiu triat és el real o una imatge il·lusòria. Si és una imatge il·lusòria, queda destruïda. Si l'atac falla per 5 o menys, una de les teves imatges il·lusòries queda destruïda pel quasi encert. Els conjurs d'àrea t'afecten amb normalitat i no destrueixen cap de les teves imatges il·lusòries. Els conjurs i efectes que no requereixen tirada d'atac t'afecten amb normalitat i no destrueixen cap de les teves imatges il·lusòries. Els conjurs que requereixen un atac de contacte es descarreguen sense efecte si es fan servir per destruir una imatge il·lusòria.</p>",
+    "<p>Un atacant ha de poder veure les imatges il·lusòries per deixar-se enganyar. Si ets invisible o l'atacant és cec, el conjur no té cap efecte (tot i que continuen aplicant-se les probabilitats normals de fallada).</p>"
+  ]
+}

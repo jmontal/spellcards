@@ -1,0 +1,33 @@
+{
+  "s": "coneixer-l-enemic",
+  "n": "Conèixer l'enemic",
+  "e": "Know the Enemy",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "S, V, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Comuniques amb allò diví, reflexionant sobre un tipus de criatura amb la qual t'has trobat durant l'últim dia. Pots fer una prova de Saber sobre aquell tipus de criatura amb un bonificador de perspicàcia de +10.</p>"
+  ]
+}

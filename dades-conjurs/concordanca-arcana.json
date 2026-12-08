@@ -1,0 +1,29 @@
+{
+  "s": "concordanca-arcana",
+  "n": "Concordança arcana",
+  "e": "Arcane Concordance",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una vareta gastada)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu (àrea: emanació de 10 peus de radi centrada en tu)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una radiància lluent blava i daurada t'envolta i potencia els conjurs arcans llançats pels teus aliats dins de la seva àrea. Qualsevol conjur arcà llançat per una criatura dins de l'àrea obté un bonificador de millora de +1 a la CD de qualsevol tirada de salvació contra el conjur, i es pot llançar com si se li hagués aplicat un dels dots de metamàgia següents (sense augmentar el nivell del conjur ni el temps de llançament): Conjur ampliat, Conjur allargat, Conjur silenciós o Conjur immòbil (tries el dot de metamàgia quan llances <i>concordança arcana</i>).</p>"
+  ]
+}

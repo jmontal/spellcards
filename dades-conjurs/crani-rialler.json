@@ -1,0 +1,28 @@
+{
+  "s": "crani-rialler",
+  "n": "Crani rialler",
+  "e": "Cackling Skull",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "um",
+  "v": {
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un crani"
+    ],
+    "durada": "permanent fins que es descarregui",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>boca màgica</i>, excepte que en lloc de crear una boca il·lusòria sobre qualsevol superfície, afecta un crani. A més, quan s'activa la màgia del crani, deixa anar riallades salvatges i inquietants abans de dir el seu missatge. Totes les criatures que puguin sentir les riallades han de salvar o quedar esporuguides durant 1d4 assalts.</p>"
+  ]
+}

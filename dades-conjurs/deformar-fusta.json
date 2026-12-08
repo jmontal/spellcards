@@ -1,0 +1,33 @@
+{
+  "s": "deformar-fusta",
+  "n": "Deformar fusta",
+  "e": "Warp Wood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 objecte de fusta Petit/nivell, tots dins d'un radi de 20 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que la fusta es doblegui i es deformi, destruint permanentment la seva rectitud, forma i resistència. Una porta deformada s'obre de cop (o queda encallada, i cal una prova de Força per obrir-la, a la teva elecció). Un bot o vaixell perd aigua. Les armes a distància deformades són inútils. Una arma cos a cos deformada causa un penalitzador de -4 a les tirades d'atac.</p>",
+    "<p>Pots deformar un objecte Petit o més petit, o l'equivalent, per nivell de llançador. Un objecte Mitjà compta com dos objectes Petits, un objecte Gran com quatre, un objecte Enorme com vuit, un objecte Gegantí com 16 i un objecte Colossal com 32.</p>",
+    "<p>Alternativament, amb aquest conjur pots desdeformar la fusta (és a dir, tornar-la a deformar fins a l'estat normal). <i>Reparar</i>, en canvi, no serveix de res per reparar un objecte deformat.</p>",
+    "<p>Pots combinar diversos conjurs consecutius de <i>deformar fusta</i> per deformar (o desdeformar) un objecte massa gran perquè el puguis deformar amb un sol conjur. Mentre l'objecte no estigui completament deformat, no pateix cap efecte advers.</p>"
+  ]
+}

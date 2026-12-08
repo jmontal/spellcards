@@ -1,0 +1,32 @@
+{
+  "s": "infligir-ferides-greus-en-massa",
+  "n": "Infligir ferides greus en massa",
+  "e": "Inflict Serious Wounds, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "shaman": 7,
+    "witch": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "infligir-ferides-greus",
+  "bn": "Infligir ferides greus",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir ferides lleus en massa</i>, excepte que causa 3d8 punts de dany + 1 punt per nivell de llançador (màxim +35).</p>"
+  ]
+}

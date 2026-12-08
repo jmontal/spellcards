@@ -1,0 +1,32 @@
+{
+  "s": "cridar-constructe",
+  "n": "Cridar constructe",
+  "e": "Call Construct",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un safir valorat en 1.000 o 5.000 mo; vegeu el text)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "constructe tocat"
+    ],
+    "durada": "permanent fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 8"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>convocatòria instantània</i>, excepte que només pot convocar un constructe que controlis. Per als constructes immunes a la màgia, com els gòlems, el valor del safir inscrit de manera especial ha de ser d'almenys 5.000 mo. Per a altres constructes, n'hi ha prou amb un safir de 1.000 mo.</p>",
+    "<p>Si el constructe ja no és sota el teu control o ha estat destruït, el conjur falla, però saps aproximadament on es troben el constructe o les seves restes.</p>"
+  ]
+}

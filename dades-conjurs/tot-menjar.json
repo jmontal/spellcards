@@ -1,0 +1,31 @@
+{
+  "s": "tot-menjar",
+  "n": "Tot menjar",
+  "e": "Allfood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una mica de sal i pebre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat, de fins a 5 lliures/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots transformar un objecte, de fins a 5 lliures per nivell de llançador, en una substància comestible que qualsevol criatura viva pot mastegar, empassar i digerir sense perill. Aquest <i>tot menjar</i> sempre té un gust insípid i una consistència una mica enganxosa en mastegar-lo, sigui quina sigui la seva naturalesa original.</p>",
+    "<p>Una lliura de <i>tot menjar</i> aporta prou aliment per mantenir una criatura Mitjana durant un dia sencer.</p>",
+    "<p>Els objectes de naturalesa semblant que són molt a prop els uns dels altres, com un munt de roques, compten com un sol objecte a l'efecte d'aquest conjur. No pots fer servir aquest conjur per transformar objectes amb qualitats màgiques o altres qualitats excepcionals. La duresa d'un objecte es considera 0 a l'efecte de menjar-se'l, però conserva la seva duresa normal en totes les altres situacions, i no esdevé més vulnerable als atacs per trencar, als intents de trencar-lo ni a cap altra acció que normalment es dirigeixi contra objectes. Objectes com ara carbons calents o una torxa encesa continuen produint energia fins i tot després que els transformis en <i>tot menjar</i>, i si una criatura intenta menjar-se un objecte així, rep el dany corresponent.</p>"
+  ]
+}

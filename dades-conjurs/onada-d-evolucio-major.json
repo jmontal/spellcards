@@ -1,0 +1,30 @@
+{
+  "s": "onada-d-evolucio-major",
+  "n": "Onada d'evolució major",
+  "e": "Evolution Surge, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "onada-d-evolucio",
+  "bn": "Onada d'evolució",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>onada d'evolució menor</i> (vegeu més amunt), excepte que pots concedir dues evolucions qualssevol el cost total de les quals no superi 6 punts d'evolució.</p>"
+  ]
+}

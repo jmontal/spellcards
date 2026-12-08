@@ -1,0 +1,36 @@
+{
+  "s": "contacte-del-mar",
+  "n": "Contacte del mar",
+  "e": "Touch of the Sea",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata de peix)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "water 1",
+    "Mystery": "waves 1"
+  },
+  "desc": [
+    "<p>Fas créixer membranes entre els dits de l'objectiu i fas que els seus peus es transformin en aletes, cosa que li atorga una velocitat de nedar de 30 peus, juntament amb l'habitual bonificador de +8 a les proves de Nedar i la capacitat de prendre 10 encara que estigui distret o en perill. També pots fer servir l'acció de córrer mentre neddes, sempre que nedis en línia recta. Aquesta transformació fa que les botes o els guants que dugui l'objectiu es fonguin amb la seva forma (tot i que els objectes màgics d'efecte continu continuen funcionant). Aquest conjur no atorga a l'objectiu cap capacitat per respirar sota l'aigua.</p>"
+  ]
+}

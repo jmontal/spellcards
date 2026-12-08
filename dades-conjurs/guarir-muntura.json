@@ -1,0 +1,28 @@
+{
+  "s": "guarir-muntura",
+  "n": "Guarir muntura",
+  "e": "Heal Mount",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "la teva muntura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>guarir</i>, però només afecta la muntura especial del paladí (normalment un cavall).</p>"
+  ]
+}

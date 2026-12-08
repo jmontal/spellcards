@@ -1,0 +1,35 @@
+{
+  "s": "alentir",
+  "n": "Alentir",
+  "e": "Slow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "bloodrager": 4,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 2,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de melassa)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, sense que n'hi hagi dues separades per més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una criatura afectada es mou i ataca a un ritme dràsticament reduït. Les criatures afectades per aquest conjur queden trontollades i només poden fer una única acció de moviment o acció estàndard cada torn, però no totes dues (ni tampoc poden fer accions d'assalt complet). A més, pateixen un penalitzador de -1 a les tirades d'atac, a la CA i a les tirades de salvació de Reflexos. Una criatura <i>alentida</i> es mou a la meitat de la seva velocitat normal (arrodonida cap avall fins al múltiple de 5 peus següent), cosa que afecta la distància de salt de la criatura com és normal per a una velocitat reduïda.</p>",
+    "<p>Els múltiples efectes d'<i>alentir</i> no s'acumulen. <i>Alentir</i> contraresta i dissipa <i>pressa</i>.</p>"
+  ]
+}

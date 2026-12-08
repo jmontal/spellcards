@@ -1,0 +1,41 @@
+{
+  "s": "mans-abrasadores",
+  "n": "Mans abrasadores",
+  "e": "Burning Hands",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "fire 1",
+    "Bloodline": "elemental 1",
+    "Elemental School": "fire 1",
+    "Mystery": "flame 1, volcano 1"
+  },
+  "desc": [
+    "<p><i>Un con de flames abrasadores surt disparat de la punta dels teus dits.</i></p>",
+    "<p>Qualsevol criatura dins de l'àrea de les flames pateix 1d4 punts de dany de foc per nivell de llançador (màxim 5d4).</p>",
+    "<p>Els materials inflamables s'encenen si les flames els toquen. Un personatge pot apagar els objectes en flames com a acció d'assalt complet.</p>"
+  ]
+}

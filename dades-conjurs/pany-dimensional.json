@@ -1,0 +1,33 @@
+{
+  "s": "pany-dimensional",
+  "n": "Pany dimensional",
+  "e": "Dimensional Lock",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 8,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en un punt de l'espai"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "accursed 8"
+  },
+  "desc": [
+    "<p>Crees una barrera maragda i centellejant que bloqueja del tot el viatge extradimensional. Les formes de moviment vedades inclouen <i>projecció astral</i>, <i>parpelleig</i>, <i>porta dimensional</i>, <i>excursió etèria</i>, <i>etereïtat</i>, <i>portal</i>, <i>laberint</i>, <i>canvi de pla</i>, <i>caminar per l'ombra</i>, <i>teleportació</i> i habilitats semblants a conjurs. Un cop <i>pany dimensional</i> és al seu lloc, no és possible el viatge extradimensional cap a dins ni cap a fora de l'àrea.</p>",
+    "<p>Un <i>pany dimensional</i> no interfereix amb el moviment de les criatures que ja són en forma etèria o astral quan es llança el conjur, ni bloqueja les formes de percepció o d'atac extradimensionals. A més, el conjur no impedeix que les criatures invocades desapareguin al final d'un conjur d'invocació.</p>"
+  ]
+}

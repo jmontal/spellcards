@@ -1,0 +1,32 @@
+{
+  "s": "puny-beneit",
+  "n": "Puny beneït",
+  "e": "Blessed Fist",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "acg",
+  "v": {
+    "paladin": 1,
+    "cleric/oracle": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu es considera armat fins i tot quan va desarmat, de manera que no provoca atacs d'oportunitat quan ataca enemics amb atacs sense armes. Els seus atacs sense armes poden causar dany letal o no letal (a elecció de l'objectiu). Si l'objectiu ja té aquesta capacitat (per exemple, per l'habilitat d'impacte sense armes del monjo o pel dot Impacte sense armes millorat), els seus atacs sense armes guanyen un bonificador de millora de +1 a les tirades d'atac i de dany, i compten com a armes d'alineament bo per superar la RD.</p>"
+  ]
+}

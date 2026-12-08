@@ -1,0 +1,33 @@
+{
+  "s": "eliminar-nausea",
+  "n": "Eliminar nàusea",
+  "e": "Remove Sickness",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "druid": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura"
+    ],
+    "durada": "10 min./nivell; vegeu el text",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Calmes les sensacions de malaltia i nàusea de l'objectiu, i li atorgues un bonificador de moral de +4 a les tirades de salvació contra la malaltia, la nàusea i els efectes d'indisposició. Si el subjecte ja és sota la influència d'un d'aquests efectes quan rep el conjur, aquest efecte queda suprimit mentre duri el conjur.</p>"
+  ]
+}

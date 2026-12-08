@@ -1,0 +1,34 @@
+{
+  "s": "brac-llarg",
+  "n": "Braç llarg",
+  "e": "Long Arm",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "summoner": 1,
+    "witch": 1,
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "magus": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus braços s'allarguen temporalment, i l'abast que tens amb aquests membres augmenta en 5 peus.</p>"
+  ]
+}

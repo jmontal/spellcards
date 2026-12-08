@@ -1,0 +1,39 @@
+{
+  "s": "guia",
+  "n": "Guia",
+  "e": "Guidance",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "summoner": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "shaman": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 minut o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "void 0"
+  },
+  "desc": [
+    "<p>Aquest conjur imbueix el subjecte d'un toc d'orientació divina.</p>",
+    "<p>La criatura obté un bonificador de competència de +1 a una sola tirada d'atac, tirada de salvació o prova d'habilitat. Ha de decidir fer servir el bonificador abans de fer la tirada a la qual s'aplica.</p>"
+  ]
+}

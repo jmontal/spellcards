@@ -1,0 +1,33 @@
+{
+  "s": "simbol-de-riure",
+  "n": "Símbol de riure",
+  "e": "Symbol of Laughter",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de diamant i òpal en pols per un valor total de 1.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures situades a 60 peus o menys queden afectades per una rialla incontrolable (com <i>riure horrible</i>) durant 1 assalt per nivell de llançador.</p>",
+    "<p>A diferència de <i>símbol de mort</i>, el <i>símbol de riure</i> no té límit de punts de vida; un cop s'activa, un <i>símbol de riure</i> roman actiu durant 1 minut per nivell de llançador.</p>",
+    "<p>El <i>símbol de riure</i> es pot fer permanent amb un conjur de <i>permanència</i> per part d'un llançador de nivell 10 o superior, a un cost de 5.000 mo.</p>"
+  ]
+}

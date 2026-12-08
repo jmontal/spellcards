@@ -1,0 +1,31 @@
+{
+  "s": "raig-de-canco-eixordadora",
+  "n": "Raig de cançó eixordadora",
+  "e": "Deafening Song Bolt",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a 3 criatures, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tres notes que cantes o interpretes es converteixen en raigs tangibles d'energia arcana que xisclen pel camp de batalla. Cada raig requereix un atac de contacte a distància per colpejar i causa 3d10 punts de dany sònic, i deixa sord l'objectiu durant 1d6 assalts. Els raigs es poden disparar contra el mateix objectiu o contra objectius diferents, però tots s'han de disparar simultàniament.</p>"
+  ]
+}

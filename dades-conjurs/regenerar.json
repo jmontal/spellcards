@@ -1,0 +1,34 @@
+{
+  "s": "regenerar",
+  "n": "Regenerar",
+  "e": "Regenerate",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "druid": 9,
+    "shaman": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "3 assalts complets",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "healing 7"
+  },
+  "desc": [
+    "<p>Els membres seccionats del subjecte (dits de la mà, dits del peu, mans, peus, braços, cames, cues o fins i tot caps de criatures de diversos caps), els ossos trencats i els òrgans malmesos tornen a créixer. Després de llançar el conjur, la regeneració física es completa en 1 assalt si els membres seccionats són presents i toquen la criatura. En cas contrari triga 2d10 assalts.</p>",
+    "<p><i>Regenerar</i> també cura 4d8 punts de dany + 1 punt per nivell de llançador (màxim +35), allibera el subjecte de l'esgotament i la fatiga, i elimina tot el dany no letal que hagi patit. No té cap efecte sobre criatures no vives (incloent-hi els morts vius).</p>"
+  ]
+}

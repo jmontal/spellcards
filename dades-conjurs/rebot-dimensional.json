@@ -1,0 +1,30 @@
+{
+  "s": "rebot-dimensional",
+  "n": "Rebot dimensional",
+  "e": "Dimensional Bounce",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 7,
+    "summoner": 6,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "tu i objectes tocats o altres criatures voluntàries tocades"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "cap i Voluntat anul·la (objecte)",
+    "resistencia": "no i sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Designes dues ubicacions dins de l'abast i crees un enllaç dimensional entre elles; has de tenir línia d'efecte fins a totes dues ubicacions en llançar aquest conjur. Com a acció ràpida, et pots teletransportar des de la teva ubicació actual a qualsevol de les ubicacions designades com si haguessis llançat <i>porta dimensional</i>. El conjur es descarrega quan l'has fet servir per teletransportar-te un nombre de vegades igual a una quarta part del teu nivell de llançador (màxim 5 vegades).</p>"
+  ]
+}

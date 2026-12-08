@@ -1,0 +1,37 @@
+{
+  "s": "crit",
+  "n": "Crit",
+  "e": "Shout",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial o Reflexos anul·la (objecte); vegeu el text",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Domain": "destruction 5",
+    "Elemental School": "air 4, metal 4"
+  },
+  "desc": [
+    "<p>Emets un crit eixordador que ensordeix i fa mal a les criatures que tens al davant. Qualsevol criatura dins de l'àrea queda sorda durant 2d6 assalts i rep 5d6 punts de dany sònic. Una tirada de salvació superada anul·la la sordesa i redueix el dany a la meitat. Qualsevol objecte fràgil o cristal·lí exposat, o criatura cristal·lina, rep 1d6 punts de dany sònic per nivell de llançador (màxim 15d6). Una criatura afectada pot fer una tirada de salvació de Fortalesa per reduir el dany a la meitat, i una criatura que subjecta objectes fràgils pot anul·lar el dany als objectes amb una tirada de salvació de Reflexos superada. Un conjur de <i>crit</i> no pot penetrar un conjur de <i>silenci</i>.</p>"
+  ]
+}

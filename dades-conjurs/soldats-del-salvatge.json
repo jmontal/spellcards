@@ -1,0 +1,32 @@
+{
+  "s": "soldats-del-salvatge",
+  "n": "Soldats del salvatge",
+  "e": "Wilderness Soldiers",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi, centrada en tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crides les plantes properes perquè t'ajudin en combat. Aquest conjur és ineficaç si no hi ha dins de l'àrea cap planta que puguis dirigir. Pots gastar una acció ràpida i/o una acció estàndard cada torn teu per dirigir un dels atacs següents. El bonificador d'atac o el BMC d'aquests atacs és igual al teu bonificador base d'atac + el teu modificador de Saviesa. Atorgues un bonificador de +1 per cada tres nivells de llançador (màxim +5) a les tirades de dany a causa d'aquest conjur. Els teus soldats del salvatge no provoquen mai atacs d'oportunitat, i no compten com a aliats per a flanquejar ni per a altres propòsits.</p>",
+    "<p><b>Arbre</b>: un arbre fa un atac cos a cos amb un abast de 10 peus des del seu tronc. Un cop encertat causa una quantitat de dany igual a 1d8 punts + el teu modificador de Saviesa. L'arbre pot, en canvi, intentar una maniobra de combat d'empenta, d'arrossegar o de reposicionar amb el mateix abast, però l'arbre no es pot moure ell mateix.</p>",
+    "<p><b>Sotabosc o bardissa</b>: actuant com una criatura Mitjana, una casella de sotabosc o de bardissa intenta una maniobra de combat de presa contra un oponent que sigui dins d'aquella casella o adjacent a ella. El sotabosc dens guanya un bonificador de +2 a la seva DMC. El sotabosc no pot moure la presa ni immobilitzar un enemic, però pot causar una quantitat de dany igual a 1d4 punts + el teu modificador de Saviesa superant una prova de presa contra un enemic que està agafant. La DMC del sotabosc és 5 + el seu BMC. Si no dirigeixes el sotabosc per mantenir la presa, deixa anar el seu oponent.</p>"
+  ]
+}

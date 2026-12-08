@@ -1,0 +1,36 @@
+{
+  "s": "disc-de-pedra",
+  "n": "Disc de pedra",
+  "e": "Stone Discus",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra"
+  ],
+  "f": "acg",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un polsim de terra o de metall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un o més discos de pedra"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un disc de pedra, que vola cap a un enemic. Pots crear un disc, més un disc addicional als nivells de llançador 7 i 11. Per a cada disc que creïs, decideixes si el seu tall és esmussat (i causa dany contundent) o afilat (i causa dany tallant). Cada disc requereix un atac a distància per encertar i causa 4d6 punts de dany. Els discos es poden llançar contra més d'un objectiu, però tots han d'apuntar a objectius situats a 30 peus o menys els uns dels altres i s'han de llançar simultàniament.</p>",
+    "<p>Al nivell de llançador 5, els discos es consideren màgics i de plata. Al nivell de llançador 10, també es consideren de ferro fred. Al nivell de llançador 15, també es consideren d'adamantina.</p>"
+  ]
+}

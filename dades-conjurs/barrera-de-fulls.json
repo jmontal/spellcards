@@ -1,0 +1,36 @@
+{
+  "s": "barrera-de-fulls",
+  "n": "Barrera de fulls",
+  "e": "Blade Barrier",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de fulls giratoris de fins a 20 peus de llargada/nivell, o un mur anular de fulls giratoris amb un radi de fins a 5 peus per cada dos nivells; qualsevol de les dues formes fa 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Reflexos la meitat o Reflexos anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "good 6, war 6"
+  },
+  "desc": [
+    "<p>Sorgeix una cortina vertical i immòbil de fulls giratoris formats de pura força. Qualsevol criatura que travessi el mur rep 1d6 punts de dany per nivell de llançador (màxim 15d6), amb una tirada de salvació de Reflexos per reduir el dany a la meitat.</p>",
+    "<p>Si evoques la barrera de manera que aparegui on hi ha criatures, cada criatura rep dany com si travessés el mur. Cadascuna d'aquestes criatures pot evitar el mur (acabant a la banda que triï) i així no rebre cap dany si supera una tirada de salvació de Reflexos.</p>",
+    "<p>Una <i>barrera de fulls</i> ofereix cobertura (bonificador de +4 a la CA, bonificador de +2 a les tirades de salvació de Reflexos) contra atacs fets a través seu.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "caiguda-de-gebre",
+  "n": "Caiguda de gebre",
+  "e": "Frost Fall",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "uc",
+  "v": {
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 5 peus de radi"
+    ],
+    "durada": "1 assalt/2 nivells",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "winter 2"
+  },
+  "desc": [
+    "<p>L'àrea d'aquest conjur queda coberta d'una gelada glaçadora, que causa 2d6 punts de dany de fred a totes les criatures que hi ha dins. Les criatures que el conjur danya inicialment han de superar una tirada de salvació de Fortalesa o quedar trontollades durant 1 assalt. L'àrea continua gelada mentre duri el conjur. Qualsevol criatura que comenci el teu torn dins de l'àrea del conjur rep 1d6 punts de dany de fred (tirada de salvació de Fortalesa per la meitat) però no queda trontollada ni que falli la tirada de salvació.</p>"
+  ]
+}

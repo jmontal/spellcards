@@ -1,0 +1,29 @@
+{
+  "s": "pilo-de-migdiades",
+  "n": "Piló de migdiades",
+  "e": "Nap Stack",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un petit coixí de seda valorat en 100 mo)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi"
+    ],
+    "durada": "8 hores",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Redueixes a 2 hores, en lloc de les vuit normals, la quantitat de son o descans ininterromput que necessiten les criatures dins de l'àrea del conjur per recuperar-se de ferides, recuperar conjurs o altres habilitats especials. A més, si les criatures continuen dormint o descansant més enllà de les 2 hores inicials, cada 2 hores addicionals compten com un dia de descans a l'efecte de recuperar punts de vida i dany de característica, així com per resistir malalties, verins o altres aflicions. Això vol dir que 8 hores de son en total compten com 4 dies per a la curació natural i per a les tirades de salvació mentre les malalties o aflicions semblants segueixen el seu curs. Quan pateixen malalties, verins o altres aflicions, els qui dormen tenen somnis vívids que els ajuden a fer el seguiment de la seva recuperació. Si les coses van malament poden, en qualsevol moment, despertar-se per buscar una alternativa millor. Si són despertades o pertorbades d'una altra manera durant aquest període de 8 hores, les criatures poden tornar a dormir però ja no gaudeixen dels beneficis del temps de recuperació accelerat. Les criatures només poden gaudir dels beneficis d'aquest conjur una vegada en un període d'1 setmana.</p>"
+  ]
+}

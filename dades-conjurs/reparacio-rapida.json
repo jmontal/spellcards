@@ -1,0 +1,32 @@
+{
+  "s": "reparacio-rapida",
+  "n": "Reparació ràpida",
+  "e": "Rapid Repair",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "constructe tocat"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "metal 5"
+  },
+  "desc": [
+    "<p>El constructe objectiu obté curació ràpida 5. Això no s'acumula amb cap curació ràpida que el constructe ja tingui. La curació ràpida no té cap efecte sobre un constructe que ha estat reduït a 0 punts de vida o destruït.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "pesta-profana",
+  "n": "Pesta profana",
+  "e": "Unholy Blight",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "expansió de 20 peus de radi"
+    ],
+    "durada": "instantània (1d4 assalts); vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "evil 4"
+  },
+  "desc": [
+    "<p>Invoques un poder profà per castigar els teus enemics. El poder pren la forma d'un miasma fred i enganxós de foscor greixosa. Només les criatures bones i neutrals (no malvades) pateixen el mal del conjur.</p>",
+    "<p>El conjur causa 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) a una criatura bona (o 1d6 per nivell de llançador, màxim 10d6, a un foraner bo) i fa que quedi indisposada durant 1d4 assalts. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'indisposició. Els efectes no es poden anul·lar amb <i>eliminar malaltia</i> ni <i>guarir</i>, però <i>eliminar maledicció</i> és efectiu.</p>",
+    "<p>El conjur només causa la meitat del dany a les criatures que no són ni malvades ni bones, i no queden indisposades. Una criatura així pot reduir el dany a la meitat un cop més (fins a una quarta part) amb una tirada de salvació de Voluntat reeixida.</p>"
+  ]
+}

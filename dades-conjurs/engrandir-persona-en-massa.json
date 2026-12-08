@@ -1,0 +1,32 @@
+{
+  "s": "engrandir-persona-en-massa",
+  "n": "Engrandir persona en massa",
+  "e": "Enlarge Person, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide per nivell, cap de les quals no pot estar a més de 30 peus de les altres"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "engrandir-persona",
+  "bn": "Engrandir persona",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>engrandir persona</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

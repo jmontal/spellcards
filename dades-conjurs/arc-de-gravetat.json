@@ -1,0 +1,33 @@
+{
+  "s": "arc-de-gravetat",
+  "n": "Arc de gravetat",
+  "e": "Gravity Bow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "metal 1, void 1"
+  },
+  "desc": [
+    "<p><i>Arc de gravetat</i> n'augmenta de manera significativa el pes i la densitat de les fletxes o els virots disparats des del teu arc o ballesta just abans que arribin al seu objectiu, i els torna a la normalitat uns instants després. Qualsevol fletxa disparada des d'un arc o una ballesta que portis quan es llança el conjur causa dany com si fos d'una mida més gran del que és realment. Per exemple, una fletxa disparada des d'un arc llarg Mitjà causa normalment 1d8 punts de dany, però en causaria 2d6 si fos disparada des d'un <i>arc de gravetat</i> (vegeu la taula d'aquesta pàgina per a l'augment o la reducció de dany associats al canvi de mida). Només tu et pots beneficiar d'aquest conjur. Si qualsevol altra persona fa servir el teu arc per atacar, les fletxes causen el dany normal per a la seva mida.</p>",
+    "<table><caption>Taula: conversió del dany d'arma segons la mida</caption><thead><tr><th>Dany d'arma Menut</th><th>Dany d'arma Petit</th><th>Dany d'arma Mitjà</th><th>Dany d'arma Gran</th><th>Dany d'arma Enorme</th></tr></thead><tbody><tr><td>—</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td></tr><tr><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td></tr><tr><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td></tr><tr><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td></tr><tr><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>3d6</td></tr><tr><td>1d6</td><td>1d8</td><td>1d10</td><td>2d8</td><td>3d8</td></tr><tr><td>1d8</td><td>1d10</td><td>1d12</td><td>3d6</td><td>4d6</td></tr><tr><td>1d4</td><td>1d6</td><td>2d4</td><td>2d6</td><td>3d6</td></tr><tr><td>1d8</td><td>1d10</td><td>2d6</td><td>3d6</td><td>4d6</td></tr><tr><td>1d10</td><td>2d6</td><td>2d8</td><td>3d8</td><td>4d8</td></tr><tr><td>2d6</td><td>2d8</td><td>2d10</td><td>4d8</td><td>6d8</td></tr></tbody></table>"
+  ]
+}

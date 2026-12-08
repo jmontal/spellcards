@@ -1,0 +1,30 @@
+{
+  "s": "tret-de-rebot",
+  "n": "Tret de rebot",
+  "e": "Ricochet Shot",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una forqueta)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una arma de projectils"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Imbueixes una arma de projectils amb la capacitat de fer rebotar qualsevol projectil que impacti un objectiu perquè n'impacti també un altre. Quan qui empunya l'arma fa rebotar un projectil, tria un objectiu primari per atacar. Si encerta l'objectiu primari, el projectil rebota en comptes de destruir-se. Qui empunya l'arma pot triar llavors un objectiu secundari que sigui a 20 peus o menys de l'objectiu primari. Fa una tirada d'atac contra l'objectiu secundari amb el mateix bonificador base d'atac, però no es beneficia de cap bonificador de millora ni de qualitats màgiques del projectil. Si el tret ve d'una arma de foc, el rebot apunta a la CA normal en lloc de la CA de contacte. Mentre dura el conjur, qui empunya l'arma objectiu pot fer rebotar un projectil per cada tres nivells de llançador que tinguis, fins a un màxim de sis al nivell de llançador 18. Quan qui empunya l'arma objectiu ha fet rebotar aquests trets, el conjur es descarrega. Si qui empunya l'arma no fa servir tots els rebots abans que s'acabi el conjur, aquells rebots es perden.</p>"
+  ]
+}

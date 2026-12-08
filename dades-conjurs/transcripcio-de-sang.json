@@ -1,0 +1,34 @@
+{
+  "s": "transcripcio-de-sang",
+  "n": "Transcripció de sang",
+  "e": "Blood Transcription",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "magus": 2,
+    "witch": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un llançador de conjurs mort"
+    ],
+    "durada": "24 hores",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Consumint 1 pinta de sang d'un llançador de conjurs mort durant les últimes 24 hores, pots intentar aprendre un conjur que aquell llançador coneixia. Tria un conjur disponible per al llançador mort (ha de ser un conjur de la teva llista de conjurs); obtens el coneixement d'aquest conjur durant 24 hores. Durant aquest temps, el pots escriure (o ensenyar-lo al teu familiar, si ets una bruixa) amb les regles normals per copiar un conjur d'una altra font. Un cop l'has après, pots preparar el conjur amb normalitat.</p>"
+  ]
+}

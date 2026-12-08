@@ -1,0 +1,42 @@
+{
+  "s": "escut-de-foc",
+  "n": "Escut de foc",
+  "e": "Fire Shield",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fire or cold"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (fòsfor per a l'escut càlid; una cuca de llum o un cuc lluminós per a l'escut gèlid)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "fire 5, sun 4",
+    "Elemental School": "fire 4"
+  },
+  "desc": [
+    "<p>Aquest conjur t'embolcalla de flames i causa dany a cada criatura que t'ataca cos a cos. Les flames també et protegeixen d'atacs basats en el fred o en el foc, segons si trias flames fresques o càlides per al teu <i>escut de foc</i>.</p>",
+    "<p>Qualsevol criatura que et colpegi amb el seu cos o amb una arma de mà causa el dany normal, però alhora l'atacant pateix 1d6 punts de dany + 1 punt per nivell de llançador (màxim +15). Aquest dany és de fred (si trias un <i>escut gèlid</i>) o de foc (si trias un <i>escut càlid</i>). Si l'atacant té resistència a conjurs, s'aplica a aquest efecte. Les criatures que empunyen armes cos a cos amb allargada no pateixen aquest dany si t'ataquen.</p>",
+    "<p>En llançar aquest conjur, sembla que t'immoles, però les flames són primes i vaporoses, i augmenten un graó el nivell de llum a 10 peus o menys, fins a llum normal. El color de les flames és blau o verd si es llança l'<i>escut gèlid</i>, i violeta o vermell si es fa servir l'<i>escut càlid</i>. Els poders especials de cada versió són els següents.</p>",
+    "<p><i>Escut gèlid</i>: Les flames són fresques al tacte. Només pateixes la meitat del dany dels atacs basats en el foc. Si un atac així permet una tirada de salvació de Reflexos per rebre la meitat del dany, no pateixes cap dany si superes la tirada de salvació.</p>",
+    "<p><i>Escut càlid</i>: Les flames són càlides al tacte. Només pateixes la meitat del dany dels atacs basats en el fred. Si un atac així permet una tirada de salvació de Reflexos per rebre la meitat del dany, no pateixes cap dany si superes la tirada de salvació.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "raig-d-afeblir",
+  "n": "Raig d'afeblir",
+  "e": "Ray of Enfeeblement",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "accursed 1, daemon 1, ghoul 1",
+    "Mystery": "spellscar 1"
+  },
+  "desc": [
+    "<p>Un raig espurnejant surt de la teva mà. Has d'encertar un atac de contacte a distància per colpejar un objectiu. El subjecte pateix un penalitzador a la Força igual a 1d6+1 per cada dos nivells de llançador (màxim 1d6+5). La puntuació de Força del subjecte no pot baixar de 1. Una tirada de salvació de Fortalesa superada redueix aquest penalitzador a la meitat. Aquest penalitzador no s'acumula amb ell mateix. S'aplica el penalitzador més alt.</p>"
+  ]
+}

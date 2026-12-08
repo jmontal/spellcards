@@ -1,0 +1,30 @@
+{
+  "s": "invocar-eidolon",
+  "n": "Invocar eidolon",
+  "e": "Summon Eidolon",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una moneda de plata)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un eidolon"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obres una esquerda entre dimensions que invoca el teu eidolon.</p>",
+    "<p>Tracta-ho com si haguessis invocat el teu eidolon amb normalitat, excepte que només es queda amb tu mentre duri aquest conjur. Mentre és invocat d'aquesta manera, el teu eidolon no pot tocar cap criatura protegida per <i>protecció contra el mal</i> o un efecte semblant, i el teu eidolon pot ser enviat de tornada al seu pla d'origen amb <i>dissipar màgia</i>.</p>",
+    "<p>Si llances aquest conjur mentre el teu eidolon ja és al teu pla, el conjur no té cap efecte. Aquest conjur et permet invocar el teu eidolon encara que hagi tornat al seu pla d'origen a causa del dany.</p>"
+  ]
+}

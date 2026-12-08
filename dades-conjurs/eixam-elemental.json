@@ -1,0 +1,39 @@
+{
+  "s": "eixam-elemental",
+  "n": "Eixam elemental",
+  "e": "Elemental Swarm",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [
+    "see text"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 9,
+    "shaman": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "dues o més criatures invocades, cap de les quals no pot estar a més de 30 peus de les altres"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "air 9, earth 9, fire 9, water 9",
+    "Bloodline": "elemental 9",
+    "Mystery": "elemental 9"
+  },
+  "desc": [
+    "<p>Aquest conjur obre un portal a un Pla Elemental i n'invoca elementals. Un druida pot triar qualsevol pla (Aire, Terra, Foc o Aigua); un clergue obre un portal al pla que coincideix amb el seu domini.</p>",
+    "<p>Quan el conjur s'acaba, apareixen 2d4 elementals Grans. Deu minuts després, apareixen 1d4 elementals Enormes. Deu minuts després d'això, apareix un elemental major. Cada elemental té el màxim de punts de vida per DC. Un cop apareixen aquestes criatures, et serveixen mentre dura el conjur.</p>",
+    "<p>Els elementals t'obeeixen explícitament i mai no t'ataquen, ni tan sols si algú altre aconsegueix prendre'n el control. No cal que et concentris per mantenir el control sobre els elementals. Pots acomiadar-los individualment o en grups en qualsevol moment.</p>",
+    "<p>Quan fas servir un conjur d'invocació per invocar una criatura d'aire, terra, foc o aigua, és un conjur d'aquest tipus.</p>"
+  ]
+}

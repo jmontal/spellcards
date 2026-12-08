@@ -1,0 +1,35 @@
+{
+  "s": "foc-feeric",
+  "n": "Foc feèric",
+  "e": "Faerie Fire",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures i objectes dins d'una explosió de 5 peus de radi"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "light 1, moon 1",
+    "Mystery": "solar 1, whimsy 1"
+  },
+  "desc": [
+    "<p>Un resplendor pàl·lid envolta i delimita els subjectes. Els subjectes delimitats projecten llum com espelmes. Les criatures delimitades pel <i>foc feèric</i> pateixen un penalitzador de -20 a totes les proves de Sigil. Les criatures delimitades no es beneficien de la dissimulació que normalment proporcionen la foscor (tot i que un efecte de foscor màgica de 2n nivell o superior funciona amb normalitat), <i>difuminar</i>, el desplaçament, la invisibilitat o efectes semblants. La llum és massa tènue per tenir cap efecte especial sobre els morts vius ni sobre les criatures que viuen en la foscor i són vulnerables a la llum.</p>",
+    "<p>El <i>foc feèric</i> pot ser blau, verd o violeta, segons triïs en el moment del llançament. El <i>foc feèric</i> no fa cap mal als objectes o criatures així delimitats.</p>"
+  ]
+}

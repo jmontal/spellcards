@@ -1,0 +1,32 @@
+{
+  "s": "brisa-suau",
+  "n": "Brisa suau",
+  "e": "Gentle Breeze",
+  "esc": "evocació",
+  "sub": "air",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "1 hora (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un vent suau que només bufa contra l'objectiu, des d'una direcció que triïs. La brisa atorga a l'objectiu un bonificador de circumstància de +2 a les salvacions contra condicions de molta calor i calor severa, i a les salvacions contra núvols, vapors i gasos (com <i>núvol mortal</i>, <i>núvol pudent</i> i verins inhalats). Cal que hi hagi aire per fer servir aquest conjur.</p>"
+  ]
+}

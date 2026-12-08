@@ -1,0 +1,34 @@
+{
+  "s": "plagues-gegants",
+  "n": "Plagues gegants",
+  "e": "Giant Vermin",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 4,
+    "shaman": 4,
+    "hunter": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "1 o més plagues, sense que dues puguin estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Converteixes un nombre de centpeus, escorpins o aranyes de mida normal en les seves versions gegants. Només es pot transmutar un tipus de plaga (de manera que un sol llançament no pot afectar alhora un centpeus i una aranya). El nombre de plagues que pot afectar aquest conjur depèn del teu nivell de llançador, tal com s'indica a la taula següent.</p>",
+    "<table><thead><tr><th>Nivell de llançador</th><th>Centpeus</th><th>Escorpins</th><th>Aranyes</th></tr></thead><tbody><tr><td>9è o inferior</td><td>3</td><td>1</td><td>2</td></tr><tr><td>10è-13è</td><td>4</td><td>2</td><td>3</td></tr><tr><td>14è-17è</td><td>6</td><td>3</td><td>4</td></tr><tr><td>18è-19è</td><td>8</td><td>4</td><td>5</td></tr><tr><td>20è o superior</td><td>12</td><td>6</td><td>8</td></tr></tbody></table>",
+    "<p>Les plagues gegants creades per aquest conjur no intenten fer-te mal, però el teu control sobre aquestes criatures es limita a ordres simples («Ataca», «Defensa», «Atura't» i així successivament). Les ordres d'atacar una criatura concreta quan aparegui o de vigilar contra un esdeveniment particular són massa complexes perquè les plagues les entenguin. Si no se'ls ordena altra cosa, les plagues gegants ataquen qui o el que tinguin a prop.</p>"
+  ]
+}

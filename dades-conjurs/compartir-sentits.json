@@ -1,0 +1,30 @@
+{
+  "s": "compartir-sentits",
+  "n": "Compartir sentits",
+  "e": "Share Senses",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 4,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 assalt complet",
+    "components": "V, S, M (un pèl, una escama o una ploma del teu familiar)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "el teu familiar"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Passant un moment en meditació i evocant a la ment una imatge de la criatura, remodeles el teu vincle amb el teu familiar, fent que funcioni com un sensor de <i>clarividència</i>. Gràcies a aquest conjur pots sentir, veure o olorar (un de sol, a tria teva) allò que el teu familiar està experimentant. Guanyes els beneficis de qualsevol habilitat especial no màgica que el teu familiar tingui lligada al sentit escollit (com la visió amb poca llum o l'olfacte), però fas servir la teva pròpia habilitat de Percepció. No necessites línia de visió ni línia d'efecte fins al teu familiar, però has de tenir un vincle empàtic actiu. Pots canviar el sentit que comparteixes com a acció estàndard. A diferència d'altres conjurs de <i>clarividència</i>, <i>compartir sentits</i> no permet que hi funcionin sentits millorats màgicament o sobrenaturalment, i no pots veure en foscor màgica o natural tret que el teu familiar tingui la capacitat de veure en aquestes condicions.</p>",
+    "<p>El vincle sensorial amb el teu familiar es pot detectar com si fos un sensor de <i>clarividència</i>.</p>"
+  ]
+}

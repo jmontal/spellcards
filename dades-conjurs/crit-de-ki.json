@@ -1,0 +1,32 @@
+{
+  "s": "crit-de-ki",
+  "n": "Crit de ki",
+  "e": "Ki Shout",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 7,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un lladruc gutural, deixes anar una ràfega sobtada d'energia sònica que colpeja el teu oponent. L'objectiu pateix 1d6 punts de dany sònic per nivell (màxim 20d6) i queda atordit durant 1 assalt; una salvació de Fortalesa reeixida redueix el dany a la meitat i anul·la l'atordiment.</p>"
+  ]
+}

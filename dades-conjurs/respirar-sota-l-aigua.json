@@ -1,0 +1,42 @@
+{
+  "s": "respirar-sota-l-aigua",
+  "n": "Respirar sota l'aigua",
+  "e": "Water Breathing",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "druid": 3,
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "hunter": 3,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una canya curta o un tros de palla)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatures vives tocades"
+    ],
+    "durada": "2 hores/nivell; vegeu el text",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "water 3",
+    "Elemental School": "water 3",
+    "Mystery": "waves 3"
+  },
+  "desc": [
+    "<p>Les criatures transmutades poden respirar aigua lliurement. Divideix la durada de manera uniforme entre totes les criatures que toquis. El conjur no fa que les criatures siguin incapaces de respirar aire.</p>"
+  ]
+}

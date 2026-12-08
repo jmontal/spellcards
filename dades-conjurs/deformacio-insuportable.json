@@ -1,0 +1,33 @@
+{
+  "s": "deformacio-insuportable",
+  "n": "Deformació insuportable",
+  "e": "Excruciating Deformation",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu atac de contacte fa que l'objectiu quedi deformat de manera dolorosa. Els seus membres es retorcen i es doblegen, mentre el cos es contorsiona sense control, canviant de forma i deformant-se. Cada assalt l'objectiu pateix un dolor insuportable i rep 2d6 punts de dany no letal, 1 punt de dany de Destresa i 1 punt de dany de Constitució, i la seva velocitat es redueix en 10 peus. Un cop per assalt, com a acció gratuïta en el seu torn, l'objectiu pot intentar una nova tirada de salvació de Fortalesa per resistir el conjur durant 1 assalt.</p>"
+  ]
+}

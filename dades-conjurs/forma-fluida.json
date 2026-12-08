@@ -1,0 +1,36 @@
+{
+  "s": "forma-fluida",
+  "n": "Forma fluida",
+  "e": "Fluid Form",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 4,
+    "sorcerer/wizard": 6,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M (una barreja d'oli i aigua)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "flowing 6, rivers 6",
+    "Elemental School": "water 6",
+    "Mystery": "waves 6"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, el teu cos adquireix un aspecte llefiscós i oliós. Mentre duri el conjur, la teva forma es pot estirar i canviar amb facilitat i esdevé lleugerament transparent, com si estiguessis fet de líquid. Aquesta transparència no és prou per atorgar dissimulació. Obtens RD 10/tallant i el teu abast augmenta 10 peus. A més, pots passar per forats petits o obertures estretes, fins i tot simples esquerdes, amb tot el que portessis en el moment de llançar el conjur (llevat d'altres criatures). Finalment, et pots moure per l'aigua amb una velocitat de nedar de 60 peus i pots respirar tant aigua com aire mentre duri aquest efecte. Se't tracta com si tinguessis el subtipus aigua mentre el conjur és en vigor.</p>"
+  ]
+}

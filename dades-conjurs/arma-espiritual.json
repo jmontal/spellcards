@@ -1,0 +1,42 @@
+{
+  "s": "arma-espiritual",
+  "n": "Arma espiritual",
+  "e": "Spiritual Weapon",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "arma màgica de força"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "war 2",
+    "Mystery": "ancestor 2"
+  },
+  "desc": [
+    "<p>Una arma feta de força apareix i ataca els enemics a distància, tal com tu la dirigeixes, causant 1d8 punts de dany de força per impacte, + 1 punt per cada tres nivells de llançador (màxim +5 al nivell 15). L'arma pren la forma d'una arma preferida pel teu déu o d'una arma amb algun significat espiritual o simbolisme per a tu (vegeu més avall) i té el mateix marge d'amenaça i els mateixos multiplicadors de crític que una arma real de la seva forma. Colpeja l'oponent que designes, començant amb un atac durant l'assalt en què es llança el conjur i continuant a cada assalt següent en el teu torn. Fa servir el teu bonificador base d'atac (cosa que pot permetre-li diversos atacs per assalt en assalts posteriors) més el teu modificador de Saviesa com a bonificador d'atac. Colpeja com un conjur, no com una arma, de manera que, per exemple, pot danyar criatures que tinguin reducció de dany. Com a efecte de força, pot colpejar criatures incorpòries sense la reducció de dany associada a la incorporeïtat. L'arma sempre colpeja des de la teva direcció. No obté bonificador de flanqueig ni ajuda cap combatent a obtenir-ne. Els teus dots o accions de combat no afecten l'arma. Si l'arma surt de l'abast del conjur, si surt de la teva vista o si no la dirigeixes, l'arma torna cap a tu i es queda flotant.</p>",
+    "<p>A cada assalt després del primer, pots fer servir una acció de moviment per redirigir l'arma cap a un nou objectiu. Si no ho fas, l'arma continua atacant l'objectiu de l'assalt anterior. En qualsevol assalt en què l'arma canviï d'objectiu, només fa un atac. Els assalts següents d'atac contra aquest objectiu permeten a l'arma fer diversos atacs si el teu bonificador base d'atac ho permetria. Fins i tot si l'<i>arma espiritual</i> és una arma a distància, fes servir l'abast del conjur, no l'increment de distància normal de l'arma, i canviar d'objectiu continua sent una acció de moviment.</p>",
+    "<p>Una <i>arma espiritual</i> no pot ser atacada ni danyada per atacs físics, però l'afecten <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i>. La CA de l'<i>arma espiritual</i> contra atacs de contacte és 12 (10 + bonificador de mida per objecte Menut).</p>",
+    "<p>Si una criatura atacada té resistència a conjurs, fas una prova de nivell de llançador (1d20 + nivell de llançador) contra aquesta resistència a conjurs la primera vegada que l'<i>arma espiritual</i> la colpeja. Si l'arma és resistida amb èxit, el conjur es dissipa. Si no, l'arma té el seu efecte normal complet sobre aquesta criatura mentre duri el conjur.</p>",
+    "<p>L'arma que obtens és sovint una rèplica de força de l'arma personal del teu déu. Un clergue sense déu obté una arma basada en el seu alineament. Un clergue neutral sense déu pot crear una <i>arma espiritual</i> de qualsevol alineament, sempre que en aquell moment actuï almenys en termes generals d'acord amb aquest alineament. Les armes associades a cada alineament són les següents:</p>",
+    "<ul><li>caos (destral de batalla)</li><li>mal (mangual lleuger)</li><li>bé (martell de guerra)</li><li>llei (espasa llarga)</li></ul>"
+  ]
+}

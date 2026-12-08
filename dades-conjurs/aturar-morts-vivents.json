@@ -1,0 +1,29 @@
+{
+  "s": "aturar-morts-vivents",
+  "n": "Aturar morts vivents",
+  "e": "Halt Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "inquisitor": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una mica de sofre i all en pols)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "fins a tres criatures mortes vivents, cap parell de les quals pot estar a més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur deixa immòbils fins a tres criatures mortes vivents. Una criatura morta viva no intel·ligent no té dret a tirada de salvació; una criatura morta viva intel·ligent sí. Si el conjur té èxit, deixa la criatura morta viva immòbil durant la durada del conjur (de manera semblant a l'efecte d'<i>immobilitzar persona</i> sobre una criatura viva). L'efecte es trenca si les criatures <i>aturades</i> són atacades o reben dany.</p>"
+  ]
+}

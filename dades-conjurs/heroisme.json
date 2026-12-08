@@ -1,0 +1,44 @@
+{
+  "s": "heroisme",
+  "n": "Heroisme",
+  "e": "Heroism",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 2,
+    "bloodrager": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "charm 4",
+    "Subdomain": "heroism 3",
+    "Bloodline": "imperious 3",
+    "Mystery": "ancestor 3"
+  },
+  "desc": [
+    "<p>Aquest conjur infon a una sola criatura gran valentia i moral en combat. L'objectiu obté un bonificador de moral de +2 a les tirades d'atac, a les tirades de salvació i a les proves d'habilitat.</p>"
+  ]
+}

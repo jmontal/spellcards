@@ -1,0 +1,37 @@
+{
+  "s": "calmar-animals",
+  "n": "Calmar animals",
+  "e": "Calm Animals",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "animals a menys de 30 peus els uns dels altres"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "animal 1"
+  },
+  "desc": [
+    "<p>Aquest conjur calma i aquieta els animals, i els torna dòcils i inofensius. Només es poden veure afectats per aquest conjur els animals ordinaris (els que tenen puntuacions d'Intel·ligència d'1 o 2). Tots els subjectes han de ser del mateix tipus, i no n'hi pot haver dos a més de 30 peus l'un de l'altre. El nombre màxim de Daus de Cop d'animals que pots afectar és igual a 2d4 + el nivell de llançador.</p>",
+    "<p>Les criatures afectades es queden on són i no ataquen ni fugen. No estan indefenses i es defensen amb normalitat si són atacades. Qualsevol amenaça trenca el conjur sobre les criatures amenaçades.</p>"
+  ]
+}

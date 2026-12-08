@@ -1,0 +1,28 @@
+{
+  "s": "transferencia-divina",
+  "n": "Transferència divina",
+  "e": "Divine Transfer",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un sol toc, transfereixes part de la teva essència vital al subjecte, transferint-li els teus punts de vida i la teva determinació. Quan toques el subjecte, pots transferir-li fins a un nombre de punts de vida igual a la teva puntuació de Constitució. Aquests punts de vida curen el subjecte, però no poden fer que els seus punts de vida superin el seu total normal. A més, el subjecte guanya reducció de dany/mal igual al teu bonificador de Carisma (si en tens) durant la durada del conjur.</p>"
+  ]
+}

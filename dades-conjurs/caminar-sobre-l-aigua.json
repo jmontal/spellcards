@@ -1,0 +1,43 @@
+{
+  "s": "caminar-sobre-l-aigua",
+  "n": "Caminar sobre l'aigua",
+  "e": "Water Walk",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "ranger": 3,
+    "shaman": 3,
+    "witch": 3,
+    "hunter": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una criatura tocada/nivell"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "oceans 3"
+  },
+  "desc": [
+    "<p>Les criatures transmutades poden trepitjar qualsevol líquid com si fos terra ferma. Fang, oli, neu, sorres movedisses, aigua corrent, gel i fins i tot lava es poden travessar amb facilitat, ja que els peus dels objectius planen una o dues polzades per sobre de la superfície. Les criatures que creuen lava fosa continuen rebent dany per la calor perquè hi són a prop. Els objectius poden caminar, córrer, carregar o moure's d'una altra manera per la superfície com si fos terra normal.</p>",
+    "<p>Si el conjur es llança sota l'aigua (o mentre els objectius són parcial o totalment submergits en el líquid on es trobin), els objectius són empesos cap a la superfície a 60 peus per assalt fins que s'hi poden aguantar drets.</p>",
+    "<h4>Caminar sobre l'aigua, comunal</h4>",
+    "<p><b>Nivell</b> clergue 2*<sup>1</sup>, <span>psíquic 2*<sup>2</sup>,</span> explorador 2*<sup>1</sup><br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <em>caminar sobre l'aigua</em>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>",
+    "<p><b>*1</b>: Això es va tractar en una FAQ de Paizo, que indica que la versió comunal és, de fet, de nivell inferior al conjur base perquè en realitat és menys eficaç (vegeu l'entrada del bloc d'origen).</p>",
+    "<p><b>*2</b>: Els editors d'aquí assumeixen que, com que el conjur es va corregir a 2n nivell per a clergue i explorador, probablement també hauria de ser de 2n nivell per als llançadors psíquics.</p>"
+  ]
+}

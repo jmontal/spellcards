@@ -1,0 +1,30 @@
+{
+  "s": "jurament-sacrificial",
+  "n": "Jurament sacrificial",
+  "e": "Sacrificial Oath",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "martyr 6"
+  },
+  "desc": [
+    "<p>Crees un vincle poderós entre tu i una sola criatura. Fins al final de la durada del conjur, cada vegada que l'objectiu rep l'impacte d'un atac o falla una tirada de salvació, pots assumir tot el dany d'aquell atac i qualsevol altre efecte que la criatura pateixi. Si decideixes no assumir el dany i els efectes, en canvi reps com a reculada un nombre de punts de dany igual a la teva puntuació de Constitució. Les resistències o immunitats que tinguis s'apliquen amb normalitat, però no pots reduir ni anul·lar d'altra manera el dany o els efectes ni de la transferència ni de la reculada. Si tu o el subjecte del conjur us moveu fora de la línia de visió, el conjur s'acaba.</p>"
+  ]
+}

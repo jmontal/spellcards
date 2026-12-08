@@ -1,0 +1,30 @@
+{
+  "s": "mantell-d-ombra",
+  "n": "Mantell d'ombra",
+  "e": "Cloak of Shade",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una fulla d'un arbre d'ombra)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura per nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur proporciona al subjecte un cert grau de protecció contra els efectes nocius del sol. El subjecte protegit tracta la calor ambiental deguda a l'exposició al sol com si fos un grau inferior: la calor severa es considera condicions de molta calor, mentre que la molta calor es considera temperatura mitjana (vegeu els perills de la calor). El <i>mantell d'ombra</i> també redueix en 1 qualsevol penalitzador causat per la llum solar. Tanmateix, el conjur no elimina els efectes de la llum solar directa sobre les criatures vulnerables a la llum solar. <i>Mantell d'ombra</i> no té cap efecte sobre la calor ambiental procedent de fonts diferents del sol.</p>"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "s": "portal",
+  "n": "Portal",
+  "e": "Gate",
+  "esc": "conjuració",
+  "sub": "creation or calling",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (vegeu el text)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "instantània o concentració (fins a 1 assalt/nivell); vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "glory 9",
+    "Subdomain": "trade 9",
+    "Bloodline": "celestial 9",
+    "Elemental School": "air 9, earth 9, fire 9, water 9"
+  },
+  "desc": [
+    "<p>Llançar un conjur de <i>portal</i> té dos efectes.</p>",
+    "<p>Primer, crea una connexió interdimensional entre el teu pla d'existència i un pla que especifiquis, i permet el viatge entre aquests dos plans en qualsevol direcció.</p>",
+    "<p>Segon, pots cridar llavors un individu concret o una classe de ser a través del <i>portal</i>.</p>",
+    "<p>El <i>portal</i> mateix és un cèrcol o disc circular de 5 a 20 peus de diàmetre (a elecció del llançador), orientat en la direcció que desitgis quan sorgeix (normalment vertical i de cara a tu). És una finestra bidimensional que dona al pla que vas especificar en llançar el conjur, i qualsevol persona o cosa que hi passa és enviada a l'instant a l'altre costat.</p>",
+    "<p>Un <i>portal</i> té un davant i un darrere. Les criatures que passen pel <i>portal</i> des del davant són transportades a l'altre pla; les que hi passen des del darrere, no.</p>",
+    "<p><b><i>Viatge planar</i></b>: Com a mode de viatge planar, un conjur de <i>portal</i> funciona de manera molt semblant a un conjur de <i>canvi de pla</i>, excepte que el <i>portal</i> s'obre exactament al punt que vols (un efecte de creació). Les deïtats i altres éssers que governen un regne planar poden impedir que s'obri un <i>portal</i> en la seva presència o als seus dominis personals si ho desitgen. Els viatgers no han de donar-te la mà: qualsevol que decideixi passar pel portal és transportat. Un <i>portal</i> no es pot obrir cap a un altre punt del mateix pla; el conjur només funciona per al viatge interplanar.</p>",
+    "<p>Només pots mantenir el <i>portal</i> obert durant un breu temps (no més d'1 assalt per nivell de llançador), i t'hi has de concentrar, o bé la connexió interplanar es talla.</p>",
+    "<p><b><i>Cridar criatures</i></b>: El segon efecte del conjur de <i>portal</i> és cridar una criatura extraplanar en el teu ajut (un efecte de crida). En anomenar un ser concret o una classe de ser en llançar el conjur, fas que el <i>portal</i> s'obri en la immediata proximitat de la criatura desitjada i n'atragui el subjecte, de grat o per força. Les deïtats i els éssers únics no estan obligats a travessar el <i>portal</i>, tot i que poden decidir fer-ho per voluntat pròpia. Aquest ús del conjur crea un <i>portal</i> que roman obert només el temps just per transportar les criatures cridades. Aquest ús del conjur té un cost material de 10.000 mo en encens i ofrenes rars. Aquest cost s'afegeix a qualsevol cost que s'hagi de pagar a les criatures cridades.</p>",
+    "<p>Si decideixes cridar una classe de criatura en lloc d'un individu conegut, pots cridar una sola criatura o diverses. En qualsevol cas, els seus Daus de Cop totals no poden superar el doble del teu nivell de llançador. En el cas d'una sola criatura, la pots controlar si els seus Daus de Cop no superen el teu nivell de llançador. Una criatura amb més Daus de Cop que el teu nivell de llançador no es pot controlar. Les deïtats i els éssers únics no es poden controlar en cap cas. Un ser no controlat actua com li plau, cosa que fa força perillós cridar aquestes criatures. Un ser no controlat pot tornar al seu pla d'origen en qualsevol moment.</p>",
+    "<p>Si decideixes exigir una forma de servei més llarga o més complicada d'una criatura cridada, has d'oferir algun intercanvi just a canvi d'aquest servei. El servei exigit ha de ser raonable pel que fa al favor o la recompensa promesos; vegeu el conjur <i>aliat planar menor</i> per a recompenses adequades. Algunes criatures poden voler el pagament en «bestiar» en lloc de monedes, cosa que podria comportar complicacions. Immediatament en completar el servei, el ser és transportat a la teva proximitat, i has de lliurar allà mateix la recompensa promesa. Un cop fet això, la criatura queda alliberada a l'instant per tornar al seu pla.</p>",
+    "<p>Si no compleixes la promesa al peu de la lletra, com a mínim et sotmet a servei la criatura o el seu senyor i amo. En el pitjor dels casos, la criatura o els seus parents poden atacar-te.</p>",
+    "<p><i>Nota</i>: Quan fas servir un conjur de crida com <i>portal</i> per cridar una criatura d'aire, caòtica, de terra, malvada, de foc, bona, legal o d'aigua, esdevé un conjur d'aquell tipus.</p>"
+  ]
+}

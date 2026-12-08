@@ -1,0 +1,41 @@
+{
+  "s": "mur-de-gel",
+  "n": "Mur de gel",
+  "e": "Wall of Ice",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de quars o de cristall de roca)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "pla de gel ancorat, de fins a un quadrat de 10 peus/nivell, o hemisferi de gel amb un radi de fins a 3 peus + 1 peu/nivell"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Reflexos anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "boreal 4",
+    "Elemental School": "water 4",
+    "Mystery": "waves 4"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un pla de gel ancorat o un hemisferi de gel, segons la versió escollida. Un <i>mur de gel</i> no es pot formar en una àrea ocupada per objectes físics o criatures. La seva superfície ha de ser llisa i contínua quan es crea. Qualsevol criatura adjacent al mur quan es crea pot intentar una tirada de salvació de Reflexos per alterar el mur mentre es forma. Una salvació reeixida indica que el conjur falla automàticament. El foc pot fondre un <i>mur de gel</i> i li causa el dany complet (en lloc de la meitat del dany normal que reben els objectes). Fondre de cop un <i>mur de gel</i> crea un gran núvol de boira vaporosa que dura 10 minuts.</p>",
+    "<p><b>Pla de gel</b>: Apareix una làmina de gel fort i dur. El mur té 1 polzada de gruix per nivell de llançador. Cobreix una àrea de fins a un quadrat de 10 peus per nivell de llançador (de manera que un mag de 10è nivell pot crear un <i>mur de gel</i> de 100 peus de llarg i 10 peus d'alt, un mur de 50 peus de llarg i 20 peus d'alt, o qualsevol altra combinació de llargada i alçada que no superi els 1.000 peus quadrats). El pla es pot orientar de qualsevol manera mentre estigui ancorat. Un mur vertical només ha d'estar ancorat al terra, mentre que un mur horitzontal o inclinat s'ha d'ancorar en dos costats oposats.</p>",
+    "<p>Cada quadrat de 10 peus de mur té 3 punts de vida per polzada de gruix. Les criatures poden colpejar el mur automàticament. Una secció de mur els punts de vida de la qual baixen a 0 queda foradada. Si una criatura intenta trencar el mur amb un sol atac, la CD de la prova de Força és 15 + el nivell de llançador.</p>",
+    "<p>Fins i tot quan s'ha foradat el gel, hi queda una làmina d'aire gèlid. Qualsevol criatura que la travessi (inclosa la que ha foradat el mur) pateix 1d6 punts de dany de fred + 1 punt per nivell de llançador (sense tirada de salvació).</p>",
+    "<p><b>Hemisferi</b>: El mur pren la forma d'un hemisferi amb un radi màxim de 3 peus + 1 peu per nivell de llançador. L'<i>hemisferi</i> és tan difícil de foradar com la forma de <i>pla de gel</i>, però no causa dany a qui travessa un forat.</p>"
+  ]
+}

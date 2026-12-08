@@ -1,0 +1,34 @@
+{
+  "s": "municio-abundant",
+  "n": "Munició abundant",
+  "e": "Abundant Ammunition",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "cleric/oracle": 1,
+    "hunter": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una sola peça de munició)",
+    "abast": "",
+    "objectiu": [
+      "Objectiu",
+      "un contenidor tocat"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan es llança sobre un contenidor, com ara un buirac o una bossa, que conté munició no màgica o shuriken (incloent-hi munició o shuriken d'obra mestra, però no materials especials, atributs alquímics ni tractaments no màgics de la munició), al començament de cada assalt aquest conjur substitueix qualsevol munició treta del contenidor l'assalt anterior. La munició treta del contenidor l'assalt anterior s'esvaeix. Si, després de llançar aquest conjur, llances sobre el mateix contenidor un conjur que millora projectils, com ara <i>alinear arma</i> o <i>arma màgica major</i>, tots els projectils que conjura aquest conjur queden afectats per aquell conjur.</p>"
+  ]
+}

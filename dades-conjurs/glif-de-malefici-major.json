@@ -1,0 +1,30 @@
+{
+  "s": "glif-de-malefici-major",
+  "n": "Glif de malefici major",
+  "e": "Hex Glyph, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "witch": 5,
+    "shaman": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols de diamant valorada en 400 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu o àrea",
+      "objecte tocat o fins a 5 peus quadrats/nivell"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no (objecte) i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>glif de malefici</i>, excepte que pots emmagatzemar un malefici o un malefici major (però no un malefici gran). Traces el glif amb encens, que primer s'ha d'escampar amb pols de diamant (tal com s'indica a la línia de components materials).</p>",
+    "<p><i>Llegir màgia</i> permet al seu llançador identificar un <i>glif de malefici major</i> amb una prova de Saber (Màgia) de CD 16.</p>"
+  ]
+}

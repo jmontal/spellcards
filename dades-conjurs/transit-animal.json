@@ -1,0 +1,36 @@
+{
+  "s": "transit-animal",
+  "n": "Trànsit animal",
+  "e": "Animal Trance",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "druid": 2,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "animals o bèsties màgiques amb Intel·ligència 1 o 2"
+    ],
+    "durada": "concentració",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "scalykind 2"
+  },
+  "desc": [
+    "<p>Els teus moviments oscil·lants i la teva música (o el teu cant, o la teva salmòdia) obliguen els animals i les bèsties màgiques a no fer res més que mirar-te. Només una criatura amb una puntuació d'Intel·ligència d'1 o 2 pot quedar fascinada per aquest conjur. Tira 2d6 per determinar el nombre total de Daus de Cop de criatures que fascines. Se seleccionen primer els objectius més propers, fins que no en queda cap dins de l'abast que pugui ser afectat.</p>"
+  ]
+}

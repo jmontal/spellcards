@@ -1,0 +1,36 @@
+{
+  "s": "aspecte-animal",
+  "n": "Aspecte animal",
+  "e": "Animal Aspect",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una part de l'animal)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes algunes de les qualitats beneficioses d'un animal. La teva forma base gairebé no canvia i la teva mida no s'altera, però algunes parts del cos es modifiquen. L'armadura o l'equip que portes s'adapta a la teva nova forma mentre dura el conjur. Quan llances <i>aspecte animal</i>, tria un dels animals següents per obtenir-ne els beneficis associats. Només pots tenir actiu sobre teu un conjur d'<i>aspecte animal</i> o d'<i>aspecte animal major</i> alhora.</p>",
+    "<ul>\n<li><b>Granota</b>: les cames se't tornen allargades i musculoses. Guanyes un bonificador de competència de +4 a les proves d'Acrobàcies, i sempre saltes com si haguessis agafat embranzida.</li>\n<li><b>Goril·la</b>: els braços se't tornen llargs, flexibles i forts, com els d'un simi gran. El tipus de dau de dany desarmat augmenta un pas, i guanyes un bonificador de competència de +4 a les proves de maniobra de combat quan fas la maniobra de combat de presa o de reposicionament.</li>\n<li><b>Mico</b>: les mans i els braços se't tornen destres, com els d'un simi. Guanyes un bonificador de competència de +4 a les proves d'Escalar, i pots llançar objectes com si tinguessis el dot Llançar qualsevol cosa.</li>\n<li><b>Llúdriga</b>: les mans i els peus et queden amb membranes, i els pulmons guanyen capacitat, cosa que et permet moure't per l'aigua amb facilitat. Guanyes una velocitat de nedar igual a la meitat de la teva velocitat, i tots els beneficis de tenir una velocitat de nedar. A més, pots aguantar la respiració durant 4 assalts per punt de Constitució abans de veure't obligat a fer proves de Constitució per continuar aguantant-la.</li>\n<li><b>Os rentador</b>: les mans se't tornen extremadament destres, i els peus se't tornen acolxinats. Guanyes un bonificador de competència de +2 a les proves de Mecanismes, Prestidigitació i Sigil.</li>\n<li><b>Raptor</b>: les cames se't tornen fetes per a la velocitat de cursa, com les d'un deinonychus. Guanyes un bonificador de millora de +20 peus a la teva velocitat base.</li>\n<li><b>Sargantana arborícola</b>: les mans i els peus guanyen urpes d'escalada i coixinets d'escalada. Guanyes una velocitat d'escalar igual a la meitat de la teva velocitat normal i tots els beneficis de tenir una velocitat d'escalar natural.</li>\n</ul>"
+  ]
+}

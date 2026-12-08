@@ -1,0 +1,28 @@
+{
+  "s": "fabricar-bales",
+  "n": "Fabricar bales",
+  "e": "Fabricate Bullets",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (1 lliura de plom o d'un altre metall tou, valorada en 2 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "1 lliura de metall tou"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Converteixes 1 lliura de plom en bales. Quan llances aquest conjur, decideixes si crees bales normals de fona, bales d'arma de foc o perdigons d'arma de foc. El conjur crea dues bales de fona, 30 bales d'arma de foc o 10 usos de perdigons.</p>"
+  ]
+}

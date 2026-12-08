@@ -1,0 +1,34 @@
+{
+  "s": "estatua",
+  "n": "Estàtua",
+  "e": "Statue",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 7,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (calç, sorra i una gota d'aigua remenades amb una punxa de ferro)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "artifice 8",
+    "Elemental School": "earth 7, metal 7",
+    "Mystery": "metal 7, stone 7"
+  },
+  "desc": [
+    "<p>Un conjur d'<i>estàtua</i> converteix el subjecte en pedra sòlida, juntament amb les peces de roba i l'equip que porti o dugui. En forma d'estàtua, el subjecte obté duresa 8. El subjecte conserva els seus propis punts de vida. Pot veure, sentir i ensumar amb normalitat, però no necessita menjar ni respirar. El tacte es limita a les sensacions que poden afectar la substància dura com el granit del cos de l'individu. Un estelló arrencat equival a un simple rasguny, però trencar un dels braços de l'estàtua constitueix un dany greu. El subjecte d'un conjur d'<i>estàtua</i> pot tornar al seu estat normal, actuar i tornar després instantàniament a l'estat d'estàtua (acció gratuïta) si així ho desitja, mentre duri el conjur.</p>"
+  ]
+}

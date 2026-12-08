@@ -1,0 +1,39 @@
+{
+  "s": "cercle-magic-contra-el-caos",
+  "n": "Cercle màgic contra el caos",
+  "e": "Magic Circle against Chaos",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un cercle de plata en pols de 3 peus de diàmetre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi des de la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "law 3"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cercle màgic contra el mal</i>, excepte que és semblant a <i>protecció contra el caos</i> en comptes de <i>protecció contra el mal</i>, i pot empresonar una criatura cridada que no sigui legal.</p>"
+  ]
+}

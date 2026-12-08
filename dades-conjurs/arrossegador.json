@@ -1,0 +1,29 @@
+{
+  "s": "arrossegador",
+  "n": "Arrossegador",
+  "e": "Shambler",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 9,
+    "shaman": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "tres o més monticles ambulants, sense que n'hi hagi dos separats per més de 30 peus; vegeu el text"
+    ],
+    "durada": "7 dies o 7 mesos (D); vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>El conjur d'<i>arrossegador</i> crea 1d4+2 monticles ambulants amb la plantilla avançada. Les criatures t'ajuden de bon grat en combat o en batalla, duen a terme una missió concreta o fan de guardaespatlles. Les criatures es queden amb tu 7 dies tret que les acomiadis. Si els arrossegadors només es creen per fer de guàrdia, però, la durada del conjur és de 7 mesos. En aquest cas, només se'ls pot ordenar que vigilin un indret o ubicació concrets. Els arrossegadors convocats per fer de guàrdia no es poden moure fora de l'abast del conjur, que es mesura des del punt on va aparèixer cadascun. Només pots tenir un conjur d'<i>arrossegador</i> en vigor alhora. Si llances aquest conjur mentre un altre llançament encara fa efecte, el llançament anterior es dissipa. Els arrossegadors tenen resistència al foc, com els monticles ambulants normals, només si el terreny on són convocats és plujós, pantanós o humit.</p>"
+  ]
+}

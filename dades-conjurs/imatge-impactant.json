@@ -1,0 +1,33 @@
+{
+  "s": "imatge-impactant",
+  "n": "Imatge impactant",
+  "e": "Shocking Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [
+    "electricitat"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "cap",
+    "resistencia": "vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge mirall</i>, excepte que els dobles il·lusoris que crea descarreguen una sacsejada elèctrica quan són destruïts. Un oponent que faci servir un atac cos a cos per destruir una de les teves imatges rep 2d6 punts de dany d'electricitat. Has de superar la resistència a conjurs d'un objectiu la primera vegada que li causis aquest dany elèctric. Si falles, l'objectiu queda immune al dany d'aquest conjur.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "ajornar-el-dolor",
+  "n": "Ajornar el dolor",
+  "e": "Delay Pain",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "emoció"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "bloodrager": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "kyton (evil, law) 1"
+  },
+  "desc": [
+    "<p>Anul·les la capacitat de l'objectiu de sentir dolor. Els efectes de dolor (com <i>cop de dolor</i> i <i>símbol de dolor</i>) no afecten l'objectiu fins que s'hagi esgotat la durada d'aquest conjur. Això no anul·la cap dany físic, dany a les característiques ni drenatge de característiques que un efecte de dolor ja hagi causat, però sí que anul·la els penalitzadors continuats provocats pel dolor mentre duri el conjur.</p>"
+  ]
+}

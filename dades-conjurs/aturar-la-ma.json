@@ -1,0 +1,30 @@
+{
+  "s": "aturar-la-ma",
+  "n": "Aturar la mà",
+  "e": "Stay the Hand",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell i especial; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que el braç d'una criatura vacil·li i l'impedeixes colpejar una altra criatura. Pots llançar aquest conjur quan l'objectiu està a punt de fer un atac cos a cos contra una altra criatura. Si falla la tirada de salvació, l'objectiu no du a terme el seu atac i perd tota l'acció d'aquell assalt. Si supera la tirada de salvació, l'objectiu pot fer el seu atac, forçant el cop a través de la compulsió però perdent precisió i força, amb un penalitzador de -5 a les tirades d'atac i de dany. Tant si l'objectiu supera la tirada de salvació inicial com si no, pateix un penalitzador de -2 a les tirades d'atac i de dany contra la criatura que havia escollit originalment com a objectiu mentre duri el conjur.</p>"
+  ]
+}

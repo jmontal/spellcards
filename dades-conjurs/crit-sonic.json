@@ -1,0 +1,34 @@
+{
+  "s": "crit-sonic",
+  "n": "Crit sònic",
+  "e": "Sonic Scream",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui (vegeu el text)",
+    "tirada": "Reflexos la meitat (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fins a tres vegades durant la durada d'aquest conjur, pots emetre un con de so potent com a acció estàndard. El primer con causa 4d4 punts de dany sònic a cada criatura de l'àrea. El segon causa 2d4 punts de dany sònic a cada criatura de l'àrea. El tercer causa 1d4 punts de dany sònic a cada criatura de l'àrea. Una tirada de salvació de Reflexos reeixida contra un con redueix a la meitat el dany d'aquell con. Després del tercer con de so, el conjur s'acaba. Fins que facis servir els tres cons, no pots fer servir la veu per a cap finalitat relacionada amb la màgia (actuació de bard, llançament de conjurs verbals, etc.) i no pots parlar a cap volum inferior a un crit.</p>"
+  ]
+}

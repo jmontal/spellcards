@@ -1,0 +1,32 @@
+{
+  "s": "fisonomia-monstruosa-i",
+  "n": "Fisonomia monstruosa I",
+  "e": "Monstrous Physique",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, pots adoptar la forma de qualsevol criatura Petita o Mitjana del tipus humanoide monstruós. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 30 peus, volar 30 peus (maniobrabilitat mitjana), nedar 30 peus, visió en la foscor 60 peus, visió amb poca llum i olfacte. Si la forma que adoptes té el subtipus aquàtic, guanyes els subtipus aquàtic i amfibi.</p>",
+    "<ul><li><b>Humanoide monstruós Petit</b>: si la forma que prens és la d'un humanoide monstruós Petit, guanyes un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +1.</li><li><b>Humanoide monstruós Mitjà</b>: si la forma que prens és la d'un humanoide monstruós Mitjà, guanyes un bonificador de mida de +2 a la Força i un bonificador d'armadura natural de +2.</li></ul>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "espai-retorcat",
+  "n": "Espai retorçat",
+  "e": "Twisted Space",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de filferro doblegat en forma de cercle)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Distorsiones l'espai al voltant d'una criatura, retorçant de manera imprevisible la trajectòria dels seus atacs cos a cos, però sempre cap a una criatura propera que l'objectiu amenaci. Fins a l'inici del teu proper torn, els atacs cos a cos fets per la criatura objectiu afecten un objectiu aleatori en comptes de l'objectiu previst.</p>"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "s": "llanterna-ballarina",
+  "n": "Llanterna ballarina",
+  "e": "Dancing Lantern",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc",
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una llanterna)",
+    "abast": "contacte",
+    "objectiu": [
+      "Efecte",
+      "anima una llanterna"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "fire 1"
+  },
+  "desc": [
+    "<p>Pots animar una llanterna i ordenar-li que et segueixi. La llanterna flota a l'altura de l'espatlla i es manté a 5 peus o menys de tu, per ràpid que et moguis. La llanterna no pot suportar cap pes addicional. La llanterna il·lumina la seva àrea normal, encara que no tingui oli. Pel que fa als conjurs o efectes que la tinguin com a objectiu, la llanterna actua sempre com si fos en possessió teva, fins i tot quan no és directament a sobre teu. Una <i>llanterna ballarina</i> es pot fer permanent amb un conjur de <i>permanència</i> (nivell de llançador 9è, 2.500 mo).</p>"
+  ]
+}

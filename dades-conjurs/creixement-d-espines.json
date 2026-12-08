@@ -1,0 +1,33 @@
+{
+  "s": "creixement-d-espines",
+  "n": "Creixement d'espines",
+  "e": "Spike Growth",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "un quadrat de 20 peus/nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tota la vegetació que cobreix el terra a l'àrea del conjur es torna molt dura i acabada en punta afilada, sense canviar d'aspecte.</p>",
+    "<p>A les zones de terra nua, les arrels i arrelets actuen de la mateixa manera. Normalment, <i>creixement d'espines</i> es pot llançar en qualsevol entorn a l'aire lliure tret d'aigua oberta, gel, neu espessa, desert de sorra o pedra nua. Qualsevol criatura que es mogui a peu cap a l'àrea del conjur o per dins seu rep 1d4 punts de dany perforant per cada 5 peus de moviment per la zona d'espines.</p>",
+    "<p>Qualsevol criatura que rebi dany d'aquest conjur també ha de superar una tirada de salvació de Reflexos o patirà ferides als peus i a les cames que redueixen a la meitat la seva velocitat terrestre. Aquest penalitzador de velocitat dura 24 hores o fins que la criatura ferida rebi un conjur de <i>curar</i> (que també restitueix els punts de vida perduts). Un altre personatge pot eliminar el penalitzador dedicant 10 minuts a embenar les ferides i superant una prova de Primers Auxilis contra la CD de salvació del conjur.</p>",
+    "<p><i>Nota</i>: Les trampes màgiques són difícils de detectar. Només un murri pot fer servir l'habilitat de Percepció per trobar <i>creixement d'espines</i>. La CD és 25 + el nivell del conjur, o sigui CD 28 per a <i>creixement d'espines</i> (o CD 27 per a <i>creixement d'espines</i> llançat per un explorador). <i>Creixement d'espines</i> no es pot desactivar amb l'habilitat Mecanismes.</p>"
+  ]
+}

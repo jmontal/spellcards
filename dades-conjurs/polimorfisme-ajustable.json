@@ -1,0 +1,36 @@
+{
+  "s": "polimorfisme-ajustable",
+  "n": "Polimorfisme ajustable",
+  "e": "Adjustable Polymorph",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 4,
+    "bard": 4,
+    "magus": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 4,
+    "witch": 4,
+    "investigator": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros petit de carn de doppelganger)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>alterar l'aparença</i>, excepte que com a acció ràpida pots alterar la disfressa (dins dels límits d'<i>alterar l'aparença</i>). Per exemple, podries transformar-te en un mitgerol, després en un home llangardaix, després en un elf, i així successivament. Pots canviar la teva forma un nombre de vegades igual al teu nivell de llançador.</p>"
+  ]
+}

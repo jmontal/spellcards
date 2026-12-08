@@ -1,0 +1,35 @@
+{
+  "s": "forma-de-bestia-iii",
+  "n": "Forma de bèstia III",
+  "e": "Beast Shape III",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "magus": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de bèstia II</i>, excepte que també et permet adoptar la forma d'una criatura Diminuta o Enorme del tipus animal. Aquest conjur també et permet adoptar la forma d'una criatura Petita o Mitjana del tipus bèstia màgica. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: excavar 30 peus, escalar 90 peus, volar 90 peus (bona maniobrabilitat), nedar 90 peus, sentit cec 30 peus, visió en la foscor 60 peus, visió amb poca llum, olfacte, constricció, ferocitat, presa (grab), raig (jet), verí, abalançar-se (pounce), esgarrapar (rake), trepitjar, ensopegada i teranyina.</p>",
+    "<p><i>Animal Diminut</i>: si la forma que prens és la d'un animal Diminut, guanyes un bonificador de mida de +6 a la Destresa, un penalitzador de -4 a la Força i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Animal Enorme</i>: si la forma que prens és la d'un animal Enorme, guanyes un bonificador de mida de +6 a la Força, un penalitzador de -4 a la Destresa i un bonificador d'armadura natural de +6.</p>",
+    "<p><i>Bèstia màgica Petita</i>: si la forma que prens és la d'una bèstia màgica Petita, guanyes un bonificador de mida de +4 a la Destresa i un bonificador d'armadura natural de +2.</p>",
+    "<p><i>Bèstia màgica Mitjana</i>: si la forma que prens és la d'una bèstia màgica Mitjana, guanyes un bonificador de mida de +4 a la Força i un bonificador d'armadura natural de +4.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "crida-cacofonica",
+  "n": "Crida cacofònica",
+  "e": "Cacophonous Call",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de partitura)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Omples la ment de l'objectiu d'una cacofonia estrepitosa de sons discordants, que li dificulta actuar i concentrar-se. La criatura obté la condició de nauseat mentre duri el conjur si falla la tirada de salvació de Voluntat.</p>"
+  ]
+}

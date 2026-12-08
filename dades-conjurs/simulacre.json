@@ -1,0 +1,32 @@
+{
+  "s": "simulacre",
+  "n": "Simulacre",
+  "e": "Simulacrum",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "12 hores",
+    "components": "V, S, M (una escultura de gel de l'objectiu més rubís en pols valorats en 500 mo per cada DC del simulacre)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "una criatura duplicada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "void 7"
+  },
+  "desc": [
+    "<p><i>Simulacre</i> crea un duplicat il·lusori de qualsevol criatura. La criatura duplicada és parcialment real i està formada de gel o neu. Sembla igual que l'original, però només té la meitat dels nivells o DC de la criatura real (i els punts de vida, dots, graus d'habilitat i habilitats especials adequats per a una criatura d'aquell nivell o DC). No pots crear un simulacre d'una criatura els DC o nivells de la qual superin el doble del teu nivell de llançador. Has de fer una prova de Disfressar-se en llançar el conjur per determinar com de bona és la semblança. Una criatura familiaritzada amb l'original podria detectar l'engany amb una prova de Percepció superada (oposada a la prova de Disfressar-se del llançador) o una prova d'Esbrinar intencions de CD 20.</p>",
+    "<p>En tot moment, el simulacre roman sota el teu comandament absolut. No existeix cap vincle telepàtic especial, de manera que el comandament s'ha d'exercir d'una altra manera. Un simulacre no té capacitat per esdevenir més poderós. No pot augmentar el seu nivell ni les seves habilitats. Si es redueix a 0 punts de vida o es destrueix d'una altra manera, torna a ser neu i es fon a l'instant fins a desaparèixer. Un procés complex que requereix almenys 24 hores, 100 mo per punt de vida i un laboratori màgic totalment equipat pot reparar el dany d'un simulacre.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "resistencia-de-l-os-en-massa",
+  "n": "Resistència de l'ós en massa",
+  "e": "Bear’s Endurance, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "druid": 6,
+    "magus": 6,
+    "shaman": 6,
+    "sorcerer/wizard": 6,
+    "summoner": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "resistencia-de-l-os",
+  "bn": "Resistència de l'ós",
+  "desc": [
+    "<p><i>Resistència de l'ós en massa</i> funciona com <i>resistència de l'ós</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

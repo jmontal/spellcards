@@ -1,0 +1,37 @@
+{
+  "s": "cavalcar-les-onades",
+  "n": "Cavalcar les onades",
+  "e": "Ride the Waves",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 4,
+    "cleric/oracle": 4,
+    "druid": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu obté la capacitat de respirar aigua i una velocitat de nedar de 30 peus. Aquesta velocitat de nedar vol dir que l'objectiu també obté el bonificador estàndard de +8 a les proves de Nedar i la capacitat de prendre 10 en les proves de Nedar fins i tot quan està distret o en perill. L'objectiu pot fer servir l'acció de córrer mentre neda, sempre que nedi en línia recta. El conjur no fa que l'objectiu sigui incapaç de respirar aire.</p>"
+  ]
+}

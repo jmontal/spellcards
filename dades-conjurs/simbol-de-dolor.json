@@ -1,0 +1,37 @@
+{
+  "s": "simbol-de-dolor",
+  "n": "Símbol de dolor",
+  "e": "Symbol of Pain",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 1.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "kyton (evil, law) 5, torture 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que cada criatura dins del radi d'un <i>símbol de dolor</i> pateix dolors lacerants que imposen un penalitzador de -4 a les tirades d'atac, a les proves d'habilitat i a les proves de característica. Aquests efectes duren 1 hora després que la criatura s'allunyi més de 60 peus del símbol.</p>",
+    "<p>A diferència del <i>símbol de mort</i>, el <i>símbol de dolor</i> no té límit de punts de vida; un cop activat, un <i>símbol de dolor</i> simplement continua actiu durant 10 minuts per nivell de llançador.</p>"
+  ]
+}

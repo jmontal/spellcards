@@ -1,0 +1,33 @@
+{
+  "s": "interrogatori-major",
+  "n": "Interrogatori major",
+  "e": "Interrogation, Greater",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "inquisitor": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "interrogatori",
+  "bn": "Interrogatori",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>interrogatori</i>, excepte que pots fer una pregunta per nivell de llançador i el conjur causa un dany igual a 1d8 punts més el teu bonificador de Saviesa si l'objectiu no respon una pregunta.</p>"
+  ]
+}

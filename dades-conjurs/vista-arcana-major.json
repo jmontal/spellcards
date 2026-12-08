@@ -1,0 +1,32 @@
+{
+  "s": "vista-arcana-major",
+  "n": "Vista arcana major",
+  "e": "Arcane Sight, Greater",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "vista-arcana",
+  "bn": "Vista arcana",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>vista arcana</i>, excepte que coneixes automàticament quins conjurs o efectes màgics estan actius sobre qualsevol individu o objecte que vegis.</p>",
+    "<p>A diferència de <i>vista arcana</i>, aquest conjur no es pot fer permanent amb el conjur <i>permanència</i>.</p>"
+  ]
+}

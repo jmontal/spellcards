@@ -1,0 +1,28 @@
+{
+  "s": "detectar-significat-psiquic",
+  "n": "Detectar significat psíquic",
+  "e": "Detect Psychic Significance",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió de 40 peus de radi, centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Detectes la presència d'objectes amb significat psíquic als teus voltants. Aquests objectes són els que poden tenir empremtes o historials psíquics significatius que es poden llegir amb el desbloqueig d'habilitat oculta de psicometria, o objectes sota els efectes dels conjurs <i>carregar objecte</i> o <i>implantar lectura falsa</i>. Els objectes dins de l'abast que contenen energia psíquica significativa desperten un reconeixement a l'ull de la teva ment, però no se't transmet cap altra informació. Aquest conjur no detecta automàticament objectes màgics ni objectes fortament alineats, tot i que aquests objectes sovint tenen historials llegendaris i potser han tingut propietaris anteriors que posseïen capacitats psíquiques.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "closca-anti-incorporia",
+  "n": "Closca anti-incorpòria",
+  "e": "Anti-Incorporeal Shell",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "witch": 4,
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "shaman": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas aparèixer un camp d'energia hemisfèric i mòbil en què les criatures incorpòries no poden entrar.</p>",
+    "<p>Aquest conjur només es pot fer servir de manera defensiva, no ofensiva. Forçar una barrera d'abjuració contra criatures que el conjur manté a ratlla fa col·lapsar la barrera.</p>"
+  ]
+}

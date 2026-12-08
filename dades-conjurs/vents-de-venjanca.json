@@ -1,0 +1,40 @@
+{
+  "s": "vents-de-venjanca",
+  "n": "Vents de venjança",
+  "e": "Winds of Vengeance",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 9,
+    "druid": 9,
+    "shaman": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "wind 9",
+    "Elemental School": "air 9, wood 9",
+    "Mystery": "wind 9"
+  },
+  "desc": [
+    "<p>T'envoltes d'un mantell de vents sobrenaturals, amb força de tornado, que et sacsegen. Aquests vents et concedeixen una velocitat de vol de 60 peus amb maniobrabilitat perfecta. Ni la teva armadura ni la teva càrrega afecten aquesta velocitat de vol. Els vents et protegeixen de qualsevol altre efecte de vent i formen una closca d'aire respirable al teu voltant, cosa que et permet volar i respirar sota l'aigua o a l'espai exterior.</p>",
+    "<p>Les armes a distància (incloent-hi les roques llançades per gegants, els projectils de les màquines de setge i altres armes a distància enormes) que travessen els vents són desviades pels vents i et falten automàticament. Els gasos i la majoria d'alens gasosos no poden travessar els vents.</p>",
+    "<p>A més, quan una criatura et colpeja amb un atac cos a cos, pots donar forma als vents perquè fustiguin aquella criatura com a acció immediata. La criatura ha de superar una tirada de salvació de Fortalesa o rebre 5d8 punts de dany contundent i caure a terra (si és a terra). Si falla la tirada, les criatures voladores Enormes són aturades i les criatures voladores de mida Gran o més petita són arrossegades pel vent en lloc de caure a terra.</p>",
+    "<p>Si supera la tirada, el dany es redueix a la meitat i la criatura no cau a terra (ni és aturada ni arrossegada pel vent).</p>"
+  ]
+}

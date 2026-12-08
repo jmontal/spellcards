@@ -1,0 +1,38 @@
+{
+  "s": "con-de-fred",
+  "n": "Con de fred",
+  "e": "Cone of Cold",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "shaman": 6,
+    "sorcerer/wizard": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un petit con de cristall o de vidre)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "water 6",
+    "Bloodline": "boreal 5",
+    "Elemental School": "water 5",
+    "Mystery": "winter 6"
+  },
+  "desc": [
+    "<p>El <i>con de fred</i> crea una àrea de fred extrem, que s'origina a la teva mà i s'estén cap a fora en forma de con. Drena la calor i causa 1d6 punts de dany de fred per nivell de llançador (màxim 15d6).</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "cabell-estrangulador",
+  "n": "Cabell estrangulador",
+  "e": "Strangling Hair",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "concentració, fins a 1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus cabells s'animen i s'allarguen per agafar i estrènyer un oponent. Fes una prova de presa contra l'objectiu fent servir el teu nivell de llançador com a bonificador d'atac base, més un bonificador igual al teu bonificador d'Intel·ligència (si ets bruixa o mag) o de Carisma (si ets fetiller). Aquesta prova de presa no provoca atacs d'oportunitat. Si els teus cabells aconsegueixen agafar un enemic, aquella criatura pateix 1d6 punts de dany o el dany del teu atac sense armes, el que sigui més gran, i queda agafada. Els teus cabells reben un bonificador de +5 a les proves de presa contra oponents que ja tenen agafats, però no poden moure ni immobilitzar enemics. Cada assalt que els teus cabells superen una prova de presa, causen 1d6 punts de dany addicionals. La DMC dels teus cabells, a l'efecte d'escapar-se de la presa, és igual a 10 + el seu BMC.</p>",
+    "<p>Un cop has triat un objectiu, els teus cabells continuen atacant-lo independentment de les teves accions. Pots designar un objectiu nou com a acció de moviment, cosa que fa que els teus cabells alliberin l'objectiu actual (si en tenen) i ataquin el nou objectiu aquell assalt. Els teus cabells no es poden triar com a objectiu com si fossin una criatura a part, però es poden dissipar.</p>"
+  ]
+}

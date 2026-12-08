@@ -1,0 +1,29 @@
+{
+  "s": "amplificar-elixir",
+  "n": "Amplificar elixir",
+  "e": "Amplify Elixir",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest extracte potencia enormement els efectes de qualsevol poció o elixir que consumeixis. Mentre duri aquest extracte, qualsevol poció o elixir que consumeixis es tracta com si estigués potenciat. Augmenta en una meitat tots els efectes numèrics variables de la poció o l'elixir. Si la poció o l'elixir no té cap efecte numèric variable, es tracta com si estigués allargat (la durada de la poció o l'elixir es duplica). Si la poció o l'elixir no té cap efecte numèric variable, o té una durada instantània, <i>amplificar elixir</i> no té cap efecte. <i>Amplificar elixir</i> afecta els olis que et tenen com a objectiu, però no té cap efecte sobre els olis que tenen com a objectiu el teu equip.</p>"
+  ]
+}

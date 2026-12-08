@@ -1,0 +1,35 @@
+{
+  "s": "invectiva-abrasiva",
+  "n": "Invectiva abrasiva",
+  "e": "Blistering Invective",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc",
+    "depèn de l'idioma"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Àrea",
+      "radi de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial, vegeu el text",
+    "resistencia": "especial, vegeu a continuació"
+  },
+  "x": {},
+  "desc": [
+    "<p>Deslliures una diatriba d'insults tan cruel i rancuniosa que els enemics que l'escolten queden físicament abrasats per la teva fúria. Quan llances aquest conjur, fes una prova d'Intimidar per desmoralitzar cada enemic a 30 peus o menys de tu. Els enemics desmoralitzats d'aquesta manera reben 1d10 punts de dany de foc i han de superar una tirada de salvació de Reflexos o calar-se foc. La resistència a conjurs pot anul·lar el dany de foc que causa aquest conjur, però no protegeix la criatura de l'efecte desmoralitzador.</p>"
+  ]
+}

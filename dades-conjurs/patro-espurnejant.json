@@ -1,0 +1,36 @@
+{
+  "s": "patro-espurnejant",
+  "n": "Patró espurnejant",
+  "e": "Scintillating Pattern",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un prisma de cristall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "llums de colors en una dispersió de 20 peus de radi"
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 8"
+  },
+  "desc": [
+    "<p>Un patró retorçat de colors resplendents s'entreteixeix a l'aire i afecta les criatures que hi ha dins. El conjur afecta un total de DC de criatures igual al teu nivell de llançador (màxim 20). Les criatures amb menys DC són afectades primer, i entre les criatures amb els mateixos DC, les més properes al punt d'origen del conjur són afectades primer. Els DC que no són suficients per afectar una criatura es perden. El conjur afecta cada subjecte segons els seus DC.</p>",
+    "<p><b>6 o menys</b>: inconscient durant 1d4 assalts, després atordida durant 1d4 assalts i després confusa durant 1d4 assalts. (Tracta un resultat d'inconscient com a atordit per a les criatures no vives.)</p>",
+    "<p><b>7 a 12</b>: atordida durant 1d4 assalts, i després confusa durant 1d4 assalts addicionals.</p>",
+    "<p><b>13 o més</b>: confusa durant 1d4 assalts.</p>",
+    "<p>Les criatures cegues no resulten afectades per <i>patró espurnejant</i>.</p>"
+  ]
+}

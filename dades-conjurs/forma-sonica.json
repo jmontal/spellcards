@@ -1,0 +1,36 @@
+{
+  "s": "forma-sonica",
+  "n": "Forma sònica",
+  "e": "Sonic Form",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [
+    "sònic"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 6,
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "investigator": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un polsim de pols recollida d'una làpida o d'un santuari sagrat)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar aquest conjur, mantens la teva forma relativa, però tu i el teu equip us transformeu en so semisòlid. Mentre ets en aquesta forma sònica, no pateixes penalitzadors per esmunyir-te, i et pots moure per espais sense penalització com si fossis una criatura tres categories de mida més petita. Pots fer un atac de contacte cos a cos una vegada per assalt que causa 1d6 punts de dany sònic + 1 punt per nivell de llançador. Et consideren incorpori (tot i que no pots travessar objectes sòlids). Qualsevol atac no màgic que facis causa la meitat de dany. Els atacs màgics no es veuen afectats, i pots fer servir els teus objectes màgics i la resta de l'equip amb normalitat.</p>",
+    "<p>No pots entrar en una àrea de silenci. Si ets a l'àrea d'un conjur de <i>silenci</i>, pateixes 1d6 punts de dany sònic per nivell de llançador del conjur de <i>silenci</i> en l'assalt en què es llança i en cada assalt en què acabis el teu torn dins l'àrea del conjur. Pots intentar una tirada de salvació de Fortalesa cada assalt per patir només la meitat del dany.</p>",
+    "<p>Si la durada d'aquest conjur s'acaba quan ets en un quadrat que una criatura de la teva mida no pot ocupar normalment, pateixes 3d6 punts de dany i ets desplaçat a l'espai lliure més proper que puguis ocupar normalment.</p>"
+  ]
+}

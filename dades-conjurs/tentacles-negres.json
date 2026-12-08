@@ -1,0 +1,39 @@
+{
+  "s": "tentacles-negres",
+  "n": "Tentacles negres",
+  "e": "Black Tentacles",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "witch": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tentacle de pop o de calamar)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "escampament de 20 peus de radi"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "aberrant 4",
+    "Mystery": "dark tapestry 4"
+  },
+  "desc": [
+    "<p>Aquest conjur fa aparèixer un camp de tentacles negres i gomosos que surten del terra i s'estiren cap a qualsevol criatura de l'àrea.</p>",
+    "<p>Cada criatura dins l'àrea del conjur és objectiu d'una prova de maniobra de combat per agafar-la cada assalt a l'inici del teu torn, incloent-hi l'assalt en què es llança <i>tentacles negres</i>. Les criatures que entren a l'àrea d'efecte també són atacades automàticament. Els tentacles no provoquen atacs d'oportunitat. Quan es determina el BMC dels tentacles, aquests fan servir el teu nivell de llançador com a bonificador d'atac base i reben un bonificador de +4 per la seva Força i un bonificador de mida de +1. Tira només una vegada per a tot l'efecte del conjur cada assalt i aplica el resultat a totes les criatures de l'àrea d'efecte.</p>",
+    "<p>Si els tentacles aconsegueixen agafar un enemic, aquest rep 1d6+4 punts de dany i guanya la condició d'agafat. Els oponents agafats no es poden moure sense trencar primer la presa. Tot altre moviment queda prohibit tret que la criatura trenqui primer la presa. El conjur <i>tentacles negres</i> rep un bonificador de +5 a les proves de presa contra oponents que ja té agafats, però no pot moure ni immobilitzar enemics. Cada assalt que <i>tentacles negres</i> supera una prova de presa, causa 1d6+4 punts de dany addicionals. La DMC de <i>tentacles negres</i>, als efectes d'escapar de la presa, és igual a 10 + el seu BMC.</p>",
+    "<p>Els tentacles creats per aquest conjur no poden ser danyats, però es poden dissipar com és habitual. Tota l'àrea d'efecte es considera terreny difícil mentre duren els tentacles.</p>"
+  ]
+}

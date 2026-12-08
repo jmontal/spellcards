@@ -1,15 +1,18 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="nitArcana" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1e293b" />
       <stop offset="55%" stop-color="#0f172a" />
       <stop offset="100%" stop-color="#090d16" />
     </linearGradient>
-    <linearGradient id="bronzeArca" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fde68a" />
       <stop offset="45%" stop-color="#d97706" />
       <stop offset="100%" stop-color="#78350f" />
     </linearGradient>
+
     <radialGradient id="resplendorArca" cx="50%" cy="50%" r="55%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
       <stop offset="70%" stop-color="#1d4ed8" stop-opacity="0.06" />
@@ -17,25 +20,28 @@
     </radialGradient>
   </defs>
 
-  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#nitArcana)" stroke="#05080f" stroke-width="3" />
-  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#resplendorArca)" />
-  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#bronzeArca)" stroke-width="1.6" opacity="0.85" />
-  <rect x="23" y="23" width="194" height="294" rx="8" fill="none" stroke="#38bdf8" stroke-width="0.7" stroke-dasharray="3 3" opacity="0.45" />
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
+  <rect x="0" y="0" width="630" height="880" fill="url(#resplendorArca)" />
 
   
-  <circle cx="120" cy="170" r="66" fill="none" stroke="url(#bronzeArca)" stroke-width="2" />
-  <circle cx="120" cy="170" r="56" fill="none" stroke="#7dd3fc" stroke-width="0.9" stroke-dasharray="5 3" opacity="0.75" />
-  <circle cx="120" cy="170" r="42" fill="none" stroke="url(#bronzeArca)" stroke-width="1.4" />
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="3.7" opacity="0.85" />
+  <rect x="41.1" y="41.1" width="547.8" height="797.8" rx="14.4" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="7.9 7.8" opacity="0.45" />
 
   
-  <polygon points="120,104 128,162 186,170 128,178 120,236 112,178 54,170 112,162" fill="none" stroke="url(#bronzeArca)" stroke-width="1.5" stroke-linejoin="round" />
-  <polygon points="120,124 134,156 166,170 134,184 120,216 106,184 74,170 106,156" fill="none" stroke="#bae6fd" stroke-width="1" opacity="0.7" />
+  <circle cx="315" cy="440" r="170.8" fill="none" stroke="url(#gradLinia)" stroke-width="4.7" />
+  <circle cx="315" cy="440" r="147.0" fill="none" stroke="#7dd3fc" stroke-width="2.1" stroke-dasharray="13.1 7.8" opacity="0.75" />
+  <circle cx="315" cy="440" r="110.3" fill="none" stroke="url(#gradLinia)" stroke-width="3.3" />
 
   
-  <circle cx="120" cy="170" r="11" fill="#0f172a" stroke="url(#bronzeArca)" stroke-width="2" />
-  <circle cx="120" cy="170" r="4" fill="#fde68a" />
+  <polygon points="315,269.2 336.0,419.3 488.3,440 336.0,460.7 315,610.8 294.0,460.7 141.8,440 294.0,419.3" fill="none" stroke="url(#gradLinia)" stroke-width="3.5" stroke-linejoin="round" />
+  <polygon points="315,321.0 351.8,403.8 435.8,440 351.8,476.2 315,559.1 278.3,476.2 194.3,440 278.3,403.8" fill="none" stroke="#bae6fd" stroke-width="2.3" opacity="0.7" />
 
   
-  <path d="M 46 86 A 12 12 0 1 0 58 98 A 9.5 9.5 0 1 1 46 86 Z" fill="url(#bronzeArca)" opacity="0.85" />
-  <path d="M 194 254 A 12 12 0 1 0 182 242 A 9.5 9.5 0 1 1 194 254 Z" fill="url(#bronzeArca)" opacity="0.85" />
+  <circle cx="315" cy="440" r="28.5" fill="#0f172a" stroke="url(#gradLinia)" stroke-width="4.7" />
+  <circle cx="315" cy="440" r="10.4" fill="#fde68a" />
+
+  
+  <path d="M 120.8 222.6 A 31.1 31.1 0 1 0 152.3 253.6 A 24.6 24.6 0 1 1 120.8 222.6 Z" fill="url(#gradLinia)" opacity="0.85" />
+  <path d="M 509.3 657.5 A 31.1 31.1 0 1 0 477.8 626.4 A 24.6 24.6 0 1 1 509.3 657.5 Z" fill="url(#gradLinia)" opacity="0.85" />
 </svg>

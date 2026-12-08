@@ -1,0 +1,47 @@
+{
+  "s": "resistir-energia",
+  "n": "Resistir energia",
+  "e": "Resist Energy",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "ranger": 1,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "hunter": 1,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Bloodline": "celestial 2",
+    "Elemental School": "air 2, earth 2, fire 2, water 2",
+    "Mystery": "dragon 2, elemental 2, flame 2"
+  },
+  "desc": [
+    "<p>Aquesta abjuració concedeix a una criatura una protecció limitada contra el dany d'un dels cinc tipus d'energia que triïs: àcid, fred, electricitat, foc o sònic. El subjecte obté resistència a l'energia 10 contra el tipus d'energia triat, cosa que vol dir que cada vegada que la criatura rep dany d'aquest tipus (d'una font natural o màgica), el dany es redueix en 10 punts abans d'aplicar-se als punts de vida de la criatura. El valor de la resistència a l'energia concedida augmenta fins a 20 punts al nivell 7 i fins a un màxim de 30 punts al nivell 11. El conjur també protegeix l'equip del receptor.</p>",
+    "<p><i>Resistir energia</i> només absorbeix dany. El subjecte encara podria patir efectes secundaris desafortunats.</p>",
+    "<p><i>Resistir energia</i> se solapa amb <i>protecció contra l'energia</i> (i no s'hi acumula). Si un personatge està protegit per <i>protecció contra l'energia</i> i per <i>resistir energia</i>, el conjur de <i>protecció</i> absorbeix el dany fins que s'esgota el seu poder.</p>"
+  ]
+}

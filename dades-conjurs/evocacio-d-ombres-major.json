@@ -1,0 +1,30 @@
+{
+  "s": "evocacio-d-ombres-major",
+  "n": "Evocació d'ombres major",
+  "e": "Shadow Evocation, Greater",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat incredulitat (si s'hi interactua)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>evocació d'ombres</i>, excepte que et permet crear versions il·lusòries, parcialment reals, de conjurs d'evocació de fetiller o mag de nivell 7 o inferior. Si es reconeix com una <i>evocació d'ombres major</i>, un conjur que causi dany només en causa tres cinquens (60%).</p>"
+  ]
+}

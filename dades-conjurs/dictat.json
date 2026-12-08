@@ -1,0 +1,43 @@
+{
+  "s": "dictat",
+  "n": "Dictat",
+  "e": "Dictum",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "legal",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "inquisitor": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "criatures no legals en una expansió de 40 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap o Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "law 7",
+    "Mystery": "godclaw 7"
+  },
+  "desc": [
+    "<p>Qualsevol criatura no legal dins de l'àrea d'un conjur de <i>dictat</i> pateix els efectes nocius següents.</p>",
+    "<table><caption>Taula: efectes de dictat per DC</caption><thead><tr><th>DC</th><th>Efecte</th></tr></thead><tbody><tr><td>Igual al nivell de llançador</td><td>Sord</td></tr><tr><td>Fins al nivell de llançador -1</td><td>Trontollat, sord</td></tr><tr><td>Fins al nivell de llançador -5</td><td>Paralitzat, trontollat, sord</td></tr><tr><td>Fins al nivell de llançador -10</td><td>Mort, paralitzat, trontollat, sord</td></tr></tbody></table>",
+    "<p>Els efectes són acumulatius i simultanis. Una tirada de salvació de Voluntat reeixida redueix o elimina aquests efectes. Les criatures afectades per diversos efectes fan només una tirada de salvació i n'apliquen el resultat a tots els efectes.</p>",
+    "<p><i>Sord</i>: la criatura queda sorda durant 1d4 assalts. La salvació ho anul·la.</p>",
+    "<p><i>Trontollat</i>: la criatura queda trontollada durant 2d4 assalts. La salvació redueix l'efecte de trontollat a 1d4 assalts.</p>",
+    "<p><i>Paralitzat</i>: la criatura queda paralitzada i indefensa durant 1d10 minuts. La salvació redueix l'efecte de paràlisi a 1 assalt.</p>",
+    "<p><i>Mort</i>: les criatures vives moren. Els morts vivents són destruïts. La salvació ho anul·la. Si la salvació té èxit, la criatura rep en canvi 3d6 punts de dany + 1 punt per nivell de llançador (màxim +25).</p>",
+    "<p>A més, si ets al teu pla d'origen quan llances aquest conjur, les criatures extraplanars no legals dins de l'àrea són foragitades a l'instant als seus plans d'origen. Les criatures així foragitades no poden tornar durant almenys 24 hores. Aquest efecte es produeix tant si les criatures senten el <i>dictat</i> com si no. L'efecte de foragitament permet una tirada de salvació de Voluntat (amb un penalitzador de -4) per anul·lar-lo.</p>",
+    "<p>Les criatures els Daus de Cop de les quals superen el teu nivell de llançador no són afectades per <i>dictat</i>.</p>"
+  ]
+}

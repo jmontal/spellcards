@@ -1,23 +1,28 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="ferroForjaContra" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#374151" />
       <stop offset="50%" stop-color="#1f2937" />
       <stop offset="100%" stop-color="#111827" />
     </linearGradient>
-    <linearGradient id="coureForjaContra" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fdba74" />
       <stop offset="50%" stop-color="#ea580c" />
       <stop offset="100%" stop-color="#7c2d12" />
     </linearGradient>
   </defs>
 
-  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#ferroForjaContra)" stroke="#090d14" stroke-width="3" />
-  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#coureForjaContra)" stroke-width="1.8" />
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
 
   
-  <rect x="40" y="148" width="160" height="44" rx="6" fill="#111827" stroke="url(#coureForjaContra)" stroke-width="1.6" />
-  <circle cx="54" cy="170" r="3" fill="url(#coureForjaContra)" />
-  <circle cx="186" cy="170" r="3" fill="url(#coureForjaContra)" />
-  <path d="M 102 158 L 120 170 L 138 158 M 102 182 L 120 170 L 138 182" fill="none" stroke="url(#coureForjaContra)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="4.7" />
+
+  
+  <rect x="78.8" y="383.1" width="472.5" height="113.9" rx="15.5" fill="#111827" stroke="url(#gradLinia)" stroke-width="4.2" />
+  <circle cx="115.5" cy="440" r="7.8" fill="url(#gradLinia)" />
+  <circle cx="514.5" cy="440" r="7.8" fill="url(#gradLinia)" />
+  <path d="M 267.8 408.9 L 315 440 L 362.3 408.9 M 267.8 471.1 L 315 440 L 362.3 471.1" fill="none" stroke="url(#gradLinia)" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

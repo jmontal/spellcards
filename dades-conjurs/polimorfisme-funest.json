@@ -1,0 +1,36 @@
+{
+  "s": "polimorfisme-funest",
+  "n": "Polimorfisme funest",
+  "e": "Baleful Polymorph",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "magus": 5,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent",
+    "tirada": "Fortalesa anul·la, Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Com <i>forma de bèstia III</i>, excepte que converteixes el subjecte en un animal Petit o més petit d'un màxim d'1 Dau de Cop. Si la nova forma resultés mortal per a la criatura, com ara una criatura aquàtica fora de l'aigua, el subjecte obté un bonificador de +4 a la salvació.</p>",
+    "<p>Si el conjur té èxit, el subjecte també ha de fer una tirada de salvació de Voluntat. Si aquesta segona salvació falla, la criatura perd les seves habilitats extraordinàries, sobrenaturals i semblants a conjurs, perd la capacitat de llançar conjurs (si la tenia), i guanya l'alineament, les habilitats especials i les puntuacions d'Intel·ligència, Saviesa i Carisma de la seva nova forma en lloc de les seves. Conserva la seva classe i nivell (o Daus de Cop), així com tots els beneficis que se'n deriven (com el bonificador d'atac base, els bonificadors base de salvació i els punts de vida). Conserva qualsevol habilitat de classe (llevat del llançament de conjurs) que no sigui una habilitat extraordinària, sobrenatural o semblant a conjurs.</p>",
+    "<p>Qualsevol efecte de polimorfisme sobre l'objectiu es dissipa automàticament quan un objectiu no aconsegueix resistir els efectes de <i>polimorfisme funest</i>, i mentre <i>polimorfisme funest</i> continuï en vigor, l'objectiu no pot fer servir altres conjurs o efectes de polimorfisme per prendre una forma nova. Les criatures incorpòries o gasoses són immunes a <i>polimorfisme funest</i>, i una criatura amb el subtipus canviaformes pot tornar a la seva forma natural com a acció estàndard.</p>"
+  ]
+}

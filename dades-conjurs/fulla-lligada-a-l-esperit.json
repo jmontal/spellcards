@@ -1,0 +1,38 @@
+{
+  "s": "fulla-lligada-a-l-esperit",
+  "n": "Fulla lligada a l'esperit",
+  "e": "Spirit-Bound Blade",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 3,
+    "shaman": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Concentres energia emocional i la teixeixes en un mantell d'ectoplasma endurit al voltant de l'arma que toques, i li infons una lluïssor fantasmal i un gran poder. L'arma esdevé una arma de toc fantasmal (ghost touch), i guanya un dels beneficis addicionals següents, segons el tipus d'emoció que infonguis a l'arma. Si una habilitat especial no s'aplicaria a l'arma triada (com ara salvatge a una arma a distància), l'arma no guanya aquest benefici.</p>",
+    "<p><i>Ira</i>: l'arma també guanya l'habilitat especial salvatge (vicious).</p>",
+    "<p><i>Dedicació</i>: l'arma també guanya l'habilitat especial de retorn (returning).</p>",
+    "<p><i>Desesperació</i>: l'arma també guanya l'habilitat especial cruel (cruel).</p>",
+    "<p><i>Por</i>: l'arma també guanya l'habilitat especial amenaçador (menacing).</p>",
+    "<p><i>Odi</i>: l'arma també guanya l'habilitat especial astut (cunning).</p>",
+    "<p><i>Gelosia</i>: l'arma també guanya l'habilitat especial mimètic (mimetic).</p>",
+    "<p><i>Remordiment</i>: l'arma també guanya l'habilitat especial cerca-cors (heartseeker). <span><b>Font</b> PPC:OO</span></p>",
+    "<p><i>Zel</i>: l'arma també guanya l'habilitat especial esmolat (keen).</p>",
+    "<p>Si ets un espiritista i el tipus d'energia emocional que tries coincideix amb l'enfocament emocional del teu fantasma, l'arma atorga al seu portador un bonificador de +2 a les proves d'habilitat de les dues habilitats en què guanyes Soltura amb una habilitat gràcies a l'enfocament emocional del teu fantasma.</p>"
+  ]
+}

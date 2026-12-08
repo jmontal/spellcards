@@ -1,0 +1,34 @@
+{
+  "s": "armadura-sense-esforc",
+  "n": "Armadura sense esforç",
+  "e": "Effortless Armor",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "inquisitor": 2,
+    "magus": 2,
+    "paladin": 2,
+    "ranger": 2,
+    "cleric/oracle": 2,
+    "hunter": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>L'armadura que portes ja no et redueix la velocitat. També redueixes el penalitzador d'armadura a les proves de l'armadura en 1 + 1 per cada cinc nivells de llançador (màxim 5).</p>"
+  ]
+}

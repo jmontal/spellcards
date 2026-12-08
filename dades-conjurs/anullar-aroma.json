@@ -1,0 +1,33 @@
+{
+  "s": "anullar-aroma",
+  "n": "Anul·lar aroma",
+  "e": "Negate Aroma",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 1,
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un pessic d'alum)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte tocat per nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un gest, aquest conjur et permet fer desaparèixer fins i tot les olors més pudents o més distintives. En llançar-lo, les criatures o objectes objectiu perden totes les olors naturals i no naturals. Una criatura sota l'efecte d'<i>anul·lar aroma</i> no pot ser seguida, localitzada ni ubicada amb precisió mitjançant la qualitat especial d'olfacte. A més, aquest conjur impedeix que la criatura objectiu faci servir l'habilitat especial de pudor i altres habilitats similars basades en l'olor (com les que tenen els troglodites).</p>",
+    "<p><i>Anul·lar aroma</i> no impedeix que l'objectiu adquireixi olors externes. Remullar la criatura amb una substància acre n'anul·la de fet els beneficis del conjur fins que la substància sigui neutralitzada o rentada.</p>"
+  ]
+}

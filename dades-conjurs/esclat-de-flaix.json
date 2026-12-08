@@ -1,0 +1,34 @@
+{
+  "s": "esclat-de-flaix",
+  "n": "Esclat de flaix",
+  "e": "Flare Burst",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "explosió de llum de 10 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>flaix</i>, excepte que afecta totes les criatures en una explosió de 10 peus de radi des del punt objectiu.</p>"
+  ]
+}

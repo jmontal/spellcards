@@ -1,0 +1,34 @@
+{
+  "s": "luxuria-antinatural",
+  "n": "Luxúria antinatural",
+  "e": "Unnatural Lust",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu objectiu s'omple de luxúria i desig per una única criatura o objecte, que designes en el moment de llançar el conjur. Aquesta criatura o objecte ha de ser dins de l'abast del conjur i perceptible per l'objectiu del conjur. L'objectiu sent la compulsió de córrer cap al subjecte del seu desig i besar-lo o acariciar-lo apassionadament en el seu torn següent, sense fer cap altra acció. Si l'objectiu normalment no tindria sentiments luxuriosos cap a la criatura o l'objecte designats, rep un bonificador de +4 a la seva tirada de salvació.</p>"
+  ]
+}

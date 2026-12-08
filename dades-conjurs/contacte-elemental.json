@@ -1,0 +1,42 @@
+{
+  "s": "contacte-elemental",
+  "n": "Contacte elemental",
+  "e": "Elemental Touch",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "fred",
+    "electricitat",
+    "or fire"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una mica de l'element escollit: terra, aigua, aire o foc)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "air 2, earth 2, fire 2, water 2"
+  },
+  "desc": [
+    "<p>En acabar de llançar aquest conjur, l'energia elemental impregna les teves mans.</p>",
+    "<p>Tria un tipus d'energia: àcid, fred, electricitat o foc. Guanyes un atac de contacte cos a cos que causa 1d6 punts de dany d'aquest tipus d'energia, juntament amb un efecte especial descrit a continuació. També causes dany d'energia i l'efecte especial corresponent quan ataques amb les mans fent servir un cop sense armes, una sola urpa o un sol atac de cop. Aquest dany addicional no es pot aplicar mai a diverses armes.</p>",
+    "<ul><li><b>Àcid</b>: el teu atac de contacte causa 1 punt de dany d'àcid continuat per assalt durant 1 assalt per cada tres nivells de llançador. L'objectiu ha de fer una tirada de salvació de Fortalesa o quedar indisposat mentre duri el dany d'àcid continuat.</li><li><b>Fred</b>: l'objectiu ha de fer una tirada de salvació de Fortalesa o quedar fatigat. Una criatura que ja estigui fatigada no pateix cap efecte addicional.</li><li><b>Electricitat</b>: l'objectiu ha de fer una tirada de salvació de Fortalesa o quedar trontollat durant 1 assalt.</li><li><b>Foc</b>: les teves mans s'encenen i emeten llum com una torxa. El teu toc pot fer que els objectius prenguin foc.</li></ul>",
+    "<p>Els atacs posteriors infligeixen el dany normal, però els efectes addicionals no s'acumulen. Aquest conjur no concedeix cap protecció especial a res que sostinguis o portis posat a les mans. Quan llances aquest conjur per causar dany d'àcid, fred, electricitat o foc, és un conjur d'aquest tipus.</p>"
+  ]
+}

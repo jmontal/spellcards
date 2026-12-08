@@ -1,0 +1,30 @@
+{
+  "s": "lletania-de-defensa",
+  "n": "Lletania de defensa",
+  "e": "Litany of Defense",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 2,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En invocar aquesta lletania, reforces les teves defenses. Qualsevol bonificador de millora que tingui la teva armadura es duplica i ets immune a la por. Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

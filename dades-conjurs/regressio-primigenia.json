@@ -1,0 +1,36 @@
+{
+  "s": "regressio-primigenia",
+  "n": "Regressió primigènia",
+  "e": "Primal Regression",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "druid": 6,
+    "shaman": 6,
+    "witch": 7,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura per cada 2 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur segresta la capacitat de raonament superior dels objectius, i deixa que els seus impulsos més foscos passin a primer pla. Un objectiu afectat es converteix en un monstre voraç: salvatge, assedegat de sang i brutal. Fins que s'acabi el conjur, els objectius tenen tots els beneficis i desavantatges següents.</p>",
+    "<ul><li>Les puntuacions d'Intel·ligència i Carisma dels objectius baixen a 3 (si eren més altes), i no poden fer servir habilitats basades en la Intel·ligència o el Carisma, llançar conjurs, entendre cap idioma ni comunicar-se de manera coherent.</li><li>Els objectius pateixen un penalitzador de -4 a les tirades de salvació de Voluntat.</li><li>Els objectius guanyen un bonificador de millora de +6 a la Força, un bonificador d'armadura natural de +2 a la CA i 2d8 punts de vida temporals.</li></ul>",
+    "<p>Aquests punts de vida temporals desapareixen al final de la durada del conjur.</p>",
+    "<p>Quan s'acaba el conjur, cada criatura afectada ha de superar una tirada de salvació de Voluntat o patir 1d4 punts de drenatge d'Intel·ligència i 1d4 punts de dany de Carisma.</p>"
+  ]
+}

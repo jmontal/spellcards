@@ -1,0 +1,30 @@
+{
+  "s": "mandibula-tancada",
+  "n": "Mandíbula tancada",
+  "e": "Lockjaw",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (goma enganxosa d'arbre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dónes a una criatura la capacitat de fer servir un dels seus atacs naturals per aferrar-se fermament a un oponent. Tria un dels atacs naturals de la criatura (normalment un atac d'urpa o de mossegada). La criatura obté l'habilitat d'agafar amb aquell atac natural, incloent-hi el bonificador de +4 a les proves de maniobra de combat per iniciar o mantenir una presa. Una criatura amb diversos atacs naturals pot colpejar el seu oponent agafat amb els seus altres atacs naturals, però no pot atacar cap altra criatura.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "visio-remota",
+  "n": "Visió remota",
+  "e": "Remote Viewing",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (encens)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu cos entra en trànsit mentre envies els teus sentits psíquics a un lloc llunyà i obtens impressions psíquiques d'aquell lloc. Has d'especificar la distància i la direcció del lloc que vols veure en remot. Aquest conjur no et permet veure l'aspecte visual de la superfície del lloc, de manera que no serveix per llançar conjurs com <i>teleportació</i>, però et dona una impressió psíquica del lloc, que et pot proporcionar informació més profunda. Per exemple, un bosc que és la llar d'una comunitat unida de fades podria semblar una ciutat entre els arbres, o un bell palau governat per un rei malvat i protegit per <i>prohibició</i> podria semblar una fortalesa fosca envoltada de cadenes immaterials.</p>",
+    "<p>Durant el temps de llançament d'1 hora de <i>visió remota</i>, el teu cos real és inconscient i indefens, i no ets conscient del que l'envolta.</p>"
+  ]
+}

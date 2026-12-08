@@ -1,0 +1,32 @@
+{
+  "s": "infligir-ferides-critiques-en-massa",
+  "n": "Infligir ferides crítiques en massa",
+  "e": "Inflict Critical Wounds, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "shaman": 8,
+    "witch": 9
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "infligir-ferides-critiques",
+  "bn": "Infligir ferides crítiques",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir ferides lleus en massa</i>, excepte que causa 4d8 punts de dany + 1 punt per nivell de llançador (màxim +40).</p>"
+  ]
+}

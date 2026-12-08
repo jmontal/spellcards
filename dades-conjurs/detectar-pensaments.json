@@ -1,0 +1,42 @@
+{
+  "s": "detectar-pensaments",
+  "n": "Detectar pensaments",
+  "e": "Detect Thoughts",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (una moneda de coure)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 1 min./nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "knowledge 2",
+    "Mystery": "streets 2"
+  },
+  "desc": [
+    "<p>Detectes els pensaments superficials. La quantitat d'informació que obtens depèn del temps que estudiïs una àrea o un subjecte concret.</p>",
+    "<p><i>1r assalt</i>: presència o absència de pensaments (de criatures conscients amb puntuacions d'Intel·ligència d'1 o més).</p>",
+    "<p><i>2n assalt</i>: nombre de ments pensants i puntuació d'Intel·ligència de cadascuna. Si la puntuació d'Intel·ligència més alta és de 26 o més (i almenys 10 punts superior a la teva), quedes atordit durant 1 assalt i el conjur s'acaba. Aquest conjur no et permet determinar la ubicació de les ments pensants si no pots veure les criatures els pensaments de les quals detectes.</p>",
+    "<p><i>3r assalt</i>: pensaments superficials de qualsevol ment de l'àrea. La tirada de salvació de Voluntat d'un objectiu t'impedeix llegir-ne els pensaments, i has de tornar a llançar <i>detectar pensaments</i> per tenir una altra oportunitat. Les criatures d'intel·ligència animal (Int 1 o 2) tenen pensaments simples i instintius.</p>",
+    "<p>A cada assalt pots girar-te per detectar pensaments en una àrea nova. El conjur pot travessar barreres, però el bloquegen 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra.</p>"
+  ]
+}

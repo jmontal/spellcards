@@ -1,0 +1,29 @@
+{
+  "s": "intuicio-de-l-enemic",
+  "n": "Intuïció de l'enemic",
+  "e": "Enemy Insight",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "tu i una criatura voluntària per cada 3 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Forges un vincle mental entre tu i els altres objectius, cadascun dels quals ha de tenir una puntuació d'Intel·ligència de 3 o més. Tria un dels teus tipus d'enemic predilecte (com els goblinoides o les bèsties màgiques). Atorgues als objectius la meitat del teu bonificador d'enemic predilecte contra aquell tipus de criatura. Si algun objectiu surt de l'abast, el conjur s'acaba per a ell.</p>"
+  ]
+}

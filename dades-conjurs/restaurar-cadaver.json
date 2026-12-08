@@ -1,0 +1,33 @@
+{
+  "s": "restaurar-cadaver",
+  "n": "Restaurar cadàver",
+  "e": "Restore Corpse",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "cadàver tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas créixer carn en un cadàver descompost o esquelètic d'una criatura Mitjana o més petita, i li dones prou carn perquè es pugui animar com a zombi en lloc d'esquelet. El cadàver té l'aspecte que tenia quan la criatura va morir. La carn nova està una mica podrida i no és apta per al consum.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "contacte-vampiric",
+  "n": "Contacte vampíric",
+  "e": "Vampiric Touch",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània/1 hora; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "blood 3, daemon 3",
+    "Bloodline": "daemon 3, ghoul 3"
+  },
+  "desc": [
+    "<p>Has de tenir èxit en un atac de contacte cos a cos. El teu contacte causa 1d6 punts de dany per cada dos nivells de llançador (màxim 10d6). Obtens punts de vida temporals iguals al dany que causes. No pots obtenir més que els punts de vida actuals de l'objectiu + la puntuació de Constitució de l'objectiu (cosa que és suficient per matar-lo). Els punts de vida temporals desapareixen 1 hora després.</p>"
+  ]
+}

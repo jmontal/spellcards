@@ -1,0 +1,34 @@
+{
+  "s": "gabia-de-forca",
+  "n": "Gàbia de força",
+  "e": "Forcecage",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de robí per valor de 500 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "gàbia de barrots (cub de 20 peus) o cel·la sense finestres (cub de 10 peus)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea una presó cúbica immòbil i invisible composta per barrots de força o per parets sòlides de força (a la teva elecció).</p>",
+    "<p>Les criatures dins de l'àrea queden atrapades i confinades tret que siguin massa grans per cabre-hi, cas en què el conjur falla automàticament. La teleportació i altres formes de viatge astral ofereixen una via d'escapament, però les parets o els barrots de força s'estenen fins al Pla Eteri i bloquegen el viatge eteri.</p>",
+    "<p>Com un <i>mur de força</i>, una <i>gàbia de força</i> resisteix <i>dissipar màgia</i>, tot i que la <i>disjunció del mag</i> encara funciona<i>.</i> Les parets d'una <i>gàbia de força</i> poden ser danyades per conjurs amb normalitat, excepte <i>desintegrar</i>, que la destrueix automàticament. Les parets d'una <i>gàbia de força</i> poden ser danyades per armes i habilitats sobrenaturals, però tenen una Duresa de 30 i un nombre de punts de vida igual a 20 per nivell de llançador. El contacte amb una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> destrueix a l'instant una <i>gàbia de força</i>.</p>",
+    "<p><i>Gàbia de barrots</i>: Aquesta versió del conjur produeix un cub de 20 peus fet de bandes de força (semblants a un conjur de <i>mur de força</i>) a manera de barrots. Les bandes tenen mitja polzada d'amplada, amb buits de mitja polzada entre elles. Qualsevol criatura capaç de passar per un espai tan petit pot escapar; les altres queden confinades dins la gàbia de barrots. No pots atacar una criatura d'una gàbia de barrots amb una arma tret que l'arma càpiga entre els buits. Fins i tot contra aquestes armes (incloent-hi fletxes i atacs a distància semblants), una criatura de la gàbia de barrots té cobertura. Tots els conjurs i armes de buf poden passar pels buits dels barrots.</p>",
+    "<p><i>Cel·la sense finestres</i>: Aquesta versió del conjur produeix un cub de 10 peus sense cap manera d'entrar ni de sortir. Parets sòlides de força en formen els sis costats.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "esperit-sessil",
+  "n": "Esperit sèssil",
+  "e": "Sessile Spirit",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "witch": 5,
+    "cleric/oracle": 5,
+    "spiritualist": 3,
+    "inquisitor": 4,
+    "shaman": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte (vegeu el text)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Arribes dins de la criatura objectiu i fas que els esperits que hi ha a dins esdevinguin latents i inactius. Si l'objectiu és un mèdium amb un esperit que habita el seu cos o un espiritista amb un fantasma que habita la seva consciència (o un membre d'una altra classe que faci servir les aptituds de classe d'esperit o de fantasma), una salvació fallida deixa aquell esperit o fantasma sense poder, i suprimeix qualsevol benefici que normalment l'esperit o el fantasma proporciona al seu hoste, incloent-hi dots addicionals i conjurs coneguts.</p>",
+    "<p>Si un esperit dins de l'objectiu és una criatura que fa servir un efecte de possessió, com ara <i>posseir objecte</i>, <i>possessió</i> o la malevolència d'un fantasma, el conjur té com a objectiu la criatura posseïdora en lloc de la criatura que habita. Si falla la salvació, l'esperit posseïdor no és exorcitzat de l'objectiu però queda estabornit durant la durada del conjur.</p>"
+  ]
+}

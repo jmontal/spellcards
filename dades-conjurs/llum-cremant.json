@@ -1,0 +1,35 @@
+{
+  "s": "llum-cremant",
+  "n": "Llum cremant",
+  "e": "Searing Light",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "glory 3, sun 3"
+  },
+  "desc": [
+    "<p>Concentrant el poder diví com un raig de sol, projectes una ràfega de llum des del palmell obert. Has d'encertar un atac de contacte a distància per colpejar el teu objectiu.</p>",
+    "<p>Una criatura colpejada per aquest raig de llum rep 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8).</p>",
+    "<p>Un mort viu rep 1d6 punts de dany per nivell de llançador (màxim 10d6), i un mort viu especialment vulnerable a la llum brillant rep 1d8 punts de dany per nivell de llançador (màxim 10d8).</p>",
+    "<p>Un constructe o objecte inanimat només rep 1d6 punts de dany per cada dos nivells de llançador (màxim 5d6).</p>"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "s": "por",
+  "n": "Por",
+  "e": "Fear",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "bard": 3,
+    "bloodrager": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (el cor d'una gallina o una ploma blanca)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "1 assalt/nivell o 1 assalt; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "fear 4",
+    "Bloodline": "draconic 4, ghoul 4",
+    "Mystery": "bones 4, dragon 4, juju(PAP39/PZO9039) 3, juju(PZO9436) 3"
+  },
+  "desc": [
+    "<p>Un con de terror invisible fa que cada criatura viva de l'àrea quedi aterrida tret que superi una tirada de salvació de Voluntat. Si està acorralada, una criatura aterrida comença a arraulir-se. Si la tirada de salvació de Voluntat és reeixida, la criatura queda esporuguida durant 1 assalt.</p>"
+  ]
+}

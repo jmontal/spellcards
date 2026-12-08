@@ -1,0 +1,34 @@
+{
+  "s": "infestacio-de-cucs-de-carn",
+  "n": "Infestació de cucs de carn",
+  "e": "Fleshworm Infestation",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un toc, fas que una infestació de cucs voraços es manifesti a la carn de l'objectiu. L'objectiu ha de fer una salvació de Fortalesa cada assalt. Si falla, pateix 1d6 punts de vida de dany i 2 punts de dany de Destresa, i queda trontollat durant 1 assalt. Si la supera, no pateix dany als punts de vida ni a la Destresa i només queda indisposat durant 1 assalt en lloc de trontollat. <i>Infestació de cucs de carn</i> no es pot acabar abans d'hora amb <i>eliminar malaltia</i> ni amb <i>guarir</i>, ja que la infestació torna a començar si els cucs actuals moren. <i>Protecció contra el mal</i> anul·la els efectes d'aquest conjur mentre les dues durades es superposin. <i>Dissipar mal</i> acaba automàticament una <i>infestació de cucs de carn</i>.</p>"
+  ]
+}

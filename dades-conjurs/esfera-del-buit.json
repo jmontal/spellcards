@@ -1,0 +1,33 @@
+{
+  "s": "esfera-del-buit",
+  "n": "Esfera del buit",
+  "e": "Orb of the Void",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pedra preciosa negra de qualsevol tipus valorada en 50 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "esfera d'1 peu de diàmetre"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "void 8"
+  },
+  "desc": [
+    "<p>Crees una petita esfera sense pes d'energia negativa pura. Com a acció de moviment, la pots moure fins a 30 peus per assalt en qualsevol direcció. Si entra a l'espai d'una criatura viva, deixa de moure's durant l'assalt i aquesta criatura guanya un nivell negatiu (Fortalesa anul·la). Qualsevol criatura que passi per l'espai ocupat per l'esfera o hi acabi el seu torn guanya un nivell negatiu (Fortalesa anul·la). Vint-i-quatre hores després d'haver guanyat un nivell negatiu de l'esfera, el subjecte ha de fer una tirada de salvació de Fortalesa (la CD d'aquesta salvació és igual a la CD d'aquest conjur) per cada nivell negatiu. Si la salvació té èxit, aquell nivell negatiu s'elimina. Si falla, aquell nivell negatiu esdevé permanent.</p>",
+    "<p>Si més d'una esfera (de llançaments diferents del conjur) entra al mateix espai, les esferes es fusionen automàticament. L'esfera resultant fa servir com a CD la més alta de les CD de les dues esferes i la durada que tingui més temps restant. Si les esferes són de llançadors diferents, cadascun ha de fer una prova oposada d'Intel·ligència per moure l'esfera.</p>",
+    "<p>Un mort viu que passi per l'espai ocupat per l'esfera o hi acabi el seu torn guanya 2d4 × 5 punts de vida temporals durant 1 hora.</p>"
+  ]
+}

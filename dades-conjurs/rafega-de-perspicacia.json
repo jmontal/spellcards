@@ -1,0 +1,28 @@
+{
+  "s": "rafega-de-perspicacia",
+  "n": "Ràfega de perspicàcia",
+  "e": "Burst of Insight",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "spiritualist": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Escandalles les profunditats de la teva ment a la recerca de perspicàcia, i et deixes momentàniament esgotat. Quan estàs a punt de fer una tirada de d20 basada en Intel·ligència, Saviesa o Carisma, pots llançar aquest conjur per guanyar un bonificador de millora de +8 a Intel·ligència, Saviesa o Carisma per a aquella tirada, però després quedes estabornit durant 1 assalt.</p>"
+  ]
+}

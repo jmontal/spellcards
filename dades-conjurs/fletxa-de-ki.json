@@ -1,0 +1,31 @@
+{
+  "s": "fletxa-de-ki",
+  "n": "Fletxa de ki",
+  "e": "Ki Arrow",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "1 fletxa tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes una fletxa amb el teu poder i la llances contra un objectiu a un màxim de 100 peus de distància. Fes una tirada d'atac a distància. Si encerta, l'objectiu pateix dany de la fletxa com si l'haguessis colpejat amb un únic cop sense armes (incloent-hi el teu bonificador de Força).</p>"
+  ]
+}

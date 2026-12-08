@@ -1,0 +1,32 @@
+{
+  "s": "bala-amb-nom-major",
+  "n": "Bala amb nom major",
+  "e": "Named Bullet, Greater",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "witch": 6,
+    "ranger": 4,
+    "sorcerer/wizard": 6,
+    "inquisitor": 6,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un objecte de la criatura o del tipus de criatura escollits)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una peça de munició o una arma de llançament"
+    ],
+    "durada": "10 minuts/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>bala amb nom</i>, excepte que causa 2 punts de dany addicionals per nivell de llançador (màxim 40).</p>"
+  ]
+}

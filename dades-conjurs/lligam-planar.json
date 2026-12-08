@@ -1,0 +1,38 @@
+{
+  "s": "lligam-planar",
+  "n": "Lligam planar",
+  "e": "Planar Binding",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "see text"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 6,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a tres elementals o foraners, que sumin com a màxim 12 DC, entre els quals no hi ha dos que puguin estar a més de 30 peus de distància quan apareixen"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no i sí; vegeu el text"
+  },
+  "x": {
+    "Domain": "void 6",
+    "Subdomain": "aeon 6, daemon 6, demon (chaos, evil) 6, devil (evil, law) 6, inevitable 6, protean 6",
+    "Bloodline": "efreeti 6",
+    "Elemental School": "air 6, earth 6, fire 6, water 6",
+    "Mystery": "dark tapestry 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>lligam planar menor</i>, excepte que pots cridar una sola criatura de 12 DC o menys, o fins a tres criatures del mateix tipus els Daus de Cop de les quals sumin 12 com a màxim. Cada criatura fa una tirada de salvació, intenta escapar de manera independent i s'ha de persuadir individualment perquè t'ajudi.</p>",
+    "<table><thead><tr><th>Nom</th><th>VD</th><th>Alineament</th><th>DC</th></tr></thead><tbody><tr><td>Tiefling</td><td>1/2</td><td>NM</td><td>1</td></tr><tr><td>Aasimar</td><td>1/2</td><td>NB</td><td>1</td></tr><tr><td>Dretch</td><td>2</td><td>CM</td><td>2</td></tr><tr><td>Lemure</td><td>1</td><td>LM</td><td>2</td></tr><tr><td>Arcont llanterna</td><td>2</td><td>LB</td><td>2</td></tr><tr><td>Elemental d'aire petit</td><td>1</td><td>N</td><td>2</td></tr><tr><td>Elemental de terra petit</td><td>1</td><td>N</td><td>2</td></tr><tr><td>Elemental de foc petit</td><td>1</td><td>N</td><td>2</td></tr><tr><td>Elemental d'aigua petit</td><td>1</td><td>N</td><td>2</td></tr><tr><td>Quasit</td><td>2</td><td>CM</td><td>3</td></tr><tr><td>Imp</td><td>2</td><td>LM</td><td>3</td></tr><tr><td>Mefit</td><td>3</td><td>N</td><td>3</td></tr><tr><td>Vargouille</td><td>2</td><td>NM</td><td>3</td></tr><tr><td>Unicorn mig celestial</td><td>4</td><td>CB</td><td>4</td></tr><tr><td>Gos infernal</td><td>3</td><td>LM</td><td>4</td></tr><tr><td>Elemental d'aire mitjà</td><td>3</td><td>N</td><td>4</td></tr><tr><td>Elemental de terra mitjà</td><td>3</td><td>N</td><td>4</td></tr><tr><td>Elemental de foc mitjà</td><td>3</td><td>N</td><td>4</td></tr><tr><td>Elemental d'aigua mitjà</td><td>3</td><td>N</td><td>4</td></tr><tr><td>Gos yeth</td><td>3</td><td>NM</td><td>4</td></tr><tr><td>Minotaure mig dimoni</td><td>6</td><td>CM</td><td>6</td></tr><tr><td>Barghest</td><td>4</td><td>LM</td><td>6</td></tr><tr><td>Diable barbut</td><td>5</td><td>LM</td><td>6</td></tr><tr><td>Arcont gos</td><td>4</td><td>LB</td><td>6</td></tr><tr><td>Janni</td><td>4</td><td>N</td><td>6</td></tr><tr><td>Pesadilla</td><td>5</td><td>NM</td><td>6</td></tr><tr><td>Mastí d'ombra</td><td>5</td><td>NM</td><td>6</td></tr><tr><td>Babau</td><td>6</td><td>CM</td><td>7</td></tr><tr><td>Ombra</td><td>7</td><td>CM</td><td>7</td></tr><tr><td>Bralani</td><td>6</td><td>CB</td><td>7</td></tr><tr><td>Djinni</td><td>5</td><td>CB</td><td>7</td></tr><tr><td>Lillend</td><td>7</td><td>CB</td><td>7</td></tr><tr><td>Caçador invisible</td><td>7</td><td>N</td><td>7</td></tr><tr><td>Xorn</td><td>6</td><td>N</td><td>7</td></tr><tr><td>Salamandra</td><td>6</td><td>CM</td><td>8</td></tr><tr><td>Súcube</td><td>7</td><td>CM</td><td>8</td></tr><tr><td>Kyton</td><td>6</td><td>LM</td><td>8</td></tr><tr><td>Ogre màgic</td><td>8</td><td>LM</td><td>8</td></tr><tr><td>Elemental d'aire gran</td><td>5</td><td>N</td><td>8</td></tr><tr><td>Elemental de terra gran</td><td>5</td><td>N</td><td>8</td></tr><tr><td>Elemental de foc gran</td><td>5</td><td>N</td><td>8</td></tr><tr><td>Elemental d'aigua gran</td><td>5</td><td>N</td><td>8</td></tr><tr><td>Bruixa nocturna</td><td>9</td><td>NM</td><td>8</td></tr><tr><td>Nabasu</td><td>8</td><td>CM</td><td>9</td></tr><tr><td>Vrock</td><td>9</td><td>CM</td><td>9</td></tr><tr><td>Erínia</td><td>8</td><td>LM</td><td>9</td></tr><tr><td>Barghest major</td><td>7</td><td>LM</td><td>9</td></tr><tr><td>Xill</td><td>6</td><td>LM</td><td>9</td></tr><tr><td>Shaitan</td><td>7</td><td>LN</td><td>9</td></tr><tr><td>Hezrou</td><td>11</td><td>CM</td><td>10</td></tr><tr><td>Diable d'ossos</td><td>9</td><td>LM</td><td>10</td></tr><tr><td>Efreeti</td><td>8</td><td>LM</td><td>10</td></tr><tr><td>Rakshasa</td><td>10</td><td>LM</td><td>10</td></tr><tr><td>Elemental d'aire enorme</td><td>7</td><td>N</td><td>10</td></tr><tr><td>Elemental de terra enorme</td><td>7</td><td>N</td><td>10</td></tr><tr><td>Elemental de foc enorme</td><td>7</td><td>N</td><td>10</td></tr><tr><td>Elemental d'aigua enorme</td><td>7</td><td>N</td><td>10</td></tr><tr><td>Vespa bel·licista</td><td>7</td><td>CM</td><td>10</td></tr><tr><td>Bebilith</td><td>10</td><td>CM</td><td>12</td></tr><tr><td>Glabrezu</td><td>13</td><td>CM</td><td>12</td></tr><tr><td>Marid</td><td>9</td><td>CN</td><td>12</td></tr><tr><td>Diable d'espines</td><td>11</td><td>LM</td><td>12</td></tr><tr><td>Gos infernal nessià</td><td>9</td><td>LM</td><td>12</td></tr><tr><td>Couatl</td><td>10</td><td>LB</td><td>12</td></tr><tr><td>Ghaele</td><td>13</td><td>CB</td><td>13</td></tr><tr><td>Elemental d'aire major</td><td>9</td><td>N</td><td>13</td></tr><tr><td>Elemental de terra major</td><td>9</td><td>N</td><td>13</td></tr><tr><td>Elemental de foc major</td><td>9</td><td>N</td><td>13</td></tr><tr><td>Nalfeshnee</td><td>14</td><td>CM</td><td>14</td></tr><tr><td>Diable de gel</td><td>13</td><td>LM</td><td>14</td></tr><tr><td>Arcont trompeta</td><td>14</td><td>LB</td><td>14</td></tr><tr><td>Cauchemar</td><td>11</td><td>NM</td><td>14</td></tr><tr><td>Diable cornut</td><td>16</td><td>LM</td><td>15</td></tr><tr><td>Deva astral</td><td>14</td><td>NB</td><td>15</td></tr><tr><td>Retriever</td><td>11</td><td>CM</td><td>15</td></tr><tr><td>Marilith</td><td>17</td><td>CM</td><td>16</td></tr><tr><td>Elemental d'aire ancià</td><td>11</td><td>N</td><td>16</td></tr><tr><td>Elemental de terra ancià</td><td>11</td><td>N</td><td>16</td></tr><tr><td>Elemental de foc ancià</td><td>11</td><td>N</td><td>16</td></tr><tr><td>Elemental d'aigua ancià</td><td>11</td><td>N</td><td>16</td></tr><tr><td>Planetar</td><td>16</td><td>NB</td><td>17</td></tr><tr><td>Balor</td><td>20</td><td>CM</td><td>20</td></tr><tr><td>Pit fiend</td><td>20</td><td>LM</td><td>20</td></tr><tr><td>Solar</td><td>23</td><td>NB</td><td>22</td></tr></tbody></table>"
+  ]
+}

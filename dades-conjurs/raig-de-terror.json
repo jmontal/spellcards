@@ -1,0 +1,32 @@
+{
+  "s": "raig-de-terror",
+  "n": "Raig de terror",
+  "e": "Dread Bolt",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "projectil en forma de fletxa d'energia malvada"
+    ],
+    "durada": "instantània (1d4 assalts)",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Deixes anar un projectil de foscor cruixent des del teu símbol sacríleg contra qualsevol objectiu a l'abast, com a atac de contacte a distància.</p>",
+    "<p>Una criatura bona colpejada per <i>raig de terror</i> pateix 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8). Un foraner bo, en canvi, pateix 1d6 punts de dany per nivell de llançador (màxim 10d6) i queda indisposat durant 1 assalt. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'indisposat. Aquest conjur només causa la meitat del dany a les criatures que no són ni bones ni malvades, i aquestes no queden indisposades. El raig no té cap efecte sobre les criatures malvades.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "accelerar-veri",
+  "n": "Accelerar verí",
+  "e": "Accelerate Poison",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una espina)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "water 2"
+  },
+  "desc": [
+    "<p>Acceleres l'aparició del verí a l'objectiu. Si el verí normalment té un temps d'aparició, els seus efectes comencen immediatament. Si el verí no té temps d'aparició, la seva freqüència es duplica: requereix dues tirades de salvació i causa dany dues vegades per assalt o minut, però la durada es redueix a la meitat. <i>Accelerar verí</i> no canvia la condició de cura del verí. Si l'objectiu està afectat per més d'un verí, pots triar quin és el que s'afecta si has estat tu qui ha administrat el verí; en cas contrari, es determina a l'atzar quin és el verí afectat.</p>"
+  ]
+}

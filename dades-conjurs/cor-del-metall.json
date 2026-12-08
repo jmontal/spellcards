@@ -1,0 +1,37 @@
+{
+  "s": "cor-del-metall",
+  "n": "Cor del metall",
+  "e": "Heart of The Metal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "acg",
+  "v": {
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros d'adamantina valorat en 100 mo, o un tros de ferro fred o de plata valorat en 20 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una arma per nivell"
+    ],
+    "durada": "1 min./nivell (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Atorgues la naturalesa de l'adamantina, del ferro fred o de la plata, segons el component que hagis fet servir, a les armes objectiu, amb els efectes següents:</p>",
+    "<p><b>Adamantina</b>: les armes superen la RD/adamantina i ignoren la duresa inferior a 20.</p>",
+    "<p><b>Ferro fred</b>: les armes superen la RD/ferro fred.</p>",
+    "<p><b>Plata</b>: les armes superen la RD/plata.</p>",
+    "<p>No s'aplica cap altre avantatge ni desavantatge d'aquests tipus de metall. Per exemple, una arma a la qual s'ha donat la naturalesa de l'adamantina no és automàticament d'obra mestra.</p>",
+    "<p>Això pot afectar armes que no són de metall. Si concedeixes a les armes objectiu la propietat del ferro fred, el conjur dura la meitat del temps normal.</p>"
+  ]
+}

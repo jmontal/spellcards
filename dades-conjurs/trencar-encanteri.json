@@ -1,0 +1,44 @@
+{
+  "s": "trencar-encanteri",
+  "n": "Trencar encanteri",
+  "e": "Break Enchantment",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "paladin": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5,
+    "skald": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a una criatura per nivell, totes a menys de 30 peus les unes de les altres"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "liberation 5, luck 5",
+    "Subdomain": "restoration 5",
+    "Bloodline": "destined 5",
+    "Mystery": "godclaw 5, spellscar 5"
+  },
+  "desc": [
+    "<p>Aquest conjur allibera les víctimes d'encantaments, transmutacions i malediccions. <i>Trencar encanteri</i> pot revertir fins i tot un efecte instantani. Per a cada efecte d'aquest tipus, fas una prova de nivell de llançador (1d20 + nivell de llançador, màxim +15) contra una CD d'11 + el nivell de llançador de l'efecte. L'èxit vol dir que la criatura és lliure del conjur, la maledicció o l'efecte. Per a un objecte màgic maleït, la CD és igual a la CD de la maledicció.</p>",
+    "<p>Si el conjur és un que no es pot dissipar amb <i>dissipar màgia</i>, <i>trencar encanteri</i> només funciona si aquell conjur és de nivell 5 o inferior.</p>",
+    "<p>Si l'efecte prové d'un objecte màgic permanent, <i>trencar encanteri</i> no elimina la maledicció de l'objecte, però sí que allibera la víctima dels efectes de l'objecte.</p>"
+  ]
+}

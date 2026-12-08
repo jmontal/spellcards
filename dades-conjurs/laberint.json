@@ -1,0 +1,31 @@
+{
+  "s": "laberint",
+  "n": "Laberint",
+  "e": "Maze",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "summoner": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Desterres el subjecte a un laberint extradimensional. Cada assalt, en el seu torn, pot intentar una prova d'Intel·ligència CD 20 per escapar del laberint com a acció d'assalt complet. Si el subjecte no s'escapa, el laberint desapareix al cap de 10 minuts, alliberant el subjecte.</p>",
+    "<p>En escapar o sortir del laberint, el subjecte reapareix on era quan es va llançar el conjur de <i>laberint</i>. Si aquest lloc està ocupat per un objecte sòlid, el subjecte apareix a l'espai lliure més proper. Els conjurs i les habilitats que mouen una criatura dins d'un pla, com <i>teleportació</i> i <i>porta dimensional</i>, no ajuden una criatura a escapar d'un conjur de <i>laberint</i>, tot i que un conjur de <i>canvi de pla</i> li permet sortir al pla que s'hi designi. Els minotaures no són afectats per aquest conjur.</p>"
+  ]
+}

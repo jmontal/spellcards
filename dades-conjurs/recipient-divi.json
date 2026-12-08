@@ -1,0 +1,41 @@
+{
+  "s": "recipient-divi",
+  "n": "Recipient diví",
+  "e": "Divine Vessel",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "caòtic",
+    "malvat",
+    "bo",
+    "or lawful"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Acceptes energies d'un altre món al teu cos i et transformes.</p>",
+    "<p>La teva mida augmenta una categoria, la teva alçada es duplica i el teu pes se multiplica per vuit. Els teus trets es transformen en els d'un ésser de lògica fred i alienígena, una criatura de caos primordial, una presència angelical o un monstre diabòlic, segons triïs. Guanyes un bonificador de mida de +6 a la Força i a la Constitució, un bonificador d'armadura natural de +3, visió en la foscor 60 peus i resistència a conjurs igual a 12 + el teu nivell de llançador. Aquests modificadors substitueixen els modificadors normals per l'augment de la teva mida. El modificador de mida a la CA, als atacs, al BMC i al DMC canvia segons correspongui a la teva nova categoria de mida.</p>",
+    "<p>Aquest conjur no canvia la teva velocitat base. Determina l'espai i l'abast segons correspongui a la nova mida.</p>",
+    "<p>Si no hi ha prou espai per al creixement desitjat, assoleixes la mida màxima possible i pots fer una prova de Força (amb la Força augmentada) per trencar qualsevol tancament en el procés (vegeu Trencar i entrar). Si falles, els materials que t'envolten et retenen sense fer-te mal: el conjur no et pot aixafar augmentant la teva mida.</p>",
+    "<p>Tot l'equip que portes posat o a sobre també s'engrandeix de la mateixa manera amb aquest conjur. Les armes cos a cos causen més dany. Les altres propietats màgiques no queden afectades per aquest conjur. Qualsevol objecte engrandit que surti de la teva possessió (incloent-hi un projectil o una arma de llançament) torna a la seva mida normal a l'instant. Això vol dir que les armes de llançament i de projectils causen el seu dany normal.</p>",
+    "<p>Els efectes màgics que augmenten la mida no s'acumulen.</p>",
+    "<p>Guanyes habilitats addicionals, tal com s'indica a continuació.</p>",
+    "<ul><li><p><b>Aspecte anàrquic</b>: guanyes les habilitats següents: un bonificador addicional de +2 a la Constitució, reducció de dany 10/legal, resistència a l'àcid 10, a l'electricitat 10 i al sònic 10, un bonificador de +4 a les tirades de salvació contra verí, sentit cec 30 peus i una velocitat de volar de 60 peus (bona maniobrabilitat). Guanyes un atac de mossegada que causa 2d6 punts de dany. Les teves armes naturals i qualsevol arma que empunyis es consideren d'alineament caòtic a l'efecte de superar la reducció de dany.</p></li><li><p><b>Aspecte axiomàtic</b>: guanyes les habilitats següents: un bonificador addicional de +2 a la Força, reducció de dany 10/caòtic, resistència al fred 10, a l'electricitat 10 i al foc 10, un bonificador de +4 a les tirades de salvació contra verí, visió amb poca llum i una velocitat de volar de 60 peus (bona maniobrabilitat). Guanyes 2 atacs de cop que causen 1d6 punts de dany cadascun. Les teves armes naturals i qualsevol arma que empunyis es consideren d'alineament legal a l'efecte de superar la reducció de dany.</p></li><li><p><b>Aspecte celestial</b>: guanyes les habilitats següents: un bonificador de +2 a la Destresa, reducció de dany 10/mal, resistència a l'àcid 10, al fred 10 i a l'electricitat 10, un bonificador de +4 a les tirades de salvació contra verí, visió amb poca llum i una velocitat de volar de 60 peus (bona maniobrabilitat). Guanyes 2 atacs de cop que causen 1d6 punts de dany cadascun. Les teves armes naturals i qualsevol arma que empunyis es consideren d'alineament bo a l'efecte de superar la reducció de dany.</p></li><li><p><b>Aspecte diabòlic</b>: guanyes les habilitats següents: un bonificador addicional de +2 a la Força, reducció de dany 10/bé, resistència a l'àcid 10, al fred 10 i al foc 10, un bonificador de +4 a les tirades de salvació contra verí, veure en la foscor i una velocitat de volar de 60 peus (bona maniobrabilitat). Guanyes 2 atacs d'urpa que causen 1d6 punts de dany cadascun. Les teves armes naturals i qualsevol arma que empunyis es consideren d'alineament malvat a l'efecte de superar la reducció de dany.</p></li></ul>",
+    "<p>Quan es fa servir per adoptar un aspecte anàrquic, axiomàtic, celestial o diabòlic, aquest conjur és un conjur caòtic, legal, bo o malvat respectivament.</p>"
+  ]
+}

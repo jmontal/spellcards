@@ -1,0 +1,36 @@
+{
+  "s": "pas-d-ombra",
+  "n": "Pas d'ombra",
+  "e": "Shadow Step",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "witch": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "shadow 4"
+  },
+  "desc": [
+    "<p>Per fer servir aquest conjur, has d'estar en una àrea de llum tènue o de foscor. Entres en una ombra o en una àrea de foscor, que et transporta per un camí sinuós de substància d'ombra fins a un altre lloc de llum tènue o de foscor dins de l'abast.</p>"
+  ]
+}

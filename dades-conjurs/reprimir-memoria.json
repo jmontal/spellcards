@@ -1,0 +1,34 @@
+{
+  "s": "reprimir-memoria",
+  "n": "Reprimir memòria",
+  "e": "Repress Memory",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet protegir un coneixement important, fins i tot de tu mateix. En llançar el conjur, relates un coneixement que tens (fins a un màxim de 50 paraules). Aquest coneixement desapareix completament de la teva ment, i potser no t'adones que has oblidat alguna cosa. La màgia del conjur omple les llacunes de la teva memòria amb una boira difusa.</p>",
+    "<p><i>Reprimir memòria</i> protegeix contra <i>detectar pensaments</i>, <i>discernir mentides</i>, <i>zona de veritat</i> i conjurs similars, tot i que un interrogatori acurat pot revelar els buits de la teva memòria, o que la teva memòria ha estat afectada pel conjur.</p>",
+    "<p>Un record reprimit només es pot restaurar amb <i>trencar encanteri</i>, <i>cirurgia psíquica</i>, <i>desig limitat</i>, <i>miracle</i> o <i>desig</i>. Si fas servir aquest conjur per anul·lar el record d'una compulsió màgica, no elimina la compulsió, ni elimina els records procedimentals que puguin afectar les teves habilitats o aptituds de classe.</p>",
+    "<p>A criteri del màster, diversos llançaments d'aquest conjur podrien esborrar de la teva memòria els records d'un esdeveniment més llarg o tot el record d'un lloc o d'un individu.</p>"
+  ]
+}

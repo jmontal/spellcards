@@ -1,0 +1,33 @@
+{
+  "s": "purgar-esperit",
+  "n": "Purgar esperit",
+  "e": "Purge Spirit",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 4,
+    "spiritualist": 2,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o una aparició (haunt)"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "reaper 4"
+  },
+  "desc": [
+    "<p><i>Purgar esperit</i> esquinça la substància espiritual de l'objectiu, la dispersa per una àrea àmplia i li dificulta tornar-se a formar. L'objectiu pateix 1d6 punts de dany per nivell de llançador (màxim 10d6) i queda trontollat durant 1 assalt. Si supera la tirada de salvació, l'objectiu pateix la meitat del dany i no queda trontollat. Aquest conjur afecta criatures <i>projectades astralment</i>, criatures etèries, aparicions, criatures incorpòries, mèdiums que canalitzen un esperit i fantasmes, i, a criteri del màster, pot afectar altres esperits o criatures fetes d'ectoplasma.</p>",
+    "<p>Les criatures incorpòries pateixen tot el dany de <i>purgar esperit</i>.</p>"
+  ]
+}

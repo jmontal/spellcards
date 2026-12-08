@@ -1,0 +1,43 @@
+{
+  "s": "immobilitzar-persona",
+  "n": "Immobilitzar persona",
+  "e": "Hold Person",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "bloodrager": 3,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 3,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (un tros de ferro petit i recte)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "1 assalt/nivell (D); vegeu el text",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "godclaw 3"
+  },
+  "desc": [
+    "<p>El subjecte queda paralitzat i s'immobilitza al lloc. És conscient i respira amb normalitat, però no pot fer cap acció, ni tan sols parlar. Cada assalt en el seu torn, el subjecte pot intentar una nova tirada de salvació per posar fi a l'efecte. Això és una acció d'assalt complet que no provoca atacs d'oportunitat. Una criatura amb ales que quedi paralitzada no pot batre-les i cau. Un nedador no pot nedar i es pot ofegar.</p>",
+    "<p><b>Immobilitzar persona en massa</b></p>",
+    "<p><b>Escola</b> encantament (compulsió) [afecta la ment]; <b>Nivell</b> mesmerista 6, psíquic 7, fetiller/mag 7, bruixa 7</p>",
+    "<p><b>Objectius</b> una o diverses criatures humanoides, cap parell de les quals pot estar a més de 30 peus</p>",
+    "<p>Aquest conjur funciona com <i>immobilitzar persona</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

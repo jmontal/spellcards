@@ -1,0 +1,39 @@
+{
+  "s": "ajornar-el-veri-comunal",
+  "n": "Ajornar el verí comunal",
+  "e": "Delay Poison, Communal",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "witch": 3,
+    "druid": 3,
+    "paladin": 3,
+    "ranger": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "bard": 3,
+    "hunter": 3,
+    "investigator": 3,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ajornar el verí</i>, excepte que reparteixes la durada en intervals d'1 hora entre les criatures tocades.</p>"
+  ]
+}

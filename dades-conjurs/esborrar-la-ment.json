@@ -1,0 +1,33 @@
+{
+  "s": "esborrar-la-ment",
+  "n": "Esborrar la ment",
+  "e": "Mindwipe",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Esborres una part de la ment i de les experiències de l'objectiu, i li infliges 2 nivells negatius temporals durant 1 dia per nivell de llançador. Si l'objectiu és un llançador de conjurs que ha d'escollir i preparar els conjurs amb antelació, cada nivell negatiu imposat per <i>esborrar la ment</i> també fa que l'objectiu perdi un conjur preparat del nivell més alt de conjurs coneguts per a cadascuna de les seves classes de llançador de conjurs per a les quals ha de preparar conjurs. Aquests conjurs perduts ja no es consideren coneguts per l'objectiu fins que s'eliminen els nivells negatius corresponents.</p>",
+    "<p>Si l'objectiu és un llançador de conjurs espontani, cada nivell negatiu infligit per <i>esborrar la ment</i> li fa perdre un espai de conjur del seu nivell de conjurs més alt per a cada classe de llançador espontani en què tingui nivells, i perdre el coneixement d'un conjur conegut a l'atzar d'aquell nivell (o del nivell immediatament inferior si ja ha perdut el coneixement de tots els conjurs coneguts d'aquell nivell, i així successivament). L'objectiu no pot fer servir els espais de conjur ni els conjurs coneguts perduts mentre durin els nivells negatius corresponents. Quan l'objectiu perd un conjur conegut, el conjur continua a la llista de la seva classe, però no el pot preparar ni llançar.</p>",
+    "<p>Si els nivells negatius d'<i>esborrar la ment</i> fan que el nombre total de nivells negatius de l'objectiu sigui igual o superior al seu nivell de personatge, en lloc de morir entra en un estat catatònic mentre els nivells negatius d'<i>esborrar la ment</i> continuïn fent que el seu nombre total de nivells negatius sigui igual o superior al seu nivell de personatge.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "acord-d-esquerdes",
+  "n": "Acord d'esquerdes",
+  "e": "Chord of Shards",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Durant la teva interpretació de bard, pots fer sonar un acord les notes del qual es transformen en una pluja d'esquerdes cristal·lines esmolades com navalles. Les esquerdes causen 2d6 punts de dany perforant a totes les criatures atrapades a l'àrea d'efecte.</p>"
+  ]
+}

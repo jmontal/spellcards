@@ -1,0 +1,33 @@
+{
+  "s": "enginy-de-setge-magic",
+  "n": "Enginy de setge màgic",
+  "e": "Magic Siege Engine",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "sorcerer/wizard": 2,
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un enginy de setge tocat"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur permet que un enginy de setge de tir indirecte bombardegi els seus objectius amb més precisió i causi més dany. L'arma de setge rep un bonificador de millora de +1 a les tirades de punteria i de dany. Si s'utilitza sobre una arma de setge de tir directe, aquest conjur actua com a <i>arma màgica</i>.</p>"
+  ]
+}

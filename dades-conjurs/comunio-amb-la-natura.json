@@ -1,0 +1,32 @@
+{
+  "s": "comunio-amb-la-natura",
+  "n": "Comunió amb la natura",
+  "e": "Commune with Nature",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "ranger": 4,
+    "shaman": 5,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Esdevens un amb la natura i obtens coneixement del territori circumdant. Obtens a l'instant coneixement de fins a tres fets d'entre els temes següents: el sòl o el terreny, les plantes, els minerals, les masses d'aigua, la gent, la població general d'animals, la presència de criatures dels boscos, la presència de criatures antinaturals poderoses, o fins i tot l'estat general de l'entorn natural.</p>",
+    "<p>En entorns a l'aire lliure, el conjur actua en un radi d'1 milla per nivell de llançador. En entorns subterranis naturals (coves, cavernes i semblants) el conjur és menys potent, i el seu radi queda limitat a 100 peus per nivell de llançador. El conjur no funciona allà on la natura ha estat substituïda per construccions o assentaments, com en masmorres i ciutats.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "immunitat-als-conjurs-major",
+  "n": "Immunitat als conjurs major",
+  "e": "Spell Immunity, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immunitat als conjurs</i>, excepte que la immunitat s'aplica als conjurs de nivell 8 o inferior. Una criatura només pot tenir un conjur d'<i>immunitat als conjurs</i> o d'<i>immunitat als conjurs major</i> en efecte alhora.</p>"
+  ]
+}

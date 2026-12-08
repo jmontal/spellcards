@@ -1,0 +1,31 @@
+{
+  "s": "tambors-tronadors",
+  "n": "Tambors tronadors",
+  "e": "Thundering Drums",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Colpeges el terra davant teu i omples l'àrea que tens al davant amb el tro de tambors que redoblen. Qualsevol criatura de l'àrea rep 1d8 punts de dany sònic per nivell de llançador (màxim 5d8) i cau a terra. Una tirada de salvació de Fortalesa reeixida redueix el dany a la meitat i evita que la criatura caigui a terra.</p>"
+  ]
+}

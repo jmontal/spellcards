@@ -1,0 +1,29 @@
+{
+  "s": "instigar-duel-psiquic",
+  "n": "Instigar duel psíquic",
+  "e": "Instigate Psychic Duel",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Comences un duel psíquic amb una criatura. Aquest duel psíquic té lloc en un paisatge mental binari que només inclou dues ments: la teva i la de l'objectiu. Aquest conjur s'acaba i les dues ments tornen als seus cossos respectius si algun dels dos cau per sota de 0 punts de vida o si tots dos acordeu posar fi al duel psíquic (una acció gratuïta que pots fer encara que no sigui el teu torn).</p>",
+    "<p>Encara que hagis llançat el conjur, has de superar una tirada de salvació de Voluntat per escapar del teu propi duel psíquic si el teu oponent no vol deixar-te marxar. Conjurs com <i>porta del paisatge mental</i> també et poden alliberar del paisatge mental (i <i>porta del paisatge mental</i> és un dels pocs conjurs que pots llançar en un paisatge mental binari). Un paisatge mental binari és clarament il·lusori, i no creure's la il·lusió no altera com funciona el paisatge mental.</p>"
+  ]
+}

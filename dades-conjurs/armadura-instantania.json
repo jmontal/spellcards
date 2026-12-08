@@ -1,0 +1,35 @@
+{
+  "s": "armadura-instantania",
+  "n": "Armadura instantània",
+  "e": "Instant Armor",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "força"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 2,
+    "paladin": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Envoltes instantàniament el teu cos amb una armadura feta de força opaca. Si ho vols, l'armadura es pot decorar amb el símbol sagrat de la teva religió en un lloc destacat, com ara la cuirassa o l'elm. Mentre existeix, aquesta armadura substitueix qualsevol roba o altre tipus d'armadura que portis, tant màgica com no màgica. Perds l'accés a l'armadura substituïda per aquest conjur, i a tots els seus beneficis, fins que el conjur s'acaba i l'<i>armadura instantània</i> desapareix.</p>",
+    "<p>L'<i>armadura instantània</i> actua en tots els aspectes com una armadura típica del seu tipus (bonificador d'armadura, bonificador màxim de Destresa, probabilitat de fallada de conjurs arcans, etc.). Com que l'<i>armadura instantània</i> és feta de força, les criatures incorpòries no la poden esquivar com fan amb l'armadura normal. El tipus d'armadura que pots crear amb aquest conjur depèn del teu nivell de llançador.</p>",
+    "<table><thead><tr><th>Nivell de llançador</th><td>Armadura creada</td></tr><tr><td>5è o inferior</td><td>cota de malles</td></tr><tr><td>6è a 8è</td><td>cota de bandes</td></tr><tr><td>9è a 11è</td><td>semiplaques</td></tr><tr><td>12è o superior</td><td>armadura completa</td></tr></thead></table>",
+    "<p>Si tries crear una armadura inferior a la que et permet el teu nivell, obtens un bonificador de millora màgic de +1 a l'armadura que creïs per cada tipus d'armadura que saltis. Per exemple, si tens la capacitat de crear una <i>armadura instantània</i> d'armadura completa, podries triar crear en canvi unes <i>semiplaques +1</i>, una <i>cota de bandes +2</i> o una <i>cota de malles +3</i>. No pots substituir aquests bonificadors per propietats especials d'armadura.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "resistencia-de-l-os",
+  "n": "Resistència de l'ós",
+  "e": "Bear’s Endurance",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "magus": 2,
+    "ranger": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (uns quants pèls, o una pessic d'excrement, d'ós)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La criatura afectada guanya més vitalitat i resistència. El conjur atorga al subjecte un bonificador de millora de +4 a la Constitució, que afegeix els beneficis habituals als punts de vida, a les tirades de salvació de Fortalesa, a les proves de Constitució, etc. Els punts de vida guanyats per un augment temporal de la puntuació de Constitució no són punts de vida temporals. Desapareixen quan la Constitució del subjecte torna a la normalitat. No es perden primer, com passa amb els punts de vida temporals.</p>"
+  ]
+}

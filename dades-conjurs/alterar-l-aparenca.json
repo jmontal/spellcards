@@ -1,0 +1,38 @@
+{
+  "s": "alterar-l-aparenca",
+  "n": "Alterar l'aparença",
+  "e": "Alter Self",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "magus": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, pots adoptar la forma de qualsevol criatura Petita o Mitjana del tipus humanoide. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: visió en la foscor 60 peus, visió amb poca llum, olfacte i nedar 30 peus.</p>",
+    "<p><i>Criatura Petita</i>: si la forma que prens és la d'un humanoide Petit, guanyes un bonificador de mida de +2 a la Destresa.</p>",
+    "<p><i>Criatura Mitjana</i>: si la forma que prens és la d'un humanoide Mitjà, guanyes un bonificador de mida de +2 a la Força.</p>"
+  ]
+}

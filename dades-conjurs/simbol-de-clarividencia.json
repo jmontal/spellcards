@@ -1,0 +1,32 @@
+{
+  "s": "simbol-de-clarividencia",
+  "n": "Símbol de clarividència",
+  "e": "Symbol of Scrying",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 1.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que, quan s'activa, crea un sensor de clarividència vinculat a tu i centrat al símbol, fins i tot si ets en un pla diferent del símbol. T'adones immediatament que el símbol s'ha activat si estàs conscient, i et despertes del son normal si dorms. El símbol no altera d'altra manera la teva concentració. Pots observar l'àrea a través del símbol com si fessis servir un conjur de <i>clarividència</i> amb el sensor com a criatura objectiu. Un cop activat, el símbol continua actiu durant 10 minuts per nivell de llançador.</p>",
+    "<p>A diferència del <i>símbol de mort</i>, un <i>símbol de clarividència</i> no es considera una trampa màgica. El <i>símbol de clarividència</i> es pot fer permanent amb el conjur <i>permanència</i> si el llançador és de nivell 13 o superior, pel cost de 10.000 mo.</p>"
+  ]
+}

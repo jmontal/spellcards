@@ -1,0 +1,30 @@
+{
+  "s": "barreja-de-bomba-dirigida",
+  "n": "Barreja de bomba dirigida",
+  "e": "Targeted Bomb Admixture",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>En beure un extracte creat amb aquesta fórmula, fas un canvi significatiu a la teva reserva màgica que modifica la naturalesa de totes les bombes que crees i llances durant la durada d'aquest extracte. Aquest efecte sobre la teva reserva màgica no afecta cap dels descobriments que facis servir per modificar les bombes, però només pots tenir actiu un efecte de barreja a la vegada (una fórmula amb les paraules «barreja de bomba» al títol). Si beus una altra barreja de bomba, els efectes de la barreja de bomba anterior s'acaben i la nova s'activa.</p>",
+    "<p>Quan llances bombes, només poden impactar un objectiu directe; no esquitxen. Tanmateix, la bomba causa el seu dany base més el doble del teu modificador d'Intel·ligència, en comptes de només el seu dany base més el teu modificador d'Intel·ligència.</p>"
+  ]
+}

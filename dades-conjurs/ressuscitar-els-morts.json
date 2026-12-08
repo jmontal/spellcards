@@ -1,0 +1,35 @@
+{
+  "s": "ressuscitar-els-morts",
+  "n": "Ressuscitar els morts",
+  "e": "Raise Dead",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "shaman": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un diamant per valor de 5.000 mo), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura morta tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "resurrection 5"
+  },
+  "desc": [
+    "<p>Retornes la vida a una criatura difunta. Pots ressuscitar una criatura que hagi mort fa no més d'1 dia per nivell de llançador. A més, l'ànima del subjecte ha de ser lliure i estar disposada a tornar. Si l'ànima del subjecte no està disposada a tornar, el conjur no funciona; per tant, un subjecte que vol tornar no rep tirada de salvació.</p>",
+    "<p>Tornar de la mort és una dura prova. El subjecte del conjur obté dos nivells negatius permanents quan és ressuscitat, com si l'hagués colpejat una criatura que drena energia. Si el subjecte és de 1r nivell, pateix 2 punts de drenatge de Constitució en lloc d'això (si això reduís la seva Con a 0 o menys, no pot ser ressuscitat). Un personatge que va morir amb conjurs preparats té un 50% de probabilitat de perdre qualsevol conjur concret en ser ressuscitat. Una criatura llançadora que no prepara conjurs (com un fetiller) té un 50% de probabilitat de perdre qualsevol espai de conjur no utilitzat com si l'hagués fet servir per llançar un conjur.</p>",
+    "<p>Una criatura ressuscitada té un nombre de punts de vida igual als seus DC actuals. Qualsevol puntuació de característica danyada fins a 0 passa a 1. El verí normal i la malaltia normal es curen durant el procés de ressuscitar el subjecte, però les malalties i maledicions màgiques no es desfan. Tot i que el conjur tanca ferides mortals i repara el dany letal de la majoria de tipus, el cos de la criatura que s'ha de ressuscitar ha d'estar sencer. En cas contrari, les parts que falten continuen faltant quan la criatura és retornada a la vida. Cap dels equipaments ni pertinences de la criatura morta no són afectats de cap manera per aquest conjur.</p>",
+    "<p>Una criatura que hagi estat convertida en mort viu o morta per un efecte de mort no pot ser ressuscitada amb aquest conjur. Els constructes, els elementals, els foraners i els morts vius no poden ser ressuscitats. El conjur no pot retornar una criatura que hagi mort de vellesa.</p>"
+  ]
+}

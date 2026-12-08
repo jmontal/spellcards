@@ -1,0 +1,32 @@
+{
+  "s": "final-atordidor",
+  "n": "Final atordidor",
+  "e": "Stunning Finale",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a 3 criatures, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una actuació de bard en curs per llançar aquest conjur.</p>",
+    "<p>Amb un gest vistós, poses fi immediatament a la teva actuació de bard i assaltes els sentits dels objectius amb el teu final. Cada objectiu queda atordit durant 1 assalt. Si supera la tirada de salvació, un objectiu queda trontollat durant 1 assalt.</p>"
+  ]
+}

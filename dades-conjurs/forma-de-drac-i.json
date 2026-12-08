@@ -1,0 +1,34 @@
+{
+  "s": "forma-de-drac-i",
+  "n": "Forma de drac I",
+  "e": "Form of the Dragon",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata del tipus de drac que penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "vegeu més avall",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "dragon 6",
+    "Bloodline": "draconic 6"
+  },
+  "desc": [
+    "<p>Et converteixes en un drac cromàtic o metàl·lic de mida Mitjana. Guanyes un bonificador de mida de +4 a la Força, un bonificador de mida de +2 a la Constitució, un bonificador d'armadura natural de +4, vol 60 peus (pobra), visió en la foscor 60 peus, una arma de buf i resistència a un element. També guanyes una mossegada (1d8), dues urpes (1d6) i dos atacs d'ala (1d4). La teva arma de buf i la teva resistència depenen del tipus de drac. Només pots fer servir l'arma de buf una vegada per llançament d'aquest conjur. Totes les armes de buf causen 6d8 punts de dany i permeten una tirada de salvació de Reflexos per rebre la meitat del dany. A més, alguns dels tipus de drac atorguen habilitats addicionals, tal com s'indica a continuació.</p>",
+    "<ul><li><b>Drac negre</b>: línia d'àcid de 60 peus, resistència a l'àcid 20, nedar 60 peus</li><li><b>Drac blau</b>: línia d'electricitat de 60 peus, resistència a l'electricitat 20, excavar 20 peus</li><li><b>Drac verd</b>: con d'àcid de 30 peus, resistència a l'àcid 20, nedar 40 peus</li><li><b>Drac vermell</b>: con de foc de 30 peus, resistència al foc 30, vulnerabilitat al fred</li><li><b>Drac blanc</b>: con de fred de 30 peus, resistència al fred 20, nedar 60 peus, vulnerabilitat al foc</li><li><b>Drac de llautó</b>: línia de foc de 60 peus, resistència al foc 20, excavar 30 peus, vulnerabilitat al fred</li><li><b>Drac de bronze</b>: línia d'electricitat de 60 peus, resistència a l'electricitat 20, nedar 60 peus</li><li><b>Drac de coure</b>: línia d'àcid de 60 peus, resistència a l'àcid 20, <i>escalar com una aranya</i> (sempre actiu)</li><li><b>Drac d'or</b>: con de foc de 30 peus, resistència al foc 20, nedar 60 peus</li><li><b>Drac de plata</b>: con de fred de 30 peus, resistència al fred 30, vulnerabilitat al foc</li></ul>"
+  ]
+}

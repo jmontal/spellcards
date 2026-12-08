@@ -1,0 +1,30 @@
+{
+  "s": "polimorfisme-major",
+  "n": "Polimorfisme major",
+  "e": "Polymorph, Greater",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "polimorfisme",
+  "bn": "Polimorfisme",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>polimorfisme</i>, excepte que permet que la criatura adopti la forma d'un drac o d'una criatura planta. Si fas servir aquest conjur perquè l'objectiu adopti la forma d'un animal o d'una bèstia màgica, funciona com <i>forma de bèstia IV</i>. Si la forma és la d'un elemental, el conjur funciona com <i>cos elemental III</i>. Si la forma és la d'un humanoide, el conjur funciona com <i>alterar l'aparença</i>. Si la forma és la d'una planta, el conjur funciona com <i>forma de planta II</i>. Si la forma és la d'un drac, el conjur funciona com <i>forma de drac I</i>. El subjecte pot decidir recuperar la seva forma normal com a acció d'assalt complet; fer-ho posa fi al conjur.</p>"
+  ]
+}

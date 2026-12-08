@@ -1,0 +1,33 @@
+{
+  "s": "rastre-d-olor",
+  "n": "Rastre d'olor",
+  "e": "Scent Trail",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una formiga reina)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tu, o una criatura voluntària que toquis, deixes un rastre d'olors que només poden detectar les criatures que designis en el moment de llançar-lo. Aquestes criatures troben molt fàcil seguir aquest rastre.</p>",
+    "<p>Guanyen un bonificador de competència de +20 a qualsevol prova de Supervivència feta amb la finalitat de seguir el rastre de la criatura que deixa aquest rastre.</p>",
+    "<p>Les criatures subjecte que tinguin l'habilitat especial olfacte guanyen un bonificador de competència de +10 a les proves de Saviesa o de Supervivència per seguir el rastre.</p>",
+    "<p>A més, pots deixar missatges d'olor al llarg del rastre.</p>",
+    "<p>Cada paraula o emoció d'aquest missatge requereix gastar una acció de moviment al mateix lloc. Les criatures subjecte que busquin entendre aquest missatge han de fer una altra prova de Supervivència amb CD 20, amb un penalitzador de -1 per cada paraula o emoció del missatge, per poder entendre'l. Les criatures no es poden beneficiar d'aquesta olor si no poden fer servir l'olfacte o no en tenen. Les criatures poden fer servir aquest conjur per desfer el camí en una masmorra, un laberint o àrees semblants, fins i tot si la criatura que ha deixat el rastre ha passat per l'indret diverses vegades.</p>"
+  ]
+}

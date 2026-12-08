@@ -1,0 +1,30 @@
+{
+  "s": "crida-del-cavaller",
+  "n": "Crida del cavaller",
+  "e": "Knight’s Calling",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obligues un enemic a venir a lluitar amb tu. En el seu torn, l'objectiu es mou la seva velocitat cap a tu, evitant qualsevol altre perill del seu camí (incloent-hi qualsevol moviment que provocaria atacs d'oportunitat). L'objectiu no pot fer res més que moure's en el seu torn. Si l'objectiu acaba el seu moviment adjacent a tu, pots fer un atac d'oportunitat contra l'objectiu.</p>"
+  ]
+}

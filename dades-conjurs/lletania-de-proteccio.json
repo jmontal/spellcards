@@ -1,0 +1,30 @@
+{
+  "s": "lletania-de-proteccio",
+  "n": "Lletania de protecció",
+  "e": "Litany of Warding",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 3,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquesta lletania, esdevens més conscient dels teus oponents. Pots fer dos atacs d'oportunitat addicionals en aquest assalt. A més, guanyes un bonificador sagrat de +2 a la CA contra atacs d'oportunitat. Mentre estàs subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

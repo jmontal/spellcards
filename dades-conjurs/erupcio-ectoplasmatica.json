@@ -1,0 +1,31 @@
+{
+  "s": "erupcio-ectoplasmatica",
+  "n": "Erupció ectoplasmàtica",
+  "e": "Ectoplasmic Eruption",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos la meitat i Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una allau en cascada de matèria ectoplasmàtica pàl·lida i remolinejant erupciona des d'un punt que tries. Totes les criatures a l'àrea quan es llança el conjur reben 6d6 punts de dany contundent i queden enredades durant un nombre d'assalts igual al teu nivell de llançador.</p>",
+    "<p>Aquest conjur travessa els plans, de manera que afecta les criatures etèries i incorpòries amb normalitat.</p>",
+    "<p>A més, cada criatura etèria o incorpòria a l'àrea ha de superar una tirada de salvació de Voluntat o queda empesa parcialment cap al Pla Material durant un nombre d'assalts igual al teu nivell de llançador. Ha de fer aquesta tirada de salvació de Voluntat tant si ha superat la tirada de Reflexos com si no. Una criatura incorpòria empesa parcialment cap al Pla Material no pot entrar en objectes sòlids ni travessar-los, rep la meitat del dany de les formes d'atac no màgiques, i rep tot el dany de les armes màgiques, els conjurs, els efectes semblants a conjurs i els efectes sobrenaturals.</p>",
+    "<p>Els conjurs i efectes corporis que no causen dany afecten la criatura amb normalitat en lloc de tenir un 50% de probabilitat d'afectar-la. La criatura continua obtenint els altres beneficis de ser incorpòria, i conserva els seus bonificadors d'atac i la seva CA.</p>"
+  ]
+}

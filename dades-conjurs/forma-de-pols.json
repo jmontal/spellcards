@@ -1,0 +1,34 @@
+{
+  "s": "forma-de-pols",
+  "n": "Forma de pols",
+  "e": "Dust Form",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 5,
+    "druid": 6,
+    "witch": 6,
+    "cleric/oracle": 6,
+    "hunter": 6,
+    "investigator": 5,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una engruna de pols recollida d'una làpida o d'un santuari sagrat)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar aquest conjur, mantens la teva forma relativa, però tu i el teu equip us convertiu completament en pols. Mentre estàs en aquesta forma de pols, no pateixes cap penalitzador per estrènyer-te i pots moure't per espais com si fossis una criatura tres categories de mida més petita, sense penalitzador. També ets considerat incorpori, tot i que qualsevol atac no màgic que facis causa la meitat del dany (50%). Els atacs màgics no queden afectats, i encara pots fer servir els teus objectes màgics i la resta de l'equip amb normalitat. Si la durada s'acaba en una casella que el teu espai normal no pot ocupar, reps 3d6 punts de dany i ets desplaçat a l'espai lliure més proper que normalment puguis ocupar.</p>"
+  ]
+}

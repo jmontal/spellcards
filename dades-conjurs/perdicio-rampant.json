@@ -1,0 +1,33 @@
+{
+  "s": "perdicio-rampant",
+  "n": "Perdició rampant",
+  "e": "Creeping Doom",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 7,
+    "shaman": 7,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)/100 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "quatre eixams d'insectes"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "juju(PAP39/PZO9039) 7, nature 7"
+  },
+  "desc": [
+    "<p>Aquest conjur convoca quatre eixams massius d'insectes que piquen i mosseguen. Aquests eixams apareixen adjacents els uns als altres, però es poden dirigir perquè es moguin independentment. Tracta aquests eixams com eixams de centpeus amb els ajustaments següents. Els eixams tenen 60 punts de vida cadascun i causen 4d6 punts de dany amb el seu atac d'eixam. La tirada de salvació per resistir el seu verí i els seus efectes de distracció és igual a la CD de salvació d'aquest conjur. Les criatures atrapades en diversos eixams només pateixen dany i fan tirades de salvació una vegada.</p>",
+    "<p>Pots convocar els eixams de manera que comparteixin l'àrea d'altres criatures. Com a acció estàndard, pots ordenar a qualsevol nombre d'eixams que es moguin cap a qualsevol objectiu dins de 100 peus de tu. No pots ordenar a cap eixam que s'allunyi més de 100 peus de tu, i si et mous a més de 100 peus d'algun eixam, aquest eixam queda immòbil, atacant qualsevol criatura de la seva àrea (però se li pot tornar a donar ordres si et tornes a situar a 100 peus d'ell).</p>"
+  ]
+}

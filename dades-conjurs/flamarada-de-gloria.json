@@ -1,0 +1,32 @@
+{
+  "s": "flamarada-de-gloria",
+  "n": "Flamarada de glòria",
+  "e": "Blaze of Glory",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [
+    "bo",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard o acció immediata; vegeu el text",
+    "components": "V",
+    "abast": "",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi centrada en tu"
+    ],
+    "durada": "instantània i 1 assalt/nivell; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Caus inconscient, però també alliberes una espectacular onada d'energia sagrada que anima i cura els teus aliats alhora que deixa els teus oponents intimidats i ferits. Pots llançar aquest conjur com a acció estàndard en el teu torn, o com a acció immediata quan et redueixen per sota de 0 punts de vida. Si el llances com a acció estàndard, després de llançar-lo quedes immediatament reduït a -1 punts de vida, però estable.</p>",
+    "<p>Quan llances aquest conjur, qualsevol criatura bona dins de l'abast queda curada d'1d6 punts de dany per cada dos nivells de llançador. Totes les criatures malvades dins de l'abast reben aquesta mateixa quantitat com a dany (una tirada de salvació de Voluntat reeixida redueix aquest dany a la meitat). A més, tots els aliats i enemics dins de l'abast queden afectats com pel conjur <i>oració</i> durant 1 assalt per nivell de llançador.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "niu-d-aguila",
+  "n": "Niu d'àguila",
+  "e": "Eagle Aerie",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [
+    "bo"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 6,
+    "summoner": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "àligues invocades"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques una bandada d'àligues gegants (una per cada tres nivells de llançador, amb un màxim de sis) perquè portin a tu i als teus aliats pel cel. Les àligues eviten el combat si poden, però es defensen si són atacades; si les àligues ataquen, la durada restant del conjur passa d'1 hora per nivell a 1 assalt per nivell (de manera que, si al conjur li quedaven 5 hores senceres, les àligues continuen en combat durant 5 assalts abans que el conjur s'acabi).</p>"
+  ]
+}

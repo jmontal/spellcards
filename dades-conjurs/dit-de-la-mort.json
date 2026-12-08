@@ -1,0 +1,31 @@
+{
+  "s": "dit-de-la-mort",
+  "n": "Dit de la mort",
+  "e": "Finger of Death",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur causa a l'instant 10 punts de dany per nivell de llançador. Si l'objectiu supera la seva tirada de salvació de Fortalesa, en canvi pateix 3d6 punts de dany + 1 punt per nivell de llançador. El subjecte pot morir pel dany encara que superi la tirada de salvació.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "ordre-assassina",
+  "n": "Ordre assassina",
+  "e": "Murderous Command",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "hatred 1"
+  },
+  "desc": [
+    "<p>Dones a l'objectiu un impuls mental de matar el seu aliat més proper, que obeeix tan bé com pot. L'objectiu ataca el seu aliat més proper en el seu proper torn amb una arma de cos a cos o una arma natural. Si cal, es desplaça fins a l'aliat més proper o hi carrega per fer aquest atac. Si no pot arribar al seu aliat més proper en el seu proper torn, l'objectiu fa servir el seu torn per apropar-s'hi tant com pugui.</p>"
+  ]
+}

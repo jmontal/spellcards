@@ -1,0 +1,35 @@
+{
+  "s": "exigir",
+  "n": "Exigir",
+  "e": "Demand",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "10 minuts (acció estàndard)",
+    "components": "V, S, M/FD (fil de coure fi)",
+    "abast": "vegeu la descripció",
+    "objectiu": [
+      "Objectiu",
+      "1 criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 8, nobility 8",
+    "Subdomain": "torture 8"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>enviament</i>, però el missatge també pot contenir una suggestió (vegeu el conjur <i>suggestió</i>), que el subjecte intenta complir el millor que pot. Una tirada de salvació de Voluntat reeixida anul·la l'efecte de la suggestió, però no el contacte en si. El missatge d'<i>exigir</i>, si es rep, s'entén encara que la puntuació d'Intel·ligència del subjecte sigui tan baixa com 1. Si el missatge és impossible o no té sentit segons les circumstàncies del subjecte en el moment d'emetre'l, el missatge s'entén però la suggestió no té efecte.</p>",
+    "<p>El missatge d'<i>exigir</i> a la criatura ha de tenir 25 paraules o menys, inclosa la suggestió. La criatura també pot donar una resposta breu immediatament.</p>"
+  ]
+}

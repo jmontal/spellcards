@@ -1,0 +1,33 @@
+{
+  "s": "pedra-a-carn",
+  "n": "Pedra a carn",
+  "e": "Stone to Flesh",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "shaman": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de sang barrejada amb terra)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura petrificada o un cilindre de pedra d'1 a 3 peus de diàmetre i fins a 10 peus de llarg"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (objecte); vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "earth 6"
+  },
+  "desc": [
+    "<p>Aquest conjur restitueix una criatura petrificada al seu estat normal, tornant-li la vida i les pertinences. La criatura ha de fer una tirada de salvació de Fortalesa de CD 15 per sobreviure al procés. Qualsevol criatura petrificada, sigui quina sigui la seva mida, es pot restaurar. El conjur també pot convertir una massa de pedra en una substància carnosa. Aquesta carn és inert i manca d'una força vital, tret que hi hagi disponible una força vital o energia màgica. Per exemple, aquest conjur convertiria una estàtua de pedra animada en una estàtua de carn animada, però una estàtua corrent esdevindria una massa de carn inert amb la forma de l'estàtua. Pots afectar un objecte que càpiga dins d'un cilindre d'1 a 3 peus de diàmetre i fins a 10 peus de llarg o un cilindre d'aquestes dimensions dins d'una massa de pedra més gran.</p>"
+  ]
+}

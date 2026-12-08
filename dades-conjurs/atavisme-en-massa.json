@@ -1,0 +1,28 @@
+{
+  "s": "atavisme-en-massa",
+  "n": "Atavisme en massa",
+  "e": "Atavism, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "un animal/nivell, dos dels quals no poden estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>atavisme</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "arma-magica-major",
+  "n": "Arma màgica major",
+  "e": "Magic Weapon, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bloodrager": 3,
+    "cleric/oracle": 4,
+    "inquisitor": 3,
+    "magus": 3,
+    "paladin": 3,
+    "shaman": 4,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (calç i carboni en pols)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una arma o 50 projectils (tots els quals han d'estar junts en el moment del llançament)"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "b": "arma-magica",
+  "bn": "Arma màgica",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>arma màgica</i>, excepte que dona a una arma un bonificador de millora a les tirades d'atac i de dany de +1 per cada quatre nivells de llançador (màxim +5). Aquest bonificador no permet que una arma superi cap reducció de dany, tret de la que només es supera amb màgia.</p>",
+    "<p>Alternativament, pots afectar fins a 50 fletxes, virots o bales. Els projectils han de ser del mateix tipus, i han d'estar junts (al mateix buirac o a un altre contenidor). Els projectils, però no les armes de llançament, perden la seva transmutació després de fer-se servir. Tracta els shuriken com a projectils, i no com a armes de llançament, a l'efecte d'aquest conjur.</p>"
+  ]
+}

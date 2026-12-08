@@ -1,0 +1,35 @@
+{
+  "s": "infligir-ferides-lleus",
+  "n": "Infligir ferides lleus",
+  "e": "Inflict Light Wounds",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En posar la mà sobre una criatura, canalitzes energia negativa que causa 1d8 punts de dany + 1 punt per nivell de llançador (màxim +5).</p>",
+    "<p>Com que els morts vivents s'alimenten d'energia negativa, aquest conjur cura una quantitat igual de dany a una criatura així, en comptes de fer-li mal.</p>"
+  ]
+}

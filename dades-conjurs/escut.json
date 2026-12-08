@@ -1,0 +1,39 @@
+{
+  "s": "escut",
+  "n": "Escut",
+  "e": "Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "defense 1",
+    "Elemental School": "void 1"
+  },
+  "desc": [
+    "<p><i>Escut</i> crea un escut de força invisible que plana davant teu. Anul·la els atacs de <i>projectil màgic</i> dirigits contra tu. El disc també proporciona un bonificador d'escut de +4 a la CA. Aquest bonificador s'aplica contra els atacs de contacte d'éssers incorporis, ja que és un efecte de força. L'<em>escut</em> no té penalitzador per armadura ni probabilitat de fallada de conjur arcà.</p>"
+  ]
+}

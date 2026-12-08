@@ -1,0 +1,31 @@
+{
+  "s": "esfera-d-invisibilitat",
+  "n": "Esfera d'invisibilitat",
+  "e": "Invisibility Sphere",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi al voltant de la criatura"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invisibilitat</i>, excepte que concedeix invisibilitat a totes les criatures que hi ha a 10 peus del receptor en el moment de llançar el conjur. El centre de l'efecte es mou amb el receptor.</p>",
+    "<p>Els afectats per aquest conjur es poden veure els uns als altres i a si mateixos com si no estiguessin afectats pel conjur. Qualsevol criatura afectada que surti de l'àrea esdevé visible, però les criatures que hi entrin després que s'hagi llançat el conjur no esdevenen invisibles. Les criatures afectades (a part del receptor) que ataquin anul·len la invisibilitat només per a si mateixes. Si el receptor del conjur ataca, l'<i>esfera d'invisibilitat</i> s'acaba.</p>"
+  ]
+}

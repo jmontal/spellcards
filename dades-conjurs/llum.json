@@ -1,0 +1,45 @@
+{
+  "s": "llum",
+  "n": "Llum",
+  "e": "Light",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "magus": 0,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "summoner": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "hunter": 0,
+    "skald": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (una cuca de llum)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 0"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que un objecte tocat brilli com una torxa, escampant llum normal en un radi de 20 peus des del punt tocat, i augmenta un graó el nivell de llum durant 20 peus més, fins a llum normal (la foscor es converteix en penombra, i la penombra en llum normal). En una àrea de llum normal o brillant, el conjur no té cap efecte. L'efecte és immòbil, però es pot llançar sobre un objecte que es pot moure.</p>",
+    "<p>Només pots tenir un conjur de <i>llum</i> actiu alhora. Si llances aquest conjur mentre un altre encara fa efecte, l'anterior es dissipa. Si fas permanent aquest conjur (amb <i>permanència</i> o un efecte semblant), no compta per a aquest límit. <i>Llum</i> es pot fer servir per contrarestar o dissipar qualsevol conjur de foscor de nivell igual o inferior.</p>"
+  ]
+}

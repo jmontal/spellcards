@@ -1,0 +1,29 @@
+{
+  "s": "imbuir-d-aura",
+  "n": "Imbuir d'aura",
+  "e": "Imbue with Aura",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes una altra criatura amb la teva aura divina, fent que l'objectiu irradiï una aura idèntica a la teva aura de clergue. L'alineament real de l'objectiu no canvia, però conjurs com <i>detectar mal</i> o <i>detectar bé</i> només detecten l'aura, no l'alineament real de la criatura. Mentre duri aquest conjur, els efectes influïts per l'alineament de l'objectiu funcionen segons l'aura imposada, no segons l'aura real de la criatura. Quan el conjur s'acaba, l'aura de l'objectiu torna a la normalitat, i la màgia que afecta l'alineament l'afecta segons el seu alineament real.</p>"
+  ]
+}

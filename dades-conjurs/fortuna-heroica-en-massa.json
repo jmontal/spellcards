@@ -1,0 +1,31 @@
+{
+  "s": "fortuna-heroica-en-massa",
+  "n": "Fortuna heroica en massa",
+  "e": "Heroic Fortune, Mass",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 5,
+    "bard": 4,
+    "skald": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD, M (pols de diamant valorada en 1.000 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>fortuna heroica</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

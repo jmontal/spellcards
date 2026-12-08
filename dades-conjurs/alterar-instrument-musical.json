@@ -1,0 +1,31 @@
+{
+  "s": "alterar-instrument-musical",
+  "n": "Alterar instrument musical",
+  "e": "Alter Musical Instrument",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un instrument)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un instrument musical"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Alteres un instrument perquè soni com un altre tipus d'instrument que coneguis. El canvi pot ser menor (com fer que un llaüt soni com una guitarra) o major (fer que un teclat soni com uns tambors). Tots els altres aspectes de l'instrument (com el volum, el to i la manera de tocar-lo) no canvien. Per exemple, un flautí fet sonar com un orgue no és més fort que un flautí normal, només pot produir notes agudes dins del registre del flautí i continua sent un instrument de vent.</p>"
+  ]
+}

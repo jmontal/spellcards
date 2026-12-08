@@ -1,0 +1,38 @@
+{
+  "s": "consciencia-augmentada",
+  "n": "Consciència augmentada",
+  "e": "Heightened Awareness",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "druid": 1,
+    "inquisitor": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (un gra de cafè)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Entres en un estat de consciència augmentada que et permet notar més coses de l'entorn i recordar informació sense esforç. Guanyes un bonificador de competència de +2 a les proves de Percepció i a totes les proves de Saber en què tinguis formació.</p>",
+    "<p>Si aquest conjur és actiu quan has de fer una prova d'iniciativa, pots descartar-lo a l'instant i guanyar un bonificador de +4 a aquesta prova.</p>"
+  ]
+}

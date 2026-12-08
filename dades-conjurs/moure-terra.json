@@ -1,0 +1,39 @@
+{
+  "s": "moure-terra",
+  "n": "Moure terra",
+  "e": "Move Earth",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "sorcerer/wizard": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "vegeu el text",
+    "components": "V, S, M (argila, marga, sorra i una fulla de ferro)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "terra en una àrea quadrada de fins a 750 peus i fins a 10 peus de fondària (S)"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "ghoul 6",
+    "Elemental School": "earth 6"
+  },
+  "desc": [
+    "<p><i>Moure terra</i> mou terra (argila, marga, sorra i sòl), i pot fer ensorrar terraplens, moure turons, desplaçar dunes, etc.</p>",
+    "<p>En cap cas es poden ensorrar ni moure formacions rocoses. L'àrea que s'ha d'afectar determina el temps de llançament. Per cada quadrat de 150 peus (fins a 10 peus de fondària), el llançament triga 10 minuts. L'àrea màxima, de 750 peus per 750 peus, triga 4 hores i 10 minuts a moure's.</p>",
+    "<p>Aquest conjur no trenca violentament la superfície del terra. En lloc d'això, crea crestes i valls ondulants, i la terra reacciona amb una fluïdesa glacial fins que s'assoleix el resultat desitjat. Els arbres, les estructures, les formacions rocoses i similars gairebé no es veuen afectats, llevat dels canvis d'elevació i de topografia relativa.</p>",
+    "<p>El conjur no es pot fer servir per fer túnels i en general és massa lent per atrapar o enterrar criatures. El seu ús principal és cavar o omplir fossats o ajustar els contorns del terreny abans d'una batalla.</p>",
+    "<p>Aquest conjur no té cap efecte sobre criatures de terra.</p>"
+  ]
+}

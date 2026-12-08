@@ -1,0 +1,29 @@
+{
+  "s": "invisibilitat-en-massa",
+  "n": "Invisibilitat en massa",
+  "e": "Invisibility, Mass",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "summoner": 5,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pestanya envoltada de goma aràbiga)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "qualsevol nombre de criatures, cap parella de les quals pot estar separada per més de 180 peus"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invisibilitat</i>, excepte que l'efecte es mou amb el grup i es trenca quan qualsevol membre del grup ataca. Els individus del grup no es poden veure entre ells. El conjur es trenca per a qualsevol individu que es mogui a més de 180 peus del membre del grup més proper. Si només hi ha dos individus afectats, el que s'allunya de l'altre perd la invisibilitat. Si tots dos s'allunyen l'un de l'altre, tots dos esdevenen visibles quan la distància entre ells supera els 180 peus.</p>"
+  ]
+}

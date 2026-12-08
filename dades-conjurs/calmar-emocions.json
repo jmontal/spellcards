@@ -1,0 +1,40 @@
+{
+  "s": "calmar-emocions",
+  "n": "Calmar emocions",
+  "e": "Calm Emotions",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures en un escampament de 20 peus de radi"
+    ],
+    "durada": "concentració, fins a 1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 2",
+    "Subdomain": "family 2"
+  },
+  "desc": [
+    "<p>Aquest conjur calma criatures agitades. No tens cap control sobre les criatures afectades, però <i>calmar emocions</i> pot impedir que criatures enrabiades lluitin o que criatures joioses facin gresca. Les criatures així afectades no poden dur a terme accions violentes (tot i que es poden defensar) ni fer res destructiu. Qualsevol acció agressiva contra una criatura calmada, o dany infligit a una criatura calmada, trenca immediatament el conjur sobre totes les criatures calmades.</p>",
+    "<p>Aquest conjur suprimeix automàticament (però no dissipa) qualsevol bonificador de moral atorgat per conjurs com <i>beneir</i>, <i>bona esperança</i> i <i>ira</i>, i també anul·la l'habilitat d'un bard d'inspirar coratge o l'habilitat de ràbia d'un bàrbar. També suprimeix qualsevol efecte de por i elimina la condició de confús de tots els objectius. Mentre dura el conjur, un conjur, condició o efecte suprimit no té cap efecte. Quan el conjur de <i>calmar emocions</i> s'acaba, el conjur o efecte original torna a apoderar-se de la criatura, sempre que la seva durada no hagi expirat mentrestant.</p>"
+  ]
+}

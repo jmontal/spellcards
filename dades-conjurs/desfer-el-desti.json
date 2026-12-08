@@ -1,0 +1,32 @@
+{
+  "s": "desfer-el-desti",
+  "n": "Desfer el destí",
+  "e": "Unravel Destiny",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><b>Nota</b>: aquest conjur tracta els punts d'heroi. Vegeu Punts d'heroi per a tots els detalls.</p>",
+    "<p>Pronuncies un presagi sinistre que fa que el destí i la fortuna es desfacin al voltant de l'objectiu. Aquest efecte profundament pertorbador fa que l'objectiu pateixi un penalitzador acumulatiu de -2 a totes les proves de característica, tirades d'atac, tirades de salvació i proves d'habilitat per cada punt d'heroi que tingui. L'objectiu pot reduir aquest penalitzador gastant punts d'heroi amb normalitat, però rep 2d6 punts de dany per cada punt d'heroi gastat mentre aquest conjur és en vigor.</p>"
+  ]
+}

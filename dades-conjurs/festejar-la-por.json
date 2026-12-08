@@ -1,0 +1,38 @@
+{
+  "s": "festejar-la-por",
+  "n": "Festejar la por",
+  "e": "Feast On Fear",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures vives (vegeu el text)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Cada assalt, com a acció estàndard, pots escollir una única criatura viva de fins a 9 DC i colpejar-la amb ones de poder aterridores. Si l'objectiu falla la tirada de salvació, queda aterrit durant 1d4 assalts i tu guanyes 5 punts de vida temporals (que desapareixen al cap d'1 hora). Quan l'aterriment s'acaba, la criatura continua esporuguida durant 10 minuts per nivell de llançador, i torna a quedar aterrida automàticament si entra a la teva vista durant aquest temps.</p>",
+    "<p>Aquests punts de vida temporals s'acumulen si provenen de criatures diferents.</p>"
+  ]
+}

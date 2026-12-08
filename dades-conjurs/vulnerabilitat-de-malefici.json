@@ -1,0 +1,32 @@
+{
+  "s": "vulnerabilitat-de-malefici",
+  "n": "Vulnerabilitat de malefici",
+  "e": "Hex Vulnerability",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "acg",
+  "v": {
+    "shaman": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de la teva sang)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La criatura objectiu esdevé susceptible a un ús repetit dels teus embruixos nocius, fins i tot si altrament no podries triar aquella criatura com a objectiu d'un embruix concret durant un cert període de temps. Per exemple, normalment, després d'haver triat una criatura com a objectiu del teu embruix d'encís, no la pots triar de nou durant 1 dia. Però després de llançar aquest conjur sobre una criatura, podries provar l'embruix d'encís repetidament mentre duri el conjur. El final d'aquest conjur no té cap efecte sobre cap embruix actiu o en curs sobre una criatura. Per exemple, si la criatura va fallar la seva salvació contra un segon ús del teu embruix d'encís, continua encisada durant la durada normal, fins i tot si el conjur expira abans que l'embruix.</p>",
+    "<p>Cada llançament posterior d'aquest conjur sobre un objectiu en un període de 24 hores dóna a l'objectiu un bonificador de +4 a la seva salvació contra el conjur i imposa un penalitzador de -4 a la teva prova de nivell de llançador per superar la resistència a conjurs de l'objectiu amb aquest conjur.</p>"
+  ]
+}

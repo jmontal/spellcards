@@ -1,0 +1,29 @@
+{
+  "s": "closca-antiplantes",
+  "n": "Closca antiplantes",
+  "e": "Antiplant Shell",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El conjur <i>closca antiplantes</i> crea una barrera invisible i mòbil que manté totes les criatures dins de la closca protegides dels atacs de criatures vegetals o de plantes animades. Com passa amb molts conjurs d'abjuració, forçar la barrera contra criatures que el conjur manté a ratlla tensa el camp i el fa col·lapsar.</p>"
+  ]
+}

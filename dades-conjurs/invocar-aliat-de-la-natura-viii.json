@@ -1,0 +1,31 @@
+{
+  "s": "invocar-aliat-de-la-natura-viii",
+  "n": "Invocar aliat de la natura VIII",
+  "e": "Summon Nature’s Ally VIII",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-aliat-de-la-natura-i",
+  "bn": "Invocar aliat de la natura I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, tret que pots invocar una criatura de 8è nivell, 1d3 criatures de 7è nivell del mateix tipus o 1d4+1 criatures de nivell inferior del mateix tipus.</p>"
+  ]
+}

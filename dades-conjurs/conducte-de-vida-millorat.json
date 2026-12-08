@@ -1,0 +1,28 @@
+{
+  "s": "conducte-de-vida-millorat",
+  "n": "Conducte de vida millorat",
+  "e": "Life Conduit, Improved",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>conducte de vida</i>, excepte que pots transferir 2d6 punts de vida com a acció ràpida.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "dansa-de-mil-talls",
+  "n": "Dansa de mil talls",
+  "e": "Dance of a Thousand Cuts",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>dansa de cent talls</i>, excepte que també obtens els beneficis de <i>pressa</i>.</p>"
+  ]
+}

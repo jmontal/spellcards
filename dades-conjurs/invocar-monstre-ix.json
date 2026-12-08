@@ -1,0 +1,39 @@
+{
+  "s": "invocar-monstre-ix",
+  "n": "Invocar monstre IX",
+  "e": "Summon Monster IX",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 9è nivell, 1d3 criatures del mateix tipus de la llista de 8è nivell o 1d4+1 criatures del mateix tipus d'una llista de nivell inferior.</p>",
+    "<h4>Opcions alternatives d'invocació</h4>",
+    "<p>Molts camins d'aventura inclouen opcions d'invocació personalitzades per a personatges que segueixen certs déus o que han de complir altres requisits especials (com ser només disponibles per a membres de certes races).</p>",
+    "<p>Com qualsevol altra regla opcional, els jugadors sempre han de consultar el seu màster per veure si estan aprovades per a l'ús. La columna <b>Font</b> indica quin Camí d'Aventura o llibre concret va incloure aquella criatura com a opció d'invocació alternativa.</p>",
+    "<h4>Dots aplicables</h4>",
+    "<p>Hi ha alguns dots que tenen efectes especials sobre els conjurs d'invocar monstre.</p>",
+    "<ul><li>Si el llançador és d'alineament bo, pot triar el dot Invocar monstre bo.</li><li>Si el llançador és d'alineament neutral, pot triar el dot Invocar monstre neutral.</li><li>Si el llançador és d'alineament malvat, pot triar el dot Invocar monstre malvat.</li></ul>",
+    "<p>Aquests dots inclouen llistes d'invocació personalitzades i s'expliquen amb tot detall a la secció de dots d'aquest web.</p>"
+  ]
+}

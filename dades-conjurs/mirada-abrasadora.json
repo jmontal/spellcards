@@ -1,0 +1,41 @@
+{
+  "s": "mirada-abrasadora",
+  "n": "Mirada abrasadora",
+  "e": "Burning Gaze",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (l'ull d'una salamandra comuna)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 2"
+  },
+  "desc": [
+    "<p>Els teus ulls cremen com brases, i et permeten calar foc a objectes o enemics d'una ullada.</p>",
+    "<p>Com a acció estàndard mentre durin els efectes d'aquest conjur, pots dirigir la teva mirada abrasadora contra una sola criatura o objecte a 30 peus o menys de la teva ubicació. Les criatures objectiu han de superar una tirada de salvació de Fortalesa o rebre 1d6 punts de dany de foc. Els objectes que ningú no porta no tenen dret a tirada de salvació. Les criatures danyades pel conjur han de fer una tirada de salvació de Reflexos o s'encenen.</p>",
+    "<p>Cada assalt, les criatures que cremen poden intentar una tirada de salvació de Reflexos per apagar les flames; si fallen, reben 1d6 punts de dany de foc més. Els objectes inflamables que porti una criatura també han de fer una salvació o rebre el mateix dany que la criatura. Si una criatura o un objecte ja crema, no pateix cap efecte addicional de <i>mirada abrasadora</i>.</p>",
+    "<p>Cal tenir en compte que aquest conjur no atorga un atac de mirada real: ni enemics ni aliats corren el perill d'encendre's només per creuar la seva mirada amb la teva.</p>"
+  ]
+}

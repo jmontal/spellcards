@@ -1,0 +1,30 @@
+{
+  "s": "trobar-la-presa",
+  "n": "Trobar la presa",
+  "e": "Find Quarry",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "inquisitor": 4,
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Percebs si una criatura molt ben coneguda que pots visualitzar amb claredat és dins d'un radi de 20 milles de la teva ubicació actual, així com la distància i la direcció a la qual es troba respecte a tu. També discerneixes si la criatura es mou, i la seva direcció, velocitat i mode de moviment. El radi que pots percebre augmenta 5 milles per cada dos nivells de llançador que tinguis per sobre del 10è (fins a un màxim de radi de 45 milles al nivell 20). Qualsevol cosa que impedeixi que <i>localitzar criatura</i> trobi una criatura també impedeix que <i>trobar la presa</i> ho faci.</p>"
+  ]
+}

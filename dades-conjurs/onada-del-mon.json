@@ -1,0 +1,42 @@
+{
+  "s": "onada-del-mon",
+  "n": "Onada del món",
+  "e": "World Wave",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra",
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "1 assalt/nivell o 1 hora/nivell; vegeu el text (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "exploration 9",
+    "Bloodline": "aquatic 9",
+    "Elemental School": "earth 9, water 9",
+    "Mystery": "nature 9"
+  },
+  "desc": [
+    "<p>Fas que qualsevol mena de terreny natural (com ara l'aigua, el bosc, el desert, la tundra, etc.) s'aixequi sota els teus peus i et propulsi amb seguretat i amb una força devastadora a través de grans distàncies. Aquesta onada de terreny ondula a mesura que passa pel món, aixecant o estirant sense fer-hi mal els objectes, les criatures i els fenòmens connectats amb la natura, però esquinçant i danyant tota la resta amb què es troba. Quan llances el conjur, has de triar el tipus d'onada: un tsunami o un onatge. Si tries un tsunami, crees una onada de marea de terra o aigua de 30 peus d'alçada que es precipita pel paisatge i dura 1 assalt per nivell. Si tries un onatge, crees una onada més controlada i suau de 5 peus d'alçada que dura 1 hora per nivell. Sigui quina sigui la seva forma o composició, la cresta de l'onada s'estén 10 peus davant teu i darrere teu, i 5 peus per nivell a la teva esquerra i a la teva dreta. Pots estar dret o assegut a la cresta d'aquesta onada sense por de caure'n, i fins i tot et pots estirar i dormir (o fer qualsevol altra acció que podries fer dret sobre terra ferma) mentre viatja. Pots concedir a fins a una criatura addicional per nivell la capacitat d'acompanyar-te amb seguretat sobre aquesta onada.</p>",
+    "<p>Quan crees l'onada per primera vegada, n'has de triar el camí mirant en la direcció en què vols que viatgi. Un cop has pres aquesta decisió, no la pots canviar. L'onada, en qualsevol de les dues versions, es mou a vuit vegades la teva velocitat base a terra. Qualsevol objecte, criatura o fenomen fortament connectat amb el món natural, o que en formi part, simplement puja i baixa amb l'onada quan passa, sense patir cap dany ni lesió. Tanmateix, qualsevol altra cosa que entri en contacte amb l'onada rep 6d6 punts de dany contundent (si és el tsunami) o 1d6 punts de dany contundent (si és l'onatge).</p>",
+    "<p>L'onada danya qualsevol objecte o estructura fabricats. Al Pla Material, també danya qualsevol criatura del tipus aberració, constructe, foraner o mort viu, o amb el subtipus extraplanar. Les criatures del tipus constructe o mort viu reben el doble de dany de l'onada. Les altres criatures, o les criatures amb ni que sigui un sol nivell de classe de druida (sigui quin sigui el seu tipus), es consideren part del món natural i l'onada no les afecta. Tingues en compte que en altres plans d'existència, el que es considera part del món natural pot variar a criteri del màster.</p>",
+    "<p>L'onada pot pujar o baixar pels costats d'accidents naturals sempre que no superi un angle de 45 graus. No pots alterar les dimensions de l'onada mentre viatja. Si l'onada es troba amb un terreny que no pot incorporar, simplement flueix per sobre o al voltant de l'obstacle (les criatures que munten l'onada són desplaçades cap al costat, sense fer-se mal, per evitar l'obstacle), tret que el terreny ocupi la meitat o més de l'àrea de la cresta de l'onada. En aquests casos el conjur s'acaba en 1d6 assalts mentre l'onada vacil·la i s'esfondra, tret que la seva durada fes que expirés abans.</p>",
+    "<p>L'impuls de l'onada et porta endavant per aquest terreny nou sense cap lesió fins que s'esfondra, moment en què pateixes els efectes normals del terreny on et deixa. El terreny que l'onada no pot incorporar inclou qualsevol cosa feta principalment de foc (com la lava), d'aire (com una cara de penya-segat oberta) o d'alguna cosa construïda per persones (com una ciutat).</p>",
+    "<p>Només pots crear l'onada si ets dret a terra. No la pots crear sota terra ni en un terreny que no pot incorporar.</p>"
+  ]
+}

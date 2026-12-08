@@ -1,0 +1,29 @@
+{
+  "s": "reduir-objecte",
+  "n": "Reduir objecte",
+  "e": "Shrink Item",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat de fins a 2 peus cúbics/nivell"
+    ],
+    "durada": "1 dia/nivell; vegeu el text",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots reduir un objecte no màgic (si està dins del límit de mida) a 1/16 de la seva mida normal en cada dimensió (a uns 1/4.000 del volum i la massa originals). Aquest canvi redueix de fet la mida de l'objecte en quatre categories. Opcionalment, també pots canviar-ne la composició, ara reduïda, per una de semblant a la tela. Els objectes canviats per un conjur de <i>reduir objecte</i> poden tornar a la composició i mida normals simplement llançant-los sobre qualsevol superfície sòlida o per una paraula d'ordre del llançador original. Fins i tot un foc encès i el seu combustible es poden reduir amb aquest conjur. Restaurar l'objecte reduït a la seva mida i composició normals posa fi al conjur.</p>",
+    "<p><i>Reduir objecte</i> es pot fer permanent amb un conjur de <i>permanència</i>, i en aquest cas l'objecte afectat es pot reduir i ampliar un nombre indefinit de vegades, però només pel llançador original.</p>"
+  ]
+}

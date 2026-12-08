@@ -1,0 +1,32 @@
+{
+  "s": "interaccio-anonima",
+  "n": "Interacció anònima",
+  "e": "Anonymous Interaction",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "permanent (vegeu el text)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que els objectius oblidin tota la informació sobre tu llevat de la més general. Si et van veure o van interactuar amb tu, encara recorden la teva presència i la teva forma general (com ara humanoide), així com l'essència de les seves interaccions amb tu (com «<i>Ella preguntava per la reina</i>»), però no recorden específicament què vas dir, els detalls del teu aspecte ni cap informació que t'identifiqui. Aquest conjur afecta els records que tinguin de tu durant el minut anterior al llançament, però per altra banda és permanent.</p>"
+  ]
+}

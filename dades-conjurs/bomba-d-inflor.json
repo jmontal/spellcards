@@ -1,0 +1,34 @@
+{
+  "s": "bomba-d-inflor",
+  "n": "Bomba d'inflor",
+  "e": "Bloatbomb",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "àcid",
+    "mort"
+  ],
+  "f": "acg",
+  "v": {
+    "antipaladin": 4,
+    "sorcerer/wizard": 4,
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània i 1 min./nivell (vegeu el text)",
+    "tirada": "Fortalesa anul·la o Reflexos la meitat (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu mor si falla una tirada de salvació de Fortalesa i els seus Daus de Cop no superen la meitat del teu nivell de llançador. Si mor, el seu cadàver es podreix ràpidament. La propera criatura que toqui el cadàver dins d'1 minut per nivell després de la mort de l'objectiu fa que el cadàver exploti en una explosió de 10 peus de radi, que causa 3d6 punts de dany d'àcid (Reflexos la meitat).</p>"
+  ]
+}

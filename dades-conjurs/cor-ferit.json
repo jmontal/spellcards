@@ -1,0 +1,34 @@
+{
+  "s": "cor-ferit",
+  "n": "Cor ferit",
+  "e": "Stricken Heart",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "acg",
+  "v": {
+    "inquisitor": 2,
+    "shaman": 3,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et cobreix la mà amb una aura negra que es retorç. Com a part de llançar el conjur, pots fer un atac de contacte cos a cos que causa 2d6 punts de dany d'energia negativa i fa que l'objectiu quedi trontollat durant 1 assalt. Si l'atac és un cop crític, l'objectiu queda trontollat durant 1 minut. Les criatures immunes al dany de precisió són immunes a l'efecte de trontollament.</p>"
+  ]
+}

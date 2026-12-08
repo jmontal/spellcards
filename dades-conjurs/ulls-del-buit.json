@@ -1,0 +1,31 @@
+{
+  "s": "ulls-del-buit",
+  "n": "Ulls del buit",
+  "e": "Eyes of The Void",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 4,
+    "antipaladin": 4,
+    "sorcerer/wizard": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessic de pastanaga seca o una àgata)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes visió en la foscor, la capacitat de veure a 60 peus fins i tot en foscor total, incloent-hi la creada per <i>foscor més profunda</i>. La visió en la foscor és només en blanc i negre, però per la resta és com la visió normal. Mentre estàs afectat, els teus ulls es tornen completament negres (però semblen blancs a qui et miri amb visió en la foscor).</p>"
+  ]
+}

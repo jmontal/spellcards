@@ -1,0 +1,28 @@
+{
+  "s": "forma-de-drac-iii",
+  "n": "Forma de drac III",
+  "e": "Form of the Dragon III",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata del tipus de drac que penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "vegeu més avall",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de drac II</i>, tret que també et permet adoptar la forma d'un drac cromàtic o metàl·lic Enorme. Obtens les habilitats següents: un bonificador de mida de +10 a la Força, un bonificador de mida de +8 a la Constitució, un bonificador d'armadura natural de +8, vol 120 peus (pobra), sentit cec 60 peus, visió en la foscor 120 peus, una arma de buf, RD 10/màgia, presència aterridora (CD igual a la CD d'aquest conjur) i immunitat a un element (del mateix tipus al qual <i>forma de drac I</i> concedeix resistència). També obtens una mossegada (2d8), dues urpes (2d6), dos atacs d'ala (1d8) i un atac de cop de cua (2d6). Pots fer servir l'arma de buf tantes vegades com vulguis, però has d'esperar 1d4 assalts entre cada ús. Totes les armes de buf causen 12d8 punts de dany i permeten una tirada de salvació de Reflexos per reduir el dany a la meitat. Les armes de buf en línia augmenten a línies de 100 peus i les de con augmenten a cons de 50 peus.</p>"
+  ]
+}

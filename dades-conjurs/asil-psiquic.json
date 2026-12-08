@@ -1,0 +1,34 @@
+{
+  "s": "asil-psiquic",
+  "n": "Asil psíquic",
+  "e": "Psychic Asylum",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Et retires a un paisatge mental creat per tu que et permet dur a terme una llarga tasca mental en un instant.</p>",
+    "<p>Crees un paisatge mental que t'ofereix consol i calma, com ara una biblioteca, una sala d'estar, un jardí o una cabana a l'arbre de la infantesa. Pots passar fins a 15 minuts al teu asil psíquic.</p>",
+    "<p>Mentre hi ets dins, no passa el temps per al teu cos, i quan en surts pots continuar amb el teu torn. El paisatge mental és manifest, finit i amb un pas del temps ràpid.</p>",
+    "<p>Dins del paisatge mental, pots consultar qualsevol text, recordar qualsevol conversa o recuperar qualsevol imatge a què hagis estat exposat amb una claredat i un record perfectes, com si tinguessis memòria eidètica. Has d'haver vist o sentit el material dins d'un marge de temps d'1 setmana per nivell. Per exemple, potser vols tornar a examinar un passatge d'un manuscrit antic que vas repassar ràpidament en una biblioteca fa 2 setmanes. Mentre ets a l'asil psíquic, pots recordar perfectament la disposició precisa del text dins del manuscrit antic i llegir-lo paraula per paraula. Un cop</p>",
+    "<p>surts de l'asil psíquic, pots recordar els detalls del que acabes d'estudiar amb tanta claredat com si ho acabessis de mirar, però ja no en tens un record total.</p>",
+    "<p>Si pots preparar conjurs, pots aprofitar el temps per preparar un sol conjur. Per exemple, si estiguessis enverinat, podries fer servir la teva acció ràpida per llançar <i>asil psíquic</i>, resar i meditar durant els 15 minuts sencers per obtenir <i>neutralitzar verí</i>, i després sortir del paisatge mental i llançar-te immediatament el conjur com a acció estàndard.</p>",
+    "<p>Qualsevol conjur que afecti la ment i que t'estigués afectant abans de llançar aquest conjur continua gastant la seva durada sobre tu mentre ets dins de l'asil psíquic, de manera que pots fer servir aquest conjur per esperar que passin els efectes d'una condició així. Els efectes que afecten actualment el teu cos no gasten durada addicional mentre ets a l'asil psíquic, però tampoc no en pateixes els efectes durant el temps que hi passes.</p>"
+  ]
+}

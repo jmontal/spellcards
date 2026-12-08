@@ -1,0 +1,31 @@
+{
+  "s": "confessar",
+  "n": "Confessar",
+  "e": "Confess",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas una única pregunta a la criatura objectiu. En la següent acció del subjecte, ha de respondre sincerament i en el mateix idioma de la pregunta o rebre 1d6 punts de dany per cada dos nivells de llançador (màxim 5d6) i quedar indisposat durant 2d4 assalts. Una tirada de salvació de Voluntat reeixida anul·la l'efecte d'indisposició i redueix el dany a la meitat. Una criatura que no pugui respondre rep igualment el dany.</p>"
+  ]
+}

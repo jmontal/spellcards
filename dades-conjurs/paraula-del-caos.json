@@ -1,0 +1,42 @@
+{
+  "s": "paraula-del-caos",
+  "n": "Paraula del caos",
+  "e": "Word of Chaos",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "caòtic",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "inquisitor": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "criatures no caòtiques dins d'una expansió de 40 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap o Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "chaos 7"
+  },
+  "desc": [
+    "<table><thead><tr><th>DC</th><th>Efecte</th></tr></thead><tbody><tr><td>Igual al nivell de llançador</td><td>Sord</td></tr><tr><td>Fins a nivell de llançador -1</td><td>Atordit, sord</td></tr><tr><td>Fins a nivell de llançador -5</td><td>Confús, atordit, sord</td></tr><tr><td>Fins a nivell de llançador -10</td><td>Mort, confús, atordit, sord</td></tr></tbody></table>",
+    "<p>Qualsevol criatura no caòtica dins de l'àrea d'un conjur de <i>paraula del caos</i> pateix els efectes nocius següents, segons els seus Daus de Cop (DC).</p>",
+    "<p>Els efectes són acumulatius i simultanis. Una tirada de salvació de Voluntat reeixida redueix o elimina aquests efectes. Les criatures afectades per múltiples efectes fan una sola salvació i apliquen el resultat a tots els efectes.</p>",
+    "<p><b>Sord</b>: La criatura queda sorda durant 1d4 assalts. La salvació ho anul·la.</p>",
+    "<p><b>Atordit</b>: La criatura queda atordida durant 1 assalt. La salvació ho anul·la.</p>",
+    "<p><b>Confús</b>: La criatura queda confusa durant 1d10 minuts. Això és un efecte d'encantament que afecta la ment. La salvació redueix l'efecte de confusió a 1 assalt.</p>",
+    "<p><b>Mort</b>: Les criatures vives moren. Els morts vius són destruïts. La salvació ho anul·la. Si la salvació té èxit, la criatura pateix en canvi 3d6 punts de dany + 1 punt per nivell de llançador (màxim +25).</p>",
+    "<p>A més, si ets al teu pla d'origen quan llances aquest conjur, les criatures extraplanars no caòtiques dins de l'àrea són foragitades a l'instant als seus plans d'origen. Les criatures així foragitades no poden tornar durant almenys 24 hores. Aquest efecte es produeix tant si les criatures senten la <i>paraula del caos</i> com si no. L'efecte de foragitament permet una tirada de salvació de Voluntat (amb un penalitzador de -4) per anul·lar-lo.</p>",
+    "<p>Les criatures els Daus de Cop de les quals superen el teu nivell de llançador no queden afectades per la <i>paraula del caos</i>.</p>"
+  ]
+}

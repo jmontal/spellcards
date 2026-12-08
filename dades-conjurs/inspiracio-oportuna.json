@@ -1,0 +1,29 @@
+{
+  "s": "inspiracio-oportuna",
+  "n": "Inspiració oportuna",
+  "e": "Timely Inspiration",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una paraula d'inspiració potenciada per la màgia arcana pot arrabassar la victòria a una derrota aparent. Llança aquest conjur quan una criatura falli una tirada d'atac o una prova d'habilitat. L'objectiu guanya, amb efecte retroactiu, un bonificador de competència de +1 per cada cinc nivells de llançador (bonificador màxim de +3) a la tirada d'atac o a la prova d'habilitat. Si el bonificador és suficient per convertir el fracàs en èxit, la tirada té èxit.</p>"
+  ]
+}

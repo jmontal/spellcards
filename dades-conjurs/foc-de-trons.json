@@ -1,0 +1,31 @@
+{
+  "s": "foc-de-trons",
+  "n": "Foc de trons",
+  "e": "Thunder Fire",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de pedra de tro gastada)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc carregada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte), vegeu el text",
+    "resistencia": "sí (objecte), vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'arma de foc objectiu produeix una detonació atronadora, fins i tot si no està carregada. Cada criatura a 15 peus o menys de la criatura que empunya o porta l'arma de foc ha de superar una tirada de Fortalesa o queda sorda durant 1 minut. La criatura que empunya o porta l'arma de foc pateix un penalitzador de -4 a aquesta tirada de salvació, i el seu interval d'encasquetament augmenta en 1 durant 1d4 assalts. Si l'arma de foc estava carregada quan aquest conjur la va escollir com a objectiu, aquella munició es malbarata.</p>"
+  ]
+}

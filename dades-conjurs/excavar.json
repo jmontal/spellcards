@@ -1,0 +1,34 @@
+{
+  "s": "excavar",
+  "n": "Excavar",
+  "e": "Burrow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "druid": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>El subjecte pot excavar a una velocitat de 15 peus (o 10 peus si porta armadura mitjana o pesada, o si porta una càrrega mitjana o pesada) a través de sorra, terra solta o grava, o a una velocitat de 5 peus a través de pedra. Fer servir <i>excavar</i> només requereix tanta concentració com caminar, de manera que el subjecte pot atacar o llançar conjurs amb normalitat. La criatura que excava no pot carregar ni córrer. El material solt s'ensorra darrere de l'objectiu 1 assalt després que l'hagi deixat. Aquest conjur no dona a l'objectiu la capacitat de respirar sota terra, de manera que quan passa per material solt, la criatura ha de contenir la respiració i fer només trajectes curts, o altrament es pot asfixiar.</p>"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "s": "gracia-del-gat",
+  "n": "Gràcia del gat",
+  "e": "Cat’s Grace",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una mica de pèl de gat)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "flowing 2",
+    "Elemental School": "wood 2"
+  },
+  "desc": [
+    "<p>La criatura transmutada esdevé més graciosa, àgil i coordinada. El conjur atorga un bonificador de millora de +4 a la Destresa, amb els beneficis habituals a la CA, a les tirades de salvació de Reflexos i a altres usos del modificador de Destresa.</p>"
+  ]
+}

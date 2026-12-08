@@ -1,0 +1,34 @@
+{
+  "s": "localitzar-debilitat",
+  "n": "Localitzar debilitat",
+  "e": "Locate Weakness",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 3,
+    "inquisitor": 3,
+    "magus": 3,
+    "ranger": 2,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un ull de depredador en escabetx)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots percebre els punts febles dels teus enemics, cosa que et dona més dany amb els cops crítics. Cada vegada que facis un cop crític, tira dues vegades els daus de dany de l'atac (però no els daus de dany extra ni de precisió) i queda't amb el resultat més alt.</p>"
+  ]
+}

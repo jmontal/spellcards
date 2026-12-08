@@ -1,0 +1,28 @@
+{
+  "s": "escut-sagrat",
+  "n": "Escut sagrat",
+  "e": "Holy Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes la capacitat de projectar màgicament la defensa del teu escut per protegir una altra criatura a distància. Com a acció ràpida, designes un objectiu a 30 peus o menys. L'objectiu guanya el bonificador d'escut i el bonificador de millora de l'escut a la CA fins al teu proper torn; tu no obtens cap benefici del bonificador d'escut ni del bonificador de millora de l'escut mentre fas servir aquest conjur i no pots fer servir cap de les altres propietats o habilitats de l'escut (com ara les habilitats màgiques, fer un cop d'escut o proporcionar cobertura amb un escut torre). Com a acció ràpida, pots moure la protecció a un altre objectiu (inclòs tu mateix); si mous la protecció cap a tu, pots fer servir qualsevol propietat o habilitat de l'escut amb normalitat. Si la criatura protegida supera l'abast de 30 peus, la protecció del teu escut torna automàticament a tu. Qualsevol circumstància que et faci perdre el bonificador d'escut (com ara que un enemic trenqui l'escut, que deixis caure l'escut o que quedis indefens o inconscient) fa que la criatura protegida perdi el benefici de l'escut.</p>"
+  ]
+}

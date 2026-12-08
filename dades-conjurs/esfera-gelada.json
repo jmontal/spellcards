@@ -1,0 +1,36 @@
+{
+  "s": "esfera-gelada",
+  "n": "Esfera gelada",
+  "e": "Freezing Sphere",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una petita esfera de cristall)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu, efecte o àrea",
+      "vegeu el text"
+    ],
+    "durada": "instantània o 1 assalt/nivell; vegeu el text",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "ice 7",
+    "Elemental School": "water 6"
+  },
+  "desc": [
+    "<p><i>Esfera gelada</i> crea un globus gèlid d'energia freda que surt disparat dels teus dits cap al lloc que triïs, on explota en una explosió de 40 peus de radi, i causa 1d6 punts de dany de fred per nivell de llançador (màxim 15d6) a cada criatura de l'àrea. Una criatura del subtipus aigua, en canvi, pateix 1d8 punts de dany de fred per nivell de llançador (màxim 15d8) i queda trontollada durant 1d4 assalts.</p>",
+    "<p>Si l'<i>esfera gelada</i> colpeja una massa d'aigua o un líquid que és principalment aigua (sense incloure criatures aquàtiques), congela el líquid fins a una fondària de 6 polzades en un radi de 40 peus. Aquest gel dura 1 assalt per nivell de llançador. Les criatures que nedaven a la superfície d'una massa d'aigua objectiu queden atrapades al gel. Intentar alliberar-se és una acció d'assalt complet. Una criatura atrapada ha de fer una prova de Força de CD 25 o una prova d'Escapisme de CD 25 per aconseguir-ho.</p>",
+    "<p>Pots abstenir-te de llançar el globus després de completar el conjur, si vols. Tracta-ho com un conjur de contacte per al qual mantens la càrrega. Pots mantenir la càrrega fins a 1 assalt per nivell, al final del qual l'<i>esfera gelada</i> esclata centrada en tu (i no reps cap tirada de salvació per resistir-ne l'efecte). Llançar el globus en un assalt posterior és una acció estàndard.</p>"
+  ]
+}

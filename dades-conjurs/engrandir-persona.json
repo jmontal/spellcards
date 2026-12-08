@@ -1,0 +1,46 @@
+{
+  "s": "engrandir-persona",
+  "n": "Engrandir persona",
+  "e": "Enlarge Person",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (pols de ferro)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "strength 1",
+    "Subdomain": "growth 1",
+    "Bloodline": "aberrant 1, boreal 1, efreeti 1",
+    "Mystery": "battle 1"
+  },
+  "desc": [
+    "<p>Aquest conjur provoca el creixement instantani d'una criatura humanoide, doblant-ne l'alçada i multiplicant-ne el pes per 8. Aquest augment canvia la categoria de mida de la criatura a la següent més gran. L'objectiu obté un bonificador de mida de +2 a la Força, un penalitzador de mida de -2 a la Destresa (fins a un mínim d'1) i un penalitzador de -1 a les tirades d'atac i a la CA a causa de la seva mida augmentada.</p>",
+    "<p>Una criatura humanoide la mida de la qual augmenta a Gran té un espai de 10 peus i un abast natural de 10 peus. Aquest conjur no canvia la velocitat de l'objectiu.</p>",
+    "<p>Si no hi ha prou espai per al creixement desitjat, la criatura assoleix la mida màxima possible i pot fer una prova de Força (amb la seva Força augmentada) per rebentar qualsevol tancament en el procés. Si falla, queda constreta sense cap mal pels materials que l'envolten: el conjur no es pot fer servir per aixafar una criatura augmentant-ne la mida.</p>",
+    "<p>Tot l'equipament que porta o duu una criatura també és engrandit pel conjur. Les armes cos a cos afectades per aquest conjur causen més dany (vegeu <b>Taula: dany d'armes Mitjanes/Grans</b>). Les altres propietats màgiques no són afectades per aquest conjur. Qualsevol objecte <i>engrandit</i> que surti de la possessió d'una criatura engrandida (inclòs un projectil o una arma de llançament) torna instantàniament a la seva mida normal. Això vol dir que les armes de llançament i de projectils causen el seu dany normal. Les propietats màgiques dels objectes engrandits no s'incrementen per aquest conjur.</p>",
+    "<p>Els diversos efectes màgics que augmenten la mida no s'acumulen.</p>",
+    "<p><i>Engrandir persona</i> contraresta i dissipa <i>reduir persona</i>.</p>",
+    "<p><i>Engrandir persona</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>",
+    "<table><caption>Taula: modificadors de mida</caption><thead><tr><th>Mida</th><th>Modificador de mida</th></tr></thead><tbody><tr><td>Colossal</td><td>-8</td></tr><tr><td>Gegantina</td><td>-4</td></tr><tr><td>Enorme</td><td>-2</td></tr><tr><td>Gran</td><td>-1</td></tr><tr><td>Mitjana</td><td>+0</td></tr><tr><td>Petita</td><td>+1</td></tr><tr><td>Menuda</td><td>+2</td></tr><tr><td>Diminuta</td><td>+4</td></tr><tr><td>Minúscula</td><td>+8</td></tr></tbody></table>"
+  ]
+}

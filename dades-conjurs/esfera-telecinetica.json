@@ -1,0 +1,30 @@
+{
+  "s": "esfera-telecinetica",
+  "n": "Esfera telecinètica",
+  "e": "Telekinetic Sphere",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una esfera de cristall i un parell de petits imants)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "esfera d'1 peu de diàmetre/nivell, centrada al voltant de criatures o objectes"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Reflexos anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>esfera resistent</i>, excepte que les criatures o objectes atrapats dins del globus creat pel conjur es tornen gairebé sense pes. Qualsevol cosa continguda dins d'una <i>esfera telecinètica</i> només pesa una setzena part del seu pes normal. Pots alçar telecinèticament qualsevol cosa de l'esfera que normalment pesi 5.000 lliures o menys. El control telecinètic s'estén des de tu fins a l'abast mitjà (100 peus + 10 peus per nivell de llançador) un cop l'esfera ha aconseguit encapsular el seu contingut. Pots moure l'esfera, juntament amb els objectes i criatures que conté que pesin en total 5.000 lliures o menys, concentrant-te en l'esfera. Pots començar a moure una esfera a l'assalt següent al llançament del conjur. Si et concentres a fer-ho (una acció estàndard), pots moure l'esfera fins a 30 peus per assalt. Si deixes de concentrar-te, l'esfera no es mou aquell assalt (si és sobre una superfície plana) o descendeix a la seva velocitat de caiguda (si és a l'aire) fins que arriba a una superfície plana. Pots reprendre la concentració al teu torn següent o en qualsevol torn posterior durant la durada del conjur. L'esfera cau a una velocitat de només 60 peus per assalt, que no és prou ràpida per causar dany al contingut de l'esfera. Pots moure l'esfera telecinèticament encara que et trobis a dins.</p>"
+  ]
+}

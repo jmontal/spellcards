@@ -1,0 +1,30 @@
+{
+  "s": "imatge-permanent",
+  "n": "Imatge permanent",
+  "e": "Permanent Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un floc de llana)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "imatge il·lusòria que no pot sortir d'un cub de 20 peus + un cub de 10 peus/nivell (modelable)"
+    ],
+    "durada": "permanent (D)",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge silenciosa</i>, excepte que la imatge il·lusòria inclou elements visuals, auditius, olfactius i tèrmics, i el conjur és permanent. Concentrant-te, pots moure la imatge dins dels límits de l'abast, però és estàtica mentre no et concentres.</p>"
+  ]
+}

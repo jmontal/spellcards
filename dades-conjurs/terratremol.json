@@ -1,0 +1,42 @@
+{
+  "s": "terratremol",
+  "n": "Terratrèmol",
+  "e": "Earthquake",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "druid": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "expansió de 80 peus de radi (S)"
+    ],
+    "durada": "1 assalt",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "destruction 8, earth 8",
+    "Bloodline": "deep earth 8, div 8",
+    "Mystery": "battle 8"
+  },
+  "desc": [
+    "<p>Quan llances <i>terratrèmol</i>, un tremolor intens però molt localitzat esquinça el terra. L'onada de xoc poderosa creada per aquest conjur tomba criatures, fa col·lapsar estructures, obre esquerdes al terra i més. L'efecte dura 1 assalt, durant el qual les criatures que són a terra no poden moure's ni atacar. Un llançador de conjurs a terra ha de fer una prova de concentració (CD 20 + nivell del conjur) o perd qualsevol conjur que intenti llançar. El terratrèmol afecta tot el terreny, la vegetació, les estructures i les criatures de l'àrea. L'efecte concret d'un conjur de <i>terratrèmol</i> depèn de la naturalesa del terreny on es llança.</p>",
+    "<p><i>Cova, caverna o túnel</i>: el sostre s'enfonsa, causant 8d6 punts de dany a qualsevol criatura atrapada sota l'esfondrament (Reflexos CD 15 la meitat) i immobilitzant aquesta criatura sota els enderrocs (vegeu més avall). Un <i>terratrèmol</i> llançat al sostre d'una caverna molt gran també podria posar en perill els que són fora de l'àrea real però sota la runa i els enderrocs que cauen.</p>",
+    "<p><i>Penya-segats</i>:<i> Terratrèmol</i> fa que un penya-segat s'esmicoli, creant un esllavissament que viatja horitzontalment tant com cau verticalment. Qualsevol criatura que hi hagi al camí rep 8d6 punts de dany contundent (Reflexos CD 15 la meitat) i queda immobilitzada sota els enderrocs (vegeu més avall).</p>",
+    "<p><i>Terreny obert</i>: cada criatura dempeus a l'àrea ha de fer una tirada de salvació de Reflexos CD 15 o cau a terra. S'obren fissures a la terra, i cada criatura que és a terra té un 25% de probabilitat de caure en una (Reflexos CD 20 per evitar una fissura). Les fissures tenen 40 peus de fondària. Al final del conjur, totes les fissures es tanquen amb un cruixit. Tracta totes les criatures atrapades com si fossin a la zona d'enterrament d'un allau, atrapades sense aire (vegeu Entorn per a més detalls).</p>",
+    "<p><i>Estructura</i>: qualsevol estructura dreta en terreny obert rep 100 punts de dany, prou per fer col·lapsar un edifici típic de fusta o obra, però no una estructura construïda amb pedra o obra reforçada. La duresa no redueix aquest dany, ni es divideix per la meitat com passa normalment amb el dany causat als objectes. Qualsevol criatura atrapada dins d'una estructura que s'esfondra rep 8d6 punts de dany contundent (Reflexos CD 15 la meitat) i queda immobilitzada sota els enderrocs (vegeu més avall).</p>",
+    "<p><i>Riu, llac o maresme</i>: s'obren fissures sota l'aigua, que drenen l'aigua d'aquella àrea i formen terreny fangós. Un maresme o aiguamoll xop es converteix en sorres movedisses mentre dura el conjur, xuclant criatures i estructures. Cada criatura de l'àrea ha de fer una tirada de salvació de Reflexos CD 15 o s'enfonsa al fang i a les sorres movedisses. Al final del conjur, la resta de la massa d'aigua s'afanya a reemplaçar l'aigua drenada, i possiblement ofega els atrapats al fang.</p>",
+    "<p><i>Immobilitzat sota els enderrocs</i>: qualsevol criatura immobilitzada sota els enderrocs rep 1d6 punts de dany no letal per minut mentre està immobilitzada. Si un personatge immobilitzat perd el coneixement, ha de fer una prova de Constitució CD 15 o rep 1d6 punts de dany letal cada minut a partir d'aleshores fins que és alliberat o mor.</p>"
+  ]
+}

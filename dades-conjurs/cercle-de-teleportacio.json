@@ -1,0 +1,34 @@
+{
+  "s": "cercle-de-teleportacio",
+  "n": "Cercle de teleportació",
+  "e": "Teleportation Circle",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9,
+    "summoner": 6,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, M (pols d'ambre per cobrir el cercle, per valor de 1.000 mo)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "cercle de 5 peus de radi que teleporta els qui l'activen"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "rune 9"
+  },
+  "desc": [
+    "<p>Crees un cercle al terra o en una altra superfície horitzontal que teleporta, com la <i>teleportació</i> major, qualsevol criatura que s'hi posi a sobre cap a un punt designat. Un cop designes la destinació del cercle, no la pots canviar. El conjur falla si intentes fer que el cercle teleporti criatures a dins d'un objecte sòlid, a un lloc que no coneixes i del qual no tens cap descripció clara, o a un altre pla.</p>",
+    "<p>El cercle en si és subtil i gairebé impossible de notar. Si vols evitar que les criatures l'activin accidentalment, has de marcar el cercle d'alguna manera.</p>",
+    "<p><i>Cercle de teleportació</i> es pot fer permanent amb el conjur <i>permanència</i>. Un <i>cercle de teleportació</i> permanent que es desactiva queda inactiu durant 10 minuts, i després es pot tornar a activar amb normalitat.</p>"
+  ]
+}

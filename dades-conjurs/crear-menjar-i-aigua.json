@@ -1,0 +1,32 @@
+{
+  "s": "crear-menjar-i-aigua",
+  "n": "Crear menjar i aigua",
+  "e": "Create Food and Water",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "shaman": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "menjar i aigua per mantenir tres humans o un cavall per nivell durant 24 hores"
+    ],
+    "durada": "24 hores; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "family 3"
+  },
+  "desc": [
+    "<p>El menjar que crea aquest conjur és un àpat senzill de la teva elecció (molt nutritiu, tot i que bastant insípid). El menjar creat d'aquesta manera es descompon i esdevé incomestible al cap de 24 hores, tot i que es pot mantenir fresc 24 hores més llançant-hi un conjur de <i>purificar menjar i beguda</i>. L'aigua creada per aquest conjur és igual que aigua de pluja neta, i no es fa malbé com el menjar.</p>"
+  ]
+}

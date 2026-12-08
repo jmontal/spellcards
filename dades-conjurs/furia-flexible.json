@@ -1,0 +1,30 @@
+{
+  "s": "furia-flexible",
+  "n": "Fúria flexible",
+  "e": "Flexible Fury",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Intercanvies un dels teus poders de fúria actuals per un altre poder de fúria per al qual compleixis els requisits. Si el poder de fúria que concedeix aquest conjur té un límit d'ús (com una vegada per fúria o un nombre de vegades al dia), qualsevol ús d'aquest poder de fúria compta per a aquest límit (també per a posteriors llançaments d'aquest conjur).</p>",
+    "<p>Si intercanvies un poder de fúria que és requisit per accedir a un altre dels teus poders de fúria, no pots fer servir cap poder de fúria que en depengui fins que s'acabi el conjur. Per exemple, si tens els poders de fúria mirada intimidant i udol terrorífic, i intercanvies mirada intimidant per punteria sorpresa, no pots fer servir udol terrorífic fins que s'acabi el conjur.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "fossa-d-acid",
+  "n": "Fossa d'àcid",
+  "e": "Acid Pit",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [
+    "creation"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 4,
+    "summoner": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota d'àcid), F (una pala Minúscula valorada en 10 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "forat de 10 per 10 peus, amb 10 peus de fondària per cada 2 nivells"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell",
+    "tirada": "Reflexos anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 4"
+  },
+  "desc": [
+    "<table><caption>Taula: Objectes afectats pels atacs màgics</caption><thead><tr><th>Ordre*</th><th>Objecte</th></tr></thead><tbody><tr><td>1r</td><td>Escut</td></tr><tr><td>2n</td><td>Armadura</td></tr><tr><td>3r</td><td>Casc, barret o diadema màgics</td></tr><tr><td>4t</td><td>Objecte a la mà (incloent-hi arma, vareta o similar)</td></tr><tr><td>5è</td><td>Capa màgica</td></tr><tr><td>6è</td><td>Arma guardada o enfundada</td></tr><tr><td>7è</td><td>Braçalets màgics</td></tr><tr><td>8è</td><td>Roba màgica</td></tr><tr><td>9è</td><td>Joieria màgica (incloent-hi anells)</td></tr><tr><td>10è</td><td>Qualsevol altra cosa</td></tr><tr><td>* Per ordre de més a menys probable que siguin afectats.</td></tr></tbody></table>",
+    "<p>Aquest conjur funciona com <i>crear fossa</i>, excepte que col·loca una bassa d'àcid de 5 peus de fondària al fons de la fossa. La fossa té una fondària màxima de 100 peus. Les criatures que cauen a la fossa reben dany per caiguda com és habitual (l'àcid compta com una superfície que cedeix), més 2d6 punts de dany d'àcid per cada assalt que passin en contacte amb l'àcid. A més, els objectes exposats que porti una criatura que sigui dins de la fossa poden resultar danyats. Consulta la <b>Taula: Objectes afectats pels atacs màgics</b> (també copiada aquí per comoditat).</p>",
+    "<p>Els objectes s'afecten d'un en un en l'ordre indicat a la taula, i han de fer tirades de salvació de Fortalesa després de 3 assalts consecutius dins de l'àcid o obtenen la condició de trencat. Els objectes amb la condició de trencat (sigui quina sigui la manera en què s'hagin trencat) han de fer una tirada de salvació de Fortalesa cada assalt que passin dins de l'àcid o queden destruïts. Les parets de la fossa són força relliscoses i tenen una CD d'Escalar de 30.</p>"
+  ]
+}

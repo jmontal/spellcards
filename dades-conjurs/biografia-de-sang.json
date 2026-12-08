@@ -1,0 +1,36 @@
+{
+  "s": "biografia-de-sang",
+  "n": "Biografia de sang",
+  "e": "Blood Biography",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M/FD (un tros de pergamí)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "la sang d'una criatura o una taca de sang"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Descobreixes les respostes a un conjunt concret de preguntes sobre una criatura sempre que tinguis accés a almenys una gota de la seva sang. Pots llançar aquest conjur sobre la sang de vius o de morts, però les criatures vives o mortes vivents tenen dret a una tirada de salvació per resistir el conjur. Pots llançar el conjur sobre sang seca o fresca. Un cop has llançat el conjur, les respostes a les quatre preguntes següents apareixen en qualsevol superfície plana que designis (una paret, un tros de paper, etc.).</p>",
+    "<ul><li>Qui ets? (El nom pel qual la criatura és més coneguda)</li><li>Què ets? (Gènere, raça, professió/paper)</li><li>Com es va vessar la teva sang? (Breu resum dels fets que van causar la ferida, segons el coneixement de la víctima)</li><li>Quan es va vessar la teva sang?</li></ul>",
+    "<p>Aquestes respostes sempre apareixen en un idioma que pots llegir, fins i tot si la criatura no pot parlar aquest idioma ni cap altre.</p>"
+  ]
+}

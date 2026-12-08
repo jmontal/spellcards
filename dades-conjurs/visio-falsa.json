@@ -1,0 +1,34 @@
+{
+  "s": "visio-falsa",
+  "n": "Visió falsa",
+  "e": "False Vision",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (jade triturat per valor de 250 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 40 peus de radi"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "trickery 5",
+    "Mystery": "streets 5"
+  },
+  "desc": [
+    "<p>Aquest conjur crea una il·lusió subtil que fa que qualsevol conjur d'endevinació (escrutini) emprat per veure qualsevol cosa dins l'àrea d'aquest conjur rebi en canvi una imatge falsa (com la de <i>imatge major</i>), tal com la defineixis en el moment del llançament. Mentre duri el conjur, et pots concentrar per canviar la imatge com vulguis. Mentre no et concentres, la imatge es manté estàtica.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "mantell-de-colera",
+  "n": "Mantell de còlera",
+  "e": "Wrathful Mantle",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força",
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "paladin": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte o 5 peus; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada o totes les criatures a 5 peus o menys; vegeu el text"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "hatred 2"
+  },
+  "desc": [
+    "<p>Un mantell resplendent de llum, una llum com la d'una torxa, embolcalla el subjecte. El subjecte del conjur guanya un bonificador de resistència de +1 a totes les tirades de salvació per cada quatre nivells de llançador (màxim +5 al nivell 20). El subjecte pot posar fi al <i>mantell de còlera</i> en qualsevol moment com a acció ràpida per causar 2d8 punts de dany de força a totes les criatures a 5 peus o menys.</p>"
+  ]
+}

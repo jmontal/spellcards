@@ -1,0 +1,33 @@
+{
+  "s": "javelina-d-espines",
+  "n": "Javelina d'espines",
+  "e": "Thorn Javelin",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "una espina semblant a una javelina"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una espina de fusta de la mida d'una javelina (adequada a la teva mida) apareix a la teva mà oberta. Pots empunyar aquesta espina com una javelina, i en tens competència. Qualsevol criatura colpejada per la javelina ha de superar una tirada de salvació de Fortalesa o quedar indisposada durant 1 assalt. Si llances la javelina, te n'apareix una altra a la mà. Qualsevol javelina que surti de la teva mà desapareix al final del teu torn. Cada atac amb javelina que facis redueix en 1 minut la durada restant del conjur. Si un atac redueix la durada restant a 0 minuts o menys, el conjur s'acaba un cop es resol aquell atac.</p>"
+  ]
+}

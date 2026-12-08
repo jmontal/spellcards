@@ -1,0 +1,30 @@
+{
+  "s": "immolacio-espontania",
+  "n": "Immolació espontània",
+  "e": "Spontaneous Immolation",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessigada de salnitre)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa la meitat i Reflexos (vegeu la descripció)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Assenyales una criatura amb el dit, i fas que s'encengui espontàniament. L'objectiu pateix 3d6 punts de dany de foc i s'encén. Una tirada de salvació de Fortalesa superada redueix aquest dany a la meitat i evita que l'objectiu s'encengui. Cada assalt, en el teu torn, un objectiu en flames pot intentar una nova tirada de salvació per apagar les flames (CD igual a la CD del conjur); si no, pateix 1d6 de dany de foc més.</p>"
+  ]
+}

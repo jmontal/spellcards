@@ -1,0 +1,39 @@
+{
+  "s": "llum-de-judici",
+  "n": "Llum de judici",
+  "e": "Judgment Light",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "uc",
+  "v": {
+    "inquisitor": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi"
+    ],
+    "durada": "instantània, vegeu el text",
+    "tirada": "vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un inquisidor només pot llançar aquest conjur mentre té un judici actiu. Quan el llança, causa un o més dels efectes següents segons els judicis actius de l'inquisidor.</p>",
+    "<p><b>Destrucció</b>: una llum vermella brolla del llançador. Els enemics de l'àrea reben 4d8 punts de dany i queden esporuguits durant 1d4 assalts. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'esporuguiment.</p>",
+    "<p><b>Curació</b>: una llum verda brolla del llançador. Els aliats de l'àrea recuperen un nombre de punts de vida igual a 1d8 + el modificador de Saviesa del llançador.</p>",
+    "<p><b>Justícia</b>: una llum blava brolla del llançador, i revela les criatures amagades i invisibles a tothom. La llum perfila aquestes criatures durant 1 assalt per nivell de llançador, i imposa un penalitzador de -20 a les proves de Sigil d'aquestes criatures.</p>",
+    "<p><b>Penetració</b>: una llum violeta brolla del llançador, i redueix en 5 la resistència a conjurs dels enemics dins de l'explosió durant 1 assalt per nivell de llançador.</p>",
+    "<p><b>Protecció</b>: una llum ambre brolla del llançador, i atorga als aliats de l'explosió un bonificador sagrat de +2 a la CA i a la DMC, i un bonificador de +4 a la CA contra les tirades d'atac per confirmar crítics durant 1 assalt per nivell de llançador.</p>",
+    "<p><b>Puresa</b>: una llum blanca brolla del llançador, i permet que cada aliat dins de l'explosió intenti una tirada de salvació contra un sol efecte que permeti una tirada de salvació, amb un bonificador sagrat de +2 a la tirada.</p>",
+    "<p><b>Resiliència</b>: una llum daurada brolla del llançador, i atorga als aliats dins de l'explosió RD 3/màgia o l'alineament que permeti el teu judici durant 1 assalt per nivell de llançador.</p>",
+    "<p><b>Resistència</b>: una llum de coure brolla del llançador, i atorga als aliats dins de l'explosió resistència 5 contra l'energia de la qual el judici protegeix l'inquisidor quan llança aquest conjur durant 1 assalt per nivell de llançador.</p>",
+    "<p><b>Càstig</b>: una llum de plata brolla del llançador, i fa que les armes dels aliats dins de l'explosió comptin com a màgiques, de l'alineament de la seva arma i d'adamantina a l'efecte de superar la reducció de dany durant 1 assalt per nivell de llançador.</p>"
+  ]
+}

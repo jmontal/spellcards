@@ -1,0 +1,37 @@
+{
+  "s": "ale-de-vida",
+  "n": "Alè de vida",
+  "e": "Breath of Life",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "shaman": 5,
+    "spiritualist": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu) o Voluntat la meitat, vegeu el text",
+    "resistencia": "sí (inofensiu) o sí, vegeu el text"
+  },
+  "x": {
+    "Domain": "healing 5",
+    "Mystery": "life 5"
+  },
+  "desc": [
+    "<p>Aquest conjur cura 5d8 punts de dany + 1 punt per nivell de llançador (màxim +25).</p>",
+    "<p>A diferència d'altres conjurs que curen dany, l'<i>alè de vida</i> pot retornar a la vida criatures mortes fa poc. Si es llança sobre una criatura que ha mort en el termini d'1 assalt, aplica la curació d'aquest conjur a la criatura. Si el total de punts de vida de la criatura curada és una quantitat negativa inferior a la seva puntuació de Constitució, torna a la vida i s'estabilitza al seu nou total de punts de vida. Si el total de punts de vida de la criatura és una quantitat negativa igual o superior a la seva puntuació de Constitució, la criatura continua morta. Les criatures retornades a la vida mitjançant l'<i>alè de vida</i> guanyen un nivell negatiu temporal que dura 1 dia.</p>",
+    "<p>Les criatures mortes per efectes de mort no es poden salvar amb l'<i>alè de vida</i>.</p>",
+    "<p>Com els conjurs de curar, l'<i>alè de vida</i> causa dany als morts vivents en lloc de curar-los, i no els pot retornar a la vida.</p>"
+  ]
+}

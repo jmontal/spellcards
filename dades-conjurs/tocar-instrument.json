@@ -1,0 +1,29 @@
+{
+  "s": "tocar-instrument",
+  "n": "Tocar instrument",
+  "e": "Play Instrument",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots tocar un instrument a la teva elecció com si tinguessis 1 rang a l'habilitat d'Interpretar corresponent. En lloc d'un instrument convencional, pots fer servir un objecte com a instrument improvisat, com ara un barril com a tambor o un arc com a arpa, i tocar-lo com si hagués estat fabricat per fer música.</p>"
+  ]
+}

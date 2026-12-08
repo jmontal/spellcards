@@ -1,0 +1,36 @@
+{
+  "s": "bala-amb-nom",
+  "n": "Bala amb nom",
+  "e": "Named Bullet",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "inquisitor": 4,
+    "ranger": 3,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un objecte de la criatura o del tipus de criatura seleccionats)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una peça de munició o una arma de llançament"
+    ],
+    "durada": "10 minuts/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Imbueixes l'objectiu d'una punteria mortal contra un tipus de criatura seleccionat (i subtipus en el cas d'humanoides o foraners) o contra una criatura concreta que coneguis i puguis anomenar. Quan s'utilitza contra la criatura seleccionada, la munició mai no s'encasqueta i no es veu afectada per la dissimulació (però sí per la dissimulació total), i a un abast de 30 peus o menys, l'atac apunta a la CA de contacte de la criatura seleccionada. Quan l'objectiu encerta la criatura seleccionada, has de superar-ne la resistència a conjurs, o aquest conjur no té cap efecte. Un cop normal encertat amb l'objectiu contra la criatura seleccionada es considera una amenaça de crític i causa 1 punt de dany extra per nivell de llançador (màxim 20), que no es multiplica en un cop crític. Un cop crític natural causa el mateix dany extra, però aquest dany sí que es multiplica a causa del crític.</p>",
+    "<p>Un cop l'objectiu s'ha fet servir per atacar la criatura seleccionada, tant si l'encerta com si no, aquest conjur es descarrega.</p>",
+    "<h4>Bala amb nom, major</h4>",
+    "<p><b>Nivell</b> inquisidor 6, explorador 4, fetiller/mag 6, bruixa 6</p>",
+    "<p>Aquest conjur funciona com <i>bala amb nom</i>, excepte que causa 2 punts de dany extra per nivell de llançador (màxim 40).</p>"
+  ]
+}

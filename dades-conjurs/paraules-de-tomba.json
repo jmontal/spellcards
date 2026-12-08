@@ -1,0 +1,32 @@
+{
+  "s": "paraules-de-tomba",
+  "n": "Paraules de tomba",
+  "e": "Grave Words",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "oa",
+  "v": {
+    "spiritualist": 0
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura morta"
+    ],
+    "durada": "1 assalt",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquest conjur i un toc, pots obligar un cadàver a parlar-te, però no pots fer-li preguntes concretes ni comunicar-te amb ell de cap altra manera. El cadàver comença a balbotejar durant 1 assalt, i deixa anar frases aleatòries. Hi ha un 10% de probabilitat que aquesta informació sigui d'alguna utilitat per al llançador, però és difícil distingir si la informació és útil (el màster fa la tirada de percentatge en secret).</p>",
+    "<p>La informació útil pot incloure advertiments sobre perills més endins d'una masmorra, la paraula d'ordre d'un objecte màgic, o fins i tot advertiments vagues i espectrals sobre el futur teu o dels teus companys. El màster decideix quina informació, útil o no, deixa anar el cadàver mentre balboteja.</p>",
+    "<p>Un cop un cadàver ha estat objecte de <i>paraules de tomba</i> llançat per qualsevol llançador, qualsevol intent nou de llançar <i>paraules de tomba</i> sobre aquell cadàver falla. Pots llançar aquest conjur sobre un cadàver que porti mort qualsevol quantitat de temps, però el cap del cadàver ha de tenir boca per poder parlar. Aquest conjur no afecta un cadàver que s'hagi convertit en un mort viu.</p>"
+  ]
+}

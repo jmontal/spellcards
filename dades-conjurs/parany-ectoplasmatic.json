@@ -1,0 +1,34 @@
+{
+  "s": "parany-ectoplasmatic",
+  "n": "Parany ectoplasmàtic",
+  "e": "Ectoplasmic Snare",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "teranyina enredadora d'ectoplasma"
+    ],
+    "durada": "concentració, fins a 1 assalt/nivell (D)",
+    "tirada": "Reflexos parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ectoplasm 3"
+  },
+  "desc": [
+    "<p>Deixes anar un tentacle d'ectoplasma retorçat per agafar o enredar una criatura objectiu. Has de fer un atac de contacte a distància per colpejar l'objectiu. Si l'encertes, l'objectiu pot fer una tirada de salvació de Reflexos. Si la supera, l'objectiu queda enredat mentre duri el conjur i no pateix cap altre efecte. Si l'objectiu falla aquesta tirada de salvació, el tentacle és més restrictiu: l'objectiu queda agafat i li causa 1d6+4 punts de dany contundent. Cada assalt que et concentres per mantenir el conjur, el parany fa una prova de maniobra de combat de presa per mantenir la presa. Com és habitual quan s'agafa, el parany obté un bonificador de +5 a les proves de maniobra de combat de presa contra els oponents que ja té agafats. El BMC del parany és igual a 6 + el teu nivell de llançador, i el seu DMC és igual a 16 + el teu nivell de llançador. Com que l'ectoplasma travessa els plans, aquest conjur afecta les criatures incorpòries i etèries amb normalitat.</p>",
+    "<p>Continues lligat a l'objectiu mentre duri el conjur. Pots encongir o allargar el parany, però si la distància entre tu i l'objectiu supera l'abast del conjur, el parany desapareix. El cordó ectoplasmàtic té duresa 10 i un nombre de punts de vida igual a 10 + el teu nivell de llançador + el teu modificador de Constitució, i el cordó es pot danyar o trencar en qualsevol punt de la seva longitud. No es considera que tinguis la condició d'agafat mentre estàs lligat a l'objectiu. Pots fer l'acció de moure o de causar dany sobre un objectiu agafat amb èxit, movent-lo fins a la meitat de la teva velocitat o causant-li 1d6+4 punts addicionals de dany contundent amb una prova de maniobra de combat de presa superada. No pots immobilitzar l'objectiu.</p>"
+  ]
+}

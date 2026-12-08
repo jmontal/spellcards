@@ -1,0 +1,37 @@
+{
+  "s": "projectar-imatge",
+  "n": "Projectar imatge",
+  "e": "Project Image",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una petita rèplica de tu per valor de 5 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un duplicat d'ombra"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "deception 7",
+    "Mystery": "occult 6"
+  },
+  "desc": [
+    "<p>Extreus energia del Pla de les Ombres per crear una versió il·lusòria i quasi real de tu mateix. La imatge projectada s'assembla a tu, sona com tu i fa olor com tu, però és intangible. La imatge projectada imita les teves accions (inclosa la parla) tret que li ordenis actuar de manera diferent (cosa que és una acció de moviment).</p>",
+    "<p>Pots veure amb els seus ulls i sentir amb les seves orelles com si fossis allà on és ella, i durant el teu torn pots passar d'utilitzar els seus sentits a utilitzar els teus, o a l'inrevés, com a acció gratuïta. Mentre utilitzes els seus sentits, es considera que el teu cos és cec i sord.</p>",
+    "<p>Si ho desitges, qualsevol conjur que llancis amb abast de contacte o superior pot originar-se a la imatge projectada en lloc de a tu. La imatge projectada no pot llançar cap conjur sobre ella mateixa excepte conjurs d'il·lusió. Els conjurs afecten altres objectius amb normalitat, tot i originar-se a la imatge projectada.</p>",
+    "<p>Els objectes són afectats per la imatge projectada com si haguessin superat la tirada de salvació de Voluntat. Has de mantenir línia d'efecte amb la imatge projectada en tot moment. Si la teva línia d'efecte queda obstruïda, el conjur s'acaba. Si fas servir <i>porta dimensional</i>, <i>teleportació</i>, <i>canvi de pla</i> o un conjur semblant que trenqui la teva línia d'efecte, fins i tot momentàniament, el conjur s'acaba.</p>"
+  ]
+}

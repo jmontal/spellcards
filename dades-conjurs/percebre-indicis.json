@@ -1,0 +1,33 @@
+{
+  "s": "percebre-indicis",
+  "n": "Percebre indicis",
+  "e": "Perceive Cues",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "inquisitor": 2,
+    "ranger": 2,
+    "witch": 2,
+    "hunter": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota d'aigua)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus sentits s'aguditzen de manera sobrenatural i obtens una comprensió dels indicis subtils del comportament. Mentre dura el conjur, reps un bonificador de competència de +5 a les proves de Percepció i d'Esbrinar intencions.</p>"
+  ]
+}

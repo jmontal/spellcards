@@ -1,0 +1,36 @@
+{
+  "s": "mur-prismatic",
+  "n": "Mur prismàtic",
+  "e": "Prismatic Wall",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "mur de 4 peus/nivell d'ample i 2 peus/nivell d'alt"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Subdomain": "isolation 8"
+  },
+  "desc": [
+    "<p>El <i>mur prismàtic</i> crea un mur vertical i opac, un pla de llum centellejant i multicolor que et protegeix de tota mena d'atacs. El mur llampega amb set colors, cadascun dels quals té un poder i un propòsit diferents. El mur és immòbil, i pots travessar-lo i quedar-te a prop seu sense patir cap mal. Qualsevol altra criatura amb menys de 8 DC que sigui dins de 20 peus del mur queda cega pels colors durant 2d4 assalts si mira el mur.</p>",
+    "<p>Les proporcions màximes del mur són 4 peus d'ample per nivell de llançador i 2 peus d'alt per nivell de llançador. Un conjur de <i>mur prismàtic</i> llançat perquè es materialitzi en un espai ocupat per una criatura queda interromput, i el conjur es malbarata.</p>",
+    "<p>Cada color del mur té un efecte especial. La taula adjunta mostra els set colors del mur, l'ordre en què apareixen, els seus efectes sobre les criatures que intenten atacar-te o travessar el mur, i la màgia necessària per anul·lar cada color.</p>",
+    "<p>El mur es pot destruir, color per color, en ordre consecutiu, llançant sobre el mur els conjurs especificats; tanmateix, s'ha d'abatre el primer color abans que es pugui afectar el segon, i així successivament. Una <i>vara de cancel·lació</i> o un conjur de <i>disjunció del mag</i> destrueix un <i>mur prismàtic</i>, però un <i>camp antimàgic</i> no el pot penetrar. <i>Dissipar màgia</i> i <i>dissipar màgia major</i> només es poden fer servir sobre el mur un cop s'han destruït tots els altres colors. La resistència a conjurs és eficaç contra un <i>mur prismàtic</i>, però la prova de nivell de llançador s'ha de repetir per a cada color present.</p>",
+    "<p>El <i>mur prismàtic</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>",
+    "<table><thead><tr><th>Ordre</th><th>Color</th><th>Efecte del color</th><th>Anul·lat per</th></tr></thead><tbody><tr><td>1r</td><td>Vermell</td><td>Atura les armes a distància no màgiques.<br/>Causa 20 punts de dany de foc (Reflexos la meitat).</td><td><i>Con de fred</i></td></tr><tr><td>2n</td><td>Taronja</td><td>Atura les armes a distància màgiques.<br/>Causa 40 punts de dany d'àcid (Reflexos la meitat).</td><td><i>Ràfega de vent</i></td></tr><tr><td>3r</td><td>Groc</td><td>Atura els verins, els gasos i la petrificació.<br/>Causa 80 punts de dany d'electricitat (Reflexos la meitat).</td><td><i>Desintegrar</i></td></tr><tr><td>4t</td><td>Verd</td><td>Atura les armes d'alè.<br/>Verí (<b>Freqüència</b>: 1/ass. durant 6 ass.; <b>efecte inicial</b>: mort, <b>efecte secundari</b>: 1 Con/ass.; <b>Cura</b> 2 tirades de Fort. consecutives).</td><td><i>Travessar parets</i></td></tr><tr><td>5è</td><td>Blau</td><td>Atura l'endevinació i els atacs mentals.<br/>Convertit en pedra (Fortalesa anul·la).</td><td><i>Projectil màgic</i></td></tr><tr><td>6è</td><td>Indi</td><td>Atura tots els conjurs.<br/> Tirada de Voluntat o esdevé boig (com amb el conjur <i>bogeria</i>).</td><td><i>Llum del dia</i></td></tr><tr><td>7è</td><td>Violeta</td><td>El camp d'energia destrueix tots els objectes i efectes.*<br/>Criatures enviades a un altre pla (Voluntat anul·la).</td><td><i>Dissipar màgia</i> o <i>dissipar màgia major</i></td></tr></tbody></table>",
+    "<p>* L'efecte violeta fa redundants els efectes especials dels altres sis colors, però aquests sis efectes s'inclouen aquí perquè certs objectes màgics poden crear efectes prismàtics un color cada vegada, i la resistència a conjurs podria fer ineficaços alguns colors (vegeu més amunt).</p>"
+  ]
+}

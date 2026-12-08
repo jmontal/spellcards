@@ -1,0 +1,39 @@
+{
+  "s": "atorgar-competencia-amb-armes",
+  "n": "Atorgar competència amb armes",
+  "e": "Bestow Weapon Proficiency",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "paladin": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "cleric/oracle": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (encenalls de metall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Atorgues al subjecte la capacitat d'utilitzar un sol tipus d'arma amb la qual no té competència com si en tingués. L'arma pot ser de qualsevol tipus, inclosa una arma exòtica, però el subjecte del conjur ha de tenir l'arma a les mans.</p>"
+  ]
+}

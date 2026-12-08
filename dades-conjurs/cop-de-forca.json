@@ -1,0 +1,36 @@
+{
+  "s": "cop-de-forca",
+  "n": "Cop de força",
+  "e": "Force Punch",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "fist 4",
+    "Mystery": "ascetic 3"
+  },
+  "desc": [
+    "<p>Aquest conjur carrega la teva mà amb força telecinètica. El teu atac de contacte cos a cos reeixit causa 1d4 punts de dany de força per nivell (màxim 10d4) i fa que l'objectiu sigui empès en línia recta lluny de tu fins a 5 peus per cada dos nivells de llançador. Per cada categoria de mida de l'objectiu per sobre de Mitjana, redueix la distància empesa en 5 peus (-5 peus per a Gran, -10 peus per a Enorme, -15 per a Gegantina i -20 peus per a Colossal), fins a un mínim de 0 peus. Una salvació de Fortalesa reeixida anul·la el moviment però no el dany.</p>"
+  ]
+}

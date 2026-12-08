@@ -1,0 +1,30 @@
+{
+  "s": "eludir-el-temps",
+  "n": "Eludir el temps",
+  "e": "Elude Time",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de diamant, maragda, robí i safir per valor de 500 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "fins a 1 min./nivell; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Et poses en un estat d'animació suspesa, semblant a <i>estasi temporal</i>. En el moment de llançar el conjur, tries quan expirarà l'estasi, fins a la durada màxima del conjur.</p>",
+    "<p>Fins que s'acabi la durada, el temps deixa de transcórrer per a tu, i totes les funcions corporals cessen. Cap força ni efecte no et pot fer mal fins que el conjur expiri o sigui eliminat, per exemple amb un conjur de <i>dissipar màgia</i> reeixit.</p>"
+  ]
+}

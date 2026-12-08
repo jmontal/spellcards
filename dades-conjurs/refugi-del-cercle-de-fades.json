@@ -1,0 +1,32 @@
+{
+  "s": "refugi-del-cercle-de-fades",
+  "n": "Refugi del cercle de fades",
+  "e": "Fairy Ring Retreat",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 7,
+    "shaman": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "prat extradimensional, fins a tres cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Conjures un prat extradimensional al qual s'accedeix per una única entrada al pla des del qual es va llançar el conjur. El punt d'entrada sembla un cercle de bolets que envolta un quadrat de 10 peus. Només els que designis poden entrar al prat abans que tu, i el portal es tanca i es fa invisible darrere teu quan hi entres. El pots tornar a obrir des del teu costat a voluntat. Un cop un visitant ha travessat el punt d'entrada, es troba en un prat idíl·lic de capvespre envoltat d'un bosquet infranquejable d'arbres fruiters i de fruits secs. L'ambient és net, fresc i càlid.</p>",
+    "<p>Pots configurar el prat amb la forma que vulguis, dins del límit de l'efecte del conjur. El lloc és còmode i temperat. Els arbres poden proporcionar prou menjar per mantenir 4 persones per nivell de llançador durant un dia. Un personal de servents gairebé transparents, semblants a animals o a fades (fins a dos per nivell de llançador), atén tothom qui hi entra. Els servents funcionen com el conjur <i>servent invisible</i>, excepte que són visibles i poden anar a qualsevol lloc del prat.</p>",
+    "<p>Com que només es pot entrar al lloc pel seu portal especial, les condicions exteriors no afecten el prat, ni les condicions de l'interior es transmeten al pla de l'altra banda.</p>"
+  ]
+}

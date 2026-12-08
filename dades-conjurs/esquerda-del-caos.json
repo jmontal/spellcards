@@ -1,0 +1,32 @@
+{
+  "s": "esquerda-del-caos",
+  "n": "Esquerda del caos",
+  "e": "Shard of Chaos",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "chaos"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un projectil en forma de dard d'energia caòtica"
+    ],
+    "durada": "instantània (1d6 assalts)",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances un fragment multicolor de caos coagulat des del teu símbol sagrat, i afectes qualsevol objectiu dins de l'abast com a atac de contacte a distància.</p>",
+    "<p>Una criatura legal colpejada pel fragment pateix 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8). Un foraner legal pateix en canvi 1d6 punts de dany per nivell de llançador (màxim 10d6) i queda alentit (com <i>alentir</i>) durant 1 assalt. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'alentiment. El raig no té cap efecte sobre les criatures caòtiques. Aquest conjur només causa la meitat del dany a les criatures que no són ni legals ni caòtiques, i aquestes no queden alentides.</p>"
+  ]
+}

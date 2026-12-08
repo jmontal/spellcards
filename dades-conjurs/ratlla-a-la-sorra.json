@@ -1,0 +1,30 @@
+{
+  "s": "ratlla-a-la-sorra",
+  "n": "Ratlla a la sorra",
+  "e": "Line In The Sand",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "5 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió de 5 peus centrada en tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una línia carmesí lluminosa al voltant de l'àrea. Contra les criatures que hi hagi a l'àrea, pots intentar un nombre addicional d'atacs d'oportunitat per assalt igual al modificador de la teva característica de llançament (Intel·ligència per als magus i els mags, Carisma per als rabiosos de sang i els fetillers), tot i que això no et permet fer més d'un atac contra una criatura per cada acció que provoqui.</p>"
+  ]
+}

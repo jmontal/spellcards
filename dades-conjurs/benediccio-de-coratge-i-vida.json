@@ -1,0 +1,32 @@
+{
+  "s": "benediccio-de-coratge-i-vida",
+  "n": "Benedicció de coratge i vida",
+  "e": "Blessing of Courage and Life",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [
+    "emoció"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 2,
+    "paladin": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 min./nivell (vegeu a continuació)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquesta pregària proporciones un alleujament de llarga durada a una criatura ferida. Mentre duri l'efecte, l'objectiu rep un bonificador de moral de +2 a les tirades de salvació contra efectes de por i de mort. En qualsevol moment mentre el conjur és actiu, l'objectiu pot decidir posar-hi fi com a acció ràpida per obtenir una ràfega d'energia curativa. L'objectiu perd el bonificador a les tirades de salvació, però queda curat d'1d8 punts de dany +1 punt per nivell de llançador (màxim +10).</p>"
+  ]
+}

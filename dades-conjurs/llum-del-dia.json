@@ -1,0 +1,43 @@
+{
+  "s": "llum-del-dia",
+  "n": "Llum del dia",
+  "e": "Daylight",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "cleric/oracle": 3,
+    "druid": 3,
+    "inquisitor": 3,
+    "magus": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "day 3, light 3",
+    "Mystery": "heavens 3, solar 3"
+  },
+  "desc": [
+    "<p>Toques un objecte en llançar aquest conjur, fent que l'objecte irradiï llum brillant en un radi de 60 peus. Aquesta il·luminació augmenta en un graó el nivell de llum durant 60 peus addicionals (la foscor esdevé penombra, la penombra esdevé llum normal i la llum normal esdevé llum brillant). Les criatures que pateixen penalitzadors amb llum brillant els pateixen mentre són dins del radi de 60 peus d'aquesta llum màgica. Malgrat el seu nom, aquest conjur no equival a la llum del dia pel que fa a les criatures que són danyades o destruïdes per aquesta llum.</p>",
+    "<p>Si es llança <i>llum del dia</i> sobre un objecte petit que després es col·loca dins o sota una coberta que no deixa passar la llum, els efectes del conjur queden bloquejats fins que s'elimina la coberta.</p>",
+    "<p>La <i>llum del dia</i> portada a una àrea de foscor màgica (o viceversa) queda temporalment anul·lada, de manera que a les àrees d'efecte superposades hi ha les condicions de llum que d'una altra manera prevaldrien.</p>",
+    "<p>La <i>llum del dia</i> contraresta o dissipa qualsevol conjur de foscor d'un nivell igual o inferior, com <i>foscor</i>.</p>"
+  ]
+}

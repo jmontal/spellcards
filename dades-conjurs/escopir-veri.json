@@ -1,0 +1,35 @@
+{
+  "s": "escopir-veri",
+  "n": "Escopir verí",
+  "e": "Spit Venom",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 3,
+    "shaman": 4,
+    "witch": 3,
+    "hunter": 3,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un raig de verí"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Escups un raig de verí a un objectiu amb un atac de contacte a distància. Si el verí encerta, causa ceguesa durant 1 assalt. L'objectiu també ha de fer una tirada de salvació o quedar enverinat amb verí d'escurçó negre; la CD del verí en els assalts successius és igual a la CD del conjur.</p>"
+  ]
+}

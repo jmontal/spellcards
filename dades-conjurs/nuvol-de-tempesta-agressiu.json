@@ -1,0 +1,35 @@
+{
+  "s": "nuvol-de-tempesta-agressiu",
+  "n": "Núvol de tempesta agressiu",
+  "e": "Aggressive Thundercloud",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros d'un arbre colpejat per un llamp)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "esfera de 5 peus de diàmetre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un núvol de tempesta esfèric i cruixent vola en la direcció que assenyalis i causa dany d'electricitat a qui colpeja. Té una velocitat de vol de 20 peus amb maniobrabilitat perfecta. Si entra en un espai que conté una criatura, la tempesta deixa de moure's durant l'assalt i causa 3d6 punts de dany d'electricitat a aquesta criatura, tot i que una tirada de salvació de Reflexos reeixida anul·la aquest dany. Proporciona dissimulació (20% de probabilitat de fallar) a qualsevol cosa que hi hagi a dins, i la seva llum tremolosa il·lumina la mateixa àrea que una espelma.</p>",
+    "<p>L'esfera es mou mentre la dirigeixis activament (com a acció de moviment per a tu); altrament, es queda quieta i espeteguen els llamps. Els efectes de vent la poden moure, i compta com una criatura Petita per determinar com l'afecten els vents. L'esfera no té substància física i no pot exercir cap força sobre criatures ni objectes corporals. Es dispersa si supera l'abast del conjur.</p>"
+  ]
+}

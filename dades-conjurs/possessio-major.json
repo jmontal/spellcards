@@ -1,0 +1,32 @@
+{
+  "s": "possessio-major",
+  "n": "Possessió major",
+  "e": "Possession, Greater",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 8,
+    "spiritualist": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "b": "possessio",
+  "bn": "Possessió",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>possessió</i>, però quan posseeixes un hoste, entres al cos de l'hoste i el teu cos físic s'esvaeix. Quan el conjur expira o l'hoste mor, ets expulsat a la casella buida més propera.</p>"
+  ]
+}

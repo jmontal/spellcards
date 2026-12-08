@@ -1,0 +1,29 @@
+{
+  "s": "son-reparador",
+  "n": "Son reparador",
+  "e": "Restful Sleep",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una pessiga de sorra)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "8 hores o 24 hores; vegeu el text",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances aquest conjur just abans de descansar. Mentre esteu sota els efectes d'aquest conjur, tu i els teus aliats gaudiu d'una nit de <i>son</i> reparador. Si un subjecte completa una nit sencera de descans, recupera punts de vida com si hagués fet un dia sencer de repòs al llit (recuperant el doble del seu nivell de personatge en punts de vida). Si un subjecte completa un dia sencer de descans, recupera el triple del seu nivell de personatge en punts de vida. Qualsevol interrupció important durant el descans (com ara ser despertat) impedeix qualsevol curació aquella nit i acaba l'efecte d'aquest conjur sobre el subjecte despertat. Qualsevol curació obtinguda sota els efectes de <i>son reparador</i> es considera curació natural, i no té cap efecte sobre els efectes que requereixen curació màgica per curar-se.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "baia-bona",
+  "n": "Baia bona",
+  "e": "Goodberry",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "2d4 baies fresques tocades"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "seasons 1"
+  },
+  "desc": [
+    "<p>Llançar <i>baia bona</i> fa màgiques 2d4 baies acabades de collir. Tu (així com qualsevol altre druida de 3r nivell o superior) pots discernir de seguida quines baies estan afectades. Cada baia transmutada proporciona nutrició com si fos un àpat normal per a una criatura de mida Mitjana. La baia també cura 1 punt de dany quan es menja, amb un màxim de 8 punts de cura en qualsevol període de 24 hores.</p>"
+  ]
+}

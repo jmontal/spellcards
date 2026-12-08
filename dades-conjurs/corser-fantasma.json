@@ -1,0 +1,41 @@
+{
+  "s": "corser-fantasma",
+  "n": "Corser fantasma",
+  "e": "Phantom Steed",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "una criatura quasi real semblant a un cavall"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Convoques una criatura de mida Gran, quasi real, semblant a un cavall (pots personalitzar-ne la coloració exacta com vulguis). Només la pots muntar tu o la persona per a qui has creat específicament la muntura. Un corser fantasma té el cap i el cos negres, la crinera i la cua grises i unes peülles insubstancials color de fum que no fan cap soroll. Té el que sembla una sella, un mos i unes regnes. No lluita, però els animals l'eviten i es neguen a atacar-lo.</p>",
+    "<p>La muntura té CA 18 (-1 per mida, +4 d'armadura natural, +5 Des) i 7 punts de vida + 1 punt de vida per nivell de llançador. Si perd tots els punts de vida, el corser fantasma desapareix. Un corser fantasma té una velocitat de 20 peus per cada dos nivells de llançador, fins a un màxim de 100 peus al 10è nivell. Pot portar el pes del seu genet més fins a 10 lliures per nivell de llançador.</p>",
+    "<p>Aquestes muntures obtenen certs poders segons el nivell de llançador. Les habilitats d'una muntura inclouen les de les muntures de nivells de llançador inferiors. </p>",
+    "<p><b>8è nivell</b>: La muntura pot cavalcar sense dificultat ni reducció de velocitat per terrenys sorrencs, fangosos o fins i tot pantanosos.</p>",
+    "<p><b>10è nivell</b>: La muntura pot fer servir <i>caminar sobre l'aigua</i> a voluntat (com el conjur, sense que calgui cap acció per activar aquesta habilitat).</p>",
+    "<p><b>12è nivell</b>: La muntura pot fer servir <i>caminar per l'aire</i> a voluntat (com el conjur, sense que calgui cap acció per activar aquesta habilitat) durant fins a 1 assalt seguit, després del qual cau a terra.</p>",
+    "<p><b>14è nivell</b>: La muntura pot volar a la seva velocitat amb un bonificador a les proves de Volar igual al teu nivell de llançador.</p>",
+    "<h4>Corser fantasma, comunal</h4>",
+    "<p><b>Nivell</b> bard 4, fetiller/mag 4, convocador/convocador desencadenat 3<br/> <b>Abast</b> curt (25 peus + 5 peus/2 nivells)<br/> <b>Efecte</b> fins a sis criatures quasi reals semblants a cavalls</p>",
+    "<p>Aquest conjur funciona com <i>corser fantasma</i>, excepte que pots convocar fins a sis corsers, i reparteixes la durada en intervals d'1 hora entre els corsers convocats.</p>"
+  ]
+}

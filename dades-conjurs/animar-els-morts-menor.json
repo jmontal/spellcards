@@ -1,0 +1,34 @@
+{
+  "s": "animar-els-morts-menor",
+  "n": "Animar els morts menor",
+  "e": "Animate Dead, Lesser",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 3,
+    "cleric/oracle": 2,
+    "spiritualist": 2,
+    "shaman": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gemma d'ònix valorada en almenys 25 mo per cada DC del mort viu)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un cadàver"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>animar els morts</i>, excepte que només pots crear un sol esquelet o zombi Petit o Mitjà. Amb aquest conjur no pots crear esquelets ni zombis variants.</p>"
+  ]
+}

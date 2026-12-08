@@ -1,0 +1,35 @@
+{
+  "s": "raig-abrasador",
+  "n": "Raig abrasador",
+  "e": "Scorching Ray",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un o més raigs"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "efreeti 2, elemental 2",
+    "Elemental School": "fire 2"
+  },
+  "desc": [
+    "<p>Dispares contra els teus enemics un raig de foc abrasador. Pots disparar un raig, més un raig addicional per cada quatre nivells per sobre del 3r (fins a un màxim de tres raigs al nivell 11). Cada raig requereix un atac de contacte a distància per encertar i causa 4d6 punts de dany de foc. Els raigs es poden disparar contra el mateix objectiu o contra objectius diferents, però tots els raigs s'han d'apuntar a objectius que siguin a 30 peus o menys els uns dels altres i s'han de disparar simultàniament.</p>"
+  ]
+}

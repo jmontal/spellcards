@@ -1,0 +1,30 @@
+{
+  "s": "sentinella-de-sang",
+  "n": "Sentinella de sang",
+  "e": "Blood Sentinel",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 3,
+    "sorcerer/wizard": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escultura d'animal a mida natural d'un familiar, feta d'argila, tela, pedra o fusta, més arrel de mandràgora valorada en 25 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una escultura d'animal"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Després de llançar aquest conjur, vessis unes gotes de la teva sang i saliva a la boca de l'escultura d'animal que és el component material, i li dones vida temporalment. L'animal queda unit a tu com si fos un familiar, i té les habilitats d'un familiar (fes servir el teu nivell de llançador com el teu nivell efectiu de mag per determinar-ne les habilitats), però no et concedeix el dot Alerta ni l'habilitat especial del seu tipus d'animal. Si la teva sentinella de sang és morta, pateixes 2 punts de drenatge d'Intel·ligència i el cos de la sentinella de sang esdevé una estàtua destruïda. Aquest conjur no té cap efecte si ja tens un familiar o una altra sentinella de sang.</p>"
+  ]
+}

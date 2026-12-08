@@ -1,0 +1,29 @@
+{
+  "s": "microcosmos",
+  "n": "Microcosmos",
+  "e": "Microcosm",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una o més criatures"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Submergeixes la ment dels objectius en un paisatge mental velat i immersiu (vegeu la pàgina 235) dissenyat per tu. Pots afectar un nombre qualsevol de criatures els Daus de Cop totals combinats dels quals no superin 30. Una criatura de 10 DC o menys no té tirada de salvació, una d'11 a 15 DC n'escapa al cap de 10 minuts per cada nivell que tinguis si supera la tirada, i una criatura de 16 DC o més nega l'efecte si supera la tirada. Amb el temps, els cossos de les criatures que tenen la ment atrapada en un <i>microcosmos</i> poden morir de fam i de set si ningú les cuida. Les criatures no poden sortir d'un <i>microcosmos</i> ni entrar-hi, ni tan sols amb una <i>porta de paisatge mental</i>. Un <i>microcosmos</i> només es pot acabar amb <i>miracle</i> o <i>desig</i>.</p>",
+    "<p>Les criatures dins d'un <i>microcosmos</i> poden ser afectades per efectes que afecten la ment dirigits contra els seus cossos reals. Tanmateix, els perceben com a fenòmens naturals dins del seu paisatge mental interior. Diverses criatures afectades pel mateix <i>microcosmos</i> poden interactuar entre elles dins del paisatge mental.</p>"
+  ]
+}

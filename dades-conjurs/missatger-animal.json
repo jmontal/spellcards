@@ -1,0 +1,37 @@
+{
+  "s": "missatger-animal",
+  "n": "Missatger animal",
+  "e": "Animal Messenger",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "druid": 2,
+    "ranger": 1,
+    "shaman": 2,
+    "hunter": 1,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un queviure que li agradi a l'animal)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal Menut"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obligues un animal Menut a anar a un lloc que tu designis. L'ús més habitual d'aquest conjur és fer que un animal porti un missatge als teus aliats. L'animal no pot ser un que hagi estat domesticat o ensinistrat per algú altre, incloent-hi criatures com els familiars i els companys animals.</p>",
+    "<p>Fent servir algun tipus d'aliment que l'animal desitgi com a esquer, el crides perquè vingui a tu. S'acosta i espera les teves ordres. Pots gravar mentalment a l'animal un lloc que coneguis bé o un punt de referència evident. Les indicacions han de ser senzilles, perquè l'animal depèn del teu coneixement i no pot trobar una destinació pel seu compte. Pots lligar un objecte petit o una nota al missatger. Llavors l'animal va al lloc designat i hi espera fins que s'acaba la durada del conjur, moment en què reprèn les seves activitats normals.</p>",
+    "<p>Durant aquest període d'espera, el missatger permet que altres s'hi acostin i en treguin qualsevol pergamí o penyora que porti. El destinatari previst no obté cap capacitat especial per comunicar-se amb l'animal ni per llegir cap missatge adjunt (si està escrit en un idioma que no coneix, per exemple).</p>"
+  ]
+}

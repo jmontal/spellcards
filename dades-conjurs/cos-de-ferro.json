@@ -1,0 +1,35 @@
+{
+  "s": "cos-de-ferro",
+  "n": "Cos de ferro",
+  "e": "Iron Body",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros de ferro d'un gòlem de ferro, d'una armadura d'heroi o d'una màquina de guerra)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "metal 8",
+    "Elemental School": "earth 8, metal 8",
+    "Mystery": "ascetic 9, metal 9"
+  },
+  "desc": [
+    "<p>Aquest conjur transforma el teu cos en ferro viu, cosa que et concedeix diverses resistències i capacitats poderoses. Obtens reducció de dany 15/adamantina. Ets immune a la ceguesa, els cops crítics, el dany a puntuacions de característica, la sordesa, les malalties, l'ofegament, l'electricitat, el verí, l'atordiment i tots els conjurs o atacs que afectin la teva fisiologia o respiració, perquè no tens fisiologia ni respiració mentre aquest conjur és en vigor. Només pateixes la meitat del dany d'àcid i de foc. Tanmateix, també esdevens vulnerable a tots els atacs especials que afecten els gòlems de ferro.</p>",
+    "<p>Obtens un bonificador de millora de +6 a la teva puntuació de Força, però també tens un penalitzador de -6 a la Destresa (fins a una puntuació mínima de Destresa d'1), i la teva velocitat es redueix a la meitat de la normal. Tens una probabilitat de fallada de conjur arcà del 35% i un penalitzador per armadura de -6, igual que si portessis una armadura de plaques completa. No pots beure (i per tant no pots fer servir pocions) ni tocar instruments de vent.</p>",
+    "<p>El teu atac sense armes causa un dany igual al d'un garrot de la teva mida (1d4 per als personatges Petits o 1d6 per als personatges Mitjans), i es considera que vas armat quan fas atacs sense armes.</p>",
+    "<p>El teu pes augmenta en un factor de 10, fent que t'enfonsis a l'aigua com una pedra. Tanmateix, podries sobreviure a la manca d'aire al fons de l'oceà (almenys fins que s'acabi la durada del conjur).</p>"
+  ]
+}

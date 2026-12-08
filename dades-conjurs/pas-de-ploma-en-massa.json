@@ -1,0 +1,32 @@
+{
+  "s": "pas-de-ploma-en-massa",
+  "n": "Pas de ploma en massa",
+  "e": "Feather Step, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "bard": 3,
+    "hunter": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Com <i>pas de ploma</i>, excepte que aquest conjur afecta diverses criatures.</p>"
+  ]
+}

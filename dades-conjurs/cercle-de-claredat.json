@@ -1,0 +1,30 @@
+{
+  "s": "cercle-de-claredat",
+  "n": "Cercle de claredat",
+  "e": "Circle of Clarity",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 7,
+    "shaman": 8,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una lent de cristall valorada en 100 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "emanació de 20 peus de radi centrada en una criatura, un objecte o un punt de l'espai"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una emanació màgica que interfereix amb totes les figuracions i els miratges que hi hagi a dins, i dona a les criatures un bonificador de +4 a les tirades de salvació per reconèixer-los com a il·lusions. L'emanació anul·la la dissimulació inferior a la dissimulació total dins de l'àrea. Les proves de Percepció per notar criatures o objectes dins de l'àrea obtenen un bonificador igual a la meitat del teu nivell de llançador (màxim +10). El conjur és estacionari si es llança sobre un punt de l'espai. És mòbil si està centrat en una criatura o un objecte, tot i que les criatures o els objectes que algú porta poden anul·lar el conjur amb una tirada de salvació o amb resistència a conjurs.</p>"
+  ]
+}

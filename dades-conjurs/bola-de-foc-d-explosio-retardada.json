@@ -1,0 +1,33 @@
+{
+  "s": "bola-de-foc-d-explosio-retardada",
+  "n": "Bola de foc d'explosió retardada",
+  "e": "Delayed Blast Fireball",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bola de guano de ratpenat i sofre)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "expansió de 20 peus de radi"
+    ],
+    "durada": "5 assalts o menys; vegeu el text",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "arson 7",
+    "Elemental School": "fire 7"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>bola de foc</i>, però és més potent i pot detonar fins a 5 assalts després de llançar-lo. L'explosió de flames causa 1d6 punts de dany de foc per nivell de llançador (màxim 20d6). La perla lluminosa creada per <i>bola de foc d'explosió retardada</i> pot detonar immediatament si ho desitges, o pots triar retardar l'explosió fins a 5 assalts. Tries el retard en acabar el conjur, i aquest temps no pot canviar un cop fixat, tret que algú toqui la perla. Si tries un retard, la perla lluminosa es queda al seu destí fins que detona. Una criatura pot agafar la perla i llançar-la com una arma de llançament (increment d'abast de 10 peus). Si una criatura manipula i mou la perla dins d'1 assalt abans de la detonació, hi ha un 25% de probabilitat que la perla detoni mentre la manipula.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "transformacio-d-obra-mestra",
+  "n": "Transformació d'obra mestra",
+  "e": "Masterwork Transformation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (vegeu a sota)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una arma, armadura, escut, eina o joc d'eines d'habilitat tocats"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "greed 2",
+    "Elemental School": "void 2"
+  },
+  "desc": [
+    "<p>Converteixes un objecte que no és d'obra mestra en el seu equivalent d'obra mestra. Una espasa normal es converteix en una espasa d'obra mestra, una armadura de cuir passa a ser una armadura de cuir d'obra mestra, un joc d'eines de lladre es converteix en eines de lladre d'obra mestra, i així successivament. Si l'objecte afectat no té equivalent d'obra mestra, el conjur no té cap efecte. Pots afectar 50 peces de munició com si fossin una sola arma. Decideixes si l'aspecte de l'objecte canvia per reflectir aquesta qualitat millorada.</p>",
+    "<p>El component material del conjur són reactius màgics valorats en la diferència de cost entre un objecte normal i l'objecte equivalent d'obra mestra (normalment 300 mo per a una arma, 150 mo per a una armadura o 50 mo per a una eina). Si un objecte té diverses opcions d'obra mestra (com una arma doble, o un escut amb punxes que es podria fer d'obra mestra com a arma o com a armadura), tries una de les opcions de l'objecte perquè sigui afectada (tot i que pots tornar a llançar el conjur per afectar una altra opció).</p>"
+  ]
+}

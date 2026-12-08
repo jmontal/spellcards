@@ -1,0 +1,34 @@
+{
+  "s": "desig",
+  "n": "Desig",
+  "e": "Wish",
+  "esc": "universal",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (diamant que valgui 25.000 mo)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu, efecte o àrea",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "arcane 9"
+  },
+  "desc": [
+    "<p><i>Desig</i> és el conjur més poderós que pot llançar un mag o un fetiller. Només pronunciant-lo en veu alta, pots alterar la realitat perquè s'adapti millor a tu. Fins i tot el <i>desig</i>, però, té els seus límits. Un <i>desig</i> pot produir qualsevol dels efectes següents.</p>",
+    "<ul><li>Duplicar qualsevol conjur de fetiller/mag de 8è nivell o inferior, sempre que el conjur no pertanyi a una de les teves escoles d'oposició.</li><li>Duplicar qualsevol conjur que no sigui de fetiller/mag de 7è nivell o inferior, sempre que el conjur no pertanyi a una de les teves escoles d'oposició.</li><li>Duplicar qualsevol conjur de fetiller/mag de 7è nivell o inferior, fins i tot si pertany a una de les teves escoles d'oposició.</li><li>Duplicar qualsevol conjur que no sigui de fetiller/mag de 6è nivell o inferior, fins i tot si pertany a una de les teves escoles d'oposició.</li><li>Desfer els efectes nocius de molts altres conjurs, com <i>geas/missió</i> o <i>bogeria</i>.</li><li>Concedir a una criatura un bonificador inherent de +1 a una puntuació de característica. De dos a cinc conjurs de <i>desig</i> llançats en successió immediata poden concedir a una criatura un bonificador inherent de +2 a +5 a una puntuació de característica (dos <i>desigs</i> per a un bonificador inherent de +2, tres <i>desigs</i> per a un bonificador inherent de +3, i així successivament). Els bonificadors inherents són instantanis, de manera que no es poden dissipar. <i>Nota</i>: Un bonificador inherent no pot superar +5 per a una sola puntuació de característica, i els bonificadors inherents a una puntuació de característica concreta no s'acumulen, de manera que només s'aplica el millor.</li><li>Eliminar ferides i afliccions. Un sol <i>desig</i> pot ajudar una criatura per nivell de llançador, i tots els objectius queden curats del mateix tipus d'aflicció. Per exemple, podries curar tot el dany que tu i els teus companys heu patit, o eliminar tots els efectes de verí de tot el grup, però no ambdues coses amb el mateix <i>desig</i>.</li><li>Ressuscitar els morts. Un <i>desig</i> pot tornar a la vida una criatura morta duplicant un conjur de <i>resurrecció</i>. Un <i>desig</i> pot revifar una criatura morta el cos de la qual ha estat destruït, però la tasca requereix dos <i>desigs</i>: un per recrear el cos i un altre per infondre de nou vida al cos. Un <i>desig</i> no pot evitar que un personatge que ha estat retornat a la vida guanyi un nivell negatiu permanent.</li><li>Transportar viatgers. Un <i>desig</i> pot alçar una criatura per nivell de llançador des de qualsevol lloc de qualsevol pla i col·locar aquestes criatures a qualsevol altre lloc de qualsevol pla, sigui quina sigui la condició local. Un objectiu reticent obté una tirada de salvació de Voluntat per anul·lar l'efecte, i s'aplica la resistència a conjurs (si en té).</li><li>Desfer la desgràcia. Un <i>desig</i> pot desfer un únic esdeveniment recent. El <i>desig</i> obliga a repetir qualsevol tirada feta durant l'últim assalt (inclòs el teu darrer torn). La realitat es remodela per acomodar el nou resultat. Per exemple, un <i>desig</i> podria desfer una salvació reeixida d'un oponent, un cop crític reeixit d'un enemic (ja sigui la tirada d'atac o la tirada de crític), una salvació fallida d'un amic, etc. La nova tirada, però, pot ser tan dolenta com l'original o pitjor. Un objectiu reticent obté una tirada de salvació de Voluntat per anul·lar l'efecte, i s'aplica la resistència a conjurs (si en té).</li></ul>",
+    "<p>Pots intentar fer servir un <i>desig</i> per produir efectes més grans que aquests, però fer-ho és perillós. (El <i>desig</i> pot pervertir la teva intenció en un compliment literal però indesitjable o només en un compliment parcial, a discreció del màster.)</p>",
+    "<p>Els conjurs duplicats permeten tirades de salvació i resistència a conjurs amb normalitat (però les CD de salvació són les de conjurs de 9è nivell).</p>",
+    "<p>Quan un <i>desig</i> duplica un conjur amb un component material que costa més de 10.000 mo, has de proporcionar aquest component (a més del component de diamant de 25.000 mo d'aquest conjur).</p>"
+  ]
+}

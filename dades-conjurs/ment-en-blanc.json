@@ -1,0 +1,38 @@
+{
+  "s": "ment-en-blanc",
+  "n": "Ment en blanc",
+  "e": "Mind Blank",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "liberation 8, protection 8",
+    "Subdomain": "flowing 8, thought 8",
+    "Bloodline": "aberrant 8",
+    "Elemental School": "void 8",
+    "Mystery": "intrigue 8"
+  },
+  "desc": [
+    "<p>El subjecte queda protegit de tots els dispositius i conjurs que obtenen informació sobre l'objectiu mitjançant màgia d'endevinació (com <i>detectar mal</i>, <i>localitzar criatura</i>, <i>clarividència</i> i <i>veure l'invisible</i>). Aquest conjur també atorga un bonificador de resistència de +8 a les tirades de salvació contra tots els conjurs i efectes que afecten la ment. <i>Ment en blanc</i> frustra fins i tot els conjurs de <i>desig limitat</i>, <i>miracle</i> i <i>desig</i> quan s'utilitzen per obtenir informació sobre l'objectiu. En el cas d'una clarividència que escaneja una àrea on hi ha la criatura, com <i>ull arcà</i>, el conjur funciona però la criatura simplement no és detectada. Els intents de clarividència dirigits específicament al subjecte no funcionen de cap manera.</p>",
+    "<h4>Ment en blanc, comunal</h4>",
+    "<p><b>Nivell</b> fetiller/mag 9, bruixa 9<br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>ment en blanc</i>, excepte que reparteixes la durada en increments d'1 hora entre les criatures tocades.</p>"
+  ]
+}

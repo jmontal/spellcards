@@ -1,0 +1,37 @@
+{
+  "s": "detectar-clarividencia",
+  "n": "Detectar clarividència",
+  "e": "Detect Scrying",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de mirall i una trompeta acústica de llautó en miniatura)",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 40 peus de radi centrada en tu"
+    ],
+    "durada": "24 hores",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "solitude 4"
+  },
+  "desc": [
+    "<p>Tens coneixement immediat de qualsevol intent d'observar-te mitjançant un conjur o efecte d'endevinació (clarividència). L'àrea del conjur irradia des de tu i es mou amb tu. Coneixes la ubicació de cada sensor màgic dins de l'àrea del conjur.</p>",
+    "<p>Si l'intent de clarividència s'origina dins de l'àrea, en coneixes també la ubicació; si no, tu i el clarivident feu immediatament proves oposades de nivell de llançador (1d20 + nivell de llançador). Si almenys iguales el resultat del clarivident, obtens una imatge visual d'aquest i un sentit exacte de la seva direcció i distància respecte a tu.</p>"
+  ]
+}

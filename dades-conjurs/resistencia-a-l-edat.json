@@ -1,0 +1,35 @@
+{
+  "s": "resistencia-a-l-edat",
+  "n": "Resistència a l'edat",
+  "e": "Age Resistance",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de pedra)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "24 hores",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "imperious 7"
+  },
+  "desc": [
+    "<p>Ignores els perjudicis físics de ser d'edat madura. Aquest conjur no et fa semblar més jove ni t'impedeix morir de vellesa, però mentre el conjur sigui en vigor ignores els penalitzadors de -1 a la Força, la Destresa i la Constitució que s'acumulen quan arribes a l'edat madura. Conserves els bonificadors relacionats amb l'edat a la Intel·ligència, la Saviesa i el Carisma mentre estiguis sota els efectes d'aquest conjur. Els penalitzadors addicionals que acumulis en arribar a la vellesa o a l'edat venerable s'apliquen íntegrament.</p>"
+  ]
+}

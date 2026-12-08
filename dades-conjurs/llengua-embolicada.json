@@ -1,0 +1,34 @@
+{
+  "s": "llengua-embolicada",
+  "n": "Llengua embolicada",
+  "e": "Fumbletongue",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1d4 assalts",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "lunar 1"
+  },
+  "desc": [
+    "<p>Aquest encantament fa que una criatura no pugui parlar de manera intel·ligible. Qualsevol intent de l'objectiu de parlar, en qualsevol idioma, surt com una barreja inútil de paraules i sorolls sense connexió. Fins i tot les paraules màgiques en queden afectades fins a cert punt: l'objectiu té un 20% de probabilitat de fallada de conjur per a qualsevol conjur amb components verbals que intenti llançar, i un 20% de probabilitat d'utilitzar incorrectament una paraula d'ordre per activar un objecte màgic. Aquest conjur no té cap efecte sobre la comunicació telepàtica ni sobre les vocalitzacions de criatures que no tenen llenguatge parlat.</p>"
+  ]
+}

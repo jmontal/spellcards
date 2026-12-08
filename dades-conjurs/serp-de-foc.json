@@ -1,0 +1,35 @@
+{
+  "s": "serp-de-foc",
+  "n": "Serp de foc",
+  "e": "Fire Snake",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 5,
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata de serp)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 5"
+  },
+  "desc": [
+    "<p>Crees una línia sinuosa de flames que pots modelar a voluntat. La <i>serp de foc</i> afecta una casella de 5 peus per nivell de llançador, i cada casella ha de ser adjacent a l'anterior, començant per tu. La <i>serp de foc</i> no pot estendre's més enllà del seu abast màxim. Les criatures en el camí de la <i>serp de foc</i> reben 1d6 punts de dany de foc per nivell de llançador (màxim 15d6).</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "excursio-eteria",
+  "n": "Excursió etèria",
+  "e": "Ethereal Jaunt",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "thievery 7",
+    "Bloodline": "astral 7",
+    "Mystery": "ancestor 7"
+  },
+  "desc": [
+    "<p>Esdevens etèri, juntament amb el teu equipament. Mentre dura el conjur, ets al Pla Etèri, que se superposa al Pla Material. Quan el conjur expira, tornes a l'existència material.</p>",
+    "<p>Una criatura etèria és invisible, incorpòria i capaç de moure's en qualsevol direcció, fins i tot amunt o avall, tot i que a la meitat de la velocitat normal. Com a criatura incorpòria, pots travessar objectes sòlids, incloses les criatures vives. Una criatura etèria pot veure i sentir al Pla Material, però tot sembla gris i efímer. La vista i l'oïda cap al Pla Material es limiten a 60 peus.</p>",
+    "<p>Els efectes de força i les abjuracions afecten una criatura etèria amb normalitat. Els seus efectes s'estenen al Pla Etèri des del Pla Material, però no al revés. Una criatura etèria no pot atacar criatures materials, i els conjurs que llances mentre ets etèri només afecten altres coses etèries. Certes criatures o objectes materials tenen atacs o efectes que funcionen al Pla Etèri.</p>",
+    "<p>Tracta les altres criatures etèries i els objectes etèris com si fossin materials.</p>",
+    "<p>Si acabes el conjur i esdevens material dins d'un objecte material (com una paret sòlida), ets expulsat a l'espai lliure més proper i reps 1d6 punts de dany per cada 5 peus que recorres així.</p>"
+  ]
+}

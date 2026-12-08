@@ -1,0 +1,35 @@
+{
+  "s": "mur-de-so",
+  "n": "Mur de so",
+  "e": "Wall of Sound",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un diapasó i un cristall de quars)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de so translúcid de fins a 20 peus de llarg/nivell o un anell de so amb un radi de fins a 5 peus/dos nivells; qualsevol de les dues formes de 20 peus d'alçada"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Sorgeix una barrera translúcida de so pur. Aquest mur és silenciós, tret d'un brunzit feble, però esclata amb un soroll discordant quan el toca un objecte o una criatura. El mur desvia fletxes, virots, restes soltes i criatures voladores Petites o més petites com el conjur <i>mur de vent</i>, excepte que aquestes coses reboten sense fer mal en lloc de ser dirigides cap amunt. L'esclat de soroll discordant causa 2d4 punts de dany sònic a les criatures a 10 peus o menys de l'objecte o la criatura que l'ha activat; tocar el mur o travessar-lo causa 2d6 punts de dany sònic + 1 punt de dany sònic per nivell de llançador (màxim +20). Si evoques el mur de manera que aparegui on hi ha criatures, cada criatura pateix el dany com si travessés el mur. Un conjur de <i>silenci</i> suprimeix el mur dins de la seva àrea, però el mur reapareix quan s'acaba el silenci.</p>"
+  ]
+}

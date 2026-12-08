@@ -1,0 +1,30 @@
+{
+  "s": "pas-de-nenufar",
+  "n": "Pas de nenúfar",
+  "e": "Lily Pad Stride",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pota de granota)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un rastre de nenúfars darrere teu"
+    ],
+    "durada": "10 min./nivell (D); vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Cada pas que fas crea plantes aquàtiques capaces de suportar el teu pes i el de qualsevol criatura de la teva mida o més petita que et segueixi. Aquests nenúfars només apareixen quan creues aigua o altres líquids que no destrueixen immediatament les plantes. Pots caminar per aquestes superfícies líquides sense por d'ensopegar (tot i que si et fan caure a terra, t'arrosseguen cap avall o et treuen de peus d'una altra manera, t'enfonses igualment en el líquid). Mentre duri el conjur, qualsevol criatura de la teva mida o més petita pot intentar seguir-te fent una prova d'Acrobàcies CD 10 cada assalt. Cada prova d'aquest tipus li permet moure's a la meitat de la seva velocitat normal a terra. Si la criatura assumeix un penalitzador de -5 a la prova, es pot moure a la seva velocitat normal.</p>",
+    "<p>Si una criatura falla una prova d'Acrobàcies, o si una criatura més gran que tu intenta seguir-te, s'enfonsa i malmet les plantes. Cada cop que una criatura s'enfonsa, totes les criatures posteriors pateixen un penalitzador acumulatiu de -5 a les seves proves d'Acrobàcies mentre viatgen per aquell tram de plantes. A mesura que et mous, els nenúfars desapareixen darrere teu quan superes l'abast del conjur. Altrament, es mantenen fins que s'acaba la durada del conjur.</p>"
+  ]
+}

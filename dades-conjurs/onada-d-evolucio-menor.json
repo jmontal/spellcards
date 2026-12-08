@@ -1,0 +1,32 @@
+{
+  "s": "onada-d-evolucio-menor",
+  "n": "Onada d'evolució menor",
+  "e": "Evolution Surge, Lesser",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "onada-d-evolucio",
+  "bn": "Onada d'evolució",
+  "desc": [
+    "<p>Aquest conjur fa que el teu eidolon adopti noves característiques.</p>",
+    "<p>Pots concedir a l'eidolon qualsevol evolució el cost total de la qual no superi 2 punts d'evolució. Només pots concedir una evolució amb aquest conjur, encara que aquesta evolució es pugui prendre diverses vegades.</p>",
+    "<p>Pots concedir una evolució que et permeti gastar punts d'evolució addicionals per millorar-la. Aquest conjur no es pot fer servir per concedir una millora d'una evolució que l'eidolon ja posseeixi. L'eidolon ha de complir qualsevol requisit previ de l'evolució escollida. Aquest conjur no permet que un eidolon superi el seu nombre màxim d'atacs naturals.</p>"
+  ]
+}

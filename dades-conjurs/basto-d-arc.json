@@ -1,0 +1,31 @@
+{
+  "s": "basto-d-arc",
+  "n": "Bastó d'arc",
+  "e": "Bowstaff",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "una arma (arc)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'arc tocat adquireix la rigidesa i la duresa de l'acer forjat, de manera que es pot fer servir com a arma cos a cos. El conjur permet fer servir un arc curt com un garrot o un arc llarg com un bastó, tot i que l'arc conserva els seus punts de vida i la seva duresa normals. El bonificador de millora de l'arc, si en té, s'aplica a les tirades d'atac i de dany cos a cos. Les qualitats especials d'arma addicionals també s'apliquen als atacs cos a cos si aquestes qualitats es poden afegir a una arma cos a cos.</p>"
+  ]
+}

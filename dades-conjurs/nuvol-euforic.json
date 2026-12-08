@@ -1,0 +1,34 @@
+{
+  "s": "nuvol-euforic",
+  "n": "Núvol eufòric",
+  "e": "Euphoric Cloud",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (bolets rars valorats en 5 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "la boira s'escampa en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un banc de boira semblant al que crea <i>núvol de boira</i>, tret que els seus vapors són embriagadors. Les criatures vives dins del núvol queden fascinades. Aquesta condició dura mentre la criatura és dins del núvol i durant 1d4+1 assalts després de sortir-ne. Qualsevol criatura que superi la tirada de salvació però es mantingui dins del núvol ha de continuar fent la salvació cada assalt en el teu torn.</p>"
+  ]
+}

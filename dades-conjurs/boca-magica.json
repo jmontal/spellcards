@@ -1,0 +1,36 @@
+{
+  "s": "boca-magica",
+  "n": "Boca màgica",
+  "e": "Magic Mouth",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 2,
+    "summoner": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un petit tros de bresca i pols de jade de 10 mo de valor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "permanent fins que es descarregui",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Domain": "magic 2"
+  },
+  "desc": [
+    "<p>Aquest conjur dota l'objecte o la criatura triats d'una boca encantada que apareix de sobte i diu el seu missatge la propera vegada que es produeixi un esdeveniment especificat. El missatge, que ha de tenir 25 paraules o menys, pot ser en qualsevol idioma que coneguis i es pot pronunciar al llarg de 10 minuts. La boca no pot pronunciar components verbals, fer servir paraules d'ordre ni activar efectes màgics. Això sí, es mou segons les paraules articulades; si es col·loqués sobre una estàtua, la boca de l'estàtua es mouria i semblaria parlar. <i>Boca màgica</i> també es pot col·locar sobre un arbre, una roca o qualsevol altre objecte o criatura.</p>",
+    "<p>El conjur funciona quan es compleixen unes condicions específiques segons l'ordre que hagis donat en el conjur. Les ordres poden ser tan generals o tan detallades com vulguis, tot i que només es poden fer servir activadors visuals i auditius. Els activadors reaccionen al que sembla que passa. Les disfresses i les il·lusions els poden enganyar. La foscor normal no derrota un activador visual, però la <i>foscor</i> màgica o la <i>invisibilitat</i> sí. El moviment silenciós o el <i>silenci</i> màgic derroten els activadors auditius. Els activadors auditius es poden vincular a tipus generals de sorolls o a un soroll o una paraula pronunciada concrets. Les accions poden servir d'activadors si són visibles o audibles. Una <i>boca màgica</i> no pot distingir l'alineament, el nivell, els Daus de Cop ni la classe, tret del vestuari extern.</p>",
+    "<p>El límit d'abast d'un activador és de 15 peus per nivell de llançador, de manera que un llançador de 6è nivell pot ordenar a una <i>boca màgica</i> que respongui a activadors fins a 90 peus de distància. Sigui quin sigui l'abast, la boca només pot respondre a activadors i accions visibles o audibles en línia de visió o a distància d'oïda.</p>",
+    "<p><i>Boca màgica</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "refugi-de-teranyina",
+  "n": "Refugi de teranyina",
+  "e": "Web Shelter",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "druid": 2,
+    "ranger": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2,
+    "hunter": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/dos nivells)",
+    "objectiu": [
+      "Efecte",
+      "esfera de teranyina de 5 a 10 peus de diàmetre o hemisferi de 5 a 20 peus"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un refugi de teranyina lleugerament enganxosa. El refugi té una porta amb frontisses prou gran perquè hi càpiga una criatura Mitjana. Les parets opaques del refugi fan 1 polzada de gruix i proporcionen cobertura total a qualsevol que hi sigui a dins.</p>",
+    "<p>Només les criatures Minúscules amb una Força negligible poden quedar atrapades a la teranyina (incloent-hi els eixams); totes les altres criatures es poden alliberar sense fer cap prova de Força ni gastar cap acció. La teranyina és prou enganxosa per retenir branquillons, fulles, terra i altres objectes lleugers, cosa que et permet dissimular el refugi. El refugi és estanc i aïllat quan la porta és tancada. La seva superfície té duresa 0 i 2 punts de vida per cada quadrat de 5 peus de superfície de teranyina. Pateix dany normal del foc i crema tan fàcilment com la fusta. Quan el conjur s'acaba, la teranyina es descompon ràpidament i desapareix.</p>"
+  ]
+}

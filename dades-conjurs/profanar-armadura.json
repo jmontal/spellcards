@@ -1,0 +1,31 @@
+{
+  "s": "profanar-armadura",
+  "n": "Profanar armadura",
+  "e": "Defile Armor",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "apg",
+  "v": {
+    "antipaladin": 3,
+    "inquisitor": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "armadura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Com <i>santificar armadura</i>, excepte que guanyes RD 5/bé quan fas servir la teva habilitat de judici o de càstig.</p>"
+  ]
+}

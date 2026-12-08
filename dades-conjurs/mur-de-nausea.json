@@ -1,0 +1,33 @@
+{
+  "s": "mur-de-nausea",
+  "n": "Mur de nàusea",
+  "e": "Wall of Nausea",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "paret transparent amb una superfície d'un màxim d'un quadrat de 10 peus/nivell"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una paret transparent i centellejant a través de la qual les criatures i els objectes semblen violentament distorsionats als observadors. Qualsevol criatura que travessi la paret és assaltada de seguida per un vertigen aclaparador, i queda nauseada durant 1 assalt tret que superi una tirada de salvació de Fortalesa; si queda nauseada, la criatura també ha de superar una prova d'Acrobàcies CD 12 o caure a terra. Les criatures obtenen dissimulació parcial (20% de probabilitat de fallada) contra les criatures de l'altra banda de la paret.</p>",
+    "<p>La paret ha de ser vertical i rectangular. No cal que toqui el terra. La paret ha de ser contínua i sense interrupcions quan es forma. Si la seva superfície es veu trencada per qualsevol objecte o criatura quan es llança, el conjur falla.</p>"
+  ]
+}

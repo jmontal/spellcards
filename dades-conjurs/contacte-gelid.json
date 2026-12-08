@@ -1,0 +1,35 @@
+{
+  "s": "contacte-gelid",
+  "n": "Contacte gèlid",
+  "e": "Frigid Touch",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Aquest conjur fa que la teva mà resplendeixi amb una llum blava pàl·lida.</i></p>",
+    "<p>El teu atac de contacte cos a cos causa 4d6 punts de dany de fred i fa que l'objectiu quedi trontollat durant 1 assalt. Si l'atac és un cop crític, l'objectiu queda trontollat durant 1 minut.</p>"
+  ]
+}

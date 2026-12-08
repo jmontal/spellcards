@@ -1,0 +1,39 @@
+{
+  "s": "foscor-mes-profunda",
+  "n": "Foscor més profunda",
+  "e": "Deeper Darkness",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foscor"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "shaman": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (pèl de ratpenat i un tros de carbó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "darkness 3",
+    "Bloodline": "div 3",
+    "Mystery": "shadow 3"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>foscor</i>, excepte que els objectes irradien foscor en un radi de 60 peus i el nivell de llum baixa dos graons. La llum brillant esdevé penombra i la llum normal esdevé foscor. Les àrees de penombra i de foscor esdevenen sobrenaturalment fosques. Això funciona com <i>foscor</i>, però fins i tot les criatures amb visió en la foscor no poden veure dins dels límits del conjur.</p>",
+    "<p>Aquest conjur no s'acumula amb ell mateix. La <i>foscor més profunda</i> es pot fer servir per contrarestar o dissipar qualsevol conjur de llum d'un nivell de conjur igual o inferior.</p>"
+  ]
+}

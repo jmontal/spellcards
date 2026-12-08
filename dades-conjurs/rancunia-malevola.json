@@ -1,0 +1,35 @@
+{
+  "s": "rancunia-malevola",
+  "n": "Rancúnia malèvola",
+  "e": "Malicious Spite",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 4,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (turquesa en pols valorada en 150 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Despertes en l'objectiu uns sentiments d'una intenció malèvola obsessiva. La malícia de l'objectiu es dirigeix contra un segon individu, que designes tu en el moment de llançar el conjur. A partir d'aleshores, l'objectiu intenta calumniar, maltractar i fins i tot tramar l'assassinat de la persona contra qui sent rancúnia. Aquesta aversió no és manifesta, i les accions de l'objectiu contra l'objecte de la seva rancúnia continuen sent subtils i indirectes. L'objectiu encantat es manté dins dels seus mitjans econòmics i ètics quan actua contra el segon individu, tot i que la malícia envers aquesta altra persona l'empeny fins al límit del que faria contra un individu odiat.</p>",
+    "<p>Cada dia, l'objectiu pateix 2 punts de dany de Saviesa a mesura que la rancúnia absorbent domina els seus pensaments. L'objectiu només pot alleujar el dany de característica actuant segons aquesta emoció i duent a terme un acte rancorós. Alguns exemples d'actes rancorosos són adulterar la beguda de l'objecte de la rancúnia perquè sigui una presa més fàcil per a uns rufians, danyar-ne les propietats, escampar rumors lletjos sobre aquesta persona, incriminar-la en un delicte, pagar leprosos o captaires perquè l'assetgin, extorsionar-la o xantatjar-la, o organitzar que altres li facin mal físicament.</p>",
+    "<p>Quan el conjur s'acaba, l'objectiu recorda el comportament rancorós, però no la motivació.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "arma-versatil",
+  "n": "Arma versàtil",
+  "e": "Versatile Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "bloodrager": 3,
+    "ranger": 2,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (llimadures de ferro)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una arma o 50 projectils, que han d'estar junts en el moment de llançar el conjur"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Elemental School": "metal 3",
+    "Mystery": "metal 4"
+  },
+  "desc": [
+    "<p>Transformes la composició física d'una arma com vulguis.</p>",
+    "<p>Aquest conjur funciona com <i>arma màgica major</i>, excepte que altera subtilment les propietats físiques d'una arma, de manera que pot superar la reducció de dany d'un dels tipus següents: contundent, ferro fred, perforant, plata o tallant. L'arma afectada continua causant dany del seu tipus normal, i la seva duresa i els seus punts de vida no canvien. Aquest conjur es pot llançar sobre una arma natural o un cop sense armes.</p>"
+  ]
+}

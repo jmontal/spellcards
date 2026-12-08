@@ -1,0 +1,36 @@
+{
+  "s": "agonitzar",
+  "n": "Agonitzar",
+  "e": "Agonize",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un foraner o elemental conjurat (vegeu el text)"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "kyton (evil, law) 3"
+  },
+  "desc": [
+    "<p>Afliges una criatura que has conjurat amb <i>aliat planar</i> (o un conjur semblant) amb descàrregues d'energia cruel. Aquestes energies immundes infligeixen un dolor terrible a la criatura conjurada i la turmenten per fer-la més dòcil a la teva voluntat. La criatura objectiu ha de superar una salvació de Fortalesa o patir un penalitzador de -1 per cada 2 nivells que tinguis (màxim -10) a totes les tirades de salvació i proves que faci contra tu durant l'hora següent. A més, les criatures que exigeixen un pagament pels seus serveis el redueixen un 20% per cada 4 nivells que tinguis (reducció màxima del 60%). Tanmateix, els éssers turmentats per aquest conjur aviat t'agafen rancor, cosa que els fa més propensos a intentar pervertir les teves ordres amb finalitats malintencionades o a buscar revenja després de ser alliberats. Aquest conjur no té cap efecte sobre criatures immunes al dany no letal.</p>"
+  ]
+}

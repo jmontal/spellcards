@@ -1,0 +1,37 @@
+{
+  "s": "planyivol-de-la-banshee",
+  "n": "Planyívol de la banshee",
+  "e": "Wail of the Banshee",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "shaman": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva/nivell dins d'una expansió de 40 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "death 9, repose 9",
+    "Bloodline": "ghoul 9",
+    "Mystery": "bones 9"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, emets un crit terrible que gela l'ànima i que possiblement mata les criatures que l'escolten (excepte tu mateix). El conjur afecta fins a una criatura per nivell de llançador, i infligeix 10 punts de dany per nivell de llançador. Les criatures més properes al punt d'origen són les primeres a ser afectades.</p>"
+  ]
+}

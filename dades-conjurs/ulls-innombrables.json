@@ -1,0 +1,33 @@
+{
+  "s": "ulls-innombrables",
+  "n": "Ulls innombrables",
+  "e": "Countless Eyes",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu fa brotar ulls addicionals per tot el cos, també a la part del darrere del cap. Obté visió envolvent i no pot ser flanquejat.</p>"
+  ]
+}

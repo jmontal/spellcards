@@ -1,0 +1,30 @@
+{
+  "s": "ma-aixafadora",
+  "n": "Mà aixafadora",
+  "e": "Crushing Hand",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un guant suau)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mà de 10 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>mà interposada</i>, excepte que també pot fer una presa a un oponent com <i>mà agafadora</i>. El seu BMC i el seu DMC per a les proves de presa fan servir el teu nivell de llançador en lloc del seu bonificador base d'atac, amb un bonificador de +12 per la seva Força (35) i un bonificador de +1 per ser Gran (la seva Destresa és 10, cosa que no atorga cap bonificador al DMC). Una <i>mà aixafadora</i> causa 2d6+12 punts de dany en cada prova de presa reeixida contra un oponent. Alternativament, es pot dirigir la <i>mà aixafadora</i> perquè faci una empenta a un objectiu (com <i>mà contundent</i>), amb els mateixos bonificadors indicats més amunt, o es pot dirigir perquè s'interposi, com fa <i>mà interposada</i>.</p>"
+  ]
+}

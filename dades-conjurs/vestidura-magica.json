@@ -1,0 +1,35 @@
+{
+  "s": "vestidura-magica",
+  "n": "Vestidura màgica",
+  "e": "Magic Vestment",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "shaman": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "armadura o escut tocats"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Domain": "nobility 3, strength 3, war 3",
+    "Mystery": "battle 3"
+  },
+  "desc": [
+    "<p>Dones a una armadura o a un escut un bonificador de millora de +1 per cada quatre nivells de llançador (màxim +5 al 20è nivell).</p>",
+    "<p>Un conjunt de roba normal compta com una armadura que no atorga cap bonificador de CA a l'efecte d'aquest conjur.</p>"
+  ]
+}

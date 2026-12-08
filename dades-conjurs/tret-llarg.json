@@ -1,0 +1,36 @@
+{
+  "s": "tret-llarg",
+  "n": "Tret llarg",
+  "e": "Longshot",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "antipaladin": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros d'empenatge de fletxa)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur redueix l'efecte de l'abast i atorga un bonificador de 10 peus a l'increment d'abast de qualsevol arma que faci servir el subjecte.</p>"
+  ]
+}

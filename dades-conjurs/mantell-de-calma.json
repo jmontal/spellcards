@@ -1,0 +1,36 @@
+{
+  "s": "mantell-de-calma",
+  "n": "Mantell de calma",
+  "e": "Mantle of Calm",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "inquisitor": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "cleric/oracle": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap i Voluntat anul·la (vegeu el text)",
+    "resistencia": "no i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>T'envoltes d'un mantell de serenitat tranquil·la. Pateixes un penalitzador de -2 a les tirades d'atac, i els oponents obtenen un bonificador de +2 a les tirades de salvació contra els conjurs que llancis. Qualsevol criatura afectada per un efecte de fúria (la fúria del bàrbar, la fúria de sang del rabiós de sang, l'aptitud de monstre de fúria de sang, el conjur <i>ira</i>, la fúria inspirada del cant de fúria de l'escaldo, etc.) que et colpegi amb un atac cos a cos ha de fer una tirada de salvació de Voluntat, sense el bonificador a la Voluntat de l'efecte de fúria; si falla, l'efecte de fúria s'acaba (com si hagués estat dissipat o la criatura l'hagués acabat voluntàriament, segons correspongui).</p>",
+    "<p>Si quedes afectat per un efecte de fúria mentre aquest conjur és actiu, el conjur s'acaba immediatament. Si el teu efecte de fúria prové del cant de fúria d'un escaldo, només s'acaba per a tu, i no pots tornar a acceptar els efectes del cant.</p>"
+  ]
+}

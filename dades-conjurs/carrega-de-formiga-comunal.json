@@ -1,0 +1,36 @@
+{
+  "s": "carrega-de-formiga-comunal",
+  "n": "Càrrega de formiga comunal",
+  "e": "Ant Haul, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "summoner": 2,
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "cleric/oracle": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una politja petita)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "2 hores/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>càrrega de formiga</i>, excepte que pots repartir la durada en intervals de 2 hores entre les criatures tocades.</p>"
+  ]
+}

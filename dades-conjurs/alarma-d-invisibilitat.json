@@ -1,0 +1,36 @@
+{
+  "s": "alarma-d-invisibilitat",
+  "n": "Alarma d'invisibilitat",
+  "e": "Invisibility Alarm",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "inquisitor": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (una campaneta i un tros de fil de plata molt fi)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en un punt de l'espai"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>alarma</i>, excepte que només l'activen les criatures invisibles que entren a l'àrea protegida o en surten. El conjur té una alarma mental diferent segons si la criatura invisible entra a l'àrea o en surt. Aquest conjur no t'ajuda a percebre ni a localitzar amb precisió una criatura invisible dins de l'àrea del conjur.</p>",
+    "<p><i>Alarma d'invisibilitat</i> es pot fer permanent amb un conjur de <i>permanència</i> llançat per un llançador de nivell 9 o superior, amb un cost de 2.500 mo.</p>"
+  ]
+}

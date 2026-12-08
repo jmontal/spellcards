@@ -1,0 +1,38 @@
+{
+  "s": "tempesta-de-plaga",
+  "n": "Tempesta de plaga",
+  "e": "Plague Storm",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia",
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 6,
+    "druid": 6,
+    "sorcerer/wizard": 7,
+    "witch": 6,
+    "hunter": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un núvol que s'escampa en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell i instantània (vegeu el text)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un núvol gris i horrible, semblant a <i>núvol de boira</i>, que de tant en tant espurneja amb llamps d'un verd malaltís i pudent. Les criatures de l'àrea han de superar la tirada de salvació o contreuen una de les malalties següents: ceguesa, pesta bubònica, febre del cacareig, febre demoníaca, calfreds diabòlics, febre de la porqueria, lepra, foc mental, dolor roig, tremolors o perdició llefiscosa (la malaltia la tries tu quan llances el conjur i s'aplica a totes les criatures que fallin la salvació). La malaltia es contrau immediatament (el període d'incubació no s'aplica) i és un efecte instantani. Fes servir la freqüència indicada de la malaltia per determinar els efectes posteriors, però la CD de salvació de la malaltia augmenta en +2.</p>",
+    "<p>A diferència d'un núvol de boira, la <i>tempesta de plaga</i> s'allunya de tu a 10 peus per assalt, rodolant per la superfície del terra.</p>",
+    "<p>Calcula l'escampament nou del núvol cada assalt a partir del seu nou punt d'origen, que és 10 peus més lluny del punt d'origen on vas llançar el conjur. Com que els vapors són més pesants que l'aire, s'enfonsen fins al nivell més baix del terreny, i fins i tot s'escolen per les obertures de caus o de sots. El núvol no pot penetrar en els líquids, ni es pot llançar sota l'aigua.</p>"
+  ]
+}

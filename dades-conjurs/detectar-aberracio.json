@@ -1,0 +1,30 @@
+{
+  "s": "detectar-aberracio",
+  "n": "Detectar aberració",
+  "e": "Detect Aberration",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 10 minuts/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>detectar animals o plantes</i>, excepte que detecta criatures del tipus aberració.</p>"
+  ]
+}

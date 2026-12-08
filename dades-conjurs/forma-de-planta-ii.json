@@ -1,0 +1,31 @@
+{
+  "s": "forma-de-planta-ii",
+  "n": "Forma de planta II",
+  "e": "Plant Shape II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "forma-de-planta-i",
+  "bn": "Forma de planta I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de planta I</i>, excepte que també et permet adoptar la forma d'una criatura de tipus planta de mida Gran. Si la criatura és immune o resistent a algun element, obtens resistència a l'energia 20 contra aquests elements. Si la criatura és vulnerable a un element, obtens aquesta vulnerabilitat.</p>"
+  ]
+}

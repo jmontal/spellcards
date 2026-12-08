@@ -1,0 +1,32 @@
+{
+  "s": "ull-d-aguila",
+  "n": "Ull d'àguila",
+  "e": "Eagle Eye",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "sensor màgic"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Ull d'àguila</i> crea un sensor màgic directament sobre teu. El sensor pot aparèixer a qualsevol lloc per sobre teu, fins a una alçada màxima igual a l'abast del conjur. Pots veure des d'aquest punt de vista com si hi fossis realment, i pots girar el teu punt de vista 360 graus.</p>",
+    "<p>Perceps amb els teus sentits visuals normals. Un llançador que faci servir <i>ull d'àguila</i> pot veure fàcilment a una distància considerable. El conjur no penetra cap superfície sòlida, tot i que no queda afectat pel fullatge i coses semblants.</p>"
+  ]
+}

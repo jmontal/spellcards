@@ -1,0 +1,38 @@
+{
+  "s": "projeccio-astral",
+  "n": "Projecció astral",
+  "e": "Astral Projection",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "30 minuts",
+    "components": "V, S, M (un jacint de 1.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "tu més una criatura voluntària addicional tocada per cada dos nivells de llançador"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "travel 9",
+    "Bloodline": "dreamspun 9",
+    "Mystery": "ancestor 9"
+  },
+  "desc": [
+    "<p>En alliberar el teu esperit del cos físic, aquest conjur et permet projectar un cos astral cap a un altre pla ben diferent. Pots endur-te les formes astrals d'altres criatures voluntàries, sempre que aquests subjectes estiguin units en un cercle amb tu en el moment de llançar el conjur. Aquests companys de viatge depenen de tu i t'han d'acompanyar en tot moment. Si et passa alguna cosa durant el viatge, els teus companys queden encallats allà on els hagis deixat.</p>",
+    "<p>Projectes el teu jo astral al Pla Astral i deixes el teu cos físic al Pla Material en un estat d'animació suspesa. El conjur projecta al Pla Astral una còpia astral de tu i de tot el que portes posat o a sobre. Com que el Pla Astral toca altres plans, pots viatjar astralment a qualsevol d'aquests altres plans al teu gust. Per entrar en un, abandones el Pla Astral i formes un nou cos físic (i equip) al pla d'existència que hagis triat d'entrar.</p>",
+    "<p>Mentre ets al Pla Astral, el teu cos astral està connectat en tot moment al teu cos físic per un cordó de plata incorpori. Si el cordó es trenca, mors, tant astralment com físicament. Per sort, molt poques coses poden destruir un cordó de plata. Quan es forma un segon cos en un pla diferent, el cordó de plata continua unit de manera invisible al nou cos. Si el segon cos o la forma astral són morts, el cordó simplement torna al teu cos, que reposa al Pla Material, i el reviu del seu estat d'animació suspesa. Això, però, és un tràngol traumàtic, i guanyes dos nivells negatius permanents si el teu segon cos o la teva forma astral són morts. Tot i que les projeccions astrals poden funcionar al Pla Astral, les seves accions només afecten criatures que existeixen al Pla Astral; s'ha de materialitzar un cos físic en els altres plans.</p>",
+    "<p>Tu i els teus companys podeu viatjar pel Pla Astral indefinidament. Els vostres cossos simplement esperen enrere en un estat d'animació suspesa fins que decidiu tornar-hi els vostres esperits. El conjur dura fins que desitgis acabar-lo o fins que sigui interromput per algun mitjà extern, com ara un <i>dissipar màgia</i> llançat sobre el cos físic o sobre la forma astral, el trencament del cordó de plata o la destrucció del teu cos al Pla Material (cosa que et mata).</p>",
+    "<p>Quan aquest conjur s'acaba, el teu cos astral i tot el seu equip desapareixen.</p>"
+  ]
+}

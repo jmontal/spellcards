@@ -1,0 +1,38 @@
+{
+  "s": "mantell-mari",
+  "n": "Mantell marí",
+  "e": "Seamantle",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 8,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una tassa d'aigua)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "aquatic 8",
+    "Elemental School": "water 8",
+    "Mystery": "waves 8"
+  },
+  "desc": [
+    "<p>T'embolcalles dins d'una columna bullent d'aigua elemental pura de fins a 30 peus d'alçada que omple el teu espai. Guanyes una velocitat de natació igual a la teva velocitat terrestre i pots veure, sentir i respirar amb normalitat dins del <i>mantell marí</i>, però els atacs contra tu es tracten com si estiguessis sota la superfície de l'aigua. Guanyes cobertura millorada (bonificador de cobertura de +8 a la CA, bonificador de +4 a les tirades de salvació de Reflexos) contra els enemics que no tinguin efectes de llibertat de moviment. La cobertura que et dona el <i>mantell marí</i> no et permet fer proves de Sigil ni evita els atacs d'oportunitat. Els atacs màgics contra tu no queden afectats tret que requereixin tirades d'atac o indiquin que no funcionen sota l'aigua (com <i>núvol mortal</i>).</p>",
+    "<p>El <i>mantell marí</i> bloqueja la línia d'efecte de qualsevol conjur de foc o efecte de foc sobrenatural, però els enemics poden intentar fer servir conjurs de foc dins del <i>mantell marí</i>; això requereix una prova de nivell de llançador (CD 20 + nivell del conjur) i, si té èxit, el conjur de foc es converteix en una bombolla de vapor continguda dins del <i>mantell marí</i> en lloc del seu efecte habitual.</p>",
+    "<p>El <i>mantell marí</i> et permet fer un atac de cop formant un pseudòpode d'aigua, que causa un dany adequat per a la teva mida. Aquest atac de cop té un abast de 30 peus. A més, com a acció estàndard, pots intentar apagar focs amb el contacte.</p>",
+    "<p>Apagues automàticament fins a un cub de 10 peus de foc normal. Contra efectes de foc màgics, el teu contacte actua com a <i>dissipar màgia</i>; això també s'aplica a qualsevol efecte de foc no instantani que entri en contacte amb tu (com <i>fulla de flames</i>, <i>esfera flamejant</i> o <i>núvol incendiari</i>). Fins i tot si no aconsegueixes apagar un foc, aquest no et fa mal. Una arma <i>flamígera</i> o <i>explosió flamejant</i> que et colpegi té el seu poder suprimit durant 1d4 assalts si qui la maneja falla una tirada de salvació de Fortalesa.</p>"
+  ]
+}

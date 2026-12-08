@@ -1,0 +1,28 @@
+{
+  "s": "forat-que-fa-ensopegar",
+  "n": "Forat que fa ensopegar",
+  "e": "Stumble Gap",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una pala en miniatura valorada en 10 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell",
+    "tirada": "Reflexos parcial",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un forat extradimensional poc fons, de la mida exacta per fer ensopegar qualsevol que hi trepitgi. Aquest forat ocupa un únic quadre de 5 peus amb una fondària de sis polzades. Qualsevol criatura que ocupi el quadre quan crees el forat per primera vegada, o que més endavant trepitgi el quadre on hi ha el forat, ha de fer una tirada de salvació de Reflexos per no caure a terra en un quadre adjacent i rebre 1d6 punts de dany. Una criatura que superi la tirada de salvació encara ensopega lleugerament i pateix un penalitzador de -1 a totes les tirades i proves durant 1 assalt. El conjur no té cap efecte sobre les criatures adjacents al quadre que conté el forat.</p>"
+  ]
+}

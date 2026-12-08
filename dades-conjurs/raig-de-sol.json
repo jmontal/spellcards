@@ -1,0 +1,38 @@
+{
+  "s": "raig-de-sol",
+  "n": "Raig de sol",
+  "e": "Sunbeam",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 7,
+    "shaman": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "línia des de la teva mà"
+    ],
+    "durada": "1 assalt/nivell o fins que s'esgotin tots els raigs*",
+    "tirada": "Reflexos anul·la i Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "sun 7",
+    "Subdomain": "stars 7",
+    "Mystery": "solar 7"
+  },
+  "desc": [
+    "<p>Mentre duri aquest conjur, pots fer servir una acció estàndard per evocar a cada assalt un raig enlluernador de llum intensa. Pots emetre un raig per cada tres nivells de llançador (màxim sis raigs al nivell 18). El conjur s'acaba quan s'acaba la durada o s'esgota la teva assignació de raigs.</p>",
+    "<p>Cada criatura dins del raig queda cega (permanentment*) i rep 4d6 punts de dany. Qualsevol criatura a la qual la llum solar és nociva o antinatural rep el doble de dany. Una tirada de salvació de Reflexos superada anul·la la ceguesa i redueix el dany a la meitat.</p>",
+    "<p>Un mort viu atrapat dins del raig rep 1d6 punts de dany per nivell de llançador (màxim 20d6), o la meitat del dany si supera una tirada de salvació de Reflexos. A més, el raig destrueix qualsevol mort viu específicament danyat per la llum brillant si falla la tirada de salvació.</p>",
+    "<p>La llum ultraviolada generada pel conjur causa dany als fongs, les floridures, els llims i les bavoses com si fossin morts vivents.</p>"
+  ]
+}

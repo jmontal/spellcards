@@ -1,0 +1,45 @@
+{
+  "s": "captivar",
+  "n": "Captivar",
+  "e": "Enthrall",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "witch": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "qualsevol nombre de criatures"
+    ],
+    "durada": "1 hora o menys",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "nobility 2",
+    "Subdomain": "love 2, revolution 2"
+  },
+  "desc": [
+    "<p>Si tens l'atenció d'un grup de criatures, pots fer servir aquest conjur per mantenir-les captivades. Per llançar el conjur, has de parlar o cantar sense interrupció durant 1 assalt complet. A partir d'aleshores, els afectats et presten tota la seva atenció, ignorant l'entorn. Es considera que tenen una actitud d'amistosa mentre són sota l'efecte del conjur. Qualsevol criatura potencialment afectada d'una raça o religió poc amistosa amb la teva obté un bonificador de +4 a la tirada de salvació.</p>",
+    "<p>Un objectiu amb 4 o més DC o amb una puntuació de Saviesa de 16 o més continua sent conscient del seu entorn i té una actitud d'indiferent. Obté una nova tirada de salvació si presencia accions a les quals s'oposa.</p>",
+    "<p>L'efecte dura mentre parles o cantes, fins a un màxim d'1 hora. Els qui queden captivats per les teves paraules no fan cap acció mentre parles o cantes ni durant 1d3 assalts després, mentre discuteixen el tema o l'actuació. Els qui entren a l'àrea durant l'actuació també han de superar una salvació o queden captivats. El discurs s'acaba (però el retard de 1d3 assalts continua aplicant-se) si perds la concentració o fas qualsevol cosa que no sigui parlar o cantar.</p>",
+    "<p>Si els qui no estan captivats tenen actituds poc amistoses o hostils cap a tu, poden fer col·lectivament una prova de Carisma per intentar acabar el conjur amb burles i interrupcions. Per a aquesta prova, fes servir el bonificador de Carisma de la criatura amb el Carisma més alt del grup; els altres poden fer proves de Carisma per ajudar. Les interrupcions acaben el conjur si el resultat d'aquesta prova supera el resultat de la teva prova de Carisma. Només es permet un repte d'aquesta mena per cada ús del conjur.</p>",
+    "<p>Si algun membre del públic és atacat o objecte d'algun altre acte obertament hostil, el conjur s'acaba i els membres que abans estaven captivats esdevenen immediatament poc amistosos envers tu. Cada criatura amb 4 o més DC o amb una puntuació de Saviesa de 16 o més esdevé hostil.</p>"
+  ]
+}

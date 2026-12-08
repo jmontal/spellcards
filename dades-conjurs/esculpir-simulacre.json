@@ -1,0 +1,28 @@
+{
+  "s": "esculpir-simulacre",
+  "n": "Esculpir simulacre",
+  "e": "Sculpt Simulacrum",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "simulacre tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees canvis cosmètics en un simulacre, semblants als de <i>disfressar-se</i>, excepte que els canvis són físics i no il·lusoris. Això no canvia cap de les habilitats del simulacre.</p>"
+  ]
+}

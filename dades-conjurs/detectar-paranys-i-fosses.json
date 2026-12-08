@@ -1,0 +1,36 @@
+{
+  "s": "detectar-paranys-i-fosses",
+  "n": "Detectar paranys i fosses",
+  "e": "Detect Snares and Pits",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots detectar fosses simples, trampes d'ensorrament i paranys, així com trampes mecàniques construïdes amb materials naturals. El conjur no detecta trampes complexes, incloses les trampes de trapa.</p>",
+    "<p><i>Detectar paranys i fosses</i> sí que detecta certs perills naturals: les sorres movedisses (un parany), un avenc (una fossa) o les parets inestables de roca natural (una trampa d'ensorrament). No revela altres condicions potencialment perilloses. El conjur no detecta trampes màgiques (excepte les que funcionen per fossa, ensorrament o parany; vegeu el conjur <i>parany</i>), ni les mecànicament complexes, ni les que han estat desactivades o fetes inofensives.</p>",
+    "<p>La quantitat d'informació que obtens depèn del temps que estudiïs una àrea concreta.</p>",
+    "<p><i>1r assalt</i>: presència o absència de perills.</p>",
+    "<p><i>2n assalt</i>: nombre de perills i ubicació de cadascun. Si un perill és fora de la teva línia de visió, en discerneixes la direcció però no la ubicació exacta.</p>",
+    "<p><i>Cada assalt addicional</i>: el tipus general i l'activador d'un perill concret que examines de prop.</p>",
+    "<p>A cada assalt pots girar-te per examinar una àrea nova. El conjur pot travessar barreres, però el bloquegen 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra.</p>"
+  ]
+}

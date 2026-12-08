@@ -1,0 +1,39 @@
+{
+  "s": "parlar-amb-els-morts",
+  "n": "Parlar amb els morts",
+  "e": "Speak with Dead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "shaman": 3,
+    "spiritualist": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "10 peus",
+    "objectiu": [
+      "Objectiu",
+      "una criatura morta"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "knowledge 3, repose 3"
+  },
+  "desc": [
+    "<p>Atorgues l'aparença de vida a un cadàver, permetent-li respondre preguntes. Pots fer una pregunta per cada dos nivells de llançador. El coneixement del cadàver es limita al que sabia en vida, incloent-hi els idiomes que parlava. Les respostes són breus, enigmàtiques o repetitives, sobretot si la criatura s'hauria oposat a tu en vida.</p>",
+    "<p>Si l'alineament de la criatura morta era diferent del teu, el cadàver té dret a una tirada de salvació de Voluntat per resistir el conjur com si fos viu. Si la supera, el cadàver pot negar-se a respondre les teves preguntes o intentar enganyar-te, fent servir Enganyar. L'ànima només pot parlar del que sabia en vida. No pot respondre cap pregunta relacionada amb fets ocorreguts després de la seva mort.</p>",
+    "<p>Si el cadàver ha estat subjecte de <i>parlar amb els morts</i> durant l'última setmana, el nou conjur falla. Pots llançar aquest conjur sobre un cadàver que porti mort qualsevol quantitat de temps, però el cos ha d'estar majoritàriament intacte per poder respondre. Un cadàver danyat pot donar respostes parcials o parcialment correctes, però com a mínim ha de tenir boca per poder parlar. Aquest conjur no afecta un cadàver que s'hagi convertit en un mort viu.</p>"
+  ]
+}

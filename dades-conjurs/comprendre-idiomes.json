@@ -1,0 +1,40 @@
+{
+  "s": "comprendre-idiomes",
+  "n": "Comprendre idiomes",
+  "e": "Comprehend Languages",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "witch": 1,
+    "sorcerer/wizard": 1,
+    "cleric/oracle": 1,
+    "spiritualist": 1,
+    "inquisitor": 1,
+    "bard": 1,
+    "shaman": 1,
+    "investigator": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un polsim de sutge i sal)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots entendre les paraules parlades de les criatures o llegir missatges escrits que d'una altra manera serien incomprensibles. La capacitat de llegir no comporta necessàriament comprendre el contingut, només el seu significat literal. El conjur et permet entendre o llegir un idioma desconegut, no parlar-lo ni escriure'l.</p>",
+    "<p>El material escrit es pot llegir a un ritme d'una pàgina (250 paraules) per minut. L'escriptura màgica no es pot llegir, tot i que el conjur revela que és màgica. Aquest conjur pot ser frustrat per certes màgies de protecció (com els conjurs <i>pàgina secreta</i> i <i>escriptura il·lusòria</i>). No desxifra codis ni revela missatges amagats en un text que, per la resta, és normal.</p>",
+    "<p><i>Comprendre idiomes</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

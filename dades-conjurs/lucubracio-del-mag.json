@@ -1,0 +1,31 @@
+{
+  "s": "lucubracio-del-mag",
+  "n": "Lucubració del mag",
+  "e": "Mage’s Lucubration",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "void 6"
+  },
+  "desc": [
+    "<p>Prepares a l'instant qualsevol conjur de 5è nivell o inferior que hagis fet servir durant les últimes 24 hores. El conjur s'ha d'haver llançat de debò durant aquest període. El conjur triat queda emmagatzemat a la teva ment com si s'hagués preparat de la manera habitual.</p>",
+    "<p>Si el conjur recuperat requereix components materials, els has d'aportar. El conjur recuperat no es pot fer servir fins que els components materials estiguin disponibles.</p>"
+  ]
+}

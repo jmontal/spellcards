@@ -1,0 +1,31 @@
+{
+  "s": "enredament-d-espines",
+  "n": "Enredament d'espines",
+  "e": "Thorny Entanglement",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "shaman": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "Reflexos parcial (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>enredar</i>, tret que les plantes també fan créixer espines i les poden llançar fins a 15 peus. Qualsevol criatura que es mogui a 15 peus o menys de l'àrea del conjur és atacada una vegada en el seu torn per les plantes animades. Les plantes fan servir el teu nivell de llançador com a bonificador base d'atac i afegeixen el modificador de la teva característica de llançament (Intel·ligència per a les bruixes; Saviesa per als druides, els exploradors i els xamans) a la tirada d'atac. Una ràfega d'espines compta com una arma llancívola i causa 2d6 punts de dany perforant si encerta. Una criatura que entra a l'àrea del conjur o hi acaba el seu torn pateix automàticament 2d6 punts de dany perforant.</p>"
+  ]
+}

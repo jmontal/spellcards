@@ -1,0 +1,36 @@
+{
+  "s": "crear-semipla-major",
+  "n": "Crear semiplà major",
+  "e": "Create Demiplane, Greater",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "witch": 9,
+    "sorcerer/wizard": 9,
+    "cleric/oracle": 9
+  },
+  "c": {
+    "temps": "6 hores",
+    "components": "V, S, F (una vareta metàl·lica bifurcada valorada en almenys 500 mo)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "semiplà extradimensional, fins a 20 cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "1 dia/nivell o instantània (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crear semiplà</i>, excepte que l'àrea és més gran i pots afegir més trets al pla. Pots fer servir aquest conjur per ampliar un semiplà que hagis creat amb <i>crear semiplà menor</i> o <i>crear semiplà</i> (no cal que creïs un pla totalment nou amb aquest conjur), i en aquest cas té una durada d'1 dia/nivell. Alternativament, quan es llança dins del teu semiplà, a cada llançament del conjur hi pots afegir (o treure'n) un dels trets següents (o qualsevol dels trets descrits a <i>crear semiplà</i>), i en aquest cas té una durada instantània.</p>",
+    "<p><i>Energia</i>: el teu pla guanya el tret d'energia (menor) de predomini negatiu o de predomini positiu (vegeu Trets elementals i d'energia). Un pla no pot tenir alhora els trets d'energia de predomini negatiu i de predomini positiu.</p>",
+    "<p><i>Màgia</i>: el teu pla guanya el tret planar de màgia morta, màgia potenciada, màgia obstaculitzada o màgia salvatge (vegeu Trets de màgia, <i>GameMastery Guide</i> 187). Si has triat màgia morta, quedes atrapat dins del teu pla tret que tingui un portal planar permanent (com el tret de portal, més avall). Si has triat màgia potenciada o obstaculitzada, tria un tipus de màgia que serà potenciada o obstaculitzada, com ara «els efectes amb el descriptor de foc o que manipulen el foc» o «els conjurs de mort i els conjurs dels dominis de la Mort o del Repòs». Un pla no pot ser potenciat i obstaculitzat per als mateixos tipus de conjurs.</p>",
+    "<p><i>Morfisme</i>: pots fer servir <i>moure terra</i> a voluntat dins del teu semiplà amb una desena part del temps de llançament normal del conjur, i pots remodelar les plantes normals de la mateixa manera (per exemple, torçant arbres per fer una tanca o formes humanoides). Fins i tot pots afectar formacions rocoses amb aquesta capacitat, tot i que el temps de llançament és només la meitat del normal.</p>",
+    "<p><i>Portal</i>: el teu semiplà guanya un <i>portal</i> permanent cap a un lloc d'un altre pla, que només es pot fer servir per al viatge planar. Aquest lloc t'ha de ser molt familiar. Aquest <i>portal</i> sempre és obert i es pot fer servir des dels dos costats, però el pots protegir amb mitjans normals (com construir-hi una porta al voltant).</p>",
+    "<p><i>Temps</i>: per defecte, el temps passa a un ritme normal al teu semiplà. Triant aquest tret, pots fer que el teu pla tingui el tret de temps erràtic, de temps fluent (la meitat o el doble del temps normal) o d'atemporalitat (vegeu Temps).</p>",
+    "<p>Pots fer aquest conjur permanent amb el conjur <i>permanència</i>, a un cost de 22.500 mo. Si has llançat <i>crear semiplà major</i> diverses vegades per ampliar el semiplà, l'àrea de cada llançament requereix el seu propi conjur de <i>permanència</i>.</p>"
+  ]
+}

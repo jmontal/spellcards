@@ -1,0 +1,37 @@
+{
+  "s": "endevinacio",
+  "n": "Endevinació",
+  "e": "Divination",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (encens i una ofrena adequada per valor de 25 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "knowledge 4",
+    "Bloodline": "dreamspun 4"
+  },
+  "desc": [
+    "<p>Semblant a <i>auguri</i> però més potent, un conjur d'<i>endevinació</i> et pot donar un consell útil en resposta a una pregunta sobre un objectiu, esdeveniment o activitat concrets que s'ha de produir en el termini d'1 setmana. El consell que dona el conjur pot ser tan simple com una frase breu, o pot prendre la forma d'una rima críptica o d'un averany. Si el teu grup no actua segons la informació, les condicions poden canviar de manera que la informació deixi de ser útil. La probabilitat base d'una <i>endevinació</i> correcta és del 70% + 1% per nivell de llançador, fins a un màxim del 90%. Si la tirada de dau falla, saps que el conjur ha fallat, tret que actuï una màgia específica que doni informació falsa.</p>",
+    "<p>Igual que amb <i>auguri</i>, diverses <i>endevinacions</i> sobre el mateix tema fetes pel mateix llançador fan servir el mateix resultat de dau que el primer conjur d'<i>endevinació</i> i donen la mateixa resposta cada vegada.</p>"
+  ]
+}

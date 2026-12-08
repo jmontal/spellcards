@@ -1,0 +1,36 @@
+{
+  "s": "patro-d-arc-de-sant-marti",
+  "n": "Patró d'arc de Sant Martí",
+  "e": "Rainbow Pattern",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V (només bard), S, M (un tros de fòsfor), F (un prisma de cristall); vegeu el text",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "llums de colors amb una expansió de 20 peus de radi"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "heavens 4"
+  },
+  "desc": [
+    "<p>Un patró lluminós amb els colors de l'arc de Sant Martí, que s'entrellacen, fascina els qui hi són a dins. El <i>patró d'arc de Sant Martí</i> fascina un màxim de 24 DC de criatures. Les criatures amb menys DC són afectades primer. Entre criatures amb els mateixos DC, les més properes al punt d'origen del conjur són afectades primer. Una criatura afectada que falla les tirades de salvació queda fascinada pel patró.</p>",
+    "<p>Amb un gest senzill (una acció gratuïta), pots fer que el <i>patró d'arc de Sant Martí</i> es mogui fins a 30 peus per assalt (movent-ne el punt d'origen efectiu). Totes les criatures fascinades segueixen l'arc de llum en moviment, intentant romandre dins de l'efecte. Les criatures fascinades que són retingudes i apartades del patró continuen intentant seguir-lo. Si el patró condueix els seus subjectes cap a una zona perillosa, cada criatura fascinada fa una segona tirada de salvació. Si la vista de les llums queda completament bloquejada, les criatures que no les poden veure ja no són afectades.</p>",
+    "<p>El conjur no afecta criatures sense vista.</p>"
+  ]
+}

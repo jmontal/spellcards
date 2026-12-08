@@ -1,0 +1,31 @@
+{
+  "s": "marques-de-prohibicio",
+  "n": "Marques de prohibició",
+  "e": "Marks of Forbiddance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "un enemic i un aliat"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Marques de prohibició</i> marca màgicament dues criatures, impedint que cometin violència l'una contra l'altra. Quan llances aquest conjur tria un enemic i un aliat dins de l'abast. Tots dos objectius queden marcats amb el segell de la prohibició. Fins al final de la durada del conjur, perquè els dos objectius s'ataquin l'un a l'altre, fins i tot amb un conjur dirigit, cada atacant ha de fer una tirada de salvació de Voluntat. Si la supera, aquell objectiu pot atacar l'altre amb normalitat.</p>",
+    "<p>Si falla la salvació, l'objectiu no pot dur a terme l'atac i l'acció es perd. Aquest conjur no impedeix que els objectius s'ataquin l'un a l'altre amb conjurs o habilitats d'àrea d'efecte.</p>"
+  ]
+}

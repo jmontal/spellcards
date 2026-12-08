@@ -1,0 +1,40 @@
+{
+  "s": "nuvol-mortal",
+  "n": "Núvol mortal",
+  "e": "Cloudkill",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un núvol que s'escampa en un radi de 20 peus, de 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa parcial; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "venom 6",
+    "Elemental School": "water 5"
+  },
+  "desc": [
+    "<p>Aquest conjur genera un banc de boira, semblant a un <i>núvol de boira</i>, excepte que els seus vapors són verd groguenc i verinosos. Aquests vapors maten automàticament qualsevol criatura viva de 3 o menys DC (sense tirada de salvació). Una criatura viva de 4 a 6 DC mor tret que superi una tirada de Fortalesa (en aquest cas pateix 1d4 punts de dany de Constitució en el teu torn cada assalt mentre és dins del núvol).</p>",
+    "<p>Una criatura viva de 6 o més DC pateix 1d4 punts de dany de Constitució en el teu torn cada assalt mentre és dins del núvol (una tirada de Fortalesa reeixida redueix aquest dany a la meitat). Aguantar la respiració no serveix de res, però les criatures immunes al verí no queden afectades pel conjur.</p>",
+    "<p>A diferència d'un <i>núvol de boira</i>, el <i>núvol mortal</i> s'allunya de tu a 10 peus per assalt, rodolant per la superfície del terra.</p>",
+    "<p>Calcula l'expansió nova del núvol cada assalt a partir del seu nou punt d'origen, que és 10 peus més lluny del punt d'origen on vas llançar el conjur.</p>",
+    "<p>Com que els vapors són més pesats que l'aire, s'enfonsen fins al nivell més baix del terreny, i fins i tot s'aboquen per les obertures de caus o sots. No pot penetrar els líquids, ni es pot llançar sota l'aigua.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "imatge-menor",
+  "n": "Imatge menor",
+  "e": "Minor Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "imagination 2"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge silenciosa</i>, excepte que <i>imatge menor</i> inclou alguns sons menors però no parla comprensible.</p>"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "s": "trobar-el-cami",
+  "n": "Trobar el camí",
+  "e": "Find the Path",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 6,
+    "druid": 6,
+    "inquisitor": 6,
+    "shaman": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "hunter": 6,
+    "skald": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "3 assalts",
+    "components": "V, S, F (un joc de fitxes d'endevinació)",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu o la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap o Voluntat anul·la (inofensiu)",
+    "resistencia": "no o sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "knowledge 6, travel 6"
+  },
+  "desc": [
+    "<p>El receptor d'aquest conjur pot trobar la ruta física més curta i directa cap a una destinació destacada especificada, com una ciutat, una fortalesa, un llac o una masmorra. El lloc pot ser a l'aire lliure o sota terra, sempre que sigui destacat. Per exemple, la cabana d'un caçador no és prou destacada, però un campament de llenyataires sí. <i>Trobar el camí</i> funciona respecte a llocs, no pas a objectes o criatures d'un lloc. La ubicació ha de ser al mateix pla que el subjecte en el moment del llançament.</p>",
+    "<p>El conjur permet que el subjecte percebi la direcció correcta que el portarà finalment a la seva destinació, indicant en els moments adequats la ruta exacta que ha de seguir o les accions físiques que ha de fer. Per exemple, el conjur permet que el subjecte percebi quin corredor de la cova ha de prendre quan se li presenta una elecció<i>.</i> El conjur s'acaba quan s'arriba a la destinació o quan expira la durada, el que passi primer.</p>",
+    "<p><i>Trobar el camí</i> es pot fer servir per treure el subjecte i els seus companys de l'efecte d'un conjur de <i>laberint</i> en un sol assalt, especificant la destinació com «fora del laberint». Aquesta endevinació està lligada al receptor, no pas als seus companys, i el seu efecte no preveu ni té en compte les accions de criatures (incloent-hi guardians) que puguin actuar per oposar-se al llançador mentre segueix el camí revelat per aquest conjur.</p>"
+  ]
+}

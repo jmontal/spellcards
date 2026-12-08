@@ -1,0 +1,30 @@
+{
+  "s": "assignacio-alquimica",
+  "n": "Assignació alquímica",
+  "e": "Alchemical Allocation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest extracte fa que una aura pàl·lida emani de la teva boca.</p>",
+    "<p>Si consumeixes una poció o un elixir durant l'assalt següent a aquell en què has consumit aquest extracte, pots escopir-lo de nou dins del seu recipient com a acció gratuïta. Obtens tots els beneficis de la poció o l'elixir, però no es consumeix. Només pots obtenir els beneficis d'una poció o un elixir d'aquesta manera per cada ús d'aquest extracte.</p>"
+  ]
+}

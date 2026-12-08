@@ -1,0 +1,35 @@
+{
+  "s": "invocar-monstre-v",
+  "n": "Invocar monstre V",
+  "e": "Summon Monster V",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "summoner": 4,
+    "witch": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 5è nivell, 1d3 criatures del mateix tipus de la llista de 4t nivell o 1d4+1 criatures del mateix tipus d'una llista de nivell inferior.</p>"
+  ]
+}

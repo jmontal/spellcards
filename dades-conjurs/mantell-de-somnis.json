@@ -1,0 +1,37 @@
+{
+  "s": "mantell-de-somnis",
+  "n": "Mantell de somnis",
+  "e": "Cloak of Dreams",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "shaman": 7,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (un pètal de rosa i una gota de perfum)",
+    "abast": "5 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 5 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "nightmare 6, whimsy 6"
+  },
+  "desc": [
+    "<p>T'envolta un aroma soporífer que fa que les criatures vives que comencin el seu torn o acabin el seu moviment a 5 peus o menys de tu s'adormin durant 1 minut. Les criatures han de fer una salvació cada cop que comencin el seu torn o acabin el seu moviment dins del <i>mantell de somnis</i>, encara que ja haguessin superat abans la salvació contra l'efecte. Les criatures adormides són indefenses però es poden despertar amb una acció estàndard o després de ser ferides.</p>",
+    "<p>Les criatures amb la qualitat especial olfacte tenen un penalitzador de -4 a les seves tirades de salvació.</p>"
+  ]
+}

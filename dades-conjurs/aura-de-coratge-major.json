@@ -1,0 +1,30 @@
+{
+  "s": "aura-de-coratge-major",
+  "n": "Aura de coratge major",
+  "e": "Aura of Greater Courage",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "emoció"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi centrada en tu"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur reforces la teva aura de coratge de paladí. Fins que s'acabi la durada, tots els aliats dins d'aquesta aura són immunes a la <i>por</i> (màgica o d'una altra mena). Si no tens l'aptitud de classe aura de coratge, <i>aura de coratge major</i> no té cap efecte.</p>"
+  ]
+}

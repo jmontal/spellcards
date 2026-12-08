@@ -1,0 +1,31 @@
+{
+  "s": "escut-contra-projectils",
+  "n": "Escut contra projectils",
+  "e": "Bullet Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bala)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>La criatura protegida guanya un bonificador de desviació de +4 a la CA contra els atacs amb armes de foc i els atacs a distància, amb un +1 addicional al bonificador per cada cinc nivells de llançador que tinguis (fins a un màxim de +8 al nivell 20). Encara que el conjur s'anomena <i>escut contra projectils</i>, també atorga aquesta protecció contra els atacs fets amb armes de foc amb la qualitat d'arma de dispersió.</p>"
+  ]
+}

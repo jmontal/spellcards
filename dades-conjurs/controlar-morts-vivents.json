@@ -1,0 +1,32 @@
+{
+  "s": "controlar-morts-vivents",
+  "n": "Controlar morts vivents",
+  "e": "Control Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros d'os i un tros de carn crua)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a 2 DC/nivell de criatures mortes vivents, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ghoul 7",
+    "Mystery": "bones 7"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet controlar criatures mortes vivents durant un breu període de temps. Els dones ordres de viva veu i et comprenen, sigui quin sigui l'idioma que parlis. Fins i tot si la comunicació vocal és impossible, els morts vivents controlats no t'ataquen. Quan s'acaba el conjur, els subjectes tornen al seu comportament normal.</p>",
+    "<p>Les criatures mortes vivents intel·ligents recorden que les vas controlar, i poden buscar venjança quan els efectes del conjur s'acaben.</p>"
+  ]
+}

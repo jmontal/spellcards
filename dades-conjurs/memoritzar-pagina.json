@@ -1,0 +1,35 @@
+{
+  "s": "memoritzar-pagina",
+  "n": "Memoritzar pàgina",
+  "e": "Memorize Page",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "witch": 1,
+    "sorcerer/wizard": 1,
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, F (la pàgina que s'ha de memoritzar)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu obté un record perfecte de la pàgina que has fet servir com a component focus. L'objectiu pot visualitzar aquesta pàgina tan fàcilment com si la tingués davant, incloent-hi els detalls minúsculs que es veuen en observar-la de prop a ull nu. El record de la pàgina inclou el text i les imatges, com ara un dibuix o un mapa. Algú que no conegui l'idioma de la pàgina (o fins i tot una persona analfabeta) podria transmetre el que hi ha escrit simplement copiant la forma de les lletres perquè una altra persona les pugui llegir.</p>",
+    "<p>El nombre màxim de pàgines que un objectiu concret pot memoritzar amb llançaments repetits d'aquest conjur és igual al modificador d'Intel·ligència de l'objectiu (mínim 1); qualsevol intent més enllà d'aquest límit no té cap efecte, tot i que el record d'una pàgina es podria esborrar (amb <i>modificar memòria</i> o un efecte semblant) per fer lloc, en la pràctica, a una altra.</p>",
+    "<p>Una criatura que memoritzi escriptura màgica (com un pergamí o una pàgina d'un llibre de conjurs) no pot manllevar, duplicar ni retenir res de la màgia de l'escriptura. Tanmateix, això permetria a un mag copiar un conjur al seu llibre de conjurs per poder preparar el conjur des del llibre (suposant que el conjur ocupi una sola pàgina d'un llibre de conjurs).</p>"
+  ]
+}

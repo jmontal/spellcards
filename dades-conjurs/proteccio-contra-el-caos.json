@@ -1,0 +1,44 @@
+{
+  "s": "proteccio-contra-el-caos",
+  "n": "Protecció contra el caos",
+  "e": "Protection from Chaos",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "law 1",
+    "Subdomain": "purity 1"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>protecció contra el mal</i>, excepte que els bonificadors de desviació i de resistència s'apliquen als atacs fets per criatures caòtiques. L'objectiu rep una nova tirada de salvació contra el control per part de criatures caòtiques, i les criatures invocades caòtiques no poden tocar l'objectiu.</p>",
+    "<h4>Protecció contra el caos, comunal</h4>",
+    "<p><b>Nivell</b> clergue/oracle 2, inquisidor 2, paladí 2, fetiller/mag 2, convocador/convocador desencadenat 2<br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>protecció contra el caos</i>, excepte que reparteixes la durada en intervals d'1 minut entre les criatures tocades.</p>"
+  ]
+}

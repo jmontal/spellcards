@@ -1,0 +1,33 @@
+{
+  "s": "tret-de-setge-d-energia",
+  "n": "Tret de setge d'energia",
+  "e": "Energy Siege Shot",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "variable"
+  ],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una bola de quitrà)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un enginy de setge Gran"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur transforma qualsevol munició disparada per l'enginy de setge a distància objectiu en munició feta d'energia pura. En llançar el conjur, el llançador tria un dels tipus d'energia següents: àcid, fred, electricitat, foc, sònic o força. La munició de l'enginy de setge causa ara aquest tipus de dany d'energia en impactar, però la quantitat de dany que causa la munició no canvia, ni tampoc cap dels altres efectes de la munició. A diferència d'altres formes de dany d'energia, aquest dany d'energia causa dany complet als objectes.</p>",
+    "<p>Segons el tipus d'energia que el llançador hagi triat en llançar el conjur, la munició també guanya un dels efectes següents.</p>",
+    "<ul>\n<li><b>Àcid</b>: la munició causa la meitat del seu dany en forma d'esquitx a totes les criatures i objectes que ningú no porta a 15 peus o menys de l'objectiu colpejat per l'enginy de setge. Les criatures poden reduir a la meitat el dany d'esquitx amb una tirada de salvació de Reflexos. La CD de l'esquitx és la mateixa que la CD del conjur.</li>\n<li><b>Fred</b>: la munició crea una lluïssor de gel en una explosió de 20 peus de radi al voltant de l'objectiu de l'atac de l'enginy de setge. Aquesta lluïssor dura 1d6 assalts. Les criatures dins de la lluïssor de gel queden enredades. Qualsevol criatura que sigui dins de l'àrea de la lluïssor de gel al començament del seu torn rep 2d6 punts de dany de fred.</li>\n<li><b>Electricitat</b>: les criatures colpejades per l'atac de l'enginy de setge o a 15 peus o menys de l'atac queden trontollades durant 1 assalt.</li>\n<li><b>Foc</b>: les criatures i els objectes de fusta a 15 peus o menys de l'atac poden calar-se foc.</li>\n<li><b>Sònic</b>: les criatures colpejades per l'atac o a 20 peus o menys de l'atac han de superar una tirada de salvació de Fortalesa o quedar sordes durant una hora. La CD d'aquest efecte és la mateixa que la CD del conjur.</li>\n<li><b>Força</b>: cap efecte addicional.</li>\n</ul>"
+  ]
+}

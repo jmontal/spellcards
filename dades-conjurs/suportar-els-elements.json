@@ -1,0 +1,47 @@
+{
+  "s": "suportar-els-elements",
+  "n": "Suportar els elements",
+  "e": "Endure Elements",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "sun 1",
+    "Mystery": "elemental 1, outer rifts 1, winter 1"
+  },
+  "desc": [
+    "<p>Una criatura protegida per <i>suportar els elements</i> no pateix cap mal per ser en un entorn calorós o gelat. Pot existir còmodament en condicions entre -50 i 140 graus Fahrenheit (-45 i 60 graus Celsius) sense haver de fer tirades de salvació de Fortalesa. L'equipament de la criatura també queda protegit.</p>",
+    "<p><i>Suportar els elements</i> no ofereix cap protecció contra el dany de foc o de fred, ni protegeix contra altres perills ambientals com el fum, la manca d'aire i altres semblants.</p>",
+    "<h4>Suportar els elements comunal</h4>",
+    "<p><b>Nivell</b> alquimista 3, clergue 2, druida 2, paladí 2, psíquic 2, explorador 2, fetiller/mag 2<br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>suportar els elements</i>, excepte que divideixes la durada en increments d'1 hora entre les criatures tocades.</p>"
+  ]
+}

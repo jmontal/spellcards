@@ -1,0 +1,32 @@
+{
+  "s": "manllevar-habilitat",
+  "n": "Manllevar habilitat",
+  "e": "Borrow Skill",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "fins a 1 assalt/nivell (vegeu la descripció)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "cooperation 1"
+  },
+  "desc": [
+    "<p>Manlleves una de les habilitats que coneix l'objectiu. Després de tocar el subjecte, pots fer una sola prova amb l'habilitat escollida fent servir els graus d'habilitat del subjecte, però modificada per la teva pròpia característica clau.</p>",
+    "<p>Si tardes més que la durada del conjur a fer la prova, o si la prova requereix més temps, falla i has de fer servir els teus propis graus d'habilitat (si en tens). Si l'habilitat manllevada és una habilitat de classe per a tu, obtens el bonificador de +3 a les proves amb aquella habilitat.</p>"
+  ]
+}

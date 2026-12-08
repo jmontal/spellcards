@@ -1,0 +1,47 @@
+{
+  "s": "mal-d-ull",
+  "n": "Mal d'ull",
+  "e": "Eyebite",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "dolor"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "investigator": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "scalykind 6",
+    "Subdomain": "curse 6",
+    "Bloodline": "abyssal 6, accursed 6"
+  },
+  "desc": [
+    "<p>Cada assalt, pots triar com a objectiu una sola criatura viva i colpejar-la amb ones de poder. Segons els Daus de Cop de l'objectiu, aquest atac té fins a tres efectes.</p>",
+    "<table><thead><tr><th>Daus de Cop</th><th>Efecte</th></tr></thead><tbody><tr><td>10 o més</td><td>Indisposat</td></tr><tr><td>5-9</td><td>Aterrit, indisposat</td></tr><tr><td>4 o menys</td><td>Comatós, aterrit, indisposat</td></tr></tbody></table>",
+    "<p>Els efectes són acumulatius i simultanis.</p>",
+    "<p><i>Indisposat</i>: Un dolor sobtat i una febre s'escampen pel cos de l'objectiu. Una criatura afectada per aquest conjur queda indisposada durant 10 minuts per nivell de llançador. Els efectes no es poden anul·lar amb un conjur d'<i>eliminar malaltia</i> o de <i>guarir</i>, però <i>eliminar maledicció</i> sí que és eficaç.</p>",
+    "<p><i>Aterrit</i>: L'objectiu queda aterrit durant 1d4 assalts. Fins i tot quan l'estat d'aterrit s'acaba, la criatura continua esporuguida durant 10 minuts per nivell de llançador, i torna a quedar aterrida automàticament si et veu durant aquest temps. Això és un efecte de por.</p>",
+    "<p><i>Comatós</i>: L'objectiu cau en un coma catatònic durant 10 minuts per nivell de llançador. Durant aquest temps no es pot despertar per cap mitjà llevat de dissipar l'efecte. Això no és un efecte de <i>son</i>, i per tant els elfs no hi són immunes.</p>",
+    "<p>Has de gastar una acció ràpida cada assalt després del primer per escollir un enemic com a objectiu.</p>"
+  ]
+}

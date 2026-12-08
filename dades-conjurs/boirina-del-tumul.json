@@ -1,0 +1,29 @@
+{
+  "s": "boirina-del-tumul",
+  "n": "Boirina del túmul",
+  "e": "Barrow Haze",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "la boira s'escampa en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Boirina del túmul</i> crea un banc de boira semblant al que crea <i>núvol de boira</i>, excepte que els vapors són negres i tenen un vincle nigromàntic amb tu. Els vapors no interfereixen amb la teva visió. Gràcies al teu vincle amb la boirina, si qualsevol part és a 30 peus o menys de tu, qualsevol criatura que hi hagi dins de la boirina compta com a dins de l'abast per fer servir qualsevol dels teus embruixos que tinguin un abast màxim de 30 peus. Per exemple, suposem que tens l'embruix de son, ets a 25 peus d'un extrem de la boirina i un oponent és a 40 peus més enllà, a l'altre extrem del núvol. Pots fer servir el teu embruix de son contra aquest oponent tot i que en realitat és a 65 peus de tu.</p>"
+  ]
+}

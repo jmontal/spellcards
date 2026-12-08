@@ -1,0 +1,32 @@
+{
+  "s": "carrega-telecinetica",
+  "n": "Càrrega telecinètica",
+  "e": "Telekinetic Charge",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 4,
+    "bloodrager": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances telecinèticament un aliat a través del camp de batalla fins a qualsevol lloc dins de l'abast del conjur. Mentre es mou, el teu aliat vola just per sobre del terra, tret que vulguis una altra cosa. El moviment d'aquest conjur provoca atacs d'oportunitat com és habitual, tot i que pots alçar l'aliat per sobre d'objectes o fora de l'abast d'un enemic, sempre que l'aliat es mantingui dins de l'abast del conjur. Si l'aliat aterra adjacent a un oponent, pot gastar una acció immediata per fer un atac cos a cos contra aquest oponent amb un bonificador de +2 a la tirada d'atac.</p>"
+  ]
+}

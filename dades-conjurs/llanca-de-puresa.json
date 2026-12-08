@@ -1,0 +1,32 @@
+{
+  "s": "llanca-de-puresa",
+  "n": "Llança de puresa",
+  "e": "Spear of Purity",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un projectil amb forma de llança d'energia bona"
+    ],
+    "durada": "instantània (1 assalt)",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances una llança de llum blanca pura o daurada des del teu símbol sagrat, que afecta un únic objectiu dins de l'abast amb un atac de contacte a distància.</p>",
+    "<p>Una criatura malvada colpejada per la llança pateix 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8). Un foraner malvat pateix en canvi 1d6 punts de dany per nivell de llançador (màxim 10d6) i queda cec durant 1 assalt. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte de ceguesa. Aquest conjur només causa la meitat del dany a les criatures que no són ni malvades ni bones, i aquestes no queden cegues. La llança no té cap efecte sobre les criatures bones.</p>"
+  ]
+}

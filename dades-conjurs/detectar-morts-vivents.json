@@ -1,0 +1,45 @@
+{
+  "s": "detectar-morts-vivents",
+  "n": "Detectar morts vivents",
+  "e": "Detect Undead",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "investigator": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (terra d'una tomba)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 1 minut/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "life 1"
+  },
+  "desc": [
+    "<p>Pots detectar l'aura que envolta els morts vivents. La quantitat d'informació que obtens depèn del temps que estudiïs una àrea concreta.</p>",
+    "<p><i>1r assalt</i>: presència o absència d'auras de mort viu.</p>",
+    "<p><i>2n assalt</i>: nombre d'auras de mort viu a l'àrea i força de l'aura de mort viu més potent present. Si ets d'alineament bo, i la força de l'aura de mort viu més potent és aclaparadora (vegeu més avall), i la criatura té DC d'almenys el doble del teu nivell de personatge, quedes atordit durant 1 assalt i el conjur s'acaba.</p>",
+    "<p><i>3r assalt</i>: la força i la ubicació de cada aura de mort viu. Si una aura és fora de la teva línia de visió, en discerneixes la direcció però no la ubicació exacta.</p>",
+    "<p><i>Força de l'aura</i>: la força d'una aura de mort viu ve determinada pels DC del mort viu, tal com indica la taula següent.</p>",
+    "<p><i>Aura persistent</i>: una aura de mort viu perdura després que la seva font original sigui destruïda. Si es llança <i>detectar morts vivents</i> cap a un lloc així, el conjur indica una força d'aura tènue (encara més feble que una aura feble). El temps que l'aura perdura en aquest nivell tènue depèn del seu poder original, tal com indica la taula següent.</p>",
+    "<table><thead><tr><th>DC</th><th>Força</th><th>Durada de l'aura persistent</th></tr></thead><tbody><tr><td>1 o menys</td><td>Feble</td><td>1d6 assalts</td></tr><tr><td>2-4</td><td>Moderada</td><td>1d6 minuts</td></tr><tr><td>5-10</td><td>Forta</td><td>1d6 x 10 minuts</td></tr><tr><td>11 o més</td><td>Aclaparadora</td><td>1d6 dies</td></tr></tbody></table>",
+    "<p>A cada assalt pots girar-te per detectar morts vivents en una àrea nova. El conjur pot travessar barreres, però el bloquegen 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra.</p>"
+  ]
+}

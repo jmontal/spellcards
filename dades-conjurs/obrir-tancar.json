@@ -1,0 +1,31 @@
+{
+  "s": "obrir-tancar",
+  "n": "Obrir/tancar",
+  "e": "Open-Close",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "magus": 0,
+    "sorcerer/wizard": 0,
+    "summoner": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una clau de llautó)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "objecte de fins a 30 lliures de pes o portal que es pot obrir o tancar"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots obrir o tancar (a tria teva) una porta, un cofre, una caixa, una finestra, un sac, una bossa, una ampolla, un barril o un altre contenidor. Si alguna cosa s'hi resisteix (com una barra en una porta o un pany en un cofre), el conjur falla. A més, el conjur només pot obrir i tancar coses que pesin 30 lliures o menys. Així, les portes, els cofres i objectes semblants fets per a criatures enormes poden estar fora de la capacitat d'aquest conjur.</p>"
+  ]
+}

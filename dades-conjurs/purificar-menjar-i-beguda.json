@@ -1,0 +1,32 @@
+{
+  "s": "purificar-menjar-i-beguda",
+  "n": "Purificar menjar i beguda",
+  "e": "Purify Food and Drink",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "druid": 0,
+    "shaman": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "10 peus",
+    "objectiu": [
+      "Objectiu",
+      "1 peu cúbic/nivell d'aliment i aigua contaminats"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que el menjar i l'aigua espatllats, podrits, infectats, verinosos o contaminats d'una altra manera siguin purs i aptes per menjar i beure. Aquest conjur no evita la descomposició o l'espatllament natural posteriors. L'aigua profana i altres menjars i begudes d'importància semblant són espatllats per <i>purificar menjar i beguda</i>, però el conjur no té cap efecte sobre criatures de cap tipus ni sobre pocions màgiques. L'aigua pesa unes 8 lliures per galó. Un peu cúbic d'aigua conté aproximadament 8 galons i pesa unes 60 lliures.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "reduir-plantes",
+  "n": "Reduir plantes",
+  "e": "Diminish Plants",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu o àrea",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur té dues versions.</p>",
+    "<p><i>Podar el creixement</i>: aquesta versió del conjur fa que la vegetació normal dins de l'abast llarg (400 peus + 40 peus per nivell) s'encongeixi fins a aproximadament un terç de la mida normal, desenredant-se i fent-se menys frondosa. La vegetació afectada sembla haver estat acuradament podada i retallada. Aquesta versió de <i>reduir plantes</i> dissipa automàticament qualsevol conjur o efecte que potenciï les plantes, com <i>enredar</i>, <i>creixement de plantes</i> i <i>mur d'espines</i>.</p>",
+    "<p>A criteri teu, l'àrea pot ser un cercle de 100 peus de radi, un semicercle de 150 peus de radi o un quart de cercle de 200 peus de radi. També pots designar parts de l'àrea que no són afectades.</p>",
+    "<p><i>Frenar el creixement</i>: aquesta versió del conjur afecta totes les plantes normals dins d'un abast d'1/2 milla, reduint la seva productivitat potencial durant l'any següent a la meitat de la normal.</p>",
+    "<p>Aquest conjur no té cap efecte sobre les criatures planta.</p>"
+  ]
+}

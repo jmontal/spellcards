@@ -1,0 +1,41 @@
+{
+  "s": "corrent-d-estela",
+  "n": "Corrent d'estela",
+  "e": "Slipstream",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (unes gotes d'oli i aigua)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "Reflexos anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "oceans 2, rivers 2",
+    "Bloodline": "aquatic 2",
+    "Elemental School": "water 2",
+    "Mystery": "waves 2"
+  },
+  "desc": [
+    "<p>Crees una onada baixa d'aigua que arrossega l'objectiu per la superfície de l'aigua o del terra. Quan es mou per terreny pla, la velocitat de l'objectiu augmenta 10 peus.</p>",
+    "<p>Si baixa per un pendent, la velocitat augmenta 20 peus, però el <i>corrent d'estela</i> no ofereix cap bonificador de moviment quan puja per un pendent.</p>",
+    "<p>Mentre neda, el <i>corrent d'estela</i> augmenta la velocitat de natació de l'objectiu en 20 peus; si l'objectiu no té velocitat de natació, aquest conjur li concedeix una velocitat de natació de 20 peus.</p>"
+  ]
+}

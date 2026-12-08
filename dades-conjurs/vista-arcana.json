@@ -1,0 +1,41 @@
+{
+  "s": "vista-arcana",
+  "n": "Vista arcana",
+  "e": "Arcane Sight",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "inquisitor": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "void 3"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que els teus ulls brillin de color blau i et permet veure auras màgiques fins a 120 peus de tu. L'efecte és similar al del conjur <i>detectar màgia</i>, però <i>vista arcana</i> no requereix concentració i discerneix la ubicació i el poder de les auras més de pressa.</p>",
+    "<p>Coneixes la ubicació i el poder de totes les auras màgiques que tens a la vista. El poder d'una aura depèn del nivell de funcionament d'un conjur o del nivell de llançador d'un objecte, tal com s'indica a la descripció del conjur <i>detectar màgia</i> (vegeu les taules). Si els objectes o criatures que porten les auras són a la teva línia de visió, pots fer proves de l'habilitat Saber (Màgia) per determinar l'escola de màgia implicada en cadascuna. (Fes una prova per aura; CD 15 + nivell del conjur, o 15 + la meitat del nivell de llançador per a un efecte que no sigui un conjur.)</p>",
+    "<p>Si et concentres en una criatura concreta a menys de 120 peus de tu com a acció estàndard, pots determinar si té capacitats de llançar conjurs o habilitats semblants a conjurs, si són arcanes o divines (les habilitats semblants a conjurs es registren com a arcanes) i la força del conjur o de l'habilitat semblant a conjurs més poderós que la criatura tingui disponibles en aquell moment.</p>",
+    "<p>Igual que amb <i>detectar màgia</i>, pots fer servir aquest conjur per identificar les propietats dels objectes màgics, però no dels artefactes.</p>",
+    "<p><i>Vista arcana</i> es pot fer permanent amb el conjur <i>permanència</i>.</p>",
+    "<table><thead><tr><th>Conjur o objecte</th><th>Força de l'aura</th></tr><tr><th>Feble</th><th>Moderada</th><th>Forta</th><th>Aclaparadora</th></tr></thead><tbody><tr><td>Conjur en funcionament (nivell del conjur)</td><td>3r o inferior</td><td>4t a 6è</td><td>7è a 9è</td><td>10è o superior (nivell de deïtat)</td></tr><tr><td>Objecte màgic (nivell de llançador)</td><td>5è o inferior</td><td>6è a 11è</td><td>12è a 20è</td><td>21è o superior (artefacte)</td></tr></tbody></table>",
+    "<table><thead><tr><th>Força original</th><th>Durada de l'aura persistent</th></tr></thead><tbody><tr><td>Feble</td><td>1d6 assalts</td></tr><tr><td>Moderada</td><td>1d6 minuts</td></tr><tr><td>Forta</td><td>1d6 x 10 minuts</td></tr><tr><td>Aclaparadora</td><td>1d6 dies</td></tr></tbody></table>"
+  ]
+}

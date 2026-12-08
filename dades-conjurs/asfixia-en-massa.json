@@ -1,0 +1,29 @@
+{
+  "s": "asfixia-en-massa",
+  "n": "Asfíxia en massa",
+  "e": "Suffocation, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "witch": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un flascó que conté una mica de l'alè del llançador)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva/2 nivells (de les quals no n'hi pot haver dues a més de 30 peus l'una de l'altra)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>asfíxia</i>, excepte com s'indica més amunt. Fixa't que la durada d'aquest conjur és molt més llarga, de manera que els qui pateixen l'efecte han de fer moltes més tirades de salvació de Fortalesa per evitar l'asfíxia final.</p>"
+  ]
+}

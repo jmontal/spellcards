@@ -1,0 +1,35 @@
+{
+  "s": "gel-rampant",
+  "n": "Gel rampant",
+  "e": "Creeping Ice",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "pla de gel ancorat, fins a un quadrat de 10 peus/nivell"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Reflexos anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur cobreix el sòl, el terra o una altra superfície horitzontal tranquil·la (com un llac plàcid o un riu suau) amb una làmina de gel que creix lentament. La làmina de gel inicial no es pot formar en una àrea ocupada per objectes físics o criatures. La seva superfície ha de ser llisa i contínua quan es crea. El gel és dur, resistent i opac, i té 1 polzada de gruix per nivell de llançador. El gel és prou fort per suportar el pes d'un cavall típic, cosa que permet que les criatures creuin una massa d'aigua.</p>",
+    "<p>Cada quadrat de 10 peus de gel té 3 punts de vida per polzada de gruix. Les criatures poden colpejar el gel automàticament. Una secció de gel els punts de vida de la qual baixen a 0 queda destruïda i deixa una àrea de trossos de gel, fang gelat i neu que compta com a terreny difícil. Si una criatura intenta obrir-se pas pel gel amb un sol atac, la CD de la prova de Força és 15 + el teu nivell de llançador.</p>",
+    "<p>Cada assalt, en el teu torn, la làmina de gel creix 1 peu en totes direccions excepte cap a tu. Aquest creixement és prou lent perquè qualsevol criatura de l'àrea tingui temps d'apartar-se o de pujar al gel. Si el gel en creixement cobreix del tot el quadrat d'una criatura, aquesta ha de triar si es mou sobre la làmina de gel, cau a terra sobre la làmina de gel o rep una empenta cap a un quadrat adjacent.</p>"
+  ]
+}

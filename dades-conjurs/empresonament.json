@@ -1,0 +1,30 @@
+{
+  "s": "empresonament",
+  "n": "Empresonament",
+  "e": "Imprisonment",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "godclaw 9"
+  },
+  "desc": [
+    "<p>Quan llances <i>empresonament</i> i toques una criatura, queda sepultada en un estat d'animació suspesa (vegeu el conjur <i>estasi temporal</i>) dins d'una petita esfera molt per sota de la superfície del terra. El subjecte hi roman tret que es llanci un conjur de <i>llibertat</i> al lloc on va tenir lloc l'empresonament. La recerca màgica amb una <i>bola de cristall</i>, un conjur de <i>localitzar objecte</i> o una altra endevinació semblant no revela el fet que una criatura està empresonada, però <i>discernir ubicació</i> sí. Un conjur de <i>desig</i> o de <i>miracle</i> no allibera el receptor, però en revela el lloc on és sepultat. Si coneixes el nom de l'objectiu i alguns fets de la seva vida, l'objectiu pateix un penalitzador de -4 a la seva tirada de salvació.</p>"
+  ]
+}

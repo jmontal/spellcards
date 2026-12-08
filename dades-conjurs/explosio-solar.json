@@ -1,0 +1,40 @@
+{
+  "s": "explosio-solar",
+  "n": "Explosió solar",
+  "e": "Sunburst",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "shaman": 8,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pedra solar i una font de foc)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 80 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "sun 8",
+    "Subdomain": "seasons 8",
+    "Bloodline": "celestial 8",
+    "Mystery": "heavens 8"
+  },
+  "desc": [
+    "<p><i>Explosió solar</i> fa que un globus de resplendor abrasador exploti silenciosament des d'un punt que tries. Totes les criatures dins del globus queden cegues i reben 6d6 punts de dany. Una criatura a la qual la llum solar és nociva o antinatural rep el doble de dany. Una tirada de salvació de Reflexos superada anul·la la ceguesa i redueix el dany a la meitat.</p>",
+    "<p>Un mort viu atrapat dins del globus rep 1d6 punts de dany per nivell de llançador (màxim 25d6), o la meitat del dany si supera una tirada de salvació de Reflexos. A més, l'explosió destrueix qualsevol mort viu específicament danyat per la llum brillant si falla la tirada de salvació.</p>",
+    "<p>La llum ultraviolada generada pel conjur causa dany als fongs, les floridures, els llims i les bavoses com si fossin morts vivents.</p>",
+    "<p><i>Explosió solar</i> dissipa qualsevol conjur de foscor de nivell inferior al 9è dins de la seva àrea.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "revigorar-en-massa",
+  "n": "Revigorar en massa",
+  "e": "Invigorate, Mass",
+  "esc": "il·lusió",
+  "sub": "",
+  "d": [
+    "aparença"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 3
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades, fins a una/nivell"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "revigorar",
+  "bn": "Revigorar",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>revigorar</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "carn-a-pedra",
+  "n": "Carn a pedra",
+  "e": "Flesh to Stone",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "shaman": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (calç, aigua i terra)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "earth 6"
+  },
+  "desc": [
+    "<p>El subjecte, juntament amb tot l'equip que porta, es converteix en una estàtua inert i sense ment. Si l'estàtua resultant d'aquest conjur es trenca o es fa malbé, el subjecte (si mai torna al seu estat original) presenta danys o deformitats semblants. La criatura no és morta, però tampoc no sembla viva quan s'observa amb conjurs com <i>veilla de morts</i>.</p>",
+    "<p>Només les criatures fetes de carn es veuen afectades per aquest conjur.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "estabilitzar",
+  "n": "Estabilitzar",
+  "e": "Stabilize",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "shaman": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar aquest conjur, tries com a objectiu una criatura viva que té -1 o menys punts de vida. Aquesta criatura s'estabilitza automàticament i no perd més punts de vida. Si més tard la criatura rep dany, continua morint amb normalitat.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "ganivet-del-crepuscle",
+  "n": "Ganivet del crepuscle",
+  "e": "Twilight Knife",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un ganivet petit)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "ganivet de força flotant"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "void 3"
+  },
+  "desc": [
+    "<p>Crees un ganivet flotant d'aspecte fosc i sinistre que ataca cada assalt la mateixa criatura que tu. Si tries no atacar cap criatura, o fas un atac que afecta diversos oponents, el ganivet no fa cap atac aquell assalt.</p>",
+    "<p>El ganivet fa servir el teu bonificador d'atac base modificat pel teu bonificador d'Intel·ligència o de Carisma (el que sigui més alt) quan fa aquest atac. Tret que li ordenis específicament el contrari, o que això resulti impossible, el ganivet sempre es col·loca de manera que pugui flanquejar el teu oponent abans de fer l'atac. El ganivet causa 1d4 punts de dany de força si encerta i té el mateix marge d'amenaça i els mateixos multiplicadors de crític que una daga normal. A més, si a l'objectiu se li nega el bonificador de Destresa a la CA o el ganivet flanqueja l'objectiu, el ganivet pot fer atacs furtius com un murri, i causa 1d6 punts addicionals de dany de força per cada quatre nivells de llançador si encerta.</p>",
+    "<p>Un <i>ganivet del crepuscle</i> no pot ser atacat ni danyat per atacs físics, però <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> sí que l'afecten. La CA d'un <i>ganivet del crepuscle</i> contra atacs de contacte és 12 (10 + el bonificador de mida per un objecte Menut) més el teu modificador de Destresa.</p>",
+    "<p>Si una criatura atacada té resistència a conjurs, fas una prova de nivell de llançador (1d20 + nivell de llançador) contra aquesta resistència a conjurs la primera vegada que el <i>ganivet del crepuscle</i> la colpeja. Si la criatura resisteix el ganivet amb èxit, el conjur es dissipa. Si no, l'arma té el seu efecte normal complet sobre aquella criatura mentre duri el conjur.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "vel",
+  "n": "Vel",
+  "e": "Veil",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "concentració + 1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí; vegeu el text"
+  },
+  "x": {
+    "Subdomain": "ambush 6",
+    "Bloodline": "aberrant 6"
+  },
+  "desc": [
+    "<p>Canvies a l'instant l'aspecte dels objectius i després mantens aquest aspecte durant la durada del conjur. Pots fer que els objectius semblin qualsevol cosa que vulguis. Els objectius tenen l'aspecte, el tacte i l'olor exactes de les criatures a les quals el conjur els fa assemblar. Les criatures afectades recuperen el seu aspecte normal si moren. Has de superar una prova de Disfressar-se per duplicar l'aspecte d'un individu concret. Aquest conjur et dona un bonificador de +10 a la prova.</p>",
+    "<p>Els objectius reticents poden anul·lar l'efecte del conjur sobre ells amb tirades de salvació de Voluntat o amb resistència a conjurs. Qui interactua amb els objectius pot intentar tirades de salvació de Voluntat de descreença per veure a través del miratge, però la resistència a conjurs no hi ajuda.</p>"
+  ]
+}

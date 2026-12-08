@@ -1,0 +1,33 @@
+{
+  "s": "aspecte-del-llop",
+  "n": "Aspecte del llop",
+  "e": "Aspect of the Wolf",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 5,
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "lunar 5"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, adoptes un aspecte de llop, incloent-hi algunes de les seves característiques físiques. Et tornes més robust, les teves orelles s'allarguen i et surten ullals afilats i pelatge.</p>",
+    "<p>Obtens un bonificador de millora de +4 a la Força i a la Destresa, l'aptitud olfacte, un bonificador de millora de +2 als atacs d'ensopegada, i pots fer una maniobra de combat d'ensopegada com a acció ràpida. Aquest atac d'ensopegada no provoca atacs d'oportunitat.</p>"
+  ]
+}

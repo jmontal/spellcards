@@ -1,0 +1,36 @@
+{
+  "s": "raigs-de-tempesta",
+  "n": "Raigs de tempesta",
+  "e": "Stormbolts",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 8,
+    "druid": 8,
+    "shaman": 8,
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una vareta de coure)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "dispersió de 30 peus de radi, centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "air 8, metal 8"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, els llamps surten del teu cos en totes direccions. Els raigs no fan mal a la vegetació natural ni a les criatures de l'àrea que vulguis excloure del dany. Qualsevol altra criatura dins de l'àrea rep 1d8 punts de dany d'electricitat per nivell de llançador (màxim 20d8) i queda atordida durant 1 assalt. Una tirada de salvació reeixida redueix el dany a la meitat i anul·la l'efecte d'atordiment.</p>"
+  ]
+}

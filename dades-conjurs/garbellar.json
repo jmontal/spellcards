@@ -1,0 +1,30 @@
+{
+  "s": "garbellar",
+  "n": "Garbellar",
+  "e": "Sift",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 0,
+    "inquisitor": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "un cub de 10 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Examines una àrea a distància com si busquessis detalls fins amb l'habilitat Percepció. Fes una prova de Percepció amb un penalitzador de -5, modificada com és habitual segons les condicions. No s'aplica cap penalitzador per la distància. Aplica el resultat contra la CD de qualsevol element amagat, com portes secretes, trampes o tresors amagats. Has de poder veure l'àrea que intentes escorcollar, i només trobes detalls que es poden percebre amb la vista o el tacte. <i>Garbellar</i> només detecta objectes i elements, no criatures reals.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "assossegar-constructe",
+  "n": "Assossegar constructe",
+  "e": "Soothe Construct",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "sorcerer/wizard": 5,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un constructe"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 5"
+  },
+  "desc": [
+    "<p>Assossegues l'esperit elemental d'un constructe objectiu, i redueixes la probabilitat que entri en frenesí en 1d4% per cada quatre nivells de llançador (màxim 5d4%). Si el llances sobre un constructe que ja ha entrat en frenesí i ets el seu amo, pots tirar d% immediatament per posar fi al seu estat de frenesí; el constructe torna a funcionar amb normalitat i la seva probabilitat d'entrar en frenesí torna a ser 0%.</p>"
+  ]
+}

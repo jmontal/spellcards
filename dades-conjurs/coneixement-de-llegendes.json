@@ -1,0 +1,39 @@
+{
+  "s": "coneixement-de-llegendes",
+  "n": "Coneixement de llegendes",
+  "e": "Legend Lore",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "inquisitor": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "skald": 4
+  },
+  "c": {
+    "temps": "vegeu el text",
+    "components": "V, S, M (encens per un valor de 250 mo), F (quatre peces d'ivori de 50 mo cadascuna)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "knowledge 7",
+    "Bloodline": "harrow 6",
+    "Elemental School": "void 6",
+    "Mystery": "ascetic 6, lore 4"
+  },
+  "desc": [
+    "<p><i>Coneixement de llegendes</i> et porta a la ment llegendes sobre una persona, un lloc o una cosa important. Si la persona o la cosa és a l'abast, o si ets al lloc en qüestió, el temps de llançament és només d'1d4 x 10 minuts. Si només tens informació detallada sobre la persona, el lloc o la cosa, el temps de llançament és d'1d10 dies, i el coneixement resultant és menys complet i específic (tot i que sovint dona prou informació per ajudar-te a trobar la persona, el lloc o la cosa, cosa que permet un millor resultat de <i>coneixement de llegendes</i> la propera vegada). Si només coneixes rumors, el temps de llançament és de 2d6 setmanes, i el coneixement resultant és vague i incomplet (tot i que sovint et dirigeix a informació més detallada, cosa que permet un millor resultat de <i>coneixement de llegendes</i> la propera vegada).</p>",
+    "<p>Durant el llançament, no pots fer res més que activitats rutinàries: menjar, dormir, i així successivament. Quan s'acaba, l'endevinació et porta a la ment les llegendes (si n'hi ha) sobre la persona, el lloc o les coses. Poden ser llegendes que encara són vigents, llegendes que s'han oblidat, o fins i tot informació que mai no ha estat coneguda en general. Si la persona, el lloc o la cosa no té importància llegendària, no obtens cap informació. Com a norma general, els personatges de nivell 11 i superior són «llegendaris», igual que el tipus de criatures amb què es barallen, els objectes màgics importants que empunyen i els llocs on duen a terme les seves gestes clau.</p>"
+  ]
+}

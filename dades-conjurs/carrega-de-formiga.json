@@ -1,0 +1,37 @@
+{
+  "s": "carrega-de-formiga",
+  "n": "Càrrega de formiga",
+  "e": "Ant Haul",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una politja petita)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "2 hores/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>La capacitat de càrrega de l'objectiu es triplica. Això no afecta de cap manera la Força real de la criatura, només la quantitat de material que pot portar mentre es beneficia d'aquest conjur. Tampoc no té cap efecte sobre la càrrega que suposa l'armadura. Si la criatura porta armadura, continua patint els penalitzadors normals per fer-ho, sense importar quant de pes li permeti portar el conjur.</p>",
+    "<table><caption>Taula: nova capacitat de càrrega</caption><thead><tr><th>Valor de Força</th><th>Càrrega lleugera</th><th>Càrrega mitjana</th><th>Càrrega pesada</th></tr></thead><tbody><tr><td>1</td><td>9 lliures o menys</td><td>10–18 lliures</td><td>19–30 lliures</td></tr><tr><td>2</td><td>18 lliures o menys</td><td>19–39 lliures</td><td>40–60 lliures</td></tr><tr><td>3</td><td>30 lliures o menys</td><td>31–60 lliures</td><td>61–90 lliures</td></tr><tr><td>4</td><td>39 lliures o menys</td><td>40–78 lliures</td><td>79–120 lliures</td></tr><tr><td>5</td><td>48 lliures o menys</td><td>49–99 lliures</td><td>100–150 lliures</td></tr><tr><td>6</td><td>60 lliures o menys</td><td>61–120 lliures</td><td>121–180 lliures</td></tr><tr><td>7</td><td>69 lliures o menys</td><td>70–138 lliures</td><td>139–210 lliures</td></tr><tr><td>8</td><td>78 lliures o menys</td><td>79–159 lliures</td><td>160–240 lliures</td></tr><tr><td>9</td><td>90 lliures o menys</td><td>91–180 lliures</td><td>181–270 lliures</td></tr><tr><td>10</td><td>99 lliures o menys</td><td>100–198 lliures</td><td>199–300 lliures</td></tr><tr><td>11</td><td>114 lliures o menys</td><td>115–228 lliures</td><td>229–345 lliures</td></tr><tr><td>12</td><td>129 lliures o menys</td><td>130–258 lliures</td><td>259–390 lliures</td></tr><tr><td>13</td><td>150 lliures o menys</td><td>151–300 lliures</td><td>301–450 lliures</td></tr><tr><td>14</td><td>174 lliures o menys</td><td>175–348 lliures</td><td>349–525 lliures</td></tr><tr><td>15</td><td>198 lliures o menys</td><td>199–399 lliures</td><td>400–600 lliures</td></tr><tr><td>16</td><td>228 lliures o menys</td><td>229–459 lliures</td><td>460–690 lliures</td></tr><tr><td>17</td><td>258 lliures o menys</td><td>259–519 lliures</td><td>520–780 lliures</td></tr><tr><td>18</td><td>300 lliures o menys</td><td>301–600 lliures</td><td>601–900 lliures</td></tr><tr><td>19</td><td>348 lliures o menys</td><td>349–699 lliures</td><td>700–1.050 lliures</td></tr><tr><td>20</td><td>399 lliures o menys</td><td>400–798 lliures</td><td>799–1.200 lliures</td></tr><tr><td>21</td><td>459 lliures o menys</td><td>460–918 lliures</td><td>919–1.380 lliures</td></tr><tr><td>22</td><td>519 lliures o menys</td><td>520–1.038 lliures</td><td>1.039–1.560 lliures</td></tr><tr><td>23</td><td>600 lliures o menys</td><td>601–1.200 lliures</td><td>1.201–1.800 lliures</td></tr><tr><td>24</td><td>699 lliures o menys</td><td>700–1.398 lliures</td><td>1.399–2.100 lliures</td></tr><tr><td>25</td><td>798 lliures o menys</td><td>799–1.599 lliures</td><td>1.600–2.400 lliures</td></tr><tr><td>26</td><td>918 lliures o menys</td><td>919–1.839 lliures</td><td>1.840–2.760 lliures</td></tr><tr><td>27</td><td>1.038 lliures o menys</td><td>1.039–2.079 lliures</td><td>2.080–3.120 lliures</td></tr><tr><td>28</td><td>1.200 lliures o menys</td><td>1.201–2.400 lliures</td><td>2.401–3.600 lliures</td></tr><tr><td>29</td><td>1.398 lliures o menys</td><td>1.399–2.799 lliures</td><td>2.800–4.200 lliures</td></tr><tr><td>+10</td><td>×4</td><td>×4</td><td>×4</td></tr></tbody></table>"
+  ]
+}

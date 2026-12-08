@@ -1,0 +1,30 @@
+{
+  "s": "amic-del-bosc",
+  "n": "Amic del bosc",
+  "e": "Forest Friend",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una engruna d'adob)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva voluntària per cada tres nivells, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mentre estan subjectes a aquest conjur, els objectius troben que les zones boscoses els resulten útils en lloc d'obstaculitzar-los. Els objectius no pateixen cap destorb al moviment i no pateixen cap penalitzador a les proves d'Acrobàcies i de Sigil per culpa del sotabosc en terreny boscós. A més, la vegetació frondosa imposa una probabilitat de fallar un 10% inferior a l'habitual. Quan es mouen dins i entre els arbres, els subjectes al conjur guanyen un bonificador de circumstància de +5 a les proves d'Acrobàcies i d'Escalar. Els exploradors en el seu terreny predilecte també poden afegir el seu bonificador de terreny predilecte a aquestes proves d'Acrobàcies i d'Escalar.</p>"
+  ]
+}

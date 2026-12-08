@@ -1,0 +1,37 @@
+{
+  "s": "flautista-encantador",
+  "n": "Flautista encantador",
+  "e": "Pied Piping",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V o F (un instrument musical)",
+    "abast": "90 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 90 peus de radi, centrada en tu"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas sorgir una melodia tan irresistible i atractiva que les criatures que pertanyen a un grup amb un tret físic específic i identificable (com ara el tipus, el subtipus, l'edat, el gènere o el color del cabell) troben gairebé impossible no acostar-se a tu i seguir-te. Tries la naturalesa de les criatures que vols atraure quan llances el conjur i, un cop has fet aquesta elecció, no la pots canviar. Només pots fer servir trets físics per determinar el teu públic. Mai no pots fer servir criteris socials ni d'altres més voluntaris (com l'alineament, la religió, la nacionalitat o la classe) per seleccionar els objectius d'aquest conjur.</p>",
+    "<p>Les criatures elegibles han de fer una tirada de salvació cada assalt que passin dins de l'àrea del conjur i, un cop la fallen, s'acosten a tu a la seva velocitat de moviment normal i es queden tan a prop teu com puguin sense arribar a entrar en una casella ocupada.</p>",
+    "<p>Si et mous, fan tot el possible per mantenir la proximitat amb tu i et segueixen. Les criatures afectades no poden fer cap altra acció que escoltar la teva música i seguir-te si et mous.</p>",
+    "<p>Les que entrin a l'àrea mentre el conjur és en efecte també han de superar una tirada de salvació o se senten obligades a acostar-se a tu.</p>",
+    "<p>El poder d'atracció del conjur no fa que les criatures afectades es posin en perill, i tenen prou presència d'ànim per evitar o sortejar obstacles i altres perills. Si no poden acostar-se a tu o seguir-te sense posar-se en risc, simplement esperen, balancejant-se al ritme de la música, fins que surtis de l'abast, i llavors recuperen els sentits al cap d'1 assalt per nivell de llançador. Si les circumstàncies canvien un cop has sortit de l'abast i les criatures afectades poden reprendre els intents d'apropar-se a tu, ho fan, i, si aconsegueixen tornar a l'àrea del conjur abans que s'acabi, el conjur continua amb normalitat.</p>",
+    "<p>Si són atacades, les criatures afectades poden prendre mesures defensives, fins i tot arribar a evitar les amenaces existents sortint de l'àrea del conjur, però no poden fer atacs elles mateixes ni fer cap altra acció fins que s'acabin els efectes del conjur. Els efectes del conjur persisteixen durant 1 assalt per nivell de llançador fins i tot després que deixis de concentrar-te. Un cop el conjur cessa, les criatures afectades continuen a prop teu fins que s'acabin els efectes del conjur.</p>"
+  ]
+}

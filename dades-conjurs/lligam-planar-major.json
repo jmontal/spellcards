@@ -1,0 +1,33 @@
+{
+  "s": "lligam-planar-major",
+  "n": "Lligam planar major",
+  "e": "Planar Binding, Greater",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "see text"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "fins a tres elementals o foraners, que sumin com a màxim 18 DC, entre els quals no hi ha dos que puguin estar a més de 30 peus de distància quan apareixen."
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "lligam-planar",
+  "bn": "Lligam planar",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>lligam planar menor</i>, excepte que pots cridar una sola criatura de 18 DC o menys, o fins a tres criatures del mateix tipus els Daus de Cop de les quals sumin 18 com a màxim. Cada criatura fa una tirada de salvació, intenta escapar de manera independent i s'ha de persuadir individualment perquè t'ajudi.</p>"
+  ]
+}

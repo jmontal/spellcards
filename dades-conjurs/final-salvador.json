@@ -1,0 +1,31 @@
+{
+  "s": "final-salvador",
+  "n": "Final salvador",
+  "e": "Saving Finale",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una interpretació de bard en efecte per llançar aquest conjur. Amb un floriment, pots acabar immediatament la teva interpretació de bard quan una criatura que sigui a l'abast i estigui afectada per la teva interpretació de bard falli una tirada de salvació, i permets que el subjecte torni a tirar immediatament la tirada de salvació fallida.</p>"
+  ]
+}

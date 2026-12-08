@@ -1,0 +1,34 @@
+{
+  "s": "lletania-de-peresa",
+  "n": "Lletania de peresa",
+  "e": "Litany of Sloth",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 1,
+    "inquisitor": 1,
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb una lletania contra els salaris de la peresa, alenteixes les defenses de l'objectiu. L'objectiu no pot fer atacs d'oportunitat ni llançar conjurs a la defensiva.</p>",
+    "<p>Mentre està subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

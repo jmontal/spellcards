@@ -1,0 +1,32 @@
+{
+  "s": "fusta-de-ferro",
+  "n": "Fusta de ferro",
+  "e": "Ironwood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 minut/lliura creada",
+    "components": "V, S, F (fusta que s'ha de transformar)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "un objecte de fusta de ferro que pesi fins a 5 lliures/nivell"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "wood 6"
+  },
+  "desc": [
+    "<p>La <i>fusta de ferro</i> és una substància màgica creada pels druides a partir de fusta normal. Tot i continuar sent fusta natural gairebé en tots els aspectes, la <i>fusta de ferro</i> és tan forta, pesada i resistent al foc com l'acer. Els conjurs que afecten el metall o el ferro no funcionen sobre la <i>fusta de ferro</i>. Els conjurs que afecten la fusta sí que afecten la <i>fusta de ferro</i>, tot i que no crema. Fent servir aquest conjur amb <i>donar forma a la fusta</i> o una prova d'Artesania relacionada amb la fusta, pots fabricar objectes de fusta que funcionin com objectes d'acer. Així, es poden crear armadures de plaques de fusta i espases de fusta tan durables com les seves contraparts normals d'acer. Els druides poden fer servir aquests objectes lliurement.</p>",
+    "<p>A més, si fas només la meitat de <i>fusta de ferro</i> del que el conjur permetria normalment, qualsevol arma, escut o armadura així creada es tracta com un objecte màgic amb un bonificador de millora de +1.</p>"
+  ]
+}

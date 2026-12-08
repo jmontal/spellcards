@@ -1,0 +1,31 @@
+{
+  "s": "barreja-de-bomba-engabiadora",
+  "n": "Barreja de bomba engabiadora",
+  "e": "Caging Bomb Admixture",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan beus un extracte creat amb aquesta fórmula, fas un canvi significatiu a la teva reserva màgica que modifica la naturalesa de totes les bombes que crees i llances durant la durada d'aquest extracte. Aquest efecte sobre la teva reserva màgica no afecta cap dels descobriments que fas servir per modificar les teves bombes, però només pots tenir actiu un efecte de barreja alhora (fórmules amb les paraules «barreja de bomba» al títol). Si beus una altra barreja de bomba, els efectes de la barreja de bomba anterior s'acaben i la nova passa a ser activa. Quan llances una bomba i impactes un objectiu directe, es crea una presó cúbica invisible composta per un mur de força sòlid. La presó és tan gran com l'àrea d'esquitx de la bomba que has llançat, i atrapa qualsevol criatura que es trobi completament dins de l'àrea. Les criatures dins de l'àrea queden atrapades i contingudes, tret que alguna criatura dins del radi d'esquitx sigui massa gran per cabre-hi, i en aquest cas l'efecte falla automàticament. La teleportació i altres formes de viatge astral ofereixen mitjans per escapar, però els murs de força s'estenen fins al Pla Eteri i bloquegen el viatge etèric. Com un <i>mur de força</i>, la gàbia creada per la <i>barreja de bomba engabiadora</i> resisteix <i>dissipar màgia</i>, tot i que la <i>disjunció del mag</i> encara funciona. Els murs de la gàbia poden ser danyats per conjurs amb normalitat, tret de <i>desintegrar</i>, que destrueix la gàbia automàticament. Els murs d'aquesta gàbia poden ser danyats per armes i aptituds sobrenaturals, però la gàbia té duresa 20 i un nombre de punts de vida igual a 20 per nivell d'alquimista. El contacte amb una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> destrueix instantàniament aquesta gàbia. Quan fa servir la <i>barreja de bomba engabiadora</i>, un alquimista només pot tenir una gàbia en vigor alhora. Si l'alquimista llança una altra bomba durant la durada de la <i>barreja de bomba engabiadora</i>, qualsevol altra gàbia creada per la barreja anterior s'acaba i se'n crea una de nova. Quan s'acaba la durada de la <i>barreja de bomba engabiadora</i>, també s'acaba qualsevol gàbia restant creada per l'efecte d'aquesta barreja.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "produir-flama",
+  "n": "Produir flama",
+  "e": "Produce Flame",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "shaman": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "flama al palmell"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "fire 2"
+  },
+  "desc": [
+    "<p>Unes flames tan brillants com una torxa apareixen a la teva mà oberta. Les flames no fan cap mal ni a tu ni al teu equipament.</p>",
+    "<p>A més de proporcionar il·luminació, les flames es poden llançar o fer servir per tocar enemics. Pots colpejar un oponent amb un atac de contacte cos a cos, causant dany de foc igual a 1d6 + 1 punt per nivell de llançador (màxim +5). Alternativament, pots llançar les flames fins a 120 peus com una arma de llançament. En fer-ho, ataques amb un atac de contacte a distància (sense penalitzador per abast) i causes el mateix dany que amb l'atac cos a cos. Tan bon punt llances les flames, en apareixen unes de noves a la teva mà. Cada atac que fas redueix la durada restant en 1 minut. Si un atac redueix la durada restant a 0 minuts o menys, el conjur s'acaba un cop resolt l'atac.</p>",
+    "<p>Aquest conjur no funciona sota l'aigua.</p>"
+  ]
+}

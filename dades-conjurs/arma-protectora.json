@@ -1,0 +1,31 @@
+{
+  "s": "arma-protectora",
+  "n": "Arma protectora",
+  "e": "Warding Weapon",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una arma cos a cos amb què tinguis competència i que estiguis empunyant)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>El focus d'aquest conjur s'enlaira per sobre del teu cap i adopta una posició defensiva dins del teu espai. S'abalança sobre els oponents, com si el guiés una mà entrenada en el combat, i para i fa recular els atacs cos a cos adreçats a tu, però no contraataca cap oponent ni li fa mal. L'arma serveix només de defensa. Mentre et protegeix, pots llançar conjurs sense provocar atacs d'oportunitat, sense necessitat de llançar-los a la defensiva. Una criatura amb el dot Disruptive pot esquivar fàcilment les defenses d'aquest conjur. Provoques atacs d'oportunitat per llançar conjurs contra aquestes criatures fins i tot quan estàs subjecte a aquest conjur, tot i que encara pots triar llançar a la defensiva.</p>"
+  ]
+}

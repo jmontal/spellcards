@@ -1,0 +1,31 @@
+{
+  "s": "injeccio-per-contacte",
+  "n": "Injecció per contacte",
+  "e": "Touch Injection",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "sorcerer/wizard": 3,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir a la mà un elixir, un extracte infusionat, un verí o una poció mentre llances aquest conjur. La substància que sostens es buida del seu recipient dins d'un sac màgic del teu cos. Mentre dura el conjur, pots administrar la substància amb un simple toc. Per fer-ho a un oponent, has d'encertar un atac de contacte cos a cos. Si encertes, la substància fa efecte immediatament, malgrat qualsevol període d'aparició, i aquell oponent rep la tirada de salvació normal (si n'hi ha) contra la substància. En el cas d'un extracte infusionat personal, l'oponent rep tant una tirada de salvació de Fortalesa com la resistència a conjurs. Si falles, la substància queda al sac màgic perquè la facis servir més endavant.</p>",
+    "<p>Aquest conjur et protegeix del verí que hi ha al sac, però tret que tinguis la capacitat de classe d'ús del verí, tens un 5% de probabilitat d'exposar-te al verí quan llances el conjur per primer cop. Si treus un 1 natural mentre intentes injectar el verí a un enemic, hi quedes exposat.</p>"
+  ]
+}

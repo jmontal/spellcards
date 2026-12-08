@@ -1,0 +1,36 @@
+{
+  "s": "curar-ferides-lleus-en-massa",
+  "n": "Curar ferides lleus en massa",
+  "e": "Cure Light Wounds, Mass",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "witch": 6,
+    "druid": 6,
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "bard": 5,
+    "shaman": 5,
+    "hunter": 6,
+    "skald": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu) o Voluntat la meitat; vegeu el text",
+    "resistencia": "sí (inofensiu) o sí; vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canalitzes energia positiva per curar 1d8 punts de dany, més 1 punt per nivell de llançador (màxim +25), a cada criatura seleccionada. Com els altres conjurs de <i>curar</i>, <i>curar ferides lleus en massa</i> causa dany als morts vivents de la seva àrea en comptes de curar-los. Cada mort viu afectat pot intentar una tirada de salvació de Voluntat per rebre només la meitat del dany.</p>"
+  ]
+}

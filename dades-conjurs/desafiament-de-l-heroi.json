@@ -1,0 +1,31 @@
+{
+  "s": "desafiament-de-l-heroi",
+  "n": "Desafiament de l'heroi",
+  "e": "Hero’s Defiance",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [
+    "healing"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>L'instant just abans que quedis reduït a 0 punts de vida o menys, pots gastar un ús de la teva habilitat d'imposició de mans per curar-te com si haguessis fet servir la imposició de mans, més 1d6 punts de vida addicionals.</p>",
+    "<p>Si aquesta curació fa que el teu total de punts de vida superi 0, no caus i pots continuar actuant. Si no et queden més usos d'imposició de mans, aquest conjur no té cap efecte.</p>"
+  ]
+}

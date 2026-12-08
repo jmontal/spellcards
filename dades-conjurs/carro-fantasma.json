@@ -1,0 +1,30 @@
+{
+  "s": "carro-fantasma",
+  "n": "Carro fantasma",
+  "e": "Phantom Chariot",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "un carro quasi real i el seu atelatge"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Conjures un carro pesant quasi real amb quatre criatures semblants a cavalls que fan d'atelatge per tirar-lo. (La descripció exacta es pot personalitzar com vulguis.) El carro té totes les qualitats normals d'un carro pesant. Tu, o una persona que designis en llançar el conjur, has de conduir el carro, que pot dur fins a sis passatgers (inclòs el conductor). L'atelatge i el carro no fan cap soroll i l'atelatge no lluita, tot i que el conductor pot fer servir el carro com qualsevol carro normal. El carro i l'atelatge són essencialment una sola entitat amb una CA de 19 (-2 de mida, +6 d'armadura natural, +5 Des) i 10 punts de vida + 2 punts de vida per nivell de llançador (màxim 50). Si l'entitat perd tots els punts de vida, desapareix, i és possible que tots els que hi van a bord pateixin un accident (tracta'l com a destrossat). L'entitat guanya certs poders segons el nivell de llançador, igual que una muntura amb el conjur <i>corser fantasma</i>.</p>"
+  ]
+}

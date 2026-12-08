@@ -1,0 +1,30 @@
+{
+  "s": "envoltura-eteria",
+  "n": "Envoltura etèria",
+  "e": "Ethereal Envelopment",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M (una caixa de cristall buida)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur és semblant a <i>embolcall etèric</i>, però et permet transportar una criatura que no vol al Pla Etèric i segellar-la allà dins d'un capoll de fibres etèries boiroses. Si l'objectiu falla la tirada de salvació, es veu forçat a un estat meditatiu catalèptic com si estigués inconscient. Tanmateix, cada assalt al final del seu torn pot fer una tirada de salvació de Voluntat per despertar-se d'aquesta meditació.</p>",
+    "<p>Un cop l'objectiu es desperta, es considera immobilitzat, i el teu nivell de llançador compta com el teu BMC i el teu DMC és 10 + el teu nivell de llançador + el modificador de la teva puntuació de característica principal per llançar conjurs. Una prova de maniobra de combat de presa o d'Escapisme superada deixa la criatura agafada en lloc d'immobilitzada, però no li permet escapar. Tanmateix, una criatura atrapada pot atacar el capoll tal com es descriu a la descripció del conjur <i>embolcall etèric</i>.</p>",
+    "<p>Si la criatura s'allibera de l'<i>envoltura etèria</i> o descartes el conjur, l'objectiu torna a la seva ubicació anterior al Pla Material, tal com es descriu per a <i>embolcall etèric</i>, però si l'objectiu és conscient en aquell moment, no passa un assalt adormit ni trontollat.</p>"
+  ]
+}

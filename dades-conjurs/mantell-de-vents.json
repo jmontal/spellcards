@@ -1,0 +1,40 @@
+{
+  "s": "mantell-de-vents",
+  "n": "Mantell de vents",
+  "e": "Cloak of Winds",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "air 3, wood 3",
+    "Mystery": "wind 3"
+  },
+  "desc": [
+    "<p><i>Embolcalles una criatura amb una cortina remolinant de vent fort i udolant.</i></p>",
+    "<p>El subjecte mai no és frenat ni arrossegat per vents de força de tempesta de vent o inferior (siguin naturals o creats màgicament), i les tirades d'atac a distància contra el subjecte tenen un penalitzador de -4. Les criatures Menudes o més petites han de superar una tirada de salvació de Fortalesa per tocar o atacar amb èxit el subjecte cos a cos. Si fallen, l'atacant cau a terra i és empès 5 peus lluny del subjecte per cada nivell del llançador. Aquest moviment pot passar per les caselles d'altres criatures sense afectar-les i no provoca atacs d'oportunitat, però la criatura rep 3d6 punts de dany no letal, més 1d6 si la criatura topa amb un objecte sòlid que bloqueja el seu moviment.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "desestabilitzar-polvora",
+  "n": "Desestabilitzar pólvora",
+  "e": "Destablize Powder",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (unes gotes de licor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc carregada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que la munició de l'arma de foc objectiu sigui propensa a l'encesa fallida. Augmenta l'interval d'encesa fallida en 1 + 1 per cada cinc nivells de llançador (màxim +5) per a la munició que hi ha carregada en aquell moment a l'arma de foc. Si l'usuari de l'arma de foc coneix l'efecte d'aquest conjur abans de disparar la munició alterada (una prova de Saber (Màgia) CD 17 per identificar el conjur que s'està llançant o un efecte similar), pot gastar una acció estàndard per treure de l'arma de foc la munició alterada. Fer-ho destrueix aquesta munició.</p>"
+  ]
+}

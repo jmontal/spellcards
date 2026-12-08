@@ -1,0 +1,32 @@
+{
+  "s": "formes-animals",
+  "n": "Formes animals",
+  "e": "Animal Shapes",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a una criatura voluntària per nivell, totes a menys de 30 peus les unes de les altres"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "animal 7, scalykind 8",
+    "Mystery": "nature 8"
+  },
+  "desc": [
+    "<p>Com <i>forma de bèstia III</i>, excepte que canvies la forma de fins a una criatura voluntària per nivell de llançador en un animal a la teva elecció; el conjur no té cap efecte sobre criatures no voluntàries. Totes les criatures han de prendre el mateix tipus de forma animal. Els receptors romanen en la forma animal fins que el conjur expira o fins que el dissolguis per a tots els receptors. A més, un subjecte individual pot triar tornar a la seva forma normal com a acció d'assalt complet; fer-ho posa fi al conjur només per a aquest subjecte.</p>"
+  ]
+}

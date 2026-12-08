@@ -1,0 +1,33 @@
+{
+  "s": "pell-resinosa",
+  "n": "Pell resinosa",
+  "e": "Resinous Skin",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Cobreixes el teu cos amb una substància resinosa, que et protegeix dels atacs i atrapa les armes que et colpegen. Guanyes RD 5/perforant, així com un bonificador de circumstància de +4 a la teva DMC contra intents de desarmar i a les tirades de salvació contra efectes que et facin deixar anar alguna cosa que sostinguis. A més, guanyes un bonificador de circumstància de +2 a les proves de maniobra de combat per iniciar una presa, mantenir-la i immobilitzar un enemic. Qualsevol enemic que agafis pateix un penalitzador de -2 als intents de trencar la presa i d'escapar-se'n amb Escapisme. Qualsevol arma que et colpegi queda enganxada tret que qui l'empunya superi una tirada de salvació de Reflexos. Aquesta arma només es pot treure de tu amb una prova de Força superada (CD = la CD de la tirada de salvació d'aquest conjur). Aquest conjur no té cap efecte sobre els cops sense armes ni sobre les armes naturals.</p>"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "s": "pluja-de-granotes",
+  "n": "Pluja de granotes",
+  "e": "Rain of Frogs",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "druid": 3,
+    "shaman": 4,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "witch": 3,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M/FD (un quadrat de roba vermella)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un eixam de granotes verinoses"
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar eixam</i>, excepte que invoques un eixam de granotes verinoses. Aquest eixam té les estadístiques d'un eixam de centpeus, excepte que té el tipus animal i el seu verí causa dany de Constitució en lloc de dany de Destresa.</p>",
+    "<h4>Ajuntant-ho tot…</h4>",
+    "<p>Per estalviar-te l'esforç de buscar 5 coses diferents, el text (si es combina amb <i>invocar eixam</i>) seria:</p>",
+    "<h4>Pluja de granotes</h4>",
+    "<p><b>Escola</b> conjuració (invocació); <b>Nivell</b> bard 3, druida 3, <span>psíquic</span> 3, xaman 4, fetiller/mag 3, convocador/convocador desencadenat 3, bruixa 3</p>",
+    "<p><b>Temps de llançament</b> 1 assalt<br/><b>Components</b> V, S, M/FD (un quadrat de roba vermella)</p>",
+    "<p><b>Abast</b> curt (25 peus + 5 peus/2 nivells)<br/><b>Efecte</b> un eixam de granotes verinoses (vegeu a sota)<br/><b>Durada</b> concentració + 2 assalts<br/><b>Tirada de salvació</b> cap; <b>Resistència a conjurs</b> no</p>",
+    "<p>Invoques un eixam de granotes verinoses, que ataca totes les altres criatures dins de la seva àrea. Pots invocar l'eixam de manera que comparteixi l'àrea amb altres criatures. Si no hi ha criatures vives dins de la seva àrea, l'eixam ataca o persegueix la criatura més propera tan bé com pot. El llançador no té cap control sobre el seu objectiu ni sobre la direcció del seu desplaçament.</p>",
+    "<p>I aquí tens un bloc d'estadístiques complet per a un eixam de granotes verinoses:</p>",
+    "<h4>Eixam de granotes verinoses</h4>",
+    "<p>N animal Diminut (eixam)<br/><b>Inic.</b> +4; <b>Sentits</b> visió en la foscor 60 peus, percepció de vibracions 30 peus; Percepció +4</p>",
+    "<p>DEFENSA</p>",
+    "<p><b>CA</b> 18, contacte 18, desprevingut 14 (+4 Des, +4 mida)<br/><b>pv</b> 31 (9d8-9)<br/><b>Fort</b> +5, <b>Ref</b> +7, <b>Vol</b> +3<br/><b>Habilitats defensives</b> trets d'eixam; <b>Immunitats</b> dany d'armes</p>",
+    "<p>ATAC</p>",
+    "<p><b>Velocitat</b> 30 peus, escalar 30 peus<br/><b>Cos a cos</b> eixam (2d6 més verí [1d4 de dany de Con; Fort CD 13])<br/><b>Espai</b> 10 peus; <b>Abast</b> 0 peus<br/><b>Atacs especials</b> distracció (CD 13), verí</p>",
+    "<p>ESTADÍSTIQUES</p>",
+    "<p><b>For</b> 1, <b>Des</b> 19, <b>Con</b> 8, <b>Int</b> —, <b>Sav</b> 10, <b>Car</b> 2<br/><b>Atac base</b> +6; <b>BMC</b> —; <b>DMC</b> —<br/><b>Dots</b> Weapon Finesse<sup>B</sup><br/><b>Habilitats</b> Escalar +12, Percepció +4; <b>Modificadors racials</b> +4 Percepció</p>",
+    "<p>HABILITATS ESPECIALS</p>",
+    "<h4>Verí (Ex)</h4>",
+    "<p><b>Mossegada</b> (ferida); <i>salvació</i> Fortalesa CD 13; <i>freqüència</i> 1/assalt durant 6 assalts; <i>efecte</i> 1d4 de dany de Con; <i>cura</i> 1 salvació.</p>",
+    "<p>La CD de la salvació es basa en la Constitució i inclou un bonificador racial de +2.</p>",
+    "<p><b>*Notes especials sobre el bloc d'estadístiques</b>: si això fos realment un «animal» en lloc d'un paràsit (com ho seria el centpeus), caldria fer-hi molts altres canvis. Tanmateix, el conjur simplement diu que es faci servir l'eixam de centpeus amb els canvis indicats, de manera que només s'han aplicat els canvis indicats pel conjur.</p>"
+  ]
+}

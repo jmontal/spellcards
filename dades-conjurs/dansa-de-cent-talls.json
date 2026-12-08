@@ -1,0 +1,30 @@
+{
+  "s": "dansa-de-cent-talls",
+  "n": "Dansa de cent talls",
+  "e": "Dance of a Hundred Cuts",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Et converteixes en un ballarí de combat letal, que gira i volteja amb gràcia i precisió.</p>",
+    "<p>Obtens un bonificador de moral a les tirades d'atac cos a cos, a les tirades de dany cos a cos, a les proves d'Acrobàcies i a la CA igual a +1 per cada 3 nivells de llançador (màxim +5 al nivell 15). El bonificador a la CA es perd en qualsevol circumstància que et faria perdre el bonificador de Destresa a la CA. Has de continuar movent-te perquè el conjur segueixi en vigor. Si en un assalt no et mous almenys 10 peus ni fas un atac cos a cos, la durada del conjur s'acaba.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "aversio-pura",
+  "n": "Aversió pura",
+  "e": "Unadulterated Loathing",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Omples l'objectiu d'una aversió terrible dirigida cap a una criatura concreta. En el moment de llançar el conjur, designes una única criatura com a objecte de la repulsió de l'objectiu. A partir d'aleshores, l'objectiu fa tot el possible per mantenir-se a almenys 60 peus de l'objecte de la seva aversió. Tan bon punt l'objectiu es mou dins d'aquest radi, queda nauseat fins que es pugui allunyar de nou de l'objecte de la seva repulsió. Si allunyar-se a més de 60 peus de l'objecte de la seva aversió posés l'objectiu en un perill físic evident, l'objectiu pot intentar una segona tirada de salvació per trencar l'efecte del conjur.</p>",
+    "<p><i>Aversió pura</i> contraresta <i>enamorament temerari</i>.</p>"
+  ]
+}

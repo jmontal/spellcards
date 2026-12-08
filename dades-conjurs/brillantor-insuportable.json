@@ -1,0 +1,33 @@
+{
+  "s": "brillantor-insuportable",
+  "n": "Brillantor insuportable",
+  "e": "Unbearable Brightness",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal i 30 peus (vegeu el text)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap i Reflexos parcial (vegeu el text)",
+    "resistencia": "no i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu cos resplendeix amb una llum terrible. Les criatures situades a 30 peus o menys de tu que et puguin veure queden enlluernades (sense tirada de salvació). Les criatures amb sensibilitat a la llum han de superar una tirada de salvació de Reflexos o quedar cegues. Aquesta llum compta com a llum del dia a l'efecte d'afectar els efectes de foscor (i viceversa). Si l'emanació entra en una àrea sota l'efecte de foscor màgica (o viceversa), els dos efectes queden anul·lats temporalment de manera que, a les àrees on se superposen els efectes, existeixen les condicions de llum que d'altra manera prevaldrien. Les condicions d'enlluernat i de cec causades per la teva llum s'acaben quan s'acaba el conjur o quan la criatura queda fora de la línia de visió.</p>"
+  ]
+}

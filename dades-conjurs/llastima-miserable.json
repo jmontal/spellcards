@@ -1,0 +1,34 @@
+{
+  "s": "llastima-miserable",
+  "n": "Llàstima miserable",
+  "e": "Miserable Pity",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell i 1 minut; vegeu el text",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>santuari</i>, excepte que les criatures que intenten atacar l'objectiu i fallen les seves tirades de salvació també senten una forta llàstima envers l'objectiu, com si fos feble, patètic i no suposés cap amenaça. Si l'objectiu trenca el conjur atacant, qualsevol criatura que hagi fallat la seva tirada de salvació contra el conjur obté un bonificador de moral de +2 a les tirades d'atac contra l'objectiu durant 1 minut.</p>"
+  ]
+}

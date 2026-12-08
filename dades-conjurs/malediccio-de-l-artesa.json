@@ -1,0 +1,30 @@
+{
+  "s": "malediccio-de-l-artesa",
+  "n": "Maledicció de l'artesà",
+  "e": "Crafter’s Curse",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una eina trencada)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu de la <i>maledicció de l'artesà</i> pateix un penalitzador de -5 a totes les proves de l'habilitat Artesania mentre duri el conjur.</p>"
+  ]
+}

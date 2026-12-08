@@ -1,0 +1,31 @@
+{
+  "s": "acompanyament-exquisit",
+  "n": "Acompanyament exquisit",
+  "e": "Exquisite Accompaniment",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Efecte",
+      "instrument fantasma"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un instrument fantasma, una construcció lluminosa de màgia amb la forma d'un instrument musical portàtil a la teva elecció. L'instrument flota al teu costat i es mou quan et mous tu (fins i tot si et teleportes). No es pot danyar, però sí que es pot dissipar. L'instrument sona tal com li indiques, i mentre soni no has de gastar assalts d'interpretació de bard de la teva assignació diària per mantenir un efecte. Activar una interpretació de bard o canviar a un efecte nou continua costant un assalt del total d'interpretacions de bard diàries.</p>"
+  ]
+}

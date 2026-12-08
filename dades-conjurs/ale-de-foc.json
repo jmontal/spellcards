@@ -1,0 +1,36 @@
+{
+  "s": "ale-de-foc",
+  "n": "Alè de foc",
+  "e": "Fire Breath",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pebrot picant)",
+    "abast": "15 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui; vegeu el text",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 2"
+  },
+  "desc": [
+    "<p>Fins a tres vegades durant la durada d'aquest conjur, pots escopir un con de foc com a acció estàndard. El primer con causa 4d6 punts de dany de foc a cada criatura de l'àrea. El segon con de flames causa 2d6 punts de dany de foc a cada criatura de l'àrea. El tercer con de flames causa 1d6 punts de dany de foc a cada criatura de l'àrea. Una tirada de salvació de Reflexos reeixida redueix aquest dany a la meitat. Després del tercer con de flames, el conjur s'acaba.</p>"
+  ]
+}

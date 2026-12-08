@@ -1,0 +1,30 @@
+{
+  "s": "obrir",
+  "n": "Obrir",
+  "e": "Knock",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2,
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una porta, caixa o cofre amb una superfície d'un màxim de 10 peus quadrats/nivell"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<table><thead><tr><th>Qualitat del pany</th><th>CD</th></tr></thead><tbody><tr><td>Simple</td><td>20</td></tr><tr><td>Normal</td><td>25</td></tr><tr><td>Bo</td><td>30</td></tr><tr><td>Increïble</td><td>40</td></tr></tbody></table>",
+    "<p><i>Obrir</i> obre portes encallades, barrades o tancades amb pany, així com les subjectes a <i>tancar portal</i> o <i>pany arcà</i>. Quan acabes de llançar aquest conjur, fes una prova de nivell de llançador contra la CD del pany (vegeu la taula) amb un bonificador de +10. Si té èxit, <i>obrir</i> obre fins a dos mitjans de tancament. Aquest conjur obre portes secretes, així com caixes o cofres tancats amb pany o d'obertura enginyosa. També afluixa soldadures, grillons o cadenes (sempre que serveixin per mantenir alguna cosa tancada). Si s'utilitza per obrir una porta amb <i>pany arcà</i>, el conjur no elimina el <i>pany arcà</i> sinó que simplement en suspèn el funcionament durant 10 minuts. En tots els altres casos, la porta no es torna a tancar ni a encallar per si sola. <i>Obrir</i> no aixeca reixes barrades ni impediments semblants (com un rastell), ni afecta cordes, lianes i similars. L'efecte està limitat per l'àrea. Cada llançament pot desfer fins a dos mitjans que impedeixen l'accés.</p>"
+  ]
+}

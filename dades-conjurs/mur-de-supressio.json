@@ -1,0 +1,32 @@
+{
+  "s": "mur-de-supressio",
+  "n": "Mur de supressió",
+  "e": "Wall of Suppression",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (adamantina en pols valorada en 1.000 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur antimàgic que ocupa fins a dos cubs de 5 peus per nivell (S)"
+    ],
+    "durada": "10 min./nivell; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "succor 9"
+  },
+  "desc": [
+    "<p>Crees un mur de partícules brillants que suprimeix o fins i tot anul·la qualsevol efecte màgic que el travessi. El mur sembla no tenir substància real i no obstrueix ni impedeix físicament res que intenti passar-hi. Tanmateix, el mur exerceix un poderós efecte antimàgic. Qualsevol objecte màgic, conjur o efecte màgic del teu nivell de llançador o inferior que travessi el mur queda suprimit durant 1 assalt per nivell.</p>",
+    "<p>Els conjurs o efectes amb durada expiren amb normalitat, fins i tot mentre estan així suprimits. Un conjur o efecte amb una durada superior a la de l'efecte de supressió reprèn el funcionament normal quan s'acaba la supressió. El mur afecta tots els efectes màgics que el travessin, incloent-hi els conjurs, les aptituds sortílegues, els objectes màgics i qualsevol efecte que en derivi. El mur no suprimeix la capacitat d'una criatura de llançar conjurs, fer servir aptituds sortílegues o qualsevol altre tipus d'habilitats d'ús limitat, encara que el mur suprimeixi una aplicació concreta d'aquestes habilitats. Tanmateix, si una criatura amb habilitats màgiques que són constants o d'una altra manera sempre actives travessa el mur, aquestes habilitats queden suprimides durant la durada normal.</p>",
+    "<p>El mur bloqueja la línia d'efecte, de manera que cap conjur ni efecte no pot travessar el mur, però no bloqueja la línia de visió. Els objectes màgics o els efectes de conjur amb un nivell de llançador superior al teu no queden afectats pel <i>mur de supressió</i>. El mur no afecta els artefactes, res que derivi de l'acció directa d'una deïtat, ni altres tipus de màgia igualment poderosos.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "missatger-de-ment-segellada",
+  "n": "Missatger de ment segellada",
+  "e": "Mindlocked Messenger",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva voluntària"
+    ],
+    "durada": "permanent fins que es descarregui (vegeu el text)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pronuncies un missatge curt (de fins a 10 paraules per nivell de llançador), i l'implantes, juntament amb la identitat del destinatari previst, a la ment d'una criatura voluntària. La criatura és conscient del missatge i de qui és el destinatari. Qualsevol intent de dir, escriure o comunicar d'una altra manera el missatge a algú que no sigui el destinatari previst fa que l'objectiu oblidi el missatge durant 1d6 minuts. Els intents de llegir la ment de l'objectiu (com amb <i>detectar pensaments</i>) o de forçar-lo a revelar el missatge (com amb tortura o compulsió màgica) també provoquen una amnèsia temporal pel que fa al missatge.</p>",
+    "<p>L'objectiu només pot comunicar el missatge a algú que cregui que és el destinatari previst, cosa que vol dir que les disfresses, les il·lusions i els efectes de polimorfisme podrien enganyar l'objectiu perquè lliuri el missatge. Un cop l'objectiu comunica el missatge, aquest s'esborra de manera permanent de la seva memòria.</p>"
+  ]
+}

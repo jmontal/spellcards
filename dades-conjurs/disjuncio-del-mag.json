@@ -1,0 +1,34 @@
+{
+  "s": "disjuncio-del-mag",
+  "n": "Disjunció del mag",
+  "e": "Mage’s Disjunction",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "tots els efectes màgics i objectes màgics dins d'una explosió de 40 peus de radi, o un objecte màgic (vegeu el text)"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "magic 9",
+    "Elemental School": "void 9",
+    "Mystery": "spellscar 9"
+  },
+  "desc": [
+    "<p>Tots els efectes màgics i objectes màgics dins del radi del conjur, tret dels que portes o toques, queden disjunts. És a dir, els conjurs i els efectes semblants a conjurs es desfan i es destrueixen completament (l'efecte s'acaba com ho fa un conjur de <i>dissipar màgia</i>), i cada objecte màgic permanent ha de superar una tirada de salvació de Voluntat o es converteix en un objecte normal durant la durada d'aquest conjur. Un objecte en possessió d'una criatura fa servir el seu propi bonificador de Voluntat o el de qui el posseeix, el que sigui més alt. Si la tirada de salvació d'un objecte dona un 1 natural al dau, l'objecte es destrueix en comptes de quedar suprimit.</p>",
+    "<p>També tens un 1% de probabilitat per nivell de llançador de destruir un camp antimàgic. Si el camp antimàgic sobreviu a la <i>disjunció</i>, cap objecte que hi hagi dins no queda disjunt.</p>",
+    "<p>També pots fer servir aquest conjur contra un únic objecte. L'objecte fa una tirada de Voluntat amb un penalitzador de -5 per evitar ser destruït permanentment. Fins i tot els artefactes estan subjectes a la <i>disjunció del mag</i>, tot i que només hi ha un 1% de probabilitat per nivell de llançador d'afectar objectes tan poderosos. Si té èxit, el poder de l'artefacte es desfà i queda destruït (sense salvació). Si un artefacte és destruït, has de superar una tirada de Voluntat CD 25 o perds permanentment totes les teves capacitats de llançar conjurs. La màgia dels mortals no pot recuperar aquestes capacitats, ni tan sols un miracle o un desig. Destruir artefactes és un negoci perillós, i hi ha un 95% de probabilitat que cridi l'atenció d'algun ésser poderós que tingui interès o relació amb l'enginy.</p>"
+  ]
+}

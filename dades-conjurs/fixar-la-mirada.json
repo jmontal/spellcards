@@ -1,0 +1,35 @@
+{
+  "s": "fixar-la-mirada",
+  "n": "Fixar la mirada",
+  "e": "Lock Gaze",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obligues l'objectiu a mirar-te a tu i només a tu durant la durada del conjur o fins que es descarregui. Mentre et fixa la mirada, es considera que l'objectiu aparta els ulls de totes les criatures excepte tu, cosa que dona dissimulació a les criatures que no siguis tu contra els atacs de l'objectiu. Si l'objectiu surt voluntàriament de la teva línia de visió, queda cec durant 1 assalt i el conjur s'acaba. Si tu surts voluntàriament de la línia de visió de l'objectiu, o quedes inconscient o mort, la criatura no pateix cap efecte advers. Les criatures cegues i les criatures immunes als atacs de mirada són immunes a aquest conjur.</p>"
+  ]
+}

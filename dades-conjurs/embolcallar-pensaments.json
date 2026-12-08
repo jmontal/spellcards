@@ -1,0 +1,38 @@
+{
+  "s": "embolcallar-pensaments",
+  "n": "Embolcallar pensaments",
+  "e": "Enshroud Thoughts",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "ranger": 3,
+    "shaman": 2,
+    "witch": 2,
+    "hunter": 3,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quedes protegit contra les intrusions mentals dels altres, incloent-hi els efectes dels conjurs d'endevinació com <i>detectar pensaments</i> i <i>buscar pensaments</i>, així com els conjurs d'encantament com <i>modificar memòria</i> i <i>llacuna de memòria</i>. Si una altra criatura intenta fer-te objectiu d'un conjur que afecta la ment i detecta o altera els teus pensaments o records, el llançador ha de superar una prova de nivell de llançador contra una CD igual a 11 + el teu nivell de llançador, o el conjur falla. Aquest conjur només bloqueja els conjurs que detecten o alteren els teus pensaments o records; efectes com <i>clariaudiència/clarividència</i>, <i>detectar mal</i> i <i>localitzar criatura</i> continuen afectant-te amb normalitat.</p>"
+  ]
+}

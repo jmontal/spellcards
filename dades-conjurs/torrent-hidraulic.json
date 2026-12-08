@@ -1,0 +1,38 @@
+{
+  "s": "torrent-hidraulic",
+  "n": "Torrent hidràulic",
+  "e": "Hydraulic Torrent",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 60 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "water 3"
+  },
+  "desc": [
+    "<p>Invoques un corrent d'aigua potent que colpeja totes les criatures i obstacles del seu camí fins que topa amb alguna cosa que no pot empènyer més enllà. Contra criatures i objectes mòbils, aquest corrent actua com una empenta. Pots fer una empenta contra criatures de qualsevol mida, no només les d'una mida més gran que la teva. Fes una prova de maniobra de combat i aplica'n els resultats a cada criatura dins de l'àrea. El teu BMC per a aquesta empenta és igual al teu nivell de llançador més el teu modificador d'Intel·ligència, Saviesa o Carisma, el que sigui més alt. Aquesta empenta no provoca atac d'oportunitat.</p>",
+    "<p>Contra objectes immòbils, aquest corrent et permet fer una prova de Força per destruir l'objectiu. Quan intentes trencar un objecte, el corrent té una Força efectiva igual al teu nivell de llançador més el modificador de característica indicat més amunt. La CD per trencar depèn de l'objecte que intentis trencar (vegeu Danyar objectes per a exemples de CD per trencar per a diversos objectes).</p>",
+    "<p><i>Torrent hidràulic</i> apaga qualsevol foc normal que trobi pel seu camí. Els focs màgics no queden afectats.</p>"
+  ]
+}

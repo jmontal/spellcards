@@ -1,0 +1,30 @@
+{
+  "s": "constructe-irrompible",
+  "n": "Constructe irrompible",
+  "e": "Unbreakable Construct",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (adamantina en pols valorada en 100 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un constructe"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 5"
+  },
+  "desc": [
+    "<p>Aquest conjur augmenta en 5 la RD/adamantina de l'objectiu o la seva duresa en 5. Si l'objectiu no té RD/adamantina ni duresa, aquest conjur no té cap efecte.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "colera",
+  "n": "Còlera",
+  "e": "Wrath",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una liana espinosa)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectius",
+      "tu"
+    ],
+    "durada": "1 minut",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Concentres la teva ira contra un enemic. Tria una criatura enemiga que puguis veure. Guanyes un bonificador de moral de +1 a les tirades d'atac i a les tirades de dany d'arma contra aquesta criatura designada per cada tres nivells de llançador que tinguis (mínim +1, màxim +3). També reps aquest bonificador a les proves de nivell de llançador per superar la resistència a conjurs de la criatura, si en té. Al nivell 12, guanyes els beneficis del dot Crític millorat en les tirades d'atac contra la criatura designada. Aquest efecte no s'acumula amb cap altre efecte que ampliï el marge d'amenaça d'una arma.</p>"
+  ]
+}

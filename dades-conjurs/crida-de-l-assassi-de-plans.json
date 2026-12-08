@@ -1,0 +1,35 @@
+{
+  "s": "crida-de-l-assassi-de-plans",
+  "n": "Crida de l'assassí de plans",
+  "e": "Planeslayer’s Call",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment",
+    "see text"
+  ],
+  "f": "acg",
+  "v": {
+    "inquisitor": 4,
+    "paladin": 4,
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "20 peus",
+    "objectiu": [
+      "Objectius",
+      "aliats dins d'una explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La màgia dels teus aliats de l'àrea esdevé més potent contra certs foraners. Tria un subtipus d'alineament (caòtic, malvat, bo o legal). Contra els foraners amb aquest component o subtipus d'alineament, els teus aliats de l'àrea obtenen un bonificador de +2 a les proves de nivell de llançador per superar la resistència a conjurs, i els seus conjurs ignoren els primers 10 punts de resistència a l'energia (però no la immunitat a l'energia).</p>",
+    "<p>Aquest conjur adquireix el descriptor d'alineament oposat a l'alineament dels foraners triats. Per exemple, si decideixes que el conjur afecti els foraners malvats, aquest conjur té el descriptor bo.</p>"
+  ]
+}

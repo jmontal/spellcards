@@ -1,0 +1,29 @@
+{
+  "s": "fuet-de-l-ego-i",
+  "n": "Fuet de l'ego I",
+  "e": "Ego Whip I",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots fer servir el teu poder psíquic per aclaparar l'ego de l'objectiu i deixar-lo sense esperança i insegur de si mateix. Tria Intel·ligència, Saviesa o Carisma. L'objectiu pateix un penalitzador de -2 a aquella puntuació de característica i, a més, queda trontollat durant el primer assalt que l'afecta. Una tirada de salvació de Voluntat superada anul·la l'efecte de trontollat i redueix la durada del penalitzador a 1 assalt.</p>"
+  ]
+}

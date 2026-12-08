@@ -1,0 +1,33 @@
+{
+  "s": "fletxa-de-l-alba",
+  "n": "Fletxa de l'alba",
+  "e": "Daybreak Arrow",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "uc",
+  "v": {
+    "inquisitor": 3,
+    "paladin": 3,
+    "cleric/oracle": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "fins a 50 peces de munició, totes les quals han d'estar juntes en el moment del llançament"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que la munició, incloent-hi els shuriken, emeti energia radiant. Les criatures que pateixen penalitzadors amb llum brillant pateixen aquests penalitzadors durant 1 assalt després de ser colpejades per aquesta munició. Els morts vivents i les criatures perjudicades per la llum del sol reben 1d6 punts de dany addicionals d'aquests projectils. Aquest dany extra i la meitat de qualsevol altre dany que causis amb un projectil afectat prové directament de l'energia radiant i no està subjecte a la reducció de dany. Un projectil així emet llum com si fos una <i>sunrod</i> durant 1 assalt després de ser disparat o llançat.</p>"
+  ]
+}

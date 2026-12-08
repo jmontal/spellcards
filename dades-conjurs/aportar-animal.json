@@ -1,0 +1,33 @@
+{
+  "s": "aportar-animal",
+  "n": "Aportar animal",
+  "e": "Apport Animal",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un animal tocat de mida Menuda o inferior"
+    ],
+    "durada": "instantània o 1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>aportar objecte</i>, excepte que l'objectiu és un animal. Només es poden teleportar criatures normals i no màgiques del tipus animal.</p>"
+  ]
+}

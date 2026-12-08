@@ -1,0 +1,32 @@
+{
+  "s": "astucia-de-la-guineu-en-massa",
+  "n": "Astúcia de la guineu en massa",
+  "e": "Fox’s Cunning, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "summoner": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, sense que dues puguin estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "astucia-de-la-guineu",
+  "bn": "Astúcia de la guineu",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>astúcia de la guineu</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

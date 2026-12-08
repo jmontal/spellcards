@@ -1,0 +1,32 @@
+{
+  "s": "escut-d-ombra-vampiric",
+  "n": "Escut d'ombra vampíric",
+  "e": "Vampiric Shadow Shield",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "shadow 5"
+  },
+  "desc": [
+    "<p>Aquest conjur t'envolta d'energia ombrívola i fereix els qui et fan atacs cos a cos. Qualsevol criatura que et colpegi amb el seu cos o amb una arma de mà causa el dany normal, però alhora l'atacant pateix 1d6 punts de dany d'energia negativa + 1 punt per nivell de llançador (màxim +15). Si l'atacant té resistència a conjurs, s'aplica a aquest efecte. Les criatures que empunyen armes cos a cos amb abast no estan subjectes a aquest dany. Quan un atacant pateix dany a causa del conjur, et cures un nombre de punts de vida igual al 25% del dany que ha causat el conjur.</p>"
+  ]
+}

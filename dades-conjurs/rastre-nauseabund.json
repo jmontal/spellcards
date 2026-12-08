@@ -1,0 +1,36 @@
+{
+  "s": "rastre-nauseabund",
+  "n": "Rastre nauseabund",
+  "e": "Nauseating Trail",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 3,
+    "druid": 3,
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ou podrit o fulles de col)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap i Fortalesa anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu exhala vapors pudents que omplen el seu espai. Els vapors no obstrueixen la vista, però produeixen nàusees a les criatures com <i>núvol pudent</i>. L'objectiu és immune a aquests vapors. Els vapors persisteixen mentre la criatura es mou, i omplen cada quadrat pel qual passa fins que n'ha omplert un nombre igual a 4 × el teu nivell de llançador (si et mous per més quadrats que aquest nombre, els quadrats que passin d'aquesta quantitat no s'omplen de vapors). Cada criatura que entri a l'àrea omplerta d'aquests vapors o hi acabi el seu torn ha de superar una tirada de salvació de Fortalesa o quedar nauseada mentre es mantingui al quadrat i durant 1d4+1 assalts després de sortir-ne.</p>"
+  ]
+}

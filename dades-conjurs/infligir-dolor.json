@@ -1,0 +1,35 @@
+{
+  "s": "infligir-dolor",
+  "n": "Infligir dolor",
+  "e": "Inflict Pain",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "afecta la ment",
+    "dolor"
+  ],
+  "f": "oa",
+  "v": {
+    "witch": 3,
+    "antipaladin": 2,
+    "sorcerer/wizard": 3,
+    "spiritualist": 2,
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mitjançant la telepatia, turmentes la ment i el cos de l'objectiu amb un dolor agònic que imposa un penalitzador de -4 a les tirades d'atac, a les proves d'habilitat i a les proves de característica. Una tirada de salvació de Voluntat reeixida redueix la durada a 1 assalt.</p>"
+  ]
+}

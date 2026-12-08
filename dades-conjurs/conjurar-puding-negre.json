@@ -1,0 +1,31 @@
+{
+  "s": "conjurar-puding-negre",
+  "n": "Conjurar púding negre",
+  "e": "Conjure Black Pudding",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 6,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (un flascó d'àcid valorat en 10 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un púding negre invocat"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques un púding negre que ataca immediatament les criatures que té a prop. No tens cap control sobre la criatura, i et pot atacar a tu si no hi ha més oponents evidents. El púding negre es tracta com una criatura invocada i té el subtipus extraplanar. L'aptitud de dividir-se del púding negre funciona amb normalitat, però tots els púdings derivats de l'invocat desapareixen quan el conjur s'acaba.</p>"
+  ]
+}

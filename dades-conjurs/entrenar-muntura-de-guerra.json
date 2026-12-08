@@ -1,0 +1,37 @@
+{
+  "s": "entrenar-muntura-de-guerra",
+  "n": "Entrenar muntura de guerra",
+  "e": "Wartrain Mount",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 1,
+    "bard": 2,
+    "druid": 2,
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (una mostra de tela negra)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal indiferent o amistós"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Infons a l'animal objectiu el propòsit general d'entrenament de combat (vegeu Animals). Això substitueix el propòsit d'entrenament previ de l'animal i qualsevol truc que conegui. Quan el conjur s'acaba, l'animal torna al seu propòsit d'entrenament previ i als trucs que coneixia.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "xaloc",
+  "n": "Xaloc",
+  "e": "Sirocco",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire",
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 6,
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un grapat de sorra fina llançada a l'aire)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (20 peus de radi, 60 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Fortalesa parcial, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "storms 6",
+    "Elemental School": "air 6, fire 6",
+    "Mystery": "solar 6, wind 6"
+  },
+  "desc": [
+    "<p>Una ràfega de vent ardent com un forn baixa amb força, causant 4d6 de dany de foc +1 punt per nivell de llançador a totes les criatures de l'àrea i fent-les caure a terra. Una tirada de salvació de Fortalesa reeixida redueix el dany de foc a la meitat i evita caure a terra. Les criatures voladores que el potent corrent descendent força cap a terra reben dany com si caiguessin tret que superin una prova de Volar de CD 15, i en aquest cas es mantenen a la seva altitud original.</p>",
+    "<p>Qualsevol criatura que rebi dany d'un <i>xaloc</i> queda fatigada (o exhausta, si ja estava fatigada, per exemple, per l'exposició a un conjur de <i>xaloc</i> en un assalt anterior). Les criatures amb el subtipus aigua reben un penalitzador de -4 a totes les tirades de salvació contra aquest conjur i reben el doble del dany normal.</p>"
+  ]
+}

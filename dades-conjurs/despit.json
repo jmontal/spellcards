@@ -1,0 +1,29 @@
+{
+  "s": "despit",
+  "n": "Despit",
+  "e": "Spite",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (tintes rares valorades en 250 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D) o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Tria un únic conjur d'abast de contacte de nivell 4 o inferior amb un temps de llançament d'1 acció estàndard o menys. Com a part de l'acció de llançar <i>despit</i>, llances el conjur associat i el lligues en una protecció defensiva en forma de tatuatge, taca de naixement o berruga en algun lloc del teu cos. El següent cop que et colpegi un atac cos a cos o que algú faci servir amb èxit una maniobra de combat contra tu, el conjur emmagatzemat s'activa contra el teu enemic. No cal que encertis un atac de contacte per afectar l'objectiu, però en tots els altres aspectes el conjur es tracta com si l'haguessis llançat amb normalitat. Si la criatura atacant no és un objectiu vàlid per al conjur, el conjur emmagatzemat es perd sense cap efecte.</p>",
+    "<p>Només pots tenir un conjur de <i>despit</i> en vigor alhora; si llances aquest conjur una segona vegada, l'efecte del conjur anterior s'acaba.</p>"
+  ]
+}

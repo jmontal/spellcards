@@ -1,0 +1,35 @@
+{
+  "s": "trepitjada-tronadora-major",
+  "n": "Trepitjada tronadora major",
+  "e": "Thunderstomp, Greater",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 3,
+    "bloodrager": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 3,
+    "magus": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 60 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>trepitjada tronadora</i>, excepte com s'indica, i afecta totes les criatures de l'àrea, sigui quina sigui la seva mida. Quan fas la prova de maniobra de combat, aplica'n el resultat a cada criatura de l'àrea.</p>"
+  ]
+}

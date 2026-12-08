@@ -1,0 +1,32 @@
+{
+  "s": "vincle-amb-el-terreny",
+  "n": "Vincle amb el terreny",
+  "e": "Terrain Bond",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessigada de terra presa del teu terreny predilecte principal)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/2 nivells (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques els esperits de la natura perquè t'ajudin a adaptar-te al teu entorn. Tractes el terreny on ets com el teu terreny predilecte principal fins que s'acabi el conjur.</p>",
+    "<p>Si no tens la capacitat de classe de terreny predilecte, no obtens cap benefici d'aquest conjur.</p>"
+  ]
+}

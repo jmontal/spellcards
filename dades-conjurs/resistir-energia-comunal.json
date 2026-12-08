@@ -1,0 +1,38 @@
+{
+  "s": "resistir-energia-comunal",
+  "n": "Resistir energia comunal",
+  "e": "Resist Energy, Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "summoner": 3,
+    "druid": 3,
+    "paladin": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "hunter": 3,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>resistir energia</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

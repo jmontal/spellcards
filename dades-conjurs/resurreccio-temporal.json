@@ -1,0 +1,29 @@
+{
+  "s": "resurreccio-temporal",
+  "n": "Resurrecció temporal",
+  "e": "Temporary Resurrection",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols de diamant valorada en 500 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura morta tocada"
+    ],
+    "durada": "24 hores",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Retornes una vida temporal a un cos que porta mort menys de 48 hores. El conjur dura 24 hores, passades les quals l'objectiu torna a morir. L'objectiu guanya 1 nivell negatiu permanent mentre és sota l'efecte d'aquest conjur; aquest nivell negatiu desapareix quan l'objectiu mor o és ressuscitat de manera permanent (per exemple amb <i>ressuscitar els morts</i>). L'objectiu continua comptant com un cadàver (però no com a mort viu) a l'efecte dels conjurs que revifen criatures mortes, de manera que un clergue pot llançar <i>ressuscitar els morts</i> o un conjur semblant sobre l'objectiu fins i tot mentre aquest conjur és actiu. Un cop una criatura ha estat revifada amb <i>resurrecció temporal</i>, aquest conjur no es pot tornar a fer servir sobre ella fins que sigui ressuscitada de manera permanent.</p>"
+  ]
+}

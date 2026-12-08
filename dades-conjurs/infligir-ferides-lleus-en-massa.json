@@ -1,0 +1,34 @@
+{
+  "s": "infligir-ferides-lleus-en-massa",
+  "n": "Infligir ferides lleus en massa",
+  "e": "Inflict Light Wounds, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "shaman": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "b": "infligir-ferides-lleus",
+  "bn": "Infligir ferides lleus",
+  "desc": [
+    "<p>L'energia negativa s'estén en totes direccions des del punt d'origen, causant 1d8 punts de dany + 1 punt per nivell de llançador (màxim +25) als enemics vius propers.</p>",
+    "<p>Igual que altres conjurs d'<i>infligir</i>, <i>infligir ferides lleus en massa</i> cura els morts vivents de la seva àrea en comptes de fer-los mal. Un clergue capaç de llançar espontàniament conjurs d'<i>infligir</i> també pot llançar espontàniament conjurs d'<i>infligir en massa</i>.</p>"
+  ]
+}

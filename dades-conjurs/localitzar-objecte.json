@@ -1,0 +1,40 @@
+{
+  "s": "localitzar-objecte",
+  "n": "Localitzar objecte",
+  "e": "Locate Object",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 2,
+    "spiritualist": 3,
+    "witch": 3,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (una branqueta bifurcada)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cercle, centrat en tu, amb un radi de 400 peus + 40 peus/nivell"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "travel 2",
+    "Subdomain": "thievery 3",
+    "Mystery": "lore 3"
+  },
+  "desc": [
+    "<p>Notes la direcció d'un objecte molt conegut o clarament visualitzat. Pots buscar objectes generals, i en aquest cas localitzes el més proper del seu tipus si n'hi ha més d'un dins de l'abast. Per trobar un objecte concret cal una imatge mental específica i precisa; si la imatge no s'acosta prou a l'objecte real, el conjur falla. No pots especificar un objecte únic tret que hagis observat aquell objecte en persona (no mitjançant endevinació).</p>",
+    "<p>Fins i tot una làmina fina de plom bloqueja el conjur. Aquest conjur no pot trobar criatures. <i>Polimorfisme de qualsevol objecte</i> i <i>no detecció</i> l'enganyen.</p>"
+  ]
+}

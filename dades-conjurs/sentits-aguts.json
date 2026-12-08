@@ -1,0 +1,34 @@
+{
+  "s": "sentits-aguts",
+  "n": "Sentits aguts",
+  "e": "Keen Senses",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 1,
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (una ploma de falcó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "void 1"
+  },
+  "desc": [
+    "<p>El subjecte obté un bonificador de competència de +2 a les proves de Percepció i obté visió amb poca llum. Els subjectes que ja tenen visió amb poca llum dupliquen la distància a la qual poden veure sota els efectes d'aquest conjur.</p>"
+  ]
+}

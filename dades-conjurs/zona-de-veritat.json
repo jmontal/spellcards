@@ -1,0 +1,36 @@
+{
+  "s": "zona-de-veritat",
+  "n": "Zona de veritat",
+  "e": "Zone of Truth",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "witch": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "honor 2"
+  },
+  "desc": [
+    "<p>Les criatures dins de l'àrea d'emanació (o les que hi entren) no poden dir cap mentida deliberada i intencionada. Cada criatura potencialment afectada té dret a una tirada de salvació per evitar els efectes quan es llança el conjur o quan la criatura entra per primer cop a l'àrea d'emanació. Les criatures afectades són conscients d'aquest encantament. Per tant, poden evitar respondre preguntes a les quals normalment respondrien amb una mentida, o poden ser evasives mentre es mantinguin dins dels límits de la veritat. Les criatures que surten de l'àrea són lliures de parlar com vulguin.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "esquerdes-separadores",
+  "n": "Esquerdes separadores",
+  "e": "Sundering Shards",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "witch": 1,
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "magus": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una arma cos a cos tocada"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui",
+    "tirada": "Reflexos anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canalitzes poder cap a una arma cos a cos. Si l'empunyador de l'arma destrueix un objecte amb una maniobra de combat de trencar reeixida, pot alliberar el poder addicional de l'arma i fer saltar l'objecte trencat en esquerdes dentades que causen 1d6 punts de dany perforant i tallant a la criatura que portava, duia o empunyava l'objecte ara esmicolat. Qualsevol criatura (que no sigui l'empunyador de l'arma objectiu d'aquest conjur) adjacent a aquella criatura ha de superar una tirada de salvació de Reflexos o patir 1d6 punts de dany perforant i tallant de les esquerdes que volen. Les esquerdes també compten com qualsevol dels materials especials de què estigués fet l'objecte trencat (per exemple, les esquerdes d'una arma de ferro fred esmicolada són de ferro fred). Quan s'allibera el poder addicional de l'arma, el conjur es descarrega.</p>"
+  ]
+}

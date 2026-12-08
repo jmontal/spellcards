@@ -1,0 +1,39 @@
+{
+  "s": "identificar",
+  "n": "Identificar",
+  "e": "Identify",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (vi remenat amb una ploma de mussol)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "3 assalts/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "magic 1",
+    "Bloodline": "arcane 1",
+    "Mystery": "lore 1"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>detectar màgia</i>, excepte que et dona un bonificador de millora de +10 a les proves de Saber (Màgia) fetes per identificar les propietats i les paraules d'ordre dels objectes màgics que tens en possessió. Aquest conjur no et permet identificar artefactes.</p>"
+  ]
+}

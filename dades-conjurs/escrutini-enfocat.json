@@ -1,0 +1,33 @@
+{
+  "s": "escrutini-enfocat",
+  "n": "Escrutini enfocat",
+  "e": "Focused Scrutiny",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes una sensibilitat augmentada als gestos, a les reaccions i al llenguatge corporal d'una criatura que puguis percebre, cosa que et permet intuir el seu estat d'ànim i influir-hi amb facilitat. Guanyes un bonificador de +10 a les proves de Percepció, d'Esbrinar intencions i de Supervivència fetes contra la criatura objectiu, així com un bonificador de +5 a les proves de Persuadir i d'Intimidar fetes contra ella.</p>"
+  ]
+}

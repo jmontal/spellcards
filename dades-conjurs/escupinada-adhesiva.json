@@ -1,0 +1,31 @@
+{
+  "s": "escupinada-adhesiva",
+  "n": "Escupinada adhesiva",
+  "e": "Adhesive Spittle",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 1,
+    "witch": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "15 peus",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui (vegeu el text)",
+    "tirada": "Reflexos parcial",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un cop durant la durada d'aquest conjur, pots escopir un líquid viscós com a acció estàndard. Aquest líquid funciona com una bossa enganxosa (<i>tanglefoot bag</i>), tret que no has de fer cap tirada d'atac reeixida per encertar l'objectiu. Les CD per contrarestar aquest adhesiu (per evitar quedar enganxat a terra, per volar, per trencar l'adhesiu o per llançar un conjur) fan servir la CD del conjur en lloc de les CD normals d'una bossa enganxosa. L'adhesiu perdura 2d4 assalts després d'escopir-lo.</p>"
+  ]
+}

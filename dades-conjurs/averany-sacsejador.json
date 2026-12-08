@@ -1,0 +1,28 @@
+{
+  "s": "averany-sacsejador",
+  "n": "Averany sacsejador",
+  "e": "Jolting Portent",
+  "esc": "evocació",
+  "sub": "electricity",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "cleric/oracle": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D), vegeu el text",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La criatura que designes queda envoltada per una aura vermella lluminosa de destí venjatiu. Un cop per assalt, quan l'objectiu fa un atac o llança un conjur, ha de superar una tirada de salvació de Fortalesa amb una CD = 10 + 1/2 del nivell de llançador + Carisma (en el cas dels oracles) o Saviesa (en el cas dels clergues). Si l'objectiu falla la tirada de salvació, rep 4d6 + el teu modificador de Carisma (en el cas dels oracles) o de Saviesa (en el cas dels clergues) de dany d'electricitat. No rep dany si supera la tirada de salvació. Pots descartar aquest conjur com a acció immediata quan el seu subjecte confirma un cop crític, per anul·lar el cop crític i estabornir la criatura durant 1 assalt. L'atac encara impacta en el seu objectiu i causa dany normal. Els efectes de l'estabornició es produeixen després de l'atac.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "denunciar",
+  "n": "Denunciar",
+  "e": "Denounce",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "inquisitor": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Et pronuncies contra una única criatura que sigui a la teva línia de visió i poses possibles aliats en contra seva aprofitant el poder de la teva veu i la teva convicció. Les criatures de l'àrea que puguin veure la criatura <i>denunciada</i> han de fer una tirada de salvació de Voluntat o veure com la seva actitud inicial envers la criatura <i>denunciada</i> empitjora en dos nivells (vegeu l'habilitat Persuadir o la taula d'aquesta pàgina per als detalls). Per exemple, les criatures que abans eren indiferents al subjecte es tornen poc amistoses.</p>",
+    "<p>Les proves de Persuadir fetes per revertir els efectes de <i>denunciar</i> tenen un penalitzador de -10.</p>"
+  ]
+}

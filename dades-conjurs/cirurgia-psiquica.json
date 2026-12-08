@@ -1,0 +1,28 @@
+{
+  "s": "cirurgia-psiquica",
+  "n": "Cirurgia psíquica",
+  "e": "Psychic Surgery",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, M (pols de diamant valorada en 250 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva i voluntària"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>La <i>cirurgia psíquica</i> cura l'objectiu de tot el dany d'Intel·ligència, Saviesa i Carisma i restaura tots els punts drenats de manera permanent de les puntuacions d'Intel·ligència, Saviesa i Carisma de l'objectiu. També elimina tots els efectes continus de bogeria, confusió i por. La <i>cirurgia psíquica</i> també pot eliminar altres afliccions mentals, incloent-hi conjurs i aptituds d'encantament, i fins i tot efectes instantanis, però en aquest cas, si <i>dissipar màgia</i> no pogués eliminar l'efecte, la cirurgia psíquica només funciona si el nivell del conjur o el nivell equivalent de conjur de l'efecte era de 6è nivell o inferior. La <i>cirurgia psíquica</i> elimina tots els efectes que alterin màgicament la memòria de l'objectiu, fins i tot els instantanis, i pot restaurar un record amb una claredat perfecta, com el segon ús de <i>modificar memòria</i>.</p>"
+  ]
+}

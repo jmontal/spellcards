@@ -1,0 +1,36 @@
+{
+  "s": "anatomia-de-mort-viu-iii",
+  "n": "Anatomia de mort viu III",
+  "e": "Undead Anatomy III",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "magus": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>anatomia de mort viu II</i>, excepte que també et permet adoptar la forma d'una criatura corpòria Diminuta o Enorme del tipus mort viu. Si la forma que adoptes té alguna de les</p>",
+    "<p>habilitats següents, guanyes l'habilitat indicada: excavar 30 peus, escalar 90 peus, volar 90 peus (maniobrabilitat bona), nedar 90 peus, visió circular, sentit cec 30 peus, visió en la foscor 60 peus, visió amb poca llum, olfacte, constricció, malaltia, RD 5/—, aura de por, agafar, raig, astúcia natural, aclaparador, verí, abalançar-se, esgarrapar, trepitjar, ensopegada, aura antinatural i teranyina.</p>",
+    "<p>Si la criatura és immune o resistent a algun tipus d'energia, guanyes resistència 20 a aquests tipus d'energia. Si la criatura és vulnerable a un tipus d'energia, guanyes aquesta vulnerabilitat. En aquesta forma, guanyes un bonificador de +8 a les tirades de salvació contra efectes que afecten la ment, malaltia, verí, son i atordiment. Si la forma és vulnerable a un atac (com la llum del sol), guanyes aquesta vulnerabilitat.</p>",
+    "<p><i>Mort viu Diminut</i>: si la forma que prens és la d'un mort viu Diminut, guanyes un bonificador de mida de +6 a la Destresa, un penalitzador de -4 a la Força i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Mort viu Enorme</i>: si la forma que prens és la d'un mort viu Enorme, guanyes un bonificador de mida de +6 a la Força, un penalitzador de -4 a la Destresa i un bonificador d'armadura natural de +6.</p>"
+  ]
+}

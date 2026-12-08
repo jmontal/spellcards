@@ -1,0 +1,32 @@
+{
+  "s": "arma-infallible",
+  "n": "Arma infal·lible",
+  "e": "Unerring Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una arma o 20 projectils, que han d'estar tots junts en el moment del llançament"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que una arma s'adreci més cap a les zones vitals, i millora el resultat d'una amenaça de crític. Aquesta transmutació concedeix un bonificador de +2 a les tirades d'atac per confirmar cops crítics, més 1 punt de bonificador addicional per cada quatre nivells de llançador (bonificador total màxim +7). Si el conjur es llança sobre projectils, l'efecte s'acaba per a un projectil concret cada vegada que aquest projectil es fa servir per fer un atac, tant si l'atac encerta com si no. Per a aquest conjur, els shuriken es consideren projectils.</p>"
+  ]
+}

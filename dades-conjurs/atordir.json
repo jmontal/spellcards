@@ -1,0 +1,39 @@
+{
+  "s": "atordir",
+  "n": "Atordir",
+  "e": "Daze",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "inquisitor": 0,
+    "magus": 0,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "summoner": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una mica de llana o una substància semblant)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide de 4 DC o menys"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur enterboleix la ment d'una criatura humanoide amb 4 o menys Daus de Cop de manera que no fa cap acció. Els humanoides de 5 o més DC no queden afectats. Un subjecte estabornit no està atordit, de manera que els atacants no tenen cap avantatge especial contra ell. Després que una criatura hagi quedat estabornida per aquest conjur, és immune als seus efectes durant 1 minut.</p>",
+    "<p><b>Condició d'estabornit</b>: la criatura no pot actuar amb normalitat. Una criatura estabornida no pot fer cap acció, però no té cap penalitzador a la CA.</p>"
+  ]
+}

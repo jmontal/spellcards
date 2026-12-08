@@ -1,0 +1,40 @@
+{
+  "s": "tsunami",
+  "n": "Tsunami",
+  "e": "Tsunami",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 9,
+    "shaman": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "onada de 10 peus de fondària, 10 peus d'ample/nivell i 2 peus d'alçada/nivell"
+    ],
+    "durada": "5 assalts",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "oceans 9",
+    "Elemental School": "water 9",
+    "Mystery": "waves 9"
+  },
+  "desc": [
+    "<p>Crees una onada d'aigua massiva que després es desplaça en línia recta per l'aigua o per terra (tries la direcció en què viatja l'onada, que ha de ser perpendicular a la seva amplada, però un cop en moviment l'onada no pot canviar de rumb). Sobre la superfície d'aigua oberta, l'onada viatja a una velocitat de 60 peus per assalt; en terra o sota l'aigua, l'onada viatja a una velocitat de 30 peus per assalt.</p>",
+    "<p>Les criatures colpejades per un tsunami reben 8d6 punts de dany contundent (una tirada de salvació de Fortalesa redueix aquest dany a la meitat).</p>",
+    "<p>A més, el tsunami fa una prova especial de BMC contra qualsevol criatura que colpeja. El BMC de l'onada és igual al teu nivell de llançador, més el modificador de la teva característica de llançament de conjurs rellevant (el que sigui més alt), més 8 (per la mida de l'onada). Si aquesta prova de BMC supera el DMC d'una criatura, la criatura cau a terra i és arrossegada per l'onada. Una criatura arrossegada per un tsunami pot intentar escapar de l'onada en el seu torn com a acció estàndard fent una prova de BMC o de Nedar enfrontada a la prova de BMC de l'onada. Si una criatura no aconsegueix escapar, rep 6d6 punts més de dany contundent (Fortalesa redueix el dany a la meitat) i continua sent arrossegada per l'onada.</p>",
+    "<p>Els objectes colpejats per un tsunami són arrossegats si són Enormes o més petits, i són portats per l'onada i dipositats en una pila al final del trajecte de l'onada. Els objectes Gegantins o més grans, així com les estructures o els objectes fermament units al terra, reben 8d6 punts de dany contundent quan un tsunami passa per l'espai que ocupen (si això és suficient per destruir l'objecte o l'estructura, les restes són portades per l'onada). La duresa no redueix aquest dany, ni el dany es redueix a la meitat com passa normalment amb el dany als objectes. <i>Llibertat de moviment</i> evita que una criatura sigui arrossegada per un tsunami, però no evita el dany causat quan aquest colpeja una criatura.</p>",
+    "<p>Una barrera sòlida més alta que el tsunami que l'onada no destrueixi atura aquella part de l'onada perquè no continuï endavant, i deixa un buit a l'onada mentre la resta continua avançant.</p>"
+  ]
+}

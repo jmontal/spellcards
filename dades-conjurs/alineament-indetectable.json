@@ -1,0 +1,36 @@
+{
+  "s": "alineament-indetectable",
+  "n": "Alineament indetectable",
+  "e": "Undetectable Alignment",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "bard": 1,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "investigator": 2,
+    "skald": 1,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un conjur d'<i>alineament indetectable</i> amaga l'alineament d'un objecte o d'una criatura a totes les formes d'endevinació.</p>"
+  ]
+}

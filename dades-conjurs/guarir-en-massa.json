@@ -1,0 +1,29 @@
+{
+  "s": "guarir-en-massa",
+  "n": "Guarir en massa",
+  "e": "Heal, Mass",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "shaman": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>guarir</i>, excepte tal com s'indica més amunt. El nombre màxim de punts de vida restaurats a cada criatura és 250.</p>"
+  ]
+}

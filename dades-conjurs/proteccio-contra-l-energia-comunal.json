@@ -1,0 +1,35 @@
+{
+  "s": "proteccio-contra-l-energia-comunal",
+  "n": "Protecció contra l'energia comunal",
+  "e": "Protection from Energy, Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "summoner": 4,
+    "druid": 4,
+    "ranger": 3,
+    "sorcerer/wizard": 4,
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "hunter": 3,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>protecció contra l'energia</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades. Quan el conjur ha absorbit 12 punts de dany d'energia per nivell de llançador (màxim 120 punts) per a un subjecte, els efectes del conjur s'acaben per a aquest subjecte.</p>"
+  ]
+}

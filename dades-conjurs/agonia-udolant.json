@@ -1,0 +1,35 @@
+{
+  "s": "agonia-udolant",
+  "n": "Agonia udolant",
+  "e": "Howling Agony",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 3,
+    "inquisitor": 2,
+    "spiritualist": 3,
+    "witch": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una agulla i un globus ocular dessecat)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Envies dolors esquinçadors pels cossos dels objectius. A causa del dolor, les criatures afectades pateixen un penalitzador de -2 a la CA, als atacs, a les tirades de dany cos a cos i a les tirades de salvació de Reflexos, i han de superar una prova de concentració (CD igual a la CD d'aquest conjur) per llançar conjurs. Tanmateix, si una criatura afectada gasta una acció de moviment cridant tan fort com pot, pot actuar sense cap altre penalitzador durant la resta del seu torn. «Cridar», als efectes d'aquest conjur, inclou qualsevol vocalització de dolor o el seu equivalent telepàtic; les criatures que no poden cridar (com les criatures sense capacitat natural de comunicar-se o vocalitzar) pateixen tot l'efecte del conjur.</p>"
+  ]
+}

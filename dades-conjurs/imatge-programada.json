@@ -1,0 +1,31 @@
+{
+  "s": "imatge-programada",
+  "n": "Imatge programada",
+  "e": "Programmed Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (llana i pols de jade per valor de 25 mo)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "imatge il·lusòria visual que no pot sortir d'un cub de 20 peus + un cub de 10 peus/nivell (modelable)"
+    ],
+    "durada": "permanent fins que es desencadeni, després 1 assalt/nivell",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge silenciosa</i>, excepte que la imatge il·lusòria d'aquest conjur s'activa quan es produeix una condició específica. La imatge inclou elements visuals, auditius, olfactius i tèrmics, inclosa la parla intel·ligible.</p>",
+    "<p>Estableixes la condició desencadenant (que pot ser una paraula especial) en llançar el conjur. L'esdeveniment que desencadena la il·lusió pot ser tan general o tan específic i detallat com vulguis, però ha d'estar basat en un desencadenant audible, tàctil, olfactiu o visual. El desencadenant no pot basar-se en una qualitat que normalment no sigui evident als sentits, com l'alineament. Vegeu <i>boca màgica</i> per a més detalls sobre aquests desencadenants.</p>"
+  ]
+}

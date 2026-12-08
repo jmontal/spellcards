@@ -1,0 +1,32 @@
+{
+  "s": "teleportacio-major",
+  "n": "Teleportació major",
+  "e": "Teleport, Greater",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "summoner": 5,
+    "witch": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "teleportacio",
+  "bn": "Teleportació",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>teleportació</i>, tret que no hi ha límit d'abast i no hi ha cap probabilitat d'arribar fora de l'objectiu. A més, no cal haver vist la destinació, però en aquest cas has de tenir almenys una descripció fiable del lloc al qual et teleportes. Si intentes teleportar-te amb informació insuficient (o amb informació enganyosa), desapareixes i simplement reapareixes a la teva ubicació original. El viatge interplanar no és possible.</p>"
+  ]
+}

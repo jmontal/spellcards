@@ -1,0 +1,32 @@
+{
+  "s": "emmascarar-encanteri",
+  "n": "Emmascarar encanteri",
+  "e": "Mask Dweomer",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de gasa)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emmascares i manipules l'aura màgica d'un conjur perquè sigui més difícil de detectar. Tria un efecte de conjur sobre la criatura o l'objecte objectiu. Has d'haver llançat el conjur tu mateix o haver-lo percebut mitjançant <i>detectar màgia</i> o <i>vista arcana</i>.</p>",
+    "<p>Tant l'efecte de conjur desitjat com <i>emmascarar encanteri</i> queden amagats a <i>detectar màgia</i>, tot i que els conjurs més poderosos (com <i>vista arcana</i>) travessen l'engany si el llançador supera una tirada de salvació de Voluntat. <i>Analitzar encanteri</i> detecta automàticament tant <i>emmascarar encanteri</i> com qualsevol efecte de conjur emmascarat.</p>",
+    "<h4>Emmascarar encanteri, comunal</h4>",
+    "<p><b>Nivell</b> ocultista 2, psíquic 2, bruixa 2<br/><b>Objectiu</b> criatures o objectes tocats</p>",
+    "<p>Aquest conjur funciona com <i>emmascarar encanteri</i>, excepte que reparteixes la durada en increments d'1 dia entre les criatures o els objectes tocats.</p>"
+  ]
+}

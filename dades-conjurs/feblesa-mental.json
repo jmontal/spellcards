@@ -1,0 +1,35 @@
+{
+  "s": "feblesa-mental",
+  "n": "Feblesa mental",
+  "e": "Feeblemind",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat d'esferes d'argila, cristall o vidre)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "aberrant 5, accursed 5",
+    "Mystery": "dark tapestry 5"
+  },
+  "desc": [
+    "<p>Les puntuacions d'Intel·ligència i de Carisma de la criatura objectiu baixen totes dues a 1. La criatura afectada no pot fer servir habilitats basades en la Intel·ligència o el Carisma, llançar conjurs, entendre cap idioma ni comunicar-se de manera coherent. Tot i això, sap qui són els seus amics i els pot seguir i fins i tot protegir. El subjecte queda en aquest estat fins que s'usa un conjur de <i>guarir</i>, <i>desig limitat</i>, <i>miracle</i> o <i>desig</i> per cancel·lar l'efecte de la <i>feblesa mental</i>. Una criatura que pot llançar conjurs arcans, com un fetiller o un mag, pateix un penalitzador de -4 a la seva tirada de salvació.</p>"
+  ]
+}

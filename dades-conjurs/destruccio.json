@@ -1,0 +1,36 @@
+{
+  "s": "destruccio",
+  "n": "Destrucció",
+  "e": "Destruction",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "shaman": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (símbol sagrat o profà de 500 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "death 7, repose 7",
+    "Subdomain": "entropy 7",
+    "Mystery": "reaper 7"
+  },
+  "desc": [
+    "<p>Aquest conjur causa a l'instant 10 punts de dany per nivell de llançador. Si el conjur mata l'objectiu, en consumeix les restes per complet amb foc sant (o profà), però no l'equipament ni les pertinences. Si l'objectiu supera la tirada de salvació de Fortalesa, en canvi rep 10d6 punts de dany. L'única manera de retornar la vida a un personatge que ha fallat la tirada de salvació contra aquest conjur (i ha mort) és fer servir <i>resurrecció veritable</i>, un conjur de <i>desig</i> ben formulat seguit de <i>resurrecció</i>, o <i>miracle</i>.</p>"
+  ]
+}

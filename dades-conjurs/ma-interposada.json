@@ -1,0 +1,36 @@
+{
+  "s": "ma-interposada",
+  "n": "Mà interposada",
+  "e": "Interposing Hand",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un guant suau)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mà de 10 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Mà interposada</i> crea una mà màgica Gran que apareix entre tu i un oponent. Aquesta mà flotant i sense cos es mou llavors per romandre entre els dos, independentment d'on et moguis o de com l'oponent intenti esquivar-la, proporcionant-te cobertura (+4 a la CA) contra aquell oponent. Res no pot enganyar la mà: es manté amb l'oponent escollit malgrat la foscor, la invisibilitat, la polimorfia o qualsevol altre intent d'amagar-se o disfressar-se. Tanmateix, la mà no persegueix cap oponent.</p>",
+    "<p>Una <i>mà interposada</i> fa 10 peus de llarg i aproximadament el mateix d'ample amb els dits estesos. Té tants punts de vida com tens tu quan no estàs ferit, i la seva CA és 20 (-1 per la mida, +11 natural). Pateix dany com una criatura normal, però la majoria d'efectes màgics que no causen dany no l'afecten.</p>",
+    "<p>La mà no provoca mai atacs d'oportunitat dels oponents. No pot travessar un <i>mur de força</i> ni entrar en un <i>camp antimàgic</i>, però pateix l'efecte complet d'un <i>mur prismàtic</i> o d'una <i>esfera prismàtica</i>. La mà fa tirades de salvació com el seu llançador.</p>",
+    "<p><i>Desintegrar</i> o un <i>dissipar màgia</i> reeixit la destrueix.</p>",
+    "<p>Qualsevol criatura que pesi 2.000 lliures o menys i intenti passar per davant de la mà queda alentida a la meitat de la seva velocitat normal. La mà no pot reduir la velocitat d'una criatura que pesi més de 2.000 lliures, però igualment afecta els atacs de la criatura.</p>",
+    "<p>Dirigir el conjur cap a un objectiu nou és una acció de moviment.</p>"
+  ]
+}

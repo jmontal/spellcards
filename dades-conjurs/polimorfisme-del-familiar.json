@@ -1,0 +1,31 @@
+{
+  "s": "polimorfisme-del-familiar",
+  "n": "Polimorfisme del familiar",
+  "e": "Polymorph Familiar",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "el teu familiar"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de bèstia I</i>, tret que dona al teu familiar la forma de qualsevol animal de mida Petita. El teu familiar conserva totes les seves habilitats especials i continua atorgant-te l'habilitat especial associada a la seva forma normal (com el bonificador a les proves de Volar d'un familiar ratpenat).</p>",
+    "<p>Al nivell de llançador 7, aquest conjur funciona com <i>forma de bèstia II</i>. Al nivell de llançador 9, funciona com <i>forma de bèstia III</i>. Al nivell de llançador 11, funciona com <i>forma de bèstia IV</i>.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "manllevar-fortuna",
+  "n": "Manllevar fortuna",
+  "e": "Borrow Fortune",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "fate 3"
+  },
+  "desc": [
+    "<p>Quan fas una tirada de d20, pots triar llançar immediatament aquest conjur per tornar a tirar aquell dau abans de saber si has tingut èxit o has fracassat, i quedar-te amb el resultat més favorable. Durant els dos assalts següents a haver llançat el conjur, has de tirar dos daus cada cop que calgui una tirada de d20, i quedar-te amb el resultat menys favorable.</p>"
+  ]
+}

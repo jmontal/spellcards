@@ -1,0 +1,34 @@
+{
+  "s": "aura-de-perdicio",
+  "n": "Aura de perdició",
+  "e": "Aura of Doom",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (os en pols)",
+    "abast": "personal",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emanes una aura d'horror gairebé palpable. Tots els no aliats dins de l'àrea d'aquest conjur, o que hi entrin més tard, han de fer una salvació de Voluntat per evitar quedar esporuguits. Una salvació reeixida suprimeix l'efecte. Les criatures que surten de l'àrea i hi tornen han de salvar de nou per evitar ser afectades per l'efecte.</p>"
+  ]
+}

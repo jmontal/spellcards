@@ -1,0 +1,32 @@
+{
+  "s": "adaptacio-planar-en-massa",
+  "n": "Adaptació planar en massa",
+  "e": "Planar Adaptation, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 7,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "b": "adaptacio-planar",
+  "bn": "Adaptació planar",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>adaptació planar</i>, excepte pel que s'indica més amunt.</p>"
+  ]
+}

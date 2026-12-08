@@ -1,0 +1,30 @@
+{
+  "s": "esborrar-impressions",
+  "n": "Esborrar impressions",
+  "e": "Erase Impressions",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Desterres les impressions psíquiques de l'objecte tocat i el deixes sense historial recent. Tries quanta estona esborres, fins a un màxim d'1 dia per nivell de llançador.</p>",
+    "<p>Has d'esborrar les impressions des del present cap enrere; no pots deixar intactes els esdeveniments recents. Les impressions esborrades d'aquesta manera no es poden recuperar amb <i>lectura d'objectes</i>, <i>coneixement de llegendes</i> ni mesures semblants.</p>",
+    "<p>Llançar <i>esborrar impressions</i> sobre un cadàver també n'elimina les impressions psíquiques recents de quan la criatura era viva, i fa que aquests records no estiguin disponibles per a <i>parlar amb els morts</i>. Per exemple, un llançador de nivell 5 que llanci el conjur sobre un cadàver de 2 dies podria esborrar-ne els 2 dies passats d'impressions psíquiques i 3 dies addicionals d'informació d'immediatament abans que la criatura morís.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "poder-divi",
+  "n": "Poder diví",
+  "e": "Divine Power",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "war 4"
+  },
+  "desc": [
+    "<p>Invocant el poder diví del teu patró, t'impregnes de força i destresa en combat. Obtens un bonificador de sort de +1 a les tirades d'atac, tirades de dany d'arma, proves de Força i proves d'habilitats basades en la Força per cada tres nivells de llançador que tinguis (màxim +6). També obtens 1 punt de vida temporal per nivell de llançador. Cada vegada que fas una acció d'atac complet, pots fer un atac addicional amb el teu bonificador base d'atac complet, més els modificadors adequats. Aquest atac addicional no s'acumula amb efectes semblants, com <i>pressa</i> o les armes amb l'habilitat especial <i>velocitat</i>.</p>"
+  ]
+}

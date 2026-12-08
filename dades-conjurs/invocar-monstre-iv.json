@@ -1,0 +1,36 @@
+{
+  "s": "invocar-monstre-iv",
+  "n": "Invocar monstre IV",
+  "e": "Summon Monster IV",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "bard": 4,
+    "cleric/oracle": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4,
+    "summoner": 3,
+    "witch": 4
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 4t nivell, 1d3 criatures del mateix tipus de la llista de 3r nivell o 1d4+1 criatures del mateix tipus d'una llista de nivell inferior.</p>"
+  ]
+}

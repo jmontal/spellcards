@@ -1,0 +1,38 @@
+{
+  "s": "contacte-d-idiotesa",
+  "n": "Contacte d'idiotesa",
+  "e": "Touch of Idiocy",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 2",
+    "Subdomain": "lust 2",
+    "Bloodline": "accursed 2, daemon 2, div 2"
+  },
+  "desc": [
+    "<p>Amb un contacte, redueixes les facultats mentals de l'objectiu. El teu atac de contacte cos a cos, si té èxit, aplica un penalitzador de 1d6 a les puntuacions d'Intel·ligència, Saviesa i Carisma de l'objectiu. Aquest penalitzador no pot reduir cap d'aquestes puntuacions per sota d'1.</p>",
+    "<p>L'efecte d'aquest conjur pot fer impossible que l'objectiu llanci alguns dels seus conjurs, o tots, si la puntuació de característica requerida cau per sota del mínim necessari per llançar conjurs d'aquell nivell.</p>"
+  ]
+}

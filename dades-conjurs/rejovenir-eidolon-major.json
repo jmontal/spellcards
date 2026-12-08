@@ -1,0 +1,30 @@
+{
+  "s": "rejovenir-eidolon-major",
+  "n": "Rejovenir eidolon major",
+  "e": "Rejuvenate Eidolon, Greater",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S, M (una gota de la teva sang)",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "eidolon tocat"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "rejovenir-eidolon",
+  "bn": "Rejovenir eidolon",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>rejovenir eidolon, menor</i>, excepte que cura 5d10 punts de dany + 1 punt per nivell de llançador (màxim +20).</p>"
+  ]
+}

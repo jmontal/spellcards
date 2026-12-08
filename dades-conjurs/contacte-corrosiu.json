@@ -1,0 +1,33 @@
+{
+  "s": "contacte-corrosiu",
+  "n": "Contacte corrosiu",
+  "e": "Corrosive Touch",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "summoner": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu atac de contacte cos a cos reeixit causa 1d4 punts de dany d'àcid per nivell de llançador (màxim 5d4).</p>"
+  ]
+}

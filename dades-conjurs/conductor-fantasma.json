@@ -1,0 +1,32 @@
+{
+  "s": "conductor-fantasma",
+  "n": "Conductor fantasma",
+  "e": "Phantom Driver",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "10 peus",
+    "objectiu": [
+      "Efecte",
+      "una criatura quasi real d'aspecte humà"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Conjures una criatura quasi real d'aspecte humà, de mida Petita o Mitjana (els trets físics exactes es poden personalitzar com vulguis). Aquesta creació pot conduir qualsevol vehicle que li ordenis. Aquesta criatura fantasma no lluita, i tot i que els animals que impulsen un vehicle de tracció muscular conduït per la criatura responen a les seves ordres, la resta d'animals eviten la criatura i es neguen a atacar-la.</p>",
+    "<p>El conductor té una CA de 20 (+1 de mida, +4 d'armadura natural, +5 Des) si és una criatura Petita, o una CA de 19 (+4 d'armadura natural, +5 Destresa) si és una criatura Mitjana. Té 7 punts de vida + 1 punt de vida per nivell de llançador. Si perd tots els punts de vida, el conductor fantasma desapareix. Un conductor fantasma té una velocitat a terra de 30 peus, i fa totes les proves d'habilitat de conductor (sigui quina sigui l'habilitat necessària per conduir el vehicle) amb el teu nivell de llançador + el teu modificador d'Intel·ligència.</p>"
+  ]
+}

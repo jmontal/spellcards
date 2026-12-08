@@ -1,0 +1,29 @@
+{
+  "s": "basto-de-conjur",
+  "n": "Bastó de conjur",
+  "e": "Spellstaff",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, F (el bastó que emmagatzema el conjur)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "bastó de fusta tocat"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emmagatzemes en un bastó de fusta un conjur que normalment pots llançar. Només es pot emmagatzemar un conjur d'aquesta mena en un bastó alhora, i no pots tenir més d'un <i>bastó de conjur</i> alhora. Pots llançar un conjur emmagatzemat en un bastó igual que si fos entre els que tens preparats, però no compta contra la teva assignació normal per a un dia determinat. Gastes els components materials aplicables necessaris per llançar el conjur quan l'emmagatzemes al <i>bastó de conjur</i>.</p>"
+  ]
+}

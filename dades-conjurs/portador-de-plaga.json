@@ -1,0 +1,36 @@
+{
+  "s": "portador-de-plaga",
+  "n": "Portador de plaga",
+  "e": "Plague Carrier",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia",
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 4,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "hunter": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els atacs naturals de l'objectiu transmeten la febre de la porqueria (CD 10 + 1/2 dels Daus de Cop de la criatura + el modificador de Con de la criatura).</p>"
+  ]
+}

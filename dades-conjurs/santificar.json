@@ -1,0 +1,40 @@
+{
+  "s": "santificar",
+  "n": "Santificar",
+  "e": "Hallow",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "inquisitor": 5,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "24 hores",
+    "components": "V, S, M (herbes, olis i encens per un valor d'almenys 1.000 mo, més 1.000 mo per cada nivell del conjur que s'inclogui a l'àrea santificada), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "radi de 40 peus que emana del punt tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Santificar</i> converteix un lloc, un edifici o una estructura concrets en un lloc sagrat. Això té quatre efectes principals.</p>",
+    "<p><b>Primer</b>, el lloc queda protegit per un efecte de <i>cercle màgic contra el mal</i>.</p>",
+    "<p><b>Segon</b>, la CD per resistir l'energia positiva canalitzada dins d'aquesta àrea obté un bonificador sagrat de +4 i la CD per resistir l'energia negativa es redueix en 4. La resistència a conjurs no s'aplica a aquest efecte. Aquesta disposició no s'aplica a la versió del conjur per a druides.</p>",
+    "<p><b>Tercer</b>, qualsevol cadàver enterrat en un lloc <i>santificat</i> no es pot convertir en una criatura morta viva.</p>",
+    "<p><b>Finalment</b>, pots fixar l'efecte d'un sol conjur al lloc <i>santificat</i>. L'efecte del conjur dura 1 any i funciona a tot el lloc, sense tenir en compte la durada i l'àrea o l'efecte habituals. Pots designar si l'efecte s'aplica a totes les criatures, a les criatures que comparteixen la teva fe o el teu alineament, o a les criatures que s'adhereixen a una altra fe o a un altre alineament. Al final de l'any, l'efecte triat caduca, però es pot renovar o substituir simplement tornant a llançar <i>santificar</i>.</p>",
+    "<p>Els efectes de conjur que es poden lligar a un lloc <i>santificat</i> inclouen <i>ajuda</i>, <i>perdició</i>, <i>beneir</i>, <i>causar por</i>, <i>foscor</i>, <i>llum del dia</i>, <i>protecció contra la mort</i>, <i>foscor més profunda</i>, <i>detectar mal</i>, <i>detectar màgia</i>, <i>àncora dimensional</i>, <i>discernir mentides</i>, <i>dissipar màgia</i>, <i>suportar els elements</i>, <i>llibertat de moviment</i>, <i>purga d'invisibilitat</i>, <i>protecció contra l'energia</i>, <i>eliminar por</i>, <i>resistir energia</i>, <i>silenci</i>, <i>llengües</i> i <i>zona de veritat</i>. Les tirades de salvació i la resistència a conjurs poden aplicar-se als efectes d'aquests conjurs. (Vegeu les descripcions de cada conjur per als detalls.)</p>",
+    "<p>Una àrea només pot rebre un conjur de <i>santificar</i> (i el seu efecte de conjur associat) alhora. <i>Santificar</i> contrarresta però no dissipa <i>desconsagrar</i>.</p>"
+  ]
+}

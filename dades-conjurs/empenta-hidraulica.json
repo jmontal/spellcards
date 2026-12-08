@@ -1,0 +1,39 @@
+{
+  "s": "empenta-hidraulica",
+  "n": "Empenta hidràulica",
+  "e": "Hydraulic Push",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "rivers 1",
+    "Bloodline": "aquatic 1",
+    "Elemental School": "water 1"
+  },
+  "desc": [
+    "<p>Invoques una ràfega ràpida d'aigua que fa caure i xopa una criatura o una casella. Pots fer servir aquesta ràfega d'aigua per fer una empenta contra qualsevol criatura o objecte. El teu BMC per a aquesta empenta és igual al teu nivell de llançador més el teu modificador d'Intel·ligència, Saviesa o Carisma, el que sigui més alt. Aquesta empenta no provoca atac d'oportunitat. <i>Empenta hidràulica</i> apaga qualsevol foc normal sobre una criatura, un objecte o dins d'una sola casella de 5 peus contra la qual s'adreci. Els focs màgics no queden afectats.</p>"
+  ]
+}

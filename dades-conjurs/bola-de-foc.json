@@ -1,0 +1,39 @@
+{
+  "s": "bola-de-foc",
+  "n": "Bola de foc",
+  "e": "Fireball",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bola de guano de ratpenat i sofre)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "expansió de 20 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "fire 3",
+    "Elemental School": "fire 3",
+    "Bloodline": "efreeti 3",
+    "Mystery": "flame 3"
+  },
+  "desc": [
+    "<p>Un conjur de <i>bola de foc</i> genera una explosió abrasadora de flames que detona amb un brogit greu i causa 1d6 punts de dany de foc per nivell de llançador (màxim 10d6) a totes les criatures dins de l'àrea. Els objectes que ningú no porta també reben aquest dany. L'explosió gairebé no crea pressió.</p>",
+    "<p>Assenyales amb el dit i determines l'abast (distància i alçada) al qual ha de rebentar la <i>bola de foc</i>. Una perla lluminosa, de la mida d'un pèsol, surt disparada del dit i, si no topa amb un cos material o una barrera sòlida abans d'arribar a l'abast indicat, floreix en una <i>bola de foc</i> en aquell punt. Un impacte previ provoca una detonació prematura. Si intentes fer passar la perla per un pas estret, com una espitllera, has d'«encertar» l'obertura amb un atac de contacte a distància; si no, la perla xoca contra la barrera i detona abans d'hora.</p>",
+    "<p>La <i>bola de foc</i> encén els combustibles i fa mal als objectes de l'àrea. Pot fondre metalls de punt de fusió baix, com el plom, l'or, el coure, la plata i el bronze. Si el dany causat a una barrera que s'interposa la trenca o la travessa, la <i>bola de foc</i> pot continuar més enllà de la barrera si l'àrea ho permet; si no, s'atura a la barrera, igual que qualsevol altre efecte de conjur.</p>"
+  ]
+}

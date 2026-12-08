@@ -1,0 +1,30 @@
+{
+  "s": "esculpir-so",
+  "n": "Esculpir so",
+  "e": "Sculpt Sound",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura o objecte/nivell, sense que n'hi hagi dos separats per més de 30 peus"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots canviar els sons que fan les criatures o els objectes. Pots crear sons allà on no n'hi ha, apagar sons o transformar sons en altres sons. Totes les criatures o objectes afectats han de ser transmutats de la mateixa manera. Un cop feta la transmutació, no la pots canviar. Pots canviar les qualitats dels sons, però no pots crear paraules que tu mateix no coneguis.</p>",
+    "<p>Un llançador de conjurs la veu del qual canvia dràsticament no pot llançar conjurs amb components verbals.</p>"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s": "parla-elemental",
+  "n": "Parla elemental",
+  "e": "Elemental Speech",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "aire",
+    "terra",
+    "foc",
+    "or water"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "cleric/oracle": 3,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (llimadures de ferro)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "air 2, earth 2, fire 2, water 2"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet conversar amb criatures associades a un element escollit, incloent-hi, entre d'altres, les criatures elementals autèntiques. Aquest conjur guanya el subtipus elemental segons la versió del conjur que llancis. <i>Parla elemental</i> no garanteix una reacció amistosa; només permet la comunicació. Pots conversar amb totes les criatures del tipus escollit que tinguin una puntuació d'Intel·ligència d'1 o més, encara que no s'entenguin entre elles.</p>",
+    "<ul><li>Quan es llança com a conjur d'aire, pots conversar en auran i amb qualsevol criatura que tingui el subtipus aire o una velocitat de volar.</li><li>Quan es llança com a conjur de terra, pots conversar en terran i amb qualsevol criatura que tingui el subtipus terra o una velocitat d'excavar.</li><li>Quan es llança com a conjur de foc, pots conversar en ignan i amb qualsevol criatura que tingui el subtipus foc.</li><li>Quan es llança com a conjur d'aigua, pots conversar en aquan i amb qualsevol criatura que tingui el subtipus aigua o una velocitat de nedar.</li></ul>"
+  ]
+}

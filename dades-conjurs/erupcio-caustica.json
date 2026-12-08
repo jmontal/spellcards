@@ -1,0 +1,30 @@
+{
+  "s": "erupcio-caustica",
+  "n": "Erupció càustica",
+  "e": "Caustic Eruption",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió de 30 peus de radi"
+    ],
+    "durada": "instantània i 2 assalts; vegeu el text",
+    "tirada": "Reflexos la meitat (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Àcid esclata del teu espai en totes direccions i causa 1d6 punts de dany per nivell de llançador (màxim 20d6) a les criatures i als objectes que ningú no porta que hi hagi a l'àrea. En el teu torn de cadascun dels 2 assalts següents, les criatures i els objectes que hagin fallat les salvacions contra l'explosió inicial pateixen 1d6 punts addicionals de dany d'àcid per cada 2 nivells de llançador (màxim 10d6), tret que l'àcid sigui neutralitzat, dissipat o rentat.</p>"
+  ]
+}

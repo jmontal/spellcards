@@ -1,0 +1,30 @@
+{
+  "s": "estasi-temporal",
+  "n": "Estasi temporal",
+  "e": "Temporal Stasis",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de diamant, maragda, robí i safir per valor de 5.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "permanent",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "time 8"
+  },
+  "desc": [
+    "<p>Has de superar un atac de contacte cos a cos. Poses el subjecte en un estat d'animació suspesa. Per a la criatura, el temps deixa de fluir i la seva condició queda fixada. La criatura no envelleix. Les seves funcions corporals pràcticament cessen i cap força ni efecte la pot danyar. Aquest estat persisteix fins que s'elimina la màgia (per exemple, amb un <i>dissipar màgia</i> reeixit o un conjur de <i>llibertat</i>).</p>"
+  ]
+}

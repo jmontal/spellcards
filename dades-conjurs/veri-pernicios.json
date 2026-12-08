@@ -1,0 +1,36 @@
+{
+  "s": "veri-pernicios",
+  "n": "Verí pernicios",
+  "e": "Pernicious Poison",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "venom 2"
+  },
+  "desc": [
+    "<p>Afebleixes les defenses de l'objectiu contra el verí. L'objectiu pateix un penalitzador de -4 a les tirades de salvació contra el verí, i els verins que l'afecten continuen durant 2 increments de freqüència més (per exemple, el verí d'escurçó negre dura 8 assalts en lloc de 6, i l'arsènic dura 6 minuts en lloc de 4). Els intents de curar l'objectiu enverinat amb habilitat o màgia pateixen un penalitzador de -4.</p>"
+  ]
+}

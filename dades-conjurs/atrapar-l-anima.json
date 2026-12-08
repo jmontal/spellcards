@@ -1,0 +1,35 @@
+{
+  "s": "atrapar-l-anima",
+  "n": "Atrapar l'ànima",
+  "e": "Trap the Soul",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard o vegeu el text",
+    "components": "V, S, M (una gemma que valgui 1.000 mo per Dau de Cop de la criatura atrapada)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent; vegeu el text",
+    "tirada": "vegeu el text",
+    "resistencia": "sí; vegeu el text"
+  },
+  "x": {
+    "Subdomain": "psychopomp (death, repose) 8, souls 9",
+    "Mystery": "juju(PAP39/PZO9039) 8"
+  },
+  "desc": [
+    "<p><i>Atrapar l'ànima</i> força la força vital d'una criatura (i el seu cos material) a dins d'una gemma. La gemma reté l'ens atrapat indefinidament o fins que la gemma es trenca i l'alliberament de la força vital permet que el cos material es reformi. Si la criatura atrapada és una criatura poderosa d'un altre pla, se la pot obligar a realitzar un servei immediatament en ser alliberada. En cas contrari, la criatura pot anar-se'n lliurement quan es trenca la gemma que l'empresona.</p>",
+    "<p>Segons la versió escollida, el conjur es pot activar de dues maneres.</p>",
+    "<p><b>Compleció del conjur</b>: En primer lloc, el conjur es pot completar pronunciant-ne la paraula final com a acció estàndard, com si llancessis un conjur normal contra l'objectiu. Això permet la resistència a conjurs (si en té) i una tirada de salvació de Voluntat per evitar l'efecte. Si també es pronuncia el nom de la criatura, s'ignora qualsevol resistència a conjurs i la CD de la salvació augmenta en 2. Si la salvació o la resistència a conjurs té èxit, la gemma es trenca.</p>",
+    "<p><b>Objecte activador</b>: El segon mètode és molt més pervers, ja que enganya l'objectiu perquè accepti un objecte activador inscrit amb la paraula final del conjur, i col·loca automàticament l'ànima de la criatura a la trampa. Per fer servir aquest mètode, tant el nom de la criatura com la paraula activadora s'han d'inscriure a l'objecte activador quan s'encanta la gemma. També es pot col·locar un conjur de <i>simpatia</i> sobre l'objecte activador. Tan bon punt l'objectiu agafa o accepta l'objecte activador, la seva força vital es transfereix automàticament a la gemma sense el benefici de la resistència a conjurs ni d'una tirada de salvació.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "globus-d-invulnerabilitat",
+  "n": "Globus d'invulnerabilitat",
+  "e": "Globe of Invulnerability",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una comptaboletes de vidre o de cristall)",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació esfèrica de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>globus d'invulnerabilitat menor</i>, excepte que també exclou els conjurs i efectes semblants a conjurs de 4t nivell.</p>"
+  ]
+}

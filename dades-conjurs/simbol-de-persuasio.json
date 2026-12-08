@@ -1,0 +1,37 @@
+{
+  "s": "simbol-de-persuasio",
+  "n": "Símbol de persuasió",
+  "e": "Symbol of Persuasion",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 5.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "revolution 6, tyranny 6",
+    "Mystery": "intrigue 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures dins del radi d'un <i>símbol de persuasió</i> queden encisades pel llançador (com amb el conjur <i>encisar monstre</i>) durant 1 hora per nivell de llançador.</p>",
+    "<p>A diferència del <i>símbol de mort</i>, el <i>símbol de persuasió</i> no té límit de punts de vida; un cop activat, un <i>símbol de persuasió</i> simplement continua actiu durant 10 minuts per nivell de llançador.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "cos-elemental-ii",
+  "n": "Cos elemental II",
+  "e": "Elemental Body II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "magus": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (l'element que penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cos elemental I</i>, excepte que també et permet adoptar la forma d'un elemental d'aire, de terra, de foc o d'aigua Mitjà. Les habilitats que obtens depenen de l'elemental.</p>",
+    "<p><i>Elemental d'aire</i>: com a <i>cos elemental I</i>, excepte que obtens un bonificador de mida de +4 a la Destresa i un bonificador d'armadura natural de +3.</p>",
+    "<p><i>Elemental de terra</i>: com a <i>cos elemental I</i>, excepte que obtens un bonificador de mida de +4 a la Força i un bonificador d'armadura natural de +5.</p>",
+    "<p><i>Elemental de foc</i>: com a <i>cos elemental I</i>, excepte que obtens un bonificador de mida de +4 a la Destresa i un bonificador d'armadura natural de +3.</p>",
+    "<p><i>Elemental d'aigua</i>: com a <i>cos elemental I</i>, excepte que obtens un bonificador de mida de +4 a la Constitució i un bonificador d'armadura natural de +5.</p>"
+  ]
+}

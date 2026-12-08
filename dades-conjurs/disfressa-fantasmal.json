@@ -1,0 +1,35 @@
+{
+  "s": "disfressa-fantasmal",
+  "n": "Disfressa fantasmal",
+  "e": "Ghostly Disguise",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que tu mateix, incloent-hi la roba, l'armadura, les armes i l'equip, semblis translúcid com un fantasma. Qualsevol disfressa mundana o màgica que portis també queda afectada per aquesta il·lusió; per exemple, si vas disfressat del rei o d'un sahuagin, tens l'aspecte d'una versió fantasmal del rei o d'un sahuagin. La teva forma fantasmal pot tenir una coloració verd pàl·lid, blava o violeta, o una versió esmorteïda del teu aspecte normal.</p>",
+    "<p>El conjur no et fa realment fantasmal ni et proporciona cap capacitat incorporal. Si ho vols, la il·lusió pot fer que semblis flotar una mica per damunt del terra, tot i que en realitat continues sobre el terra. Una criatura que interactuï amb el glamer obté una tirada de salvació de Voluntat per reconèixer-lo com una il·lusió.</p>"
+  ]
+}

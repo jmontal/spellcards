@@ -1,0 +1,35 @@
+{
+  "s": "escut-involuntari",
+  "n": "Escut involuntari",
+  "e": "Unwilling Shield",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "inquisitor": 5,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de robí valorada en 250 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Com <i>escudar un altre</i>, l'<i>escut involuntari</i> crea una connexió mística entre tu i l'objectiu, però, a diferència d'<i>escudar un altre</i>, l'objectiu comparteix les ferides que reps tu. A més, l'enllaç pren de la força vital de l'objectiu per complementar les teves pròpies defenses. Guanyes un bonificador de sort de +1 a la CA i a les tirades de salvació. Només reps la meitat del dany de totes les ferides i atacs (inclosos els causats per habilitats especials) que causin dany als punts de vida. La quantitat de dany que no reps tu la rep l'objectiu. Les formes de mal que no impliquen punts de vida, com els efectes d'<i>encís</i>, el dany a les característiques, la pèrdua de nivells i els efectes de mort, no queden afectades. Si pateixes una reducció de punts de vida a causa d'una puntuació de Constitució reduïda, la reducció no es reparteix amb l'objectiu, perquè no és dany als punts de vida.</p>",
+    "<p>Quan el conjur s'acaba, el dany posterior ja no es divideix entre tu i el subjecte, però el dany que ja s'ha repartit no se't assigna a tu.</p>",
+    "<p>Si tu i l'objectiu del conjur us allunyeu fora de l'abast l'un de l'altre, el conjur continua actiu, però el dany deixa de compartir-se fins que torneu a ser a l'abast l'un de l'altre.</p>"
+  ]
+}

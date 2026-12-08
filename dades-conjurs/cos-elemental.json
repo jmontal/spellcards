@@ -1,0 +1,36 @@
+{
+  "s": "cos-elemental",
+  "n": "Cos elemental",
+  "e": "Elemental Body",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (l'element que penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "elemental 4",
+    "Elemental School": "air 4, earth 4, fire 4, water 4",
+    "Mystery": "elemental 4"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, pots adoptar la forma d'un elemental d'aire Petit, d'un elemental de terra Petit, d'un elemental de foc Petit o d'un elemental d'aigua Petit. Les habilitats que obtens depenen del tipus d'elemental en què et transformes. Les habilitats elementals basades en la mida, com cremada, vòrtex i torbellí, fan servir la mida de l'elemental en què et transformes per determinar-ne l'efecte.</p>",
+    "<ul><li><i>Elemental d'aire</i>: si la forma que adoptes és la d'un elemental d'aire Petit, obtens un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +2. També obtens vol 60 peus (perfecte), visió en la foscor 60 peus i la capacitat de crear un torbellí.</li><li><i>Elemental de terra</i>: si la forma que adoptes és la d'un elemental de terra Petit, obtens un bonificador de mida de +2 a la Força i un bonificador d'armadura natural de +4. També obtens visió en la foscor 60 peus i la capacitat de lliscar per la terra.</li><li><i>Elemental de foc</i>: si la forma que adoptes és la d'un elemental de foc Petit, obtens un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +2. Obtens visió en la foscor 60 peus, resistència al foc 20, vulnerabilitat al fred i l'habilitat de cremada.</li><li><i>Elemental d'aigua</i>: si la forma que adoptes és la d'un elemental d'aigua Petit, obtens un bonificador de mida de +2 a la Constitució i un bonificador d'armadura natural de +4. També obtens nedar 60 peus, visió en la foscor 60 peus, la capacitat de crear un vòrtex i la capacitat de respirar aigua.</li></ul>"
+  ]
+}

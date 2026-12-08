@@ -1,0 +1,29 @@
+{
+  "s": "restauracio-major",
+  "n": "Restauració major",
+  "e": "Restoration, Greater",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "shaman": 7
+  },
+  "c": {
+    "temps": "3 assalts",
+    "components": "V, S, M (pols de diamant per valor de 5.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>restauració menor</i>, excepte que dissipa tots els nivells negatius, permanents i temporals, que afectin la criatura curada. <i>Restauració major</i> també dissipa tots els efectes màgics que penalitzin les característiques de la criatura, cura tot el dany temporal a les característiques i restaura tots els punts drenats de manera permanent de qualsevol característica. També elimina la fatiga i l'esgotament, i elimina tota mena de bogeria, confusió i efectes mentals semblants.</p>"
+  ]
+}

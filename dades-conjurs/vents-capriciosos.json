@@ -1,0 +1,39 @@
+{
+  "s": "vents-capriciosos",
+  "n": "Vents capriciosos",
+  "e": "Fickle Winds",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "ranger": 3,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "hunter": 3,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures Mitjanes/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "wood 5"
+  },
+  "desc": [
+    "<p>Crees un cilindre de vent mòbil que envolta tots els objectius del conjur i els protegeix com <i>mur de vent</i>, però sense interferir-hi de cap manera. Per exemple, les fletxes i els virots disparats contra els objectius es desvien cap amunt i fallen, però les fletxes o els virots dels mateixos objectius travessen el mur com si no hi fos.</p>",
+    "<p>Una criatura Gran compta com a 4 criatures Mitjanes pel que fa al nombre d'objectius que pots afectar amb el conjur; una criatura Enorme en compta com a 8, una criatura Gegantina com a 16 i una criatura Colossal com a 32. Aquest conjur no té cap efecte dins de l'àrea d'un conjur de vent o de clima de nivell superior.</p>"
+  ]
+}

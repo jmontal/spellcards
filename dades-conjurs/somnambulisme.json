@@ -1,0 +1,32 @@
+{
+  "s": "somnambulisme",
+  "n": "Somnambulisme",
+  "e": "Sleepwalk",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una branqueta de belladona valorada en 100 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura inconscient tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obligues una criatura inconscient o adormida a aixecar-se i moure's en un estat de mig despert. La criatura objectiu es balanceja i trontolla si és guiada o conduïda, però continua indefensa per a tots els altres efectes. </p>",
+    "<p>El subjecte es mou a mitja velocitat i es limita a una sola acció de moviment cada assalt. No és capaç de moure's a una velocitat més alta ni de fer accions que no siguin moviment si no és amb ajuda màgica, i falla automàticament qualsevol prova d'habilitat basada en la Destresa o la Força. Si la criatura rep qualsevol dany mentre fa de <i>somnàmbula</i>, ha de fer una nova tirada de salvació o el conjur s'acaba i la criatura es desperta (si té més de 0 punts de vida). Quan el conjur s'acaba o és descartat, l'objectiu continua inconscient i s'ha de despertar amb normalitat. Encara que <i>somnambulisme</i> permet que una criatura inconscient es mogui, no la desperta, ni l'estabilitza ni la cura d'altra manera. Una criatura incapacitada que es mou sota els efectes d'aquest conjur no torna a quedar moribunda a causa d'aquest moviment. </p>"
+  ]
+}

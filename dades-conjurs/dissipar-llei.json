@@ -1,0 +1,36 @@
+{
+  "s": "dissipar-llei",
+  "n": "Dissipar llei",
+  "e": "Dispel Law",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "caòtic"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "shaman": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui, el que passi primer",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Domain": "chaos 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>dissipar mal</i>, excepte que estàs envoltat d'una energia caòtica groga i tremolosa, i el conjur afecta les criatures i els conjurs legals en lloc dels malvats.</p>"
+  ]
+}

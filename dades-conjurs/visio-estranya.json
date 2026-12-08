@@ -1,0 +1,36 @@
+{
+  "s": "visio-estranya",
+  "n": "Visió estranya",
+  "e": "Weird",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "qualsevol nombre de criatures, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat (descreure), després Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 9",
+    "Bloodline": "harrow 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>assassí fantasmal</i>, excepte que pot afectar més d'una criatura. Només les criatures afectades veuen les criatures fantasmals que els ataquen, tot i que tu veus els atacants com a formes ombrívoles.</p>",
+    "<p>Si la tirada de salvació de Fortalesa d'un objectiu té èxit, igualment pateix 3d6 punts de dany i queda atordit durant 1 assalt. L'objectiu també pateix 1d4 punts de dany de Força.</p>"
+  ]
+}

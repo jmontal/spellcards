@@ -1,0 +1,39 @@
+{
+  "s": "basto-de-serp",
+  "n": "Bastó de serp",
+  "e": "Snake Staff",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "shaman": 6,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ganivet adequat per tallar fusta)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "1 o més trossos de fusta, cap parell dels quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un llarg xiuxiueig sibilant, transformes trossos de fusta corrents en diverses menes de serps que ataquen immediatament els teus enemics. </p>",
+    "<p>Mentre les serps es mantinguin a la vista, pots dirigir-ne les accions telepàticament com a acció gratuïta. Només pots aplicar aquest conjur a objectes de fusta que no estiguin en possessió d'una criatura ni formin part d'una estructura o planta més gran. Cada vegada que llances aquest conjur pots crear un nombre de serps igual al teu nivell de llançador. Les serps més poderoses ocupen més d'una de les que tens disponibles, tal com s'indica a continuació.</p>",
+    "<p>Serp verinosa: un pal o un tros de llenya. Compta com 1 serp.</p>",
+    "<p>Serp constrictora: un bastó o una branca d'arbre. Compta com 2 serps. </p>",
+    "<p>Serp verinosa avançada: un pal o un tros de llenya. Compta com 2 serps. </p>",
+    "<p>Serp constrictora avançada: un bastó o una branca d'arbre. Compta com 3 serps.</p>",
+    "<p>Serp verinosa gegant avançada: un tronc o un munt de runa. Compta com 4 serps. </p>",
+    "<p>Serp constrictora gegant avançada: un arbre caigut o un gran munt de runa. Compta com 5 serps. </p>"
+  ]
+}

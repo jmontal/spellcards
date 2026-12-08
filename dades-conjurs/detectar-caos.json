@@ -1,0 +1,32 @@
+{
+  "s": "detectar-caos",
+  "n": "Detectar caos",
+  "e": "Detect Chaos",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>detectar mal</i>, excepte que detecta les auras de criatures caòtiques, clergues de deïtats caòtiques, conjurs caòtics i objectes màgics caòtics, i ets vulnerable a una aura caòtica aclaparadora si ets legal.</p>"
+  ]
+}

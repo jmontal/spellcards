@@ -1,0 +1,31 @@
+{
+  "s": "espasa-profana",
+  "n": "Espasa profana",
+  "e": "Unholy Sword",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma cos a cos tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet canalitzar els poders del mal a la teva espasa, o a qualsevol altra arma cos a cos que triïs. L'arma actua com una arma profana +5 (bonificador de millora de +5 a les tirades d'atac i de dany, 2d6 de dany addicional contra oponents bons). També emet un efecte de <i>cercle màgic contra el bé</i> (com el conjur). Si el cercle màgic s'acaba, l'espasa en crea un de nou en el teu torn com a acció gratuïta. El conjur es cancel·la automàticament 1 assalt després que l'arma surti de la teva mà. No pots tenir més d'una espasa profana alhora.</p>",
+    "<p>Si aquest conjur es llança sobre una arma màgica, els poders del conjur substitueixen els que l'arma tingui normalment, i el bonificador de millora i els poders normals de l'arma queden inoperatius mentre dura el conjur. Aquest conjur no s'acumula amb cap conjur que modifiqui l'arma de cap manera. Aquest conjur no funciona amb artefactes. El bonificador a l'atac d'una arma d'obra mestra no s'acumula amb el bonificador de millora a l'atac d'aquest conjur.</p>"
+  ]
+}

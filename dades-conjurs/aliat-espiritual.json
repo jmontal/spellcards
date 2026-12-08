@@ -1,0 +1,37 @@
+{
+  "s": "aliat-espiritual",
+  "n": "Aliat espiritual",
+  "e": "Spiritual Ally",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "aliat espiritual de força"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "ancestor 4"
+  },
+  "desc": [
+    "<p>Un aliat fet de pura força apareix en un sol quadre de 5 peus dins de l'abast. L'aliat adopta la forma d'un servidor del teu déu.</p>",
+    "<p>L'<i>aliat espiritual</i> ocupa el seu espai, tot i que tu i els teus aliats el podeu travessar, ja que és el teu aliat. L'<i>aliat espiritual</i> porta una sola arma, una de les preferides de la teva deïtat (com amb <i>arma espiritual</i>), que té el mateix marge d'amenaça i els mateixos modificadors de crític que una arma real de la seva forma. Cada assalt, en el teu torn, a partir del torn en què llances aquest conjur, el teu <i>aliat espiritual</i> pot fer un atac contra un enemic que designis i que sigui al seu abast. L'<i>aliat espiritual</i> amenaça els quadres adjacents i pot flanquejar i fer atacs d'oportunitat com si fos una criatura normal. L'<i>aliat espiritual</i> fa servir el teu bonificador d'atac base (i guanya atacs addicionals si el teu bonificador d'atac base és prou alt) més el teu bonificador de Saviesa quan fa un atac cos a cos. Quan l'<i>aliat espiritual</i> encerta, causa 1d10 punts de dany de força + 1 punt de dany per cada 3 nivells de llançador (màxim +5 al nivell 15). Colpeja com un conjur, no com una arma, de manera que ignora la RD i pot afectar criatures incorpòries.</p>",
+    "<p>Cada assalt després del primer, pots moure l'<i>aliat espiritual</i> com a acció ràpida. Té una velocitat de 30 peus i una velocitat de vol de 30 peus (maniobrabilitat perfecta). Com que és un constructe de força, l'<i>aliat espiritual</i> no pot ser ferit per cap atac físic, però <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> sí que l'afecten. La CA de l'<i>aliat espiritual</i> contra atacs de contacte és 10.</p>",
+    "<p>Si una criatura atacada té resistència a conjurs, fas una prova de nivell de llançador (1d20 + nivell de llançador) contra aquesta resistència a conjurs la primera vegada que l'<i>aliat espiritual</i> la colpeja. Si la criatura resisteix l'aliat amb èxit, el conjur es dissipa. Si no, l'arma té el seu efecte normal complet sobre aquella criatura mentre duri el conjur.</p>"
+  ]
+}

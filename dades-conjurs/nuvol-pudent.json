@@ -1,0 +1,38 @@
+{
+  "s": "nuvol-pudent",
+  "n": "Núvol pudent",
+  "e": "Stinking Cloud",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ou podrit o fulles de col)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "núvol que s'expandeix en un radi de 20 peus, 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "smoke 3",
+    "Elemental School": "earth 3"
+  },
+  "desc": [
+    "<p><i>Núvol pudent</i> crea un banc de boira com el creat per <i>núvol de boira</i>, tret que els vapors són nauseabunds. Les criatures vives dins del núvol queden nauseades. Aquesta condició dura mentre la criatura és dins del núvol i durant 1d4+1 assalts després que en surti. (Tira per separat per a cada personatge nauseat.) Qualsevol criatura que superi la tirada de salvació però es quedi dins del núvol ha de continuar fent la tirada a cada assalt en el teu torn. Això és un efecte de verí.</p>",
+    "<p><i>Núvol pudent</i> es pot fer permanent amb el conjur <i>permanència</i>. Un <i>núvol pudent</i> permanent dispersat pel vent es torna a formar en 10 minuts.</p>"
+  ]
+}

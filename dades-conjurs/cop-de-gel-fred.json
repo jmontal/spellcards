@@ -1,0 +1,32 @@
+{
+  "s": "cop-de-gel-fred",
+  "n": "Cop de gel fred",
+  "e": "Cold Ice Strike",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una ràfega esquinçadora d'estelles de gel, que surten de la teva mà en línia. La línia causa 1d6 punts de dany de fred per nivell de llançador (màxim 15d6).</p>"
+  ]
+}

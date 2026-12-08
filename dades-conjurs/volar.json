@@ -1,0 +1,45 @@
+{
+  "s": "volar",
+  "n": "Volar",
+  "e": "Fly",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una ploma d'ala)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "travel 3, void 3",
+    "Subdomain": "azata (chaos, good) 3, feather 3",
+    "Bloodline": "djinni 3, draconic 3",
+    "Elemental School": "air 3",
+    "Mystery": "dragon 3"
+  },
+  "desc": [
+    "<p>El subjecte pot volar a una velocitat de 60 peus (o 40 peus si porta armadura mitjana o pesada, o si porta una càrrega mitjana o pesada). Pot ascendir a mitja velocitat i descendir al doble de velocitat, i la seva maniobrabilitat és bona.</p>",
+    "<p>Fer servir un conjur de <i>volar</i> només requereix tanta concentració com caminar, de manera que el subjecte pot atacar o llançar conjurs amb normalitat. El subjecte d'un conjur de <i>volar</i> pot carregar però no córrer, i no pot portar a l'aire més pes que la seva càrrega màxima, més qualsevol armadura que dugui. El subjecte guanya un bonificador a les proves d'habilitat de Volar igual a 1/2 del teu nivell de llançador.</p>",
+    "<p>Si la durada del conjur expira mentre el subjecte encara és a l'aire, la màgia falla lentament. El subjecte baixa flotant 60 peus per assalt durant 1d6 assalts. Si arriba a terra en aquest temps, aterra sense perill. Si no, cau la resta de la distància i pateix 1d6 punts de dany per cada 10 peus de caiguda. Com que dissipar un conjur n'acaba l'efecte, el subjecte també descendeix sense perill d'aquesta manera si el conjur de <i>volar</i> és dissipat, però no si és anul·lat per un <i>camp antimàgic</i>.</p>",
+    "<p>Si passa alguna cosa dolenta, consulta Dany per caiguda!</p>"
+  ]
+}

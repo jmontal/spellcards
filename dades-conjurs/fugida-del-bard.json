@@ -1,0 +1,29 @@
+{
+  "s": "fugida-del-bard",
+  "n": "Fugida del bard",
+  "e": "Bard’s Escape",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (trossos d'un violí trencat)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "tu i fins a 1 criatura voluntària per cada 2 nivells de llançador, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Et fas fugir, a tu i als teus aliats voluntaris, d'un mal pas, o us transfereixes a l'instant a un altre lloc per aconseguir una posició estratègica millor. Pots moure qualsevol aliat dins de l'abast a qualsevol altre espai que triïs dins de l'abast. Aquests espais no cal que siguin a la línia de visió ni a la línia d'efecte de la teva posició original, però han de ser llocs oberts sobre superfícies capaces de sostenir les criatures teletransportades. Llevat del que s'ha indicat més amunt, aquest conjur funciona com <i>porta dimensional</i>.</p>"
+  ]
+}

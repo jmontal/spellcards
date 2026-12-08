@@ -1,0 +1,35 @@
+{
+  "s": "ressuscitar-company-animal",
+  "n": "Ressuscitar company animal",
+  "e": "Raise Animal Companion",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 5,
+    "paladin": 4,
+    "ranger": 4,
+    "witch": 6,
+    "cleric/oracle": 5,
+    "spiritualist": 5,
+    "shaman": 6,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un diamant de 1.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "company animal o muntura vinculada morts"
+    ],
+    "durada": "instantània",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ressuscitar els morts</i>, però només afecta un company animal, un familiar o la muntura vinculada d'un paladí.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "creacio-major",
+  "n": "Creació major",
+  "e": "Major Creation",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un trosset de matèria del mateix tipus que l'objecte que penses crear amb creació menor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "objecte no màgic de matèria vegetal no viva que ningú no porta, d'un màxim d'1 peu cúbic/nivell"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 6",
+    "Subdomain": "flotsam 5",
+    "Elemental School": "metal 5, void 5",
+    "Mystery": "metal 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>creació menor</i>, excepte que també pots crear un objecte de naturalesa mineral: pedra, cristall, metall o semblant. La durada de l'objecte creat varia segons la seva duresa i raresa relatives, tal com s'indica a la taula següent.</p>",
+    "<table>\n<thead>\n<tr>\n<th>Exemples de duresa i raresa</th>\n<th>Durada</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Matèria vegetal</td>\n<td>2 hores/nivell</td>\n</tr>\n<tr>\n<td>Pedra, cristall, metalls comuns</td>\n<td>1 hora/nivell</td>\n</tr>\n<tr>\n<td>Metalls preciosos</td>\n<td>20 min./nivell</td>\n</tr>\n<tr>\n<td>Gemmes</td>\n<td>10 min./nivell</td>\n</tr>\n<tr>\n<td>Metall rar*</td>\n<td>1 assalt/nivell</td>\n</tr>\n</tbody>\n</table>",
+    "<p>* Inclou l'adamantina, la plata alquímica i el mithral. No pots fer servir <i>creació major</i> per crear un objecte de ferro fred.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "disfressar-se",
+  "n": "Disfressar-se",
+  "e": "Disguise Self",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "antipaladin": 1,
+    "bard": 1,
+    "inquisitor": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "trickery 1",
+    "Bloodline": "div 1",
+    "Mystery": "streets 1"
+  },
+  "desc": [
+    "<p>Et fas semblar diferent, incloent-hi la roba, l'armadura, les armes i l'equipament. Pots semblar 1 peu més baix o més alt, prim, gras o entremig. No pots canviar el teu tipus de criatura (tot i que pots aparèixer com un altre subtipus). Per la resta, l'abast del canvi aparent depèn de tu. Pots afegir o amagar un tret menor, o semblar una persona completament diferent o d'un altre gènere.</p>",
+    "<p>El conjur no proporciona les habilitats ni els gestos de la forma triada, ni altera les propietats tàctils (tacte) o audibles (so) percebudes de tu o del teu equipament. Si fas servir aquest conjur per crear una disfressa, obtens un bonificador de +10 a la prova de Disfressar-se. Una criatura que interactua amb el glamur fa una tirada de salvació de Voluntat per reconèixer-lo com a il·lusió.</p>"
+  ]
+}

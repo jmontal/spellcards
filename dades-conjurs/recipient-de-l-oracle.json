@@ -1,0 +1,28 @@
+{
+  "s": "recipient-de-l-oracle",
+  "n": "Recipient de l'oracle",
+  "e": "Oracle’s Vessel",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu obté tots els beneficis de la maledicció del teu oracle, sense cap dels penalitzadors. En alguns casos, això no té cap efecte (per exemple, un guerrer amb la teva maledicció embruixada no pot llançar conjurs i no obté cap benefici de tenir conjurs coneguts addicionals).</p>"
+  ]
+}

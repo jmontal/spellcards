@@ -1,0 +1,39 @@
+{
+  "s": "retirada-rapida",
+  "n": "Retirada ràpida",
+  "e": "Expeditious Retreat",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "bloodrager": 1,
+    "spiritualist": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "azata (chaos, good) 1, exploration 1"
+  },
+  "desc": [
+    "<p>Aquest conjur augmenta en 30 peus la teva velocitat base a terra. Aquest ajust es tracta com un bonificador de millora. No té cap efecte en altres modes de moviment, com excavar, escalar, volar o nedar. Com amb qualsevol efecte que augmenta la teva velocitat, aquest conjur afecta la teva distància de salt (vegeu l'habilitat d'Acrobàcies).</p>"
+  ]
+}

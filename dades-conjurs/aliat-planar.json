@@ -1,0 +1,34 @@
+{
+  "s": "aliat-planar",
+  "n": "Aliat planar",
+  "e": "Planar Ally",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "see text for lesser planar ally"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "shaman": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (ofrenes per valor de 1.250 mo més el pagament), FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un o dos foraners cridats, que sumin com a màxim 12 DC i que no poden estar a més de 30 peus de distància entre ells quan apareixen"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "agathion 6, archon (good, law) 6, azata (chaos, good) 6, psychopomp (death, repose) 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>aliat planar menor</i>, excepte que pots cridar una sola criatura de 12 DC o menys, o dues criatures del mateix tipus els DC de les quals sumin 12 com a màxim. Les criatures accepten ajudar-te i et demanen conjuntament el pagament de retorn.</p>"
+  ]
+}

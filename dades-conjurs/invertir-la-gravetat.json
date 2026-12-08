@@ -1,0 +1,34 @@
+{
+  "s": "invertir-la-gravetat",
+  "n": "Invertir la gravetat",
+  "e": "Reverse Gravity",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pedra imant i llimadures de ferro)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "fins a un cub de 10 peus/nivell (S)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "void 7",
+    "Elemental School": "earth 7",
+    "Mystery": "dark tapestry 8"
+  },
+  "desc": [
+    "<p>Aquest conjur inverteix la gravetat en una àrea, fent que els objectes i les criatures no fixats de l'àrea caiguin cap amunt i arribin al capdamunt de l'àrea en 1 assalt. Si en aquesta caiguda es troba un objecte sòlid (com un sostre), els objectes i les criatures que cauen hi topen de la mateixa manera que ho farien en una caiguda normal cap avall. Si un objecte o criatura arriba al capdamunt de l'àrea sense topar amb res, hi roman, oscil·lant lleugerament, fins que el conjur acaba. Al final de la durada del conjur, els objectes i les criatures afectats cauen cap avall.</p>",
+    "<p>Sempre que tingui alguna cosa on agafar-se, una criatura atrapada a l'àrea pot intentar una tirada de salvació de Reflexos per assegurar-se quan el conjur l'afecta. Les criatures que poden volar o levitar poden evitar caure.</p>"
+  ]
+}

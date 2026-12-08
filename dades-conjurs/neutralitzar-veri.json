@@ -1,0 +1,42 @@
+{
+  "s": "neutralitzar-veri",
+  "n": "Neutralitzar verí",
+  "e": "Neutralize Poison",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "witch": 4,
+    "druid": 3,
+    "paladin": 4,
+    "ranger": 3,
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "inquisitor": 4,
+    "bard": 4,
+    "shaman": 4,
+    "hunter": 3,
+    "investigator": 4,
+    "skald": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (carbó vegetal)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat d'un màxim d'1 peu cúbic/nivell"
+    ],
+    "durada": "instantània o 10 min./nivell; vegeu el text",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Desintoxiques qualsevol mena de verí a la criatura o a l'objecte tocat. Si l'objectiu és una criatura, has de fer una prova de nivell de llançador (1d20 + nivell de llançador) contra la CD de cada verí que afecta l'objectiu. L'èxit vol dir que el verí queda neutralitzat. Una criatura curada no pateix cap efecte addicional del verí, i qualsevol efecte temporal s'acaba, però el conjur no inverteix els efectes instantanis, com el dany de punts de vida, el dany temporal a les característiques o els efectes que no desapareixen per si sols.</p>",
+    "<p>Aquest conjur pot, en canvi, neutralitzar el verí d'una criatura o objecte verinós durant 10 minuts per nivell, a elecció del llançador. Si es llança sobre una criatura, la criatura té una tirada de Voluntat per anul·lar l'efecte.</p>"
+  ]
+}

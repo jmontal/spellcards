@@ -1,0 +1,36 @@
+{
+  "s": "suportar-els-elements-comunal",
+  "n": "Suportar els elements comunal",
+  "e": "Endure Elements, Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "druid": 2,
+    "paladin": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "cleric/oracle": 2,
+    "hunter": 2,
+    "investigator": 3,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>suportar els elements</i>, excepte que reparteixes la durada en increments d'1 hora entre les criatures tocades.</p>"
+  ]
+}

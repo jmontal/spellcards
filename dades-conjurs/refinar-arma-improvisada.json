@@ -1,0 +1,33 @@
+{
+  "s": "refinar-arma-improvisada",
+  "n": "Refinar arma improvisada",
+  "e": "Refine Improvised Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "inquisitor": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "cleric/oracle": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una arma improvisada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transformes una arma improvisada en una arma simple o marcial equivalent de qualitat mestra. Aquest efecte no altera de cap manera la forma ni l'aspecte de l'arma. Per exemple, si el conjur es llança sobre una pota de cadira, un ganivet de mantega o una forca, els objectes funcionen com un garrot de qualitat mestra, una daga de qualitat mestra o un trident de qualitat mestra, respectivament, però els objectes no tenen un aspecte diferent del que tenien abans de llançar el conjur.</p>"
+  ]
+}

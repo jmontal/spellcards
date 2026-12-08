@@ -1,0 +1,44 @@
+{
+  "s": "mur-de-vent",
+  "n": "Mur de vent",
+  "e": "Wind Wall",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "druid": 3,
+    "magus": 3,
+    "ranger": 2,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 2,
+    "spiritualist": 3,
+    "hunter": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un ventallet diminut i una ploma exòtica)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de fins a 10 peus/nivell de llarg i 5 peus/nivell d'alt (S)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "air 2",
+    "Elemental School": "air 3, wood 3"
+  },
+  "desc": [
+    "<p>Apareix una cortina vertical i invisible de vent. Té 2 peus de gruix i una força considerable. És una ràfega rugent suficient per fer fora qualsevol ocell més petit que una àguila, o arrencar papers i materials semblants de mans desprevingudes. (Una tirada de salvació de Reflexos permet a una criatura mantenir l'agafada sobre un objecte.) Les criatures voladores Menudes i Petites no poden travessar la barrera. Els materials solts i les peces de roba de tela surten volant cap amunt quan queden atrapats en un <i>mur de vent</i>. Les fletxes i els dards de ballesta són desviats cap amunt i fallen, mentre que qualsevol altra arma a distància normal que travessi el mur té un 30% de probabilitat de fallada. (Un roc llançat per un gegant, un projectil de màquina d'assetge i altres armes a distància massives no queden afectats.) Els gasos, la majoria de les armes de buf gasoses i les criatures en forma gasosa no poden travessar el mur (tot i que no és cap barrera per a criatures incorpòries).</p>",
+    "<p>Tot i que el mur ha de ser vertical, pots donar-li qualsevol traçat continu pel terra que vulguis. És possible crear <i>murs de vent</i> cilíndrics o quadrats per tancar punts concrets.</p>"
+  ]
+}

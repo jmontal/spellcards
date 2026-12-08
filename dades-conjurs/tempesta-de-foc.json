@@ -1,0 +1,34 @@
+{
+  "s": "tempesta-de-foc",
+  "n": "Tempesta de foc",
+  "e": "Fire Storm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "druid": 7,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "dos cubs de 10 peus per nivell (S)"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "flame 7, volcano 7"
+  },
+  "desc": [
+    "<p>Quan es llança un conjur de <i>tempesta de foc</i>, tota l'àrea queda travessada per cortines de flames rugents. Les flames furioses no fan mal a la vegetació natural, a la coberta del terra ni a les criatures vegetals de l'àrea que vulguis excloure del dany. Qualsevol altra criatura dins de l'àrea pateix 1d6 punts de dany de foc per nivell de llançador (màxim 20d6). Les criatures que fallin la seva tirada de salvació de Reflexos s'encenen, i pateixen 4d6 punts de dany de foc cada assalt fins que s'apaguen les flames. Apagar les flames és una acció d'assalt complet que requereix una tirada de salvació de Reflexos de CD 20.</p>"
+  ]
+}

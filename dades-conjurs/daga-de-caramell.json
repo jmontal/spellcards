@@ -1,0 +1,33 @@
+{
+  "s": "daga-de-caramell",
+  "n": "Daga de caramell",
+  "e": "Icicle Dagger",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "un caramell"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una daga d'obra mestra feta de gel. La daga causa 1 punt de dany de fred a més del dany normal de daga. Si la daga surt de la teva mà durant més d'1 assalt, es fon i el conjur s'acaba. Al nivell 6, la daga funciona com una daga gèlida +1. Al nivell 11, guanya la propietat de retorn quan es llança, fonent-se i tornant-se a formar a la teva mà just abans del teu proper torn.</p>"
+  ]
+}

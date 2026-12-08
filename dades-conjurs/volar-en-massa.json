@@ -1,0 +1,31 @@
+{
+  "s": "volar-en-massa",
+  "n": "Volar en massa",
+  "e": "Fly, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una ploma d'ala)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "feather 6",
+    "Elemental School": "air 7"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>volar</i>, excepte que pot tenir com a objectiu moltes criatures i dura més.</p>"
+  ]
+}

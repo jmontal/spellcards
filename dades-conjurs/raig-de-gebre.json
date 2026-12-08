@@ -1,0 +1,33 @@
+{
+  "s": "raig-de-gebre",
+  "n": "Raig de gebre",
+  "e": "Ray of Frost",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 0,
+    "sorcerer/wizard": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "water 0"
+  },
+  "desc": [
+    "<p>Un raig d'aire gelat i gel surt del teu dit assenyalador. Has d'encertar un atac de contacte a distància amb el raig per causar dany a un objectiu. El raig causa 1d3 punts de dany de fred.</p>"
+  ]
+}

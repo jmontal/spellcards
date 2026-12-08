@@ -1,0 +1,36 @@
+{
+  "s": "sorra-movedissa",
+  "n": "Sorra movedissa",
+  "e": "Shifting Sand",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat de sorra)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "propagació de 20 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "deep earth 3",
+    "Elemental School": "earth 3"
+  },
+  "desc": [
+    "<p>Fas que una superfície de terra o sorra es mogui i remogui dins de l'àrea. La <i>sorra movedissa</i> esborra els rastres i es considera terreny difícil. Les proves d'Acrobàcies a l'àrea reben un penalitzador igual al teu nivell de llançador (màxim +10). Les criatures que hi entren o que comencen el seu torn dins de la <i>sorra movedissa</i> han de fer una tirada de salvació de Reflexos cada assalt o quedar enredades fins al començament del seu proper torn. Si intenten moure's mentre estan enredades, han de fer una segona tirada de salvació de Reflexos o caure a terra. Les criatures amb el tret racial d'estabilitat (com els nans) poden aplicar-la com a bonificador a les tirades de salvació.</p>",
+    "<p>Com a acció de moviment, pots moure l'àrea de <i>sorra movedissa</i> fins a 10 peus en qualsevol direcció. Les criatures que estiguin enredades o a terra a l'àrea del conjur són arrossegades amb la <i>sorra movedissa</i> en la mateixa direcció, si és possible. Aquest moviment no provoca atacs d'oportunitat. Els objectes Mitjans o més petits que ningú no porta també poden ser arrossegats o enterrats superficialment per la <i>sorra movedissa</i>.</p>"
+  ]
+}

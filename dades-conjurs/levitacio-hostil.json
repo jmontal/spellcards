@@ -1,0 +1,31 @@
+{
+  "s": "levitacio-hostil",
+  "n": "Levitació hostil",
+  "e": "Hostile Levitation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un llaç de cuir tatxonat de pedres imant)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas levitar l'objectiu unes quantes polzades per sobre del terra, de manera que li treus el suport sòlid sota els peus i redueixes la seva velocitat a la meitat. L'objectiu també pateix un penalitzador de -4 a la DMC contra els intents d'empenta, arrossegament i reposicionament. Una criatura objectiu que ataqui amb una arma cos a cos o a distància es troba cada cop més inestable; el primer atac té un penalitzador de -1 a les tirades d'atac, el segon de -2, i així successivament, fins a un penalitzador màxim de -5. Una acció d'assalt complet dedicada a estabilitzar-se permet a la criatura tornar a començar a -1. Aquest conjur falla si es llança sobre una criatura que vola.</p>"
+  ]
+}

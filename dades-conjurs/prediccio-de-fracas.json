@@ -1,0 +1,35 @@
+{
+  "s": "prediccio-de-fracas",
+  "n": "Predicció de fracàs",
+  "e": "Prediction of Failure",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "maledicció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent o 1 assalt/nivell (vegeu el text)",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "imperious 8"
+  },
+  "desc": [
+    "<p>Turmentes el cos i la ment de l'objectiu amb l'angoixa i el sofriment de tots els fracassos amargs que experimentarà mai, i el deixes permanentment esporuguit i indisposat. Una tirada de salvació de Voluntat reeixida redueix la durada a 1 assalt per nivell. Si l'objectiu és un llançador de conjurs, fallar aquesta tirada de salvació vol dir que també guanya una plaga de conjurs (spellblight) menor aleatòria.</p>"
+  ]
+}

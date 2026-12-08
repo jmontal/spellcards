@@ -1,0 +1,32 @@
+{
+  "s": "veure-alineament",
+  "n": "Veure alineament",
+  "e": "See Alignment",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ull de tritó)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt per nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, tria un únic alineament (com legal bo o caòtic malvat). Les criatures d'aquest alineament brillen amb una radiància espectral mentre són dins la teva visió. Tot i que pots veure aquesta radiància, les altres criatures no. Els conjurs i efectes que oculten l'alineament, com <i>alineament indetectable</i>, també oculten els efectes d'aquest conjur.</p>"
+  ]
+}

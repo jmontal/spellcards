@@ -1,0 +1,33 @@
+{
+  "s": "mantell-del-caos",
+  "n": "Mantell del caos",
+  "e": "Cloak of Chaos",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "caòtic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un reliquiari minúscul que val 500 mo)",
+    "abast": "20 peus",
+    "objectiu": [
+      "Objectius",
+      "una criatura per nivell dins d'una explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "chaos 8"
+  },
+  "desc": [
+    "<p>Un patró aleatori de colors envolta els subjectes, els protegeix dels atacs, els atorga resistència als conjurs llançats per criatures legals i fa que les criatures legals que els colpegin quedin <i>confuses</i>. Aquesta abjuració té quatre efectes.</p>",
+    "<ul>\n<li>Primer, cada criatura protegida obté un bonificador de desviació de +4 a la CA i un bonificador de resistència de +4 a les tirades de salvació. A diferència de <i>protecció contra la llei</i>, el benefici d'aquest conjur s'aplica contra tots els atacs, no només contra els atacs de criatures legals.</li>\n<li>Segon, cada criatura protegida obté resistència a conjurs 25 contra els conjurs legals i els conjurs llançats per criatures legals.</li>\n<li>Tercer, l'abjuració protegeix de la possessió i la influència mental, igual que <i>protecció contra la llei</i>.</li>\n<li>Finalment, si una criatura legal encerta un atac cos a cos contra una criatura protegida, l'atacant ofensor queda confós durant 1 assalt (la tirada de salvació de Voluntat anul·la l'efecte, com amb el conjur <i>confusió</i>, però contra la CD de salvació de <i>mantell del caos</i>).</li>\n</ul>"
+  ]
+}

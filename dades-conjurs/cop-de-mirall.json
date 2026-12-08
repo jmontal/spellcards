@@ -1,0 +1,30 @@
+{
+  "s": "cop-de-mirall",
+  "n": "Cop de mirall",
+  "e": "Mirror Strike",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un fragment de mirall)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Alteres breument el flux del temps per dividir un atac cos a cos en dos atacs. Abans del final del teu proper torn, quan facis la teva propera tirada d'atac cos a cos, compara'n el resultat amb la CA de dos oponents que siguin dins del teu abast. Si els oponents seleccionats et flanquegen, guanyes un bonificador de +2 a la tirada d'atac (i a la tirada d'atac de confirmació, vegeu més avall). Si encertes els dos enemics, pots causar la meitat del dany a cadascun. Si només n'encertes un, li causes el dany normal del teu atac. En una amenaça de crític, només pots fer una tirada d'atac per confirmar el cop crític contra tots dos oponents. Si el confirmes contra tots dos, causes la meitat del dany del teu cop crític a cadascun. El teu cop és un cop normal, i no un crític, si només el confirmes contra un oponent. Si no fas servir l'efecte abans del final del teu proper torn, el conjur s'acaba.</p>"
+  ]
+}

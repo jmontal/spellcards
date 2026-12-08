@@ -1,0 +1,45 @@
+{
+  "s": "pell-de-pedra",
+  "n": "Pell de pedra",
+  "e": "Stoneskin",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "druid": 5,
+    "inquisitor": 4,
+    "magus": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 4,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de granit i de diamant per valor de 250 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "earth 6, strength 6",
+    "Bloodline": "abyssal 4, deep earth 4",
+    "Elemental School": "earth 4, metal 4",
+    "Mystery": "stone 5"
+  },
+  "desc": [
+    "<p>La criatura protegida obté resistència als cops, talls, punxades i ganivetades. El subjecte obté RD 10/adamantí. Ignora els primers 10 punts de dany cada vegada que rep dany d'una arma, tot i que una arma d'adamantí supera la reducció. Un cop el conjur ha evitat un total de 10 punts de dany per nivell de llançador (màxim 150 punts), es descarrega.</p>",
+    "<h4>Pell de pedra, comunal</h4>",
+    "<p><b>Escola</b> abjuració; <b>Nivell</b> alquimista 5, druida 6, inquisidor 5, fetiller/mag 5, convocador 4, convocador desencadenat 5</p>",
+    "<p><b>Temps de llançament</b> 1 acció estàndard<br/><b>Components</b> V, S, M (pols de granit i de diamant per valor de 250 mo per criatura afectada)</p>",
+    "<p><b>Abast</b> contacte<br/><b>Objectiu</b> criatures tocades<br/><b>Durada</b> 10 min./nivell o fins que es descarregui<br/><b>Tirada de salvació</b> Voluntat anul·la (inofensiu); <b>Resistència a conjurs</b> sí (inofensiu)</p>",
+    "<p>Aquest conjur funciona com <i>pell de pedra</i>, tret que reparteixes la durada en intervals de 10 minuts entre les criatures tocades. Quan el conjur ha evitat 10 punts de dany per nivell de llançador (màxim 150 punts) per a un subjecte, els efectes del conjur s'acaben per a aquest subjecte.</p>"
+  ]
+}

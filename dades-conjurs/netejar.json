@@ -1,0 +1,36 @@
+{
+  "s": "netejar",
+  "n": "Netejar",
+  "e": "Cleanse",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 6,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "divine 5"
+  },
+  "desc": [
+    "<p><i>L'energia positiva t'impregna i et neteja el cos.</i></p>",
+    "<p>Aquest conjur cura 4d8 punts de dany + 1 punt per nivell de llançador (màxim +25) i acaba amb totes les condicions adverses següents que t'afectin:</p>",
+    "<p>dany de característica, cec, confús, enlluernat, sord, malalt, exhaust, fatigat, nauseat, enverinat i indisposat.</p>",
+    "<p>A més, <i>netejar</i> funciona com <i>trencar encanteri</i> sobre un únic efecte addicional de la teva elecció que t'afecti i que pugui ser afectat legítimament per aquest efecte.</p>",
+    "<p>Si el fan servir morts vivents o altres criatures curades per energia negativa, el conjur <i>netejar</i> actua amb energia negativa en lloc de positiva.</p>"
+  ]
+}

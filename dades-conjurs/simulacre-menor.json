@@ -1,0 +1,30 @@
+{
+  "s": "simulacre-menor",
+  "n": "Simulacre menor",
+  "e": "Simulacrum, Lesser",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (una escultura de gel de l'objectiu més rubís en pols valorats en 50 mo per cada DC del simulacre)",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "simulacre",
+  "bn": "Simulacre",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>simulacre</i>, excepte que no pots crear un simulacre d'una criatura els DC o nivells de la qual superin el teu nivell de llançador, i no té habilitats màgiques. La criatura no està sota el teu control, tot i que reconeix que ets el seu creador.</p>"
+  ]
+}

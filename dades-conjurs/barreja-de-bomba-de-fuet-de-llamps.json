@@ -1,0 +1,32 @@
+{
+  "s": "barreja-de-bomba-de-fuet-de-llamps",
+  "n": "Barreja de bomba de fuet de llamps",
+  "e": "Lightning Lash Bomb Admixture",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "especial, vegeu a continuació",
+    "resistencia": "especial, vegeu a continuació"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan beus un extracte creat amb aquesta fórmula, fas un canvi significatiu a la teva reserva màgica que modifica la naturalesa de totes les bombes que crees i llances durant la durada d'aquest extracte. Aquest efecte sobre la teva reserva màgica no afecta cap dels descobriments que fas servir per modificar les teves bombes, però només pots tenir actiu un efecte de barreja alhora (fórmules amb la paraula «barreja de bomba» al títol). Si beus una altra barreja de bomba, els efectes de la barreja de bomba anterior s'acaben i els de la nova passen a ser actius.</p>",
+    "<p>Quan llances una bomba i impactes un objectiu directe, es deslliuren fuets d'energia elèctrica de la bomba, que conflueixen sobre l'objectiu directe de la bomba i fins a tres criatures que reben dany de l'esquitx de la bomba (a elecció de l'alquimista). Les criatures afectades per l'electricitat han de superar una tirada de salvació de Reflexos o rebre 1d6 punts de dany elèctric cada vegada que facin una acció de moviment per moure's més de 5 peus mentre duri l'efecte. Aquest efecte no ignora la resistència a conjurs.</p>"
+  ]
+}

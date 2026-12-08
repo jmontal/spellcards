@@ -1,0 +1,29 @@
+{
+  "s": "vestidura-del-campio",
+  "n": "Vestidura del campió",
+  "e": "Vestment of the Champion",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "antipaladin": 2,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "armadura o escut tocats"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Això funciona com <i>vestidura màgica</i>, excepte que només afecta una armadura o un escut que portes posats o que dus. Si l'armadura o l'escut els porta posat o els duu qualsevol altra persona que no siguis tu, el conjur no té cap efecte, però recupera l'efecte quan tornes a portar-los posats o a dur-los.</p>"
+  ]
+}

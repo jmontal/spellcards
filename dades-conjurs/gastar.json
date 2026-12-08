@@ -1,0 +1,30 @@
+{
+  "s": "gastar",
+  "n": "Gastar",
+  "e": "Expend",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un rellotge de sorra en miniatura trencat)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "succor 7"
+  },
+  "desc": [
+    "<p>Fas que totes les criatures de l'àrea afectada gastin una o més de les seves habilitats màgiques d'ús limitat sense cap efecte real. Una habilitat màgica d'ús limitat és qualsevol aptitud sobrenatural o sortílega que una criatura només pot activar un cert nombre de vegades durant un interval fix (3/dia, 1/hora, etc.). El conjur no afecta les habilitats que la criatura pot fer servir a voluntat o que són constants. Tampoc no s'aplica als objectes màgics ni a res més que sigui extern a la criatura. Una criatura dins de l'àrea del conjur ha de fer una tirada de salvació de Voluntat o gastar un sol ús d'una de les seves habilitats. Les habilitats amb el nombre més gran d'usos per dia són les primeres afectades; si més d'una habilitat té el mateix nombre d'usos, determina a l'atzar quina és la primera afectada. Les criatures han de continuar fent tirades de salvació de Voluntat, gastant un ús addicional d'una habilitat per cada salvació fallida, fins que en superin una, moment en què el conjur ja no té cap altre efecte.</p>"
+  ]
+}

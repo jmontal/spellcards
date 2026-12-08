@@ -1,0 +1,35 @@
+{
+  "s": "bona-esperanca",
+  "n": "Bona esperança",
+  "e": "Good Hope",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva/nivell, sense que dues puguin estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "revelry 3"
+  },
+  "desc": [
+    "<p>Aquest conjur infon una esperança poderosa als subjectes. Cada criatura afectada guanya un bonificador de moral de +2 a les tirades de salvació, tirades d'atac, proves de característica, proves d'habilitat i tirades de dany d'arma.</p>",
+    "<p><i>Bona esperança</i> contraresta i dissipa <i>desesperació aclaparadora</i>.</p>"
+  ]
+}

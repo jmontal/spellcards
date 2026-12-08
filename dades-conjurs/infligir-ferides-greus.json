@@ -1,0 +1,34 @@
+{
+  "s": "infligir-ferides-greus",
+  "n": "Infligir ferides greus",
+  "e": "Inflict Serious Wounds",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "shaman": 3,
+    "witch": 4,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir ferides lleus</i>, excepte que causes 3d8 punts de dany + 1 punt per nivell de llançador (màxim +15).</p>"
+  ]
+}

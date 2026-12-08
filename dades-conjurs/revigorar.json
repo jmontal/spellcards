@@ -1,0 +1,31 @@
+{
+  "s": "revigorar",
+  "n": "Revigorar",
+  "e": "Invigorate",
+  "esc": "il·lusió",
+  "sub": "",
+  "d": [
+    "aparença"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa desaparèixer les sensacions de cansament. Mentre duri, el subjecte no pateix cap penalitzador dels estats fatigat o exhaust. Tanmateix, l'efecte de <i>revigorar</i> no és sinó una il·lusió, no un substitut del descans o el repòs reals. Quan el conjur s'acaba, el subjecte pateix 1d6 punts de dany no letal, i els estats originals tornen. Una criatura només pot estar sota els efectes d'un conjur de <i>revigorar</i> alhora; si se'n llança un segon sobre aquella criatura, el primer s'acaba immediatament.</p>"
+  ]
+}

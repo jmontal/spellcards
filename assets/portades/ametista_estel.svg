@@ -1,30 +1,56 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fonsMorat" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#26133a" />
+      <stop offset="55%" stop-color="#190b29" />
       <stop offset="100%" stop-color="#11071c" />
     </linearGradient>
-    <linearGradient id="orMorat" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f7dca1" />
+      <stop offset="50%" stop-color="#d4a24c" />
       <stop offset="100%" stop-color="#b88435" />
     </linearGradient>
-    <radialGradient id="gemmaMorada" cx="40%" cy="35%" r="60%">
+
+    <radialGradient id="gradAccent" cx="40%" cy="35%" r="60%">
       <stop offset="0%" stop-color="#e0aaff" />
       <stop offset="55%" stop-color="#9d4edd" />
       <stop offset="100%" stop-color="#3c096c" />
     </radialGradient>
   </defs>
-  <rect x="6" y="6" width="228" height="328" rx="14" fill="url(#fonsMorat)" stroke="#090310" stroke-width="3" />
-  <rect x="14" y="14" width="212" height="312" rx="10" fill="none" stroke="url(#orMorat)" stroke-width="1.5" />
 
   
-  <polygon points="120,104 127,155 178,162 127,169 120,220 113,169 62,162 113,155" fill="none" stroke="url(#orMorat)" stroke-width="1.4" stroke-linejoin="round" />
-  <circle cx="120" cy="162" r="34" fill="none" stroke="url(#orMorat)" stroke-width="0.9" stroke-dasharray="3 3" />
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
 
   
-  <ellipse cx="120" cy="162" rx="16" ry="20" fill="url(#gemmaMorada)" stroke="url(#orMorat)" stroke-width="2" />
-  <polygon points="120,147 129,162 120,177 111,162" fill="none" stroke="#f3d5ff" stroke-width="0.8" opacity="0.7" />
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="3.7" />
+  <rect x="40" y="40" width="550" height="800" rx="13" fill="none" stroke="url(#gradLinia)" stroke-width="1.2" opacity="0.35" />
 
   
-  <path d="M 116 232 A 10 10 0 1 0 128 242 A 8 8 0 1 1 116 232 Z" fill="url(#orMorat)" />
+  <circle cx="315" cy="440" r="146" fill="none" stroke="url(#gradLinia)" stroke-width="1.5" opacity="0.45" />
+  <circle cx="315" cy="440" r="128" fill="none" stroke="url(#gradLinia)" stroke-width="2.2" stroke-dasharray="10 7" opacity="0.8" />
+  <circle cx="315" cy="440" r="102" fill="none" stroke="url(#gradLinia)" stroke-width="1.4" opacity="0.5" />
+
+  
+  <polygon points="315,272 336,412 478,440 336,468 315,608 294,468 152,440 294,412" fill="none" stroke="url(#gradLinia)" stroke-width="3.4" stroke-linejoin="round" />
+  <polygon points="418,337 346,422 418,543 333,471 212,543 284,422 212,337 297,409" fill="none" stroke="url(#gradLinia)" stroke-width="1.7" stroke-linejoin="round" opacity="0.7" />
+
+  
+  <line x1="315" y1="242" x2="315" y2="262" stroke="url(#gradLinia)" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="315" y1="618" x2="315" y2="638" stroke="url(#gradLinia)" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="118" y1="440" x2="138" y2="440" stroke="url(#gradLinia)" stroke-width="2.4" stroke-linecap="round" />
+  <line x1="492" y1="440" x2="512" y2="440" stroke="url(#gradLinia)" stroke-width="2.4" stroke-linecap="round" />
+
+  
+  <ellipse cx="315" cy="440" rx="46" ry="54" fill="url(#gradAccent)" stroke="url(#gradLinia)" stroke-width="4.8" />
+  <polygon points="315,396 343,440 315,484 287,440" fill="none" stroke="#f3d5ff" stroke-width="2" opacity="0.75" />
+  <line x1="287" y1="440" x2="343" y2="440" stroke="#f3d5ff" stroke-width="1.2" opacity="0.45" />
+  <ellipse cx="301" cy="422" rx="7" ry="11" transform="rotate(-22 301 422)" fill="#ffffff" opacity="0.35" />
+
+  
+  <polygon points="315,152 320,167 335,172 320,177 315,192 310,177 295,172 310,167" fill="url(#gradLinia)" />
+  <path d="M 304.5 656 A 26.3 26.3 0 1 0 336.0 680.8 A 21.0 21.0 0 1 1 304.5 656 Z" fill="url(#gradLinia)" />
+  <circle cx="272" cy="672" r="3.5" fill="url(#gradLinia)" opacity="0.8" />
+  <circle cx="358" cy="672" r="3.5" fill="url(#gradLinia)" opacity="0.8" />
 </svg>

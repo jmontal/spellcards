@@ -1,0 +1,31 @@
+{
+  "s": "aspecte-del-falco",
+  "n": "Aspecte del falcó",
+  "e": "Aspect of the Falcon",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Adoptes un aspecte de falcó. Els teus ulls esdevenen grans i de rapinyaire, i et creixen plomes als costats del cap. Obtens un bonificador de competència de +3 a les proves de Percepció i un bonificador de competència de +1 als atacs a distància, i el multiplicador de crític dels teus arcs i ballestes passa a ser 19-20/×3.</p>",
+    "<p>Aquest efecte no s'acumula amb cap altre efecte que ampliï el marge d'amenaça d'una arma, com ara el dot Crític millorat o una arma <i>afilada</i>.</p>"
+  ]
+}

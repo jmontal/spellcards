@@ -1,0 +1,36 @@
+{
+  "s": "previsio",
+  "n": "Previsió",
+  "e": "Foresight",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 9,
+    "shaman": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una ploma de colibrí)",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Objectiu",
+      "vegeu el text"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap o Voluntat anul·la (inofensiu)",
+    "resistencia": "no o sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "knowledge 9",
+    "Elemental School": "void 9",
+    "Bloodline": "destined 9"
+  },
+  "desc": [
+    "<p>Aquest conjur et dona un sisè sentit poderós en relació amb tu mateix o amb un altre. Un cop llançada la <i>previsió</i>, reps advertències instantànies de perill o dany imminent per al subjecte del conjur. Mai no et sorprenen ni estàs desprevingut. A més, el conjur et dona una idea general de quina acció podries emprendre per protegir-te millor i et dona un bonificador de perspicàcia de +2 a la CA i a les tirades de salvació de Reflexos. Aquest bonificador de perspicàcia es perd cada cop que perdries un bonificador de Destresa a la CA.</p>",
+    "<p>Quan una altra criatura és el subjecte del conjur, reps advertències sobre aquesta criatura. Has de comunicar-li a l'altra criatura el que saps perquè l'advertència sigui útil, i la criatura pot ser sorpresa sense preparació si no hi ha aquesta advertència. Cridar una advertència, estirar una persona cap enrere i fins i tot comunicar-se telepàticament (mitjançant un conjur adequat) es poden fer abans que el subjecte pateixi algun perill, sempre que actuïs segons l'advertència sense demora. Tanmateix, el subjecte no guanya el bonificador de perspicàcia a la CA i a les tirades de salvació de Reflexos.</p>"
+  ]
+}

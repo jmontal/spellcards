@@ -1,0 +1,38 @@
+{
+  "s": "contacte-desfigurador",
+  "n": "Contacte desfigurador",
+  "e": "Disfiguring Touch",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un toc, fas que la víctima d'aquest conjur pateixi una maledicció dolorosa que la fa quedar horriblement desfigurada.</p>",
+    "<p>L'aspecte físic de la deformitat depèn del capritx del llançador (la majoria dels adoradors de dimonis trien deformitats que reflecteixin la forma o la figura del seu patró abissal). L'objectiu pateix un dels penalitzadors següents.</p>",
+    "<ul><li>Disminució de -2 a una puntuació de característica (mínim 1).</li><li>Penalitzador de -2 a les tirades d'atac o a les tirades de salvació.</li><li>Velocitat a terra reduïda en 5 peus.</li></ul>",
+    "<p>També pots inventar altres efectes, però no haurien de ser més poderosos que els descrits més amunt.</p>"
+  ]
+}

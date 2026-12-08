@@ -1,0 +1,36 @@
+{
+  "s": "ordre-alliberadora",
+  "n": "Ordre alliberadora",
+  "e": "Liberating Command",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Si l'objectiu està lligat, agafat o d'alguna altra manera immobilitzat, pot fer una prova d'Escapisme per alliberar-se com a acció immediata. Guanya un bonificador de competència a aquesta prova igual al doble del teu nivell de llançador (màxim +20). Aquest conjur no té cap efecte si l'objectiu no pogués alliberar-se fent servir l'habilitat Escapisme (per exemple, si estigués sota els efectes d'un conjur d'<i>immobilitzar persona</i> o paralitzat per dany de Força).</p>"
+  ]
+}

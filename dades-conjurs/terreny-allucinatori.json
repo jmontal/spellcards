@@ -1,0 +1,32 @@
+{
+  "s": "terreny-allucinatori",
+  "n": "Terreny al·lucinatori",
+  "e": "Hallucinatory Terrain",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una pedra, una branqueta i una fulla verda)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "un cub de 30 peus/nivell (S)"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "Voluntat incredulitat (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 4"
+  },
+  "desc": [
+    "<p>Fas que un terreny natural tingui l'aspecte, el so i l'olor d'un altre tipus de terreny natural. Les estructures, l'equipament i les criatures dins de l'àrea no s'amaguen ni canvien d'aspecte.</p>"
+  ]
+}

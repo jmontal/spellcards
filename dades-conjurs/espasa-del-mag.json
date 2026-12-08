@@ -1,0 +1,34 @@
+{
+  "s": "espasa-del-mag",
+  "n": "Espasa del mag",
+  "e": "Mage’s Sword",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una espasa de platí en miniatura de 250 mo de valor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una espasa"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea un pla de força espurnejant en forma d'espasa. L'espasa colpeja qualsevol adversari dins del seu abast, segons vulguis, començant l'assalt en què llances el conjur. L'espasa ataca el seu objectiu designat un cop per assalt en el teu torn. El seu bonificador d'atac és igual al teu nivell de llançador + el teu bonificador d'Intel·ligència o de Carisma (per a mags o fetillers, respectivament) amb un bonificador de millora addicional de +3. Com a efecte de força, pot colpejar criatures eteries i incorpòries. Causa 4d6+3 punts de dany de força, amb un rang d'amenaça de 19-20 i un multiplicador de crític de ×2.</p>",
+    "<p>L'espasa sempre colpeja des de la teva direcció. No obté bonificador per flanqueig ni ajuda un combatent a obtenir-ne. Si l'espasa se separa de tu més enllà de l'abast del conjur, surt de la teva vista o no la dirigeixes, torna cap a tu i es queda surant.</p>",
+    "<p>Cada assalt després del primer, pots fer servir una acció estàndard per canviar l'espasa a un objectiu nou. Si no ho fas, l'espasa continua atacant l'objectiu de l'assalt anterior.</p>",
+    "<p>L'espasa no es pot atacar ni fer-li mal amb atacs físics, però l'afecten <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i>. La CA de l'espasa és 13 (10, +0 de bonificador de mida per a un objecte Mitjà, +3 de bonificador de desviació).</p>",
+    "<p>Si una criatura atacada té resistència a conjurs, la resistència es comprova la primera vegada que l'<i>espasa del mag</i> la colpeja. Si la resistència a l'espasa té èxit, el conjur es dissipa. Si no, l'espasa té el seu efecte complet normal sobre aquella criatura durant la durada del conjur.</p>"
+  ]
+}

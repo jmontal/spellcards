@@ -1,0 +1,32 @@
+{
+  "s": "onades-de-fatiga",
+  "n": "Onades de fatiga",
+  "e": "Waves of Fatigue",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "toil 5"
+  },
+  "desc": [
+    "<p>Onades d'energia negativa deixen fatigades totes les criatures vives de l'àrea del conjur. Aquest conjur no té cap efecte sobre una criatura que ja està fatigada.</p>"
+  ]
+}

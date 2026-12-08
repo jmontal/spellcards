@@ -1,0 +1,36 @@
+{
+  "s": "terra-maleida",
+  "n": "Terra maleïda",
+  "e": "Cursed Earth",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció",
+    "evil; see text"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (ònix en pols de 10.000 mo), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "radi d'1 milla a partir del punt tocat"
+    ],
+    "durada": "permanent",
+    "tirada": "cap (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances una maledicció terrible sobre la terra, que arruïna els qui hi viuen i hi moren. Tria un dels efectes següents.</p>",
+    "<p><i>Fam</i>: totes les plantes normals de l'àrea redueixen a la meitat el seu creixement i la seva producció d'aliments, com si les afectés l'efecte d'aturar el creixement de <i>reduir plantes</i>.</p>",
+    "<p><i>Mort en vida</i>: qualsevol criatura de mida Petita o més gran que mori a l'àrea s'alça com a zombi incontrolat 24 hores després de la seva mort, igual que els cadàvers enterrats a l'àrea. Cremar o esquarterar els cadàvers evita que s'alcin com a zombis.</p>",
+    "<p><i>Plaga</i>: cada dia a la posta de sol, totes les criatures de l'àrea han de fer una salvació de Fortalesa o contraure una de les malalties següents (a la teva elecció, decidida en el moment de llançar el conjur): malaltia cegadora, pesta bubònica, febre de la rialla, febre de la brutícia, lepra, foc mental, dolor vermell, tremolors o perdició llefiscosa. La malaltia es contrau immediatament (el període d'incubació no s'aplica). Fes servir la freqüència i la CD de la tirada de salvació de la malaltia que s'indiquen per determinar els efectes posteriors. Això és un efecte de malaltia.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "escaner-de-somnis",
+  "n": "Escàner de somnis",
+  "e": "Dream Scan",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>somni</i>, però en lloc d'enviar un missatge a un objectiu adormit, pots llegir-ne els pensaments. L'objectiu ha d'estar adormit perquè facis un escàner de somnis, tot i que, si no ho està, pots esperar en un trànsit fins que s'adormi. Un cop l'objectiu és adormit, et pots concentrar per llegir-ne els pensaments superficials com si fessis servir <i>detectar pensaments</i>. Pots continuar concentrant-te fins a 1 minut per nivell de llançador.</p>",
+    "<p>En lloc de llegir els pensaments superficials, pots escollir escanejar els somnis i la ment subconscient de l'objectiu per trobar-hi respostes a preguntes. Per cada minut que passis concentrat, pots obtenir la resposta a una pregunta, tot i que les respostes poden ser breus, enigmàtiques o repetitives. L'objectiu té dret a una nova tirada de salvació de Voluntat per acabar l'escàner de somnis cada cop que li fas una pregunta. Altrament, la criatura pot fer una prova d'Enganyar amb una CD igual a 11 + el teu modificador d'Esbrinar intencions.</p>",
+    "<p>Si falla la prova d'Enganyar, obtens la informació que desitges. Si la supera, no obtens cap informació. Si la supera per 5 o més, interpretes malament els somnis de l'objectiu:</p>",
+    "<p>arribes a una conclusió falsa sobre l'elecció de l'objectiu i creus que aquesta resposta errònia és certa.</p>",
+    "<p>A diferència de <i>somni</i>, no pots llançar aquest conjur sobre una altra criatura perquè faci de missatger teu.</p>"
+  ]
+}

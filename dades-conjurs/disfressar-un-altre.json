@@ -1,0 +1,34 @@
+{
+  "s": "disfressar-un-altre",
+  "n": "Disfressar un altre",
+  "e": "Disguise Other",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "alchemist": 1,
+    "antipaladin": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>disfressar-se</i>, excepte que pots disfressar-te a tu mateix o bé una altra criatura.</p>"
+  ]
+}

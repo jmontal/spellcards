@@ -1,0 +1,33 @@
+{
+  "s": "boira-acida",
+  "n": "Boira àcida",
+  "e": "Acid Fog",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pèsols en pols i una peülla d'animal)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "la boira s'escampa en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 6"
+  },
+  "desc": [
+    "<p><i>Boira àcida</i> crea una massa ondulant de vapors boirosos, com el conjur <i>boira sòlida</i>. A més d'alentir les criatures i obstruir la vista, els vapors d'aquest conjur són molt àcids. Cada assalt, en el teu torn, a partir del moment en què llances el conjur, la boira causa 2d6 punts de dany d'àcid a cada criatura i objecte que hi hagi a dins.</p>"
+  ]
+}

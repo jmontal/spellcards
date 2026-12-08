@@ -1,0 +1,39 @@
+{
+  "s": "prohibir-accio",
+  "n": "Prohibir acció",
+  "e": "Forbid Action",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Prohibeixes a l'objectiu un únic curs d'acció, que ell evita tant com pot. Pots exigir que l'objectiu no dugui a terme accions que entrin dins d'una de les opcions següents.</p>",
+    "<p><i>Atacar</i>: l'objectiu no pot dur a terme cap acció que impliqui una tirada d'atac, ni fer servir un conjur o una habilitat que tingui com a objectiu un enemic o una àrea que n'inclogui algun.</p>",
+    "<p><i>Llançar</i>: l'objectiu no pot llançar conjurs ni fer servir aptituds sortílegues.</p>",
+    "<p><i>Comunicar</i>: l'objectiu no pot dur a terme cap acció que li permeti comunicar-se amb ningú. Això inclou actes com parlar, fer proves d'Enganyar per transmetre missatges secrets, escriure i fer servir la telepatia. No impedeix les vocalitzacions fetes amb finalitats diferents de la comunicació, com les paraules d'ordre o el component verbal del llançament de conjurs.</p>",
+    "<p><i>Desenfundar</i>: l'objectiu no pot preparar ni tenir a punt cap objecte, arma, component ni equip.</p>",
+    "<p><i>Moure's</i>: l'objectiu no pot dur a terme cap acte que faci que acabi en un lloc diferent. L'objectiu no es resisteix a ser mogut per altres (i per tant el poden aixecar o arrossegar, o pot anar surant sobre un rai), però no intenta moure's conscientment (incloent-hi no dirigir una muntura perquè es mogui).</p>",
+    "<p>L'objectiu és lliure de dur a terme qualsevol acció que el llançador no hagi prohibit. Per exemple, un objectiu afectat per l'exigència d'aquest conjur de no moure's continua sent lliure de llançar conjurs, fer atacs o cridar demanant ajuda.</p>"
+  ]
+}

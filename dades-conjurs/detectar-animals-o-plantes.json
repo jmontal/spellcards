@@ -1,0 +1,38 @@
+{
+  "s": "detectar-animals-o-plantes",
+  "n": "Detectar animals o plantes",
+  "e": "Detect Animals or Plants",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots detectar una mena concreta d'animal o planta en un con que surt de tu en la direcció a la qual miris. Has de pensar en una mena d'animal o planta en fer servir el conjur, però pots canviar la mena d'animal o planta a cada assalt. La quantitat d'informació que obtens depèn del temps que cerquis en una àrea concreta o et concentris en una mena concreta d'animal o planta.</p>",
+    "<p><i>1r assalt</i>: presència o absència d'aquesta mena d'animal o planta a l'àrea.</p>",
+    "<p><i>2n assalt</i>: nombre d'individus de la mena especificada a l'àrea i l'estat de l'exemplar més sa.</p>",
+    "<p><i>3r assalt</i>: l'estat (vegeu més avall) i la ubicació de cada individu present. Si un animal o una planta és fora de la teva línia de visió, en discerneixes la direcció però no la ubicació exacta.</p>",
+    "<p><i>Estats</i>: als efectes d'aquest conjur, les categories d'estat són les següents:</p>",
+    "<ul><li><b>Normal</b>: té almenys el 90% dels punts de vida normals complets i no té cap malaltia.</li><li><b>Acceptable</b>: li queda entre el 30% i el 90% dels punts de vida normals complets.</li><li><b>Dolent</b>: li queda menys del 30% dels punts de vida normals complets, pateix una malaltia o sofreix una lesió debilitant.</li><li><b>Feble</b>: li queden 0 o menys punts de vida, pateix una malaltia que ha reduït una puntuació de característica a 5 o menys, o està lisiat.</li></ul>",
+    "<p>Si una criatura entra en més d'una categoria, el conjur indica la més dèbil de les dues.</p>",
+    "<p>A cada assalt pots girar-te per detectar una mena d'animal o planta en una àrea nova. El conjur pot travessar barreres, però el bloquegen 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra.</p>"
+  ]
+}

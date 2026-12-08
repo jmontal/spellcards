@@ -1,0 +1,32 @@
+{
+  "s": "enredament-nauseabund",
+  "n": "Enredament nauseabund",
+  "e": "Sickening Entanglement",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "shaman": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "Reflexos parcial i Fortalesa anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>enredar</i>, tret que les plantes estan cobertes d'una saba irritant que provoca una erupció dolorosa i amb picor a les criatures que les toquen. Qualsevol criatura que entri a l'àrea o hi acabi el seu torn ha de superar una tirada de salvació de Fortalesa o quedar indisposada mentre es mantingui a l'àrea i durant 1d4 assalts després. Això és un efecte de verí.</p>"
+  ]
+}

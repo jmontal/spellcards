@@ -1,0 +1,38 @@
+{
+  "s": "no-deteccio",
+  "n": "No detecció",
+  "e": "Nondetection",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "antipaladin": 3,
+    "inquisitor": 3,
+    "ranger": 4,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de diamant de 50 mo de valor)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Domain": "trickery 3",
+    "Elemental School": "void 3"
+  },
+  "desc": [
+    "<p>La criatura o l'objecte protegits es tornen difícils de detectar amb conjurs d'endevinació com <i>clariaudiència/clarividència, localitzar objecte</i> i els conjurs de <i>detectar</i>. <i>No detecció</i> també impedeix la localització per objectes màgics com les <i>boles de cristall</i>. Si es fa un intent d'endevinació contra la criatura o objecte protegits, el llançador de l'endevinació ha de superar una prova de nivell de llançador (1d20 + nivell de llançador) contra una CD de 11 + el nivell de llançador del llançador que va fer <i>no detecció</i>. Si llances <i>no detecció</i> sobre tu mateix o sobre un objecte que tens actualment en possessió, la CD és 15 + el teu nivell de llançador.</p>",
+    "<p>Si es llança sobre una criatura, <i>no detecció</i> protegeix l'equip de la criatura a més de la criatura mateixa.</p>"
+  ]
+}

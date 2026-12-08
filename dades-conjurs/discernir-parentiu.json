@@ -1,0 +1,35 @@
+{
+  "s": "discernir-parentiu",
+  "n": "Discernir parentiu",
+  "e": "Discern Next of Kin",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "witch": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "bard": 1,
+    "shaman": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una moneda de coure)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "concentració, fins a 1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots escrutar els pensaments d'un individu i saber els noms i les ubicacions dels parents vius de l'objectiu, així com l'actitud de l'objectiu cap a aquests parents (i viceversa). Descobreixes informació sobre un parent per cada assalt que et concentres en l'objectiu. Per exemple, podries saber el nom del pare de l'objectiu, que el pare viu en una granja propera i que l'objectiu i el seu pare no s'avenen. Com que aquest conjur llegeix la ment de l'objectiu, només pots saber el que l'objectiu sap o creu.</p>"
+  ]
+}

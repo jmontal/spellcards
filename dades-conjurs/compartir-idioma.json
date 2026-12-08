@@ -1,0 +1,34 @@
+{
+  "s": "compartir-idioma",
+  "n": "Compartir idioma",
+  "e": "Share Language",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pàgina d'un diccionari)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatura tocada"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "cooperation 2, language 2"
+  },
+  "desc": [
+    "<p>Pots compartir amb una altra criatura la teva facilitat per a un idioma concret. Durant 24 hores l'objectiu pot llegir, entendre i comunicar-se, tan bé com pugui, en qualsevol idioma que ja coneguis. Per cada 5 nivells que tinguis, pots concedir l'ús d'un altre idioma que coneguis, fins a un màxim de 5 idiomes al nivell 20. Per poder conversar de debò, l'objectiu ha de tenir la capacitat física d'articular sons, fer gestos o utilitzar qualsevol altre mètode que els parlants de l'idioma facin servir per comunicar-se entre ells. Si l'objectiu no té la capacitat mental per entendre un idioma de debò, igualment obté prou coneixement per respondre a ordres o suggeriments, fins i tot extremament complexos, formulats en aquest idioma (escrit o parlat) i dur-los a terme. Tanmateix, com que aquest conjur no dota l'objectiu d'una capacitat de raonament més gran, sinó només d'un vocabulari temporalment ampliat, la persona que doni instruccions a criatures no sapients ha de vigilar d'eliminar qualsevol ambigüitat o necessitat d'endevinar.</p>",
+    "<p>De manera semblant, aquest conjur no afecta la naturalesa bàsica de l'objectiu, ni la seva disposició envers tu o envers qualsevol altre, de manera que convèncer-lo perquè dugui a terme aquestes instruccions pot requerir negociació, amenaces o un suborn directe.</p>"
+  ]
+}

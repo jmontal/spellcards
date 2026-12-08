@@ -1,0 +1,41 @@
+{
+  "s": "embruixat-per-la-lluna",
+  "n": "Embruixat per la lluna",
+  "e": "Moonstruck",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 4,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pessic de pedra de lluna en pols)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "insanity 4, moon 4, rage 6",
+    "Elemental School": "void 4",
+    "Mystery": "lunar 4"
+  },
+  "desc": [
+    "<p>Invoques el poder místic de la lluna per dur l'objectiu a un frenesí boig i bestial. Si l'objectiu falla la seva salvació, queda estabornit durant 1 assalt i deixa caure els objectes que té a les mans mentre les ungles i les dents s'allarguen i s'esmolen. L'objectiu obté un atac de mossegada i dos atacs d'urpa que causen un dany adequat a la mida de la criatura, i durant la resta de la durada del conjur l'objectiu es comporta com si estigués sota els conjurs d'<i>ira</i> i de <i>confusió</i> alhora, atacant amb les seves armes naturals de preferència a altres accions. Durant l'últim assalt de la durada del conjur, l'objectiu queda estabornit de nou mentre torna al seu estat normal.</p>",
+    "<table><caption>Taula: atacs naturals per mida</caption><thead><tr><th>Atac natural</th><th>Dany base per mida</th><th>Tipus de dany</th><th>Tipus d'atac</th></tr><tr><th>Min.</th><th>Dim.</th><th>Men.</th><th>Pet.</th><th>Mit.</th><th>Gran</th><th>Enor.</th><th>Geg.</th><th>Col.</th></tr></thead><tbody><tr><td>Mossegada</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td><td>4d6</td><td>C/T/P</td><td>Primari</td></tr><tr><td>Urpa</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td><td>C/T</td><td>Primari</td></tr></tbody></table>",
+    "<table><caption>Taula: efectes de confusió</caption><thead><tr><th>d%</th><th>Comportament</th></tr></thead><tbody><tr><td>01-25</td><td>Actua amb normalitat</td></tr><tr><td>26-50</td><td>No fa res més que barbotejar de manera incoherent</td></tr><tr><td>51-75</td><td>Es causa 1d8 punts de dany + modificador de For amb un objecte que té a la mà</td></tr><tr><td>76-100</td><td>Ataca la criatura més propera (a aquest efecte, un familiar compta com a part del mateix subjecte)</td></tr></tbody></table>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "contingencia",
+  "n": "Contingència",
+  "e": "Contingency",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "almenys 10 minuts; vegeu el text",
+    "components": "V, S, M (mercuri i una pestanya d'una criatura que llança conjurs), F (una estatueta d'ivori teva que val 1.500 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 dia/nivell (D) o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "astral 6",
+    "Mystery": "time 6"
+  },
+  "desc": [
+    "<p>Pots col·locar un altre conjur sobre la teva persona de manera que s'activi sota alguna condició que dictis en llançar la <i>contingència</i>. El conjur de <i>contingència</i> i el conjur acompanyant es llancen alhora. El temps de llançament de 10 minuts és el total mínim per als dos llançaments; si el conjur acompanyant té un temps de llançament superior a 10 minuts, fes servir aquest. Has de pagar els costos associats al conjur acompanyant quan llances la <i>contingència</i>.</p>",
+    "<p>El conjur que ha d'activar la <i>contingència</i> ha d'afectar la teva persona i ser d'un nivell de conjur no superior a un terç del teu nivell de llançador (arrodonit cap avall, màxim de nivell 6).</p>",
+    "<p>Les condicions necessàries per activar el conjur han de ser clares, tot i que poden ser generals. En tots els casos, la <i>contingència</i> posa en efecte immediatament el conjur acompanyant, que és «llançat» a l'instant quan es produeixen les circumstàncies prescrites. Si es prescriuen condicions complicades o embrollades, tota la combinació de conjurs (la <i>contingència</i> i la màgia acompanyant) pot fallar quan s'activi. El conjur acompanyant es produeix basant-se únicament en les condicions indicades, tant si vols com si no.</p>",
+    "<p>Només pots fer servir un conjur de <i>contingència</i> alhora; si se'n llança un segon, el primer (si encara és actiu) es dissipa.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "mitjanit-polar",
+  "n": "Mitjanit polar",
+  "e": "Polar Midnight",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred",
+    "foscor"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "druid": 9,
+    "shaman": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "escampament de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "lunar 9"
+  },
+  "desc": [
+    "<p>Submergeixes una àrea en el fred brutal de la nit àrtica.</p>",
+    "<p>Les condicions d'il·luminació baixen dos graus (tot i que només fins a la foscor, no fins a la foscor sobrenatural), i totes les criatures de l'àrea pateixen 5d6 punts de dany de fred i 1d6 punts de dany de Destresa per assalt. Una tirada de salvació de Fortalesa reeixida cada assalt anul·la el dany de Destresa però no el dany de fred. Qualsevol criatura que no es mogui en el seu torn queda embolcallada en una funda de gel equivalent a un <i>mur de gel</i>, queda indefensa i no pot respirar. Els cadàvers que siguin a l'àrea durant més d'1 assalt es transmuten en gel sòlid; reviure el cadàver gelat requereix <i>resurrecció veritable</i>, <i>miracle</i> o <i>desig</i>. Com a acció de moviment, pots moure l'àrea d'efecte fins a 10 peus en qualsevol direcció.</p>"
+  ]
+}

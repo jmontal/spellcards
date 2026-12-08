@@ -1,0 +1,33 @@
+{
+  "s": "anatomia-de-mort-viu-i",
+  "n": "Anatomia de mort viu I",
+  "e": "Undead Anatomy",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, pots adoptar la forma de qualsevol criatura corpòria Petita o Mitjana del tipus mort viu, que ha de tenir una forma vagament humanoide (com un ghoul, un esquelet o un zombi). Guanyes un atac de mossegada (1d6 per a les formes Mitjanes, 1d4 per a les formes Petites), dos atacs d'urpa o de cop (1d6 per a les formes Mitjanes, 1d4 per a les formes Petites) i visió en la foscor 60 peus. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 30 peus, volar 30 peus (maniobrabilitat mitjana), nedar 30 peus, visió amb poca llum i olfacte.</p>",
+    "<p>En aquesta forma, et detecten com una criatura morta viva (per exemple amb <i>detectar morts vivents</i>, però no amb màgia que reveli la teva forma real, com <i>visió veritable</i>) i et tracten com a mort viu a l'efecte de l'energia canalitzada, els conjurs de curar i els conjurs d'infligir, però no a l'efecte d'altres efectes que tinguin els morts vivents com a objectiu específic o als quals reaccionin de manera diferent (com <i>llum cremant</i>).</p>",
+    "<ul><li><b>Mort viu Petit</b>: si la forma que prens és la d'un mort viu Petit, guanyes un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +1.</li><li><b>Mort viu Mitjà</b>: si la forma que prens és la d'un mort viu Mitjà, guanyes un bonificador de mida de +2 a la Força i un bonificador d'armadura natural de +2.</li></ul>"
+  ]
+}

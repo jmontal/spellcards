@@ -1,0 +1,35 @@
+{
+  "s": "crear-mapa-del-tresor",
+  "n": "Crear mapa del tresor",
+  "e": "Create Treasure Map",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "druid": 3,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (metall en pols i tintes rares per valor de 100 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura morta"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots prendre un tros del cos d'una criatura morta i fer-lo servir per crear un mapa que revela les ubicacions de qualsevol objecte de valor que la criatura coneixia mentre era viva. Has de tallar aquest tros tu mateix i la criatura no pot haver mort feia més de 24 hores abans de llançar aquest conjur. No pots llançar aquest conjur sobre una criatura sense cos físic, i la part que treguis ha de tenir una superfície força plana, com un tros de cuir, de closca o de pell. El mapa que crees és tan precís com el millor coneixement que la criatura tenia en el moment de morir. Revela la ubicació d'una font de tresor per cada tres nivells de llançador que tinguis.</p>",
+    "<p>Qualsevol imprecisió o informació errònia que tingués la criatura també queda reflectida al mapa. De la mateixa manera, el mapa no pot tenir en compte cap canvi esdevingut després de la mort de la criatura.</p>",
+    "<p>Has de triar l'escala del mapa en crear-lo, i pots escollir entre propera (p. ex., un o dos nivells d'una masmorra), local (p. ex., una vall o una comunitat) o àmplia (p. ex., un país o una àrea més gran). El mapa revela les ubicacions del que la criatura considerava més valuós dins de la seva zona. Segons la criatura, el mapa podria revelar una font de menjar saborós, parelles adequades o fins i tot la teva pròpia cambra del tresor.</p>"
+  ]
+}

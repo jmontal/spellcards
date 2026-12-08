@@ -1,0 +1,33 @@
+{
+  "s": "lletania-de-trons",
+  "n": "Lletania de trons",
+  "e": "Litany of Thunder",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma",
+    "sònic"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 4,
+    "inquisitor": 5,
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas caure un estrèpit de tro sobre el teu enemic. L'objectiu queda sord fins que s'elimini la condició, i confús durant 1 assalt. Mentre està subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

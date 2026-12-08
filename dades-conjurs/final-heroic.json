@@ -1,0 +1,31 @@
+{
+  "s": "final-heroic",
+  "n": "Final heroic",
+  "e": "Heroic Finale",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una actuació bàrdica en curs per llançar aquest conjur. Amb un gest triomfal, poses fi immediatament a l'actuació, i una criatura dins de l'abast afectada per la teva actuació bàrdica pot fer una acció de moviment o una acció estàndard, a la seva elecció.</p>"
+  ]
+}

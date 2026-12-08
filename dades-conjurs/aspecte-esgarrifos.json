@@ -1,0 +1,33 @@
+{
+  "s": "aspecte-esgarrifos",
+  "n": "Aspecte esgarrifós",
+  "e": "Frightful Aspect",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 8,
+    "sorcerer/wizard": 8,
+    "witch": 8,
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (la pell d'un gripau)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "ascetic 8"
+  },
+  "desc": [
+    "<p>Et converteixes en una versió més gran i horrible de tu mateix. Creixes fins a mida Gran, i adoptes trets que horroritzen els teus enemics. Guanyes les aptituds següents: un bonificador de mida de +6 a la Força, un bonificador de mida de +4 a la Constitució, un bonificador d'armadura natural de +6, RD 10/màgia i resistència a conjurs igual a 10 + la meitat del teu nivell de llançador. També emets una aura que s'escampa 30 peus al teu voltant. Les criatures enemigues dins de l'aura queden esporugides. Cada vegada que una criatura esporuguida per aquesta aura et colpeja amb un atac cos a cos, aquesta criatura queda espantada durant 1d4 assalts, tot i que al final d'aquesta durada deixa d'estar afectada per aquesta aura. L'efecte de l'aura és un efecte de por i que afecta la ment.</p>"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "s": "invisibilitat",
+  "n": "Invisibilitat",
+  "e": "Invisibility",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pestanya envoltada de goma aràbiga)",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu, o una criatura o un objecte que no pesi més de 100 lliures/nivell"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu) o Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu) o sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Domain": "trickery 2",
+    "Bloodline": "arcane 2",
+    "Elemental School": "void 2",
+    "Mystery": "shadow 2"
+  },
+  "desc": [
+    "<p>La criatura o l'objecte tocat esdevé invisible. Si el receptor és una criatura que porta equip, aquest també desapareix. Si llances el conjur sobre una altra persona, ni tu ni els teus aliats no podeu veure el subjecte, tret que normalment pugueu veure coses invisibles o feu servir màgia per fer-ho.</p>",
+    "<p>Els objectes que deixa caure o posa a terra una criatura invisible esdevenen visibles; els objectes que agafa desapareixen si els guarda a la roba o a les bosses que porta la criatura. La llum, però, mai no esdevé invisible, tot i que una font de llum sí que ho pot ser (així, l'efecte és el d'una llum sense font visible). Qualsevol part d'un objecte que el subjecte porti però que s'estengui a més de 10 peus d'ell esdevé visible.</p>",
+    "<p>Evidentment, el subjecte no queda silenciat màgicament, i certes altres condicions poden fer detectable el receptor (com nedar en aigua o trepitjar un toll). Si cal fer una prova, una criatura invisible immòbil té un bonificador de +40 a les seves proves de Sigil. Aquest bonificador es redueix a +20 si la criatura es mou. El conjur s'acaba si el subjecte ataca qualsevol criatura. Als efectes d'aquest conjur, un atac inclou qualsevol conjur que tingui com a objectiu un enemic o l'àrea o l'efecte del qual inclogui un enemic. Qui és exactament un enemic depèn de les percepcions del personatge invisible. Les accions dirigides contra objectes que ningú no vigila no trenquen el conjur. Causar dany de manera indirecta no és un atac. Així, un ésser invisible pot obrir portes, parlar, menjar, pujar escales, convocar monstres i fer-los atacar, tallar les cordes que sostenen un pont de corda mentre hi ha enemics al pont, activar trampes a distància, obrir una reixa per alliberar gossos d'atac, i així successivament. Tanmateix, si el subjecte ataca directament, esdevé visible immediatament juntament amb tot el seu equip. Els conjurs com <i>beneir</i> que afecten específicament aliats però no enemics no són atacs als efectes d'aquest conjur, ni tan sols quan inclouen enemics a la seva àrea.</p>",
+    "<p><i>Invisibilitat</i> es pot fer permanent (només sobre objectes) amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

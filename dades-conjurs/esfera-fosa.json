@@ -1,0 +1,31 @@
+{
+  "s": "esfera-fosa",
+  "n": "Esfera fosa",
+  "e": "Molten Orb",
+  "esc": "evocació",
+  "sub": "earth, fire",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "atac a distància"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una bola de metall fos, vermella de tan calenta i de la mida d'un puny, que llances de seguida com una arma d'esquitx. Un impacte directe causa 2d6 punts de dany de foc. Cada criatura que sigui a 5 peus o menys d'on impacta la bola pateix 1d6 punts de dany de foc per l'esquitx (Reflexos la meitat). Cadascuna d'aquestes criatures pateix 1d6 punts addicionals de dany de foc en el seu torn durant 1d3 assalts més, tret que es refredi (amb aigua, neu o qualsevol efecte que causi 5 o més punts de dany de fred).</p>"
+  ]
+}

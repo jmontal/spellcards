@@ -1,0 +1,36 @@
+{
+  "s": "repellir-metall-o-pedra",
+  "n": "Repel·lir metall o pedra",
+  "e": "Repel Metal or Stone",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 60 peus des de tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "deep earth 7",
+    "Elemental School": "metal 9",
+    "Mystery": "metal 8"
+  },
+  "desc": [
+    "<p>Aquest conjur crea ones d'energia invisible que s'escampen des de tu. Tots els objectes de metall o de pedra que hi ha al camí del conjur són empesos lluny de tu fins al límit de l'abast. Els objectes fixos de metall o de pedra de més de 3 polzades de diàmetre i els objectes solts que pesen més de 500 lliures no resulten afectats. Tota la resta, incloent-hi els objectes animats, les roques petites i les criatures amb armadura de metall, retrocedeix. Els objectes fixos de 3 polzades de diàmetre o menys es doblegen o es trenquen, i els trossos es mouen amb l'ona d'energia. Els objectes afectats pel conjur són repel·lits a raó de 40 peus per assalt.</p>",
+    "<p>Objectes com ara armadures de metall, espases i similars són empesos enrere i arrosseguen els qui els porten. Fins i tot els objectes màgics amb components de metall són repel·lits, tot i que un <i>camp antimàgic</i> en bloqueja els efectes. Una criatura arrossegada per un objecte que porta pot deixar-lo anar. Una criatura arrossegada per un escut el pot deslligar com a acció de moviment i deixar-lo caure com a acció gratuïta.</p>",
+    "<p>Les ones d'energia continuen escombrant el camí fixat mentre duri el conjur. Un cop has llançat el conjur, el camí queda fixat, i després pots fer altres coses o anar a un altre lloc sense afectar el poder del conjur.</p>"
+  ]
+}

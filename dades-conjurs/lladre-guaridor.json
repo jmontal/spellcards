@@ -1,0 +1,29 @@
+{
+  "s": "lladre-guaridor",
+  "n": "Lladre guaridor",
+  "e": "Healing Thief",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros d'esponja humitejat amb llàgrimes)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquest conjur pots robar la curació de la criatura objectiu. Has d'encertar un atac de contacte cos a cos per tocar l'objectiu. Si ho fas, fins que l'efecte s'acabi, cada vegada que el teu objectiu rebi un conjur de curació o un efecte sobrenatural que curi punts de vida, l'objectiu només rep la meitat de la curació (arrodonida cap avall) i tu reps l'altra meitat (també arrodonida cap avall). Has de romandre a 25 peus (més 5 peus per cada dos nivells de llançador) de l'objectiu per obtenir aquest benefici. Si et mous fora d'aquest abast, el conjur es descarrega. Quan has robat 5 punts de vida per nivell de llançador (màxim 50 punts de vida) de curació amb l'efecte d'aquest conjur, el conjur es descarrega.</p>"
+  ]
+}

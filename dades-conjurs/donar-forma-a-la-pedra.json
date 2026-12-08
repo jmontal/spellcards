@@ -1,0 +1,38 @@
+{
+  "s": "donar-forma-a-la-pedra",
+  "n": "Donar forma a la pedra",
+  "e": "Stone Shape",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "druid": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 4,
+    "hunter": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (argila tova)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "pedra o objecte de pedra tocat, fins a 10 peus cúbics + 1 peu cúbic/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 3, earth 3",
+    "Elemental School": "earth 4"
+  },
+  "desc": [
+    "<p>Pots donar a una peça de pedra existent qualsevol forma que serveixi al teu propòsit. Tot i que és possible fer cofres, portes i similars tosquets amb <i>donar forma a la pedra</i>, no és possible aconseguir un detall fi. Hi ha un 30% de probabilitat que qualsevol forma amb parts mòbils simplement no funcioni.</p>"
+  ]
+}

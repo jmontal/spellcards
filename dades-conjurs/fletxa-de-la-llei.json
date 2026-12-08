@@ -1,0 +1,32 @@
+{
+  "s": "fletxa-de-la-llei",
+  "n": "Fletxa de la llei",
+  "e": "Arrow of Law",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "paladin": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD (un símbol sagrat)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "projectil en forma de fletxa d'energia legal"
+    ],
+    "durada": "instantània (1 assalt); vegeu el text",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dispares una fletxa resplendent d'ordre pur des del teu símbol sagrat contra un objectiu qualsevol a l'abast, com a atac de contacte a distància. Una criatura caòtica colpejada per una <i>fletxa de la llei</i> pateix 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8). Un foraner caòtic, en canvi, pateix 1d6 punts de dany per nivell de llançador (màxim 10d6) i queda estabornit durant 1 assalt. Una salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'estabornició. Aquest conjur només causa la meitat del dany a les criatures que no són ni caòtiques ni legals, i no queden estabornides. La fletxa no té cap efecte sobre les criatures legals.</p>"
+  ]
+}

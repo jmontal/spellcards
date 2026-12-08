@@ -1,0 +1,35 @@
+{
+  "s": "fluix-d-obsidiana",
+  "n": "Fluix d'obsidiana",
+  "e": "Obsidian Flow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra",
+    "foc"
+  ],
+  "f": "uc",
+  "v": {
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros petit d'obsidiana)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial, vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Converteixes una capa fina de terra en vidre fos que es refreda ràpidament. Les criatures de l'àrea pateixen 1d6 punts de dany de foc per cada dos nivells de llançador (màxim 10d6) i queden enredades. Qualsevol criatura de l'àrea que superi una tirada de salvació de Reflexos pateix la meitat del dany i no queda enredada. Una criatura enredada pot intentar alliberar-se gastant una acció de moviment per fer una prova de Força o d'Escapisme (la CD és igual a la CD de la tirada de salvació del conjur).</p>",
+    "<p>El terra queda cobert d'extensions relliscoses i d'esquirles d'obsidiana tallants. L'àrea d'efecte és terreny difícil, i la CD de les proves d'Acrobàcies dins de l'àrea d'efecte augmenta en 5. Cal superar una prova d'Acrobàcies de CD 15 per córrer o carregar per l'àrea. Una criatura que cau a terra a l'àrea pateix 1d6 punts de dany per l'obsidiana tallant.</p>"
+  ]
+}

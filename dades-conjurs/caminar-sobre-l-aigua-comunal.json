@@ -1,0 +1,33 @@
+{
+  "s": "caminar-sobre-l-aigua-comunal",
+  "n": "Caminar sobre l'aigua comunal",
+  "e": "Water Walk, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "uc",
+  "v": {
+    "ranger": 2,
+    "cleric/oracle": 2,
+    "hunter": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>caminar sobre l'aigua</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

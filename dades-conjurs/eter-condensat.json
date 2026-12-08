@@ -1,0 +1,30 @@
+{
+  "s": "eter-condensat",
+  "n": "Èter condensat",
+  "e": "Condensed Ether",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (ambre triturat)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "dispersió de 20 peus de radi"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Condenses la substància del Pla Etèric a mesura que s'interpenetra amb el Pla Material. Aquesta conjunció planar espessida alenteix el moviment a través de l'àrea fins a reduir-lo a un arrossegament.</p>",
+    "<p>Les criatures que es mouen a través de l'<i>èter condensat</i> (fins i tot les incorporis), es mouen només a la meitat de la seva velocitat normal i no poden fer passos de 5 peus. Aquest alentiment del moviment no s'acumula amb <i>boira sòlida</i> ni amb efectes semblants. Les criatures dins de l'<i>èter condensat</i> pateixen un penalitzador de -2 a la CA i a les tirades de salvació de Reflexos, i l'<i>èter condensat</i> impedeix els atacs eficaços amb armes a distància. Fins i tot els rajos màgics i els atacs a distància semblants tenen un 20% de probabilitat de fallar quan van cap a l'<i>èter condensat</i> o el travessen. Aquesta probabilitat de fallar no es basa en la dissimulació, i el dot Lluita a cegues, la <i>visió veritable</i> i els efectes semblants no la redueixen.</p>"
+  ]
+}

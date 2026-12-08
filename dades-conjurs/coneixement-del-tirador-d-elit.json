@@ -1,0 +1,35 @@
+{
+  "s": "coneixement-del-tirador-d-elit",
+  "n": "Coneixement del tirador d'elit",
+  "e": "Deadeye's Lore",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "inquisitor": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Mentre estàs subjecte a aquest conjur, assumeixes el mantell del caçador i canalitzes la saviesa dels esperits de la natura. Obtens un bonificador sagrat de +4 a totes les proves de Supervivència mentre duri el conjur, i no has de moure't a la meitat de la teva velocitat quan viatges pel salvatge o segueixes un rastre.</p>"
+  ]
+}

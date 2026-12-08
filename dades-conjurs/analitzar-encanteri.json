@@ -1,0 +1,36 @@
+{
+  "s": "analitzar-encanteri",
+  "n": "Analitzar encanteri",
+  "e": "Analyze Dweomer",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "investigator": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una lent de robí i or valorada en 1.500 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "un objecte o criatura per nivell de llançador"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap o Voluntat anul·la, vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots observar auras màgiques. Cada assalt, pots examinar una sola criatura o objecte que puguis veure com a acció gratuïta. En el cas d'un objecte màgic, descobreixes les seves funcions (incloent-hi qualsevol efecte de maledicció), com s'activen les seves funcions (si escau) i quantes càrregues li queden (si en fa servir). En el cas d'un objecte o criatura amb conjurs actius llançats sobre seu, descobreixes cada conjur, el seu efecte i el seu nivell de llançador.</p>",
+    "<p>Un objecte que algú porta damunt pot intentar una tirada de salvació de Voluntat per resistir aquest efecte si el seu portador així ho vol. Si la salvació té èxit, no descobreixes res de l'objecte llevat del que pots discernir mirant-lo. Un objecte que supera la salvació no pot ser afectat per cap altre conjur d'<i>analitzar encanteri</i> durant 24 hores.</p>",
+    "<p><i>Analitzar encanteri</i> no funciona si s'utilitza sobre un artefacte.</p>"
+  ]
+}

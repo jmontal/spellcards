@@ -1,0 +1,41 @@
+{
+  "s": "proteccio-contra-la-mort",
+  "n": "Protecció contra la mort",
+  "e": "Death Ward",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "cleric/oracle": 4,
+    "druid": 5,
+    "inquisitor": 4,
+    "paladin": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "hunter": 5,
+    "investigator": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "death 4, repose 4"
+  },
+  "desc": [
+    "<p>El subjecte obté un bonificador de moral de +4 a les tirades de salvació contra tots els conjurs de mort i efectes de mort màgics. El subjecte obté una tirada de salvació per anul·lar aquests efectes encara que normalment no se'n permeti cap. El subjecte és immune al drenatge d'energia i a qualsevol efecte d'energia negativa, incloent-hi l'energia negativa canalitzada.</p>",
+    "<p>Aquest conjur no elimina els nivells negatius que el subjecte ja hagi obtingut, però sí que elimina els penalitzadors dels nivells negatius mentre duri el seu efecte.</p>",
+    "<p>La <i>protecció contra la mort</i> no protegeix contra altres tipus d'atacs, encara que aquests atacs puguin ser letals.</p>"
+  ]
+}

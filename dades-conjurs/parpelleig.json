@@ -1,0 +1,41 @@
+{
+  "s": "parpelleig",
+  "n": "Parpelleig",
+  "e": "Blink",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>«Parpelleges» ràpidament endavant i enrere entre el Pla Material i el Pla Etèric i sembla que apareguis i desapareguis de la realitat de manera aleatòria. <i>Parpelleig</i> té diversos efectes, que són els següents.</p>",
+    "<p>Els atacs físics contra tu tenen un 50% de probabilitat de fallada, i el dot Lluita a cegues no ajuda els oponents, ja que ets etèri i no simplement invisible. Si l'atac pot colpejar criatures etèries, la probabilitat de fallada és només del 20% (per ocultació).</p>",
+    "<p>Si l'atacant pot veure criatures invisibles, la probabilitat de fallada també és només del 20%. (Per a un atacant que pot veure i colpejar criatures etèries alhora, no hi ha probabilitat de fallada.) De la mateixa manera, els teus propis atacs tenen un 20% de probabilitat de fallada, ja que de vegades et tornes etèri just quan estàs a punt de colpejar.</p>",
+    "<p>Qualsevol conjur dirigit individualment té un 50% de probabilitat de fallar contra tu mentre parpelleges, tret que el teu atacant pugui dirigir-se a criatures invisibles i etèries. Els teus propis conjurs tenen un 20% de probabilitat d'activar-se just quan et tornes etèri, i en aquest cas normalment no afecten el Pla Material (però podrien afectar objectius al Pla Etèric).</p>",
+    "<p>Mentre parpelleges, només reps la meitat del dany dels atacs d'àrea (però el dany complet dels que s'estenen al Pla Etèric). Tot i que només ets parcialment visible, no es considera que siguis invisible i els objectius conserven el seu bonificador de Destresa a la CA contra els teus atacs. Sí que reps un bonificador de +2 a les tirades d'atac contra enemics que no poden veure criatures invisibles.</p>",
+    "<p>Només reps la meitat del dany per caiguda, ja que només caus mentre ets material.</p>",
+    "<p>Mentre parpelleges, pots travessar objectes sòlids (però no veure-hi a través). Per cada 5 peus de material sòlid que travessis, hi ha un 50% de probabilitat que et tornis material. Si això passa, ets expulsat a l'espai obert més proper i reps 1d6 punts de dany per cada 5 peus recorreguts així.</p>",
+    "<p>Com que passes aproximadament la meitat del temps al Pla Etèric, pots veure i fins i tot atacar criatures etèries. Interactues amb les criatures etèries aproximadament de la mateixa manera que amb les materials.</p>",
+    "<p>Una criatura etèria és invisible, incorpòria i capaç de moure's en qualsevol direcció, fins i tot amunt o avall. Com a criatura incorpòria, pots travessar objectes sòlids, incloent-hi criatures vives.</p>",
+    "<p>Una criatura etèria pot veure i sentir el Pla Material, però tot sembla gris i sense substància. La vista i l'oïda al Pla Material queden limitades a 60 peus.</p>",
+    "<p>Els efectes de força i les abjuracions t'afecten amb normalitat. Els seus efectes s'estenen al Pla Etèric des del Pla Material, però no a la inversa. Una criatura etèria no pot atacar criatures materials, i els conjurs que llances estant etèri només afecten altres coses etèries. Certes criatures o objectes materials tenen atacs o efectes que funcionen al Pla Etèric. Tracta les altres criatures i objectes etèris com a materials.</p>"
+  ]
+}

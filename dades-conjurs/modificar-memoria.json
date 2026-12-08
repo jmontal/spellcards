@@ -1,0 +1,36 @@
+{
+  "s": "modificar-memoria",
+  "n": "Modificar memòria",
+  "e": "Modify Memory",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 assalt; vegeu el text",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "loss 6, memory 6"
+  },
+  "desc": [
+    "<p>Entres a la ment del subjecte i modifiques fins a 5 minuts dels seus records d'una de les maneres següents.</p>",
+    "<ul>\n<li>Eliminar tot el record d'un esdeveniment que el subjecte va viure realment. Aquest conjur no pot anul·lar encisos, geas/missió, suggestió ni conjurs semblants.</li>\n<li>Permetre que el subjecte recordi amb claredat perfecta un esdeveniment que va viure realment.</li>\n<li>Canviar els detalls d'un esdeveniment que el subjecte va viure realment.</li>\n<li>Implantar un record d'un esdeveniment que el subjecte no va viure mai.</li>\n</ul>",
+    "<p>Llançar el conjur triga 1 assalt. Si el subjecte falla la salvació, continues el conjur dedicant fins a 5 minuts (un període de temps igual a la quantitat de memòria que vols modificar) a visualitzar el record que vols modificar en el subjecte. Si la teva concentració es veu pertorbada abans que la visualització estigui completa, o si el subjecte és en algun moment fora de l'abast del conjur durant aquest temps, el conjur es perd.</p>",
+    "<p>Un record modificat no afecta necessàriament les accions del subjecte, sobretot si contradiu les inclinacions naturals de la criatura. Una criatura descarta un record modificat il·lògic com un mal somni, massa vi o una altra excusa semblant.</p>"
+  ]
+}

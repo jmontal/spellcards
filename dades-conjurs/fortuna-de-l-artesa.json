@@ -1,0 +1,30 @@
+{
+  "s": "fortuna-de-l-artesa",
+  "n": "Fortuna de l'artesà",
+  "e": "Crafter’s Fortune",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una eina)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell o fins que es descarregui (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu rep un esclat d'inspiració i guanya un bonificador de sort de +5 a la seva següent prova de l'habilitat Artesania.</p>"
+  ]
+}

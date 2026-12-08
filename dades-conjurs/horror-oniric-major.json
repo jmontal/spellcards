@@ -1,0 +1,32 @@
+{
+  "s": "horror-oniric-major",
+  "n": "Horror oníric major",
+  "e": "Oneiric Horror, Greater",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5,
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la, Fortalesa anul·la, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>horror oníric</i>, excepte que cada assalt que el subjecte falli la tirada de salvació de Voluntat pateix 1 punt de dany de Força, i que, quan s'acaba el conjur, el subjecte ha de superar una tirada de salvació de Fortalesa o queda fatigat durant un nombre de minuts igual al nombre d'assalts que ha passat sota l'efecte del conjur.</p>"
+  ]
+}

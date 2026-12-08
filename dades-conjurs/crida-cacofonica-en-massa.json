@@ -1,0 +1,31 @@
+{
+  "s": "crida-cacofonica-en-massa",
+  "n": "Crida cacofònica en massa",
+  "e": "Cacophonous Call, Mass",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de partitura)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell (totes han d'estar a 30 peus o menys)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crida cacofònica</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

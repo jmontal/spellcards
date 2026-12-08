@@ -1,0 +1,40 @@
+{
+  "s": "foscor",
+  "n": "Foscor",
+  "e": "Darkness",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foscor"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (pèl de ratpenat i un tros de carbó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que un objecte irradiï foscor fins a un radi de 20 peus. Aquesta foscor fa que el nivell d'il·luminació de l'àrea baixi un graó: de llum brillant a llum normal, de llum normal a penombra, o de penombra a foscor. Aquest conjur no té cap efecte en una àrea que ja és fosca. Les criatures amb vulnerabilitat o sensibilitat a la llum no pateixen penalitzadors amb llum normal. Totes les criatures obtenen dissimulació (20% de probabilitat de fallada) amb penombra. Totes les criatures obtenen dissimulació total (50% de probabilitat de fallada) en la foscor. Les criatures amb visió en la foscor poden veure sense penalitzador en una àrea de penombra o de foscor. Les fonts de llum no màgiques, com torxes i llanternes, no augmenten el nivell de llum en una àrea de foscor. Les fonts de llum màgiques només augmenten el nivell de llum en una àrea si són d'un nivell de conjur superior al de la <i>foscor</i>.</p>",
+    "<p>Si es llança <i>foscor</i> sobre un objecte petit que després es col·loca dins o sota una coberta que no deixa passar la llum, l'efecte del conjur queda bloquejat fins que s'elimina la coberta.</p>",
+    "<p>Aquest conjur no s'acumula amb ell mateix. La <i>foscor</i> es pot fer servir per contrarestar o dissipar qualsevol conjur de llum d'un nivell de conjur igual o inferior.</p>"
+  ]
+}

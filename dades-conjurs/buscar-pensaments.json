@@ -1,0 +1,42 @@
+{
+  "s": "buscar-pensaments",
+  "n": "Buscar pensaments",
+  "e": "Seek Thoughts",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat de monedes de coure)",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 40 peus de radi centrada en tu"
+    ],
+    "durada": "concentració, fins a 1 minut/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "thought 3",
+    "Elemental School": "void 3"
+  },
+  "desc": [
+    "<p>Semblant a <i>detectar pensaments</i>, <i>buscar pensaments</i> et permet garbellar els pensaments superficials dels qui t'envolten. Pots rastrejar la resposta a una pregunta senzilla (com «On és la cau amagada dels homes rata?») o informació sobre un tema general (com les creences d'un culte malvat). Detectes el nombre de criatures que estan pensant en aquesta pregunta o tema dins de l'abast, així com la seva ubicació si són visibles per a tu. <i>Buscar pensaments</i> no et deixa llegir els pensaments superficials reals, només si una criatura determinada està pensant en el tema en què et concentres. Una tirada de salvació de Voluntat reeixida t'impedeix percebre els pensaments d'una criatura mentre dura el conjur.</p>",
+    "<p>Pots mantenir la concentració en <i>buscar pensaments</i> mentre mantens una conversa normal, la qual cosa et permet fer preguntes dirigides sobre temes d'interès. Una criatura que conversi amb tu mentre et concentres pot notar que estàs distret amb una prova d'Esbrinar intencions reeixida de CD 25.</p>"
+  ]
+}

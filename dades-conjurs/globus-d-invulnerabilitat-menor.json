@@ -1,0 +1,30 @@
+{
+  "s": "globus-d-invulnerabilitat-menor",
+  "n": "Globus d'invulnerabilitat menor",
+  "e": "Globe of Invulnerability, Lesser",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una conta de vidre o de cristall)",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació esfèrica de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una esfera màgica immòbil i feblement brillant t'envolta i exclou tots els efectes de conjur de 3r nivell o inferior. L'àrea o l'efecte d'aquests conjurs no inclou l'àrea del <i>globus d'invulnerabilitat menor</i>. Aquests conjurs no afecten cap objectiu situat dins del globus. Els efectes exclosos inclouen les aptituds sortílegues i els conjurs o efectes semblants a conjurs d'objectes. Tanmateix, qualsevol tipus de conjur es pot llançar a través del globus màgic o des de dins seu cap a fora. El globus no afecta els conjurs de 4t nivell i superior, ni els conjurs que ja estiguin en efecte quan es llança el globus. El globus es pot fer caure amb el conjur <i>dissipar màgia</i>. Pots sortir del globus i tornar-hi sense penalització.</p>",
+    "<p>Tingues en compte que els efectes de conjur no s'interrompen tret que els seus efectes entrin al globus, i fins i tot llavors només queden suprimits, no dissipats.</p>",
+    "<p>Si un conjur determinat té més d'un nivell segons la classe de personatge que el llança, fes servir el nivell corresponent al llançador per determinar si el <i>globus d'invulnerabilitat menor</i> l'atura.</p>"
+  ]
+}

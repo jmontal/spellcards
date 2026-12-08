@@ -1,0 +1,40 @@
+{
+  "s": "tempesta-de-venjanca",
+  "n": "Tempesta de venjança",
+  "e": "Storm of Vengeance",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "druid": 9,
+    "shaman": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "núvol de tempesta de 360 peus de radi"
+    ],
+    "durada": "concentració (màxim 10 assalts) (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "nobility 9, weather 9",
+    "Subdomain": "cloud 9",
+    "Mystery": "battle 9"
+  },
+  "desc": [
+    "<p>Crees un núvol de tempesta negre i enorme a l'aire. Cada criatura sota el núvol ha de superar una tirada de salvació de Fortalesa o quedarà sorda durant 1d4 x 10 minuts. A cada assalt que continuïs concentrant-te, el conjur genera efectes addicionals tal com s'indica a continuació. Cada efecte es produeix en el teu torn.</p>",
+    "<p><b>2n assalt</b>: Plou àcid a l'àrea, causant 1d6 punts de dany d'àcid (sense tirada de salvació).</p>",
+    "<p><b>3r assalt</b>: Crides sis llamps des del núvol. Tu decideixes on cauen els llamps. No es poden dirigir dos llamps al mateix objectiu. Cada llamp causa 10d6 punts de dany d'electricitat. Una criatura colpejada pot intentar una tirada de salvació de Reflexos per reduir el dany a la meitat.</p>",
+    "<p><b>4t assalt</b>: Plou calamarsa a l'àrea, causant 5d6 punts de dany contundent (sense tirada de salvació).</p>",
+    "<p><b>5è a 10è assalt</b>: La pluja violenta i les ratxes de vent redueixen la visibilitat. La pluja obstrueix tota la vista, inclosa la visió en la foscor, més enllà de 5 peus. Una criatura a 5 peus té dissimulació (els atacs tenen un 20% de probabilitat de fallar). Les criatures més allunyades tenen dissimulació total (50% de probabilitat de fallar, i l'atacant no pot fer servir la vista per localitzar l'objectiu). La velocitat es redueix en tres quarts.</p>",
+    "<p>Els atacs a distància dins de l'àrea de la tempesta són impossibles. Els conjurs llançats dins de l'àrea queden interromputs tret que el llançador superi una prova de concentració contra una CD igual a la CD de salvació de la <i>tempesta de venjança</i> + el nivell del conjur que el llançador intenta llançar.</p>"
+  ]
+}

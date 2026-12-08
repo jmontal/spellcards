@@ -1,0 +1,31 @@
+{
+  "s": "estat",
+  "n": "Estat",
+  "e": "Status",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "spiritualist": 2,
+    "witch": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva tocada per cada tres nivells"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan necessites fer un seguiment de companys que es poden separar, <i>estat</i> et permet controlar mentalment les seves posicions relatives i la seva condició general. Ets conscient de la direcció i la distància a les criatures i de qualsevol condició que les afecti: il·leses, ferides, incapacitades, trontollades, inconscients, moribundes, nauseades, aterrides, atordides, enverinades, malaltes, confuses o semblants. Un cop el conjur s'ha llançat sobre els subjectes, la distància entre ells i el llançador no afecta el conjur mentre siguin al mateix pla d'existència. Si un subjecte abandona el pla, o si mor, el conjur deixa de funcionar per a ell.</p>"
+  ]
+}

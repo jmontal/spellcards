@@ -1,0 +1,30 @@
+{
+  "s": "preso-gelada-en-massa",
+  "n": "Presó gelada en massa",
+  "e": "Icy Prison, Mass",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 minut/nivell; vegeu el text",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>presó gelada</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

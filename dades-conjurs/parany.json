@@ -1,0 +1,33 @@
+{
+  "s": "parany",
+  "n": "Parany",
+  "e": "Snare",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "3 assalts",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "cercle no màgic tocat de lian, corda o corretja amb un diàmetre de 2 peus + 2 peus/nivell"
+    ],
+    "durada": "fins que s'activi o es trenqui",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "trap 2"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet fer un parany que funciona com una trampa màgica. El parany es pot fer amb qualsevol lian flexible, una corretja o una corda. Quan hi llances <i>parany</i>, l'objecte semblant a una corda es confon amb l'entorn (CD 23 en una prova de Percepció per a un personatge amb l'habilitat d'avistador de trampes per localitzar-lo). Un extrem del parany està lligat formant un llaç que es tanca al voltant d'un o més membres de qualsevol criatura que trepitgi dins del cercle. Si hi ha a prop un arbre fort i flexible, el parany es pot fixar a l'arbre. El conjur fa que l'arbre es doblegui i s'estiri quan s'activa el llaç, causant 1d6 punts de dany a la criatura atrapada i aixecant-la del terra pel membre o membres atrapats. Si no hi ha cap arbre així, l'objecte semblant a una corda s'estreny al voltant de la criatura, sense causar dany però deixant-la enredada.</p>",
+    "<p>El parany és màgic. Per escapar-se, una criatura atrapada ha de superar una prova d'Escapisme de CD 23 o una prova de Força de CD 23 que és una acció d'assalt complet. El parany té CA 7 i 5 punts de vida. Si aconsegueix escapar-se del parany, el llaç es trenca i el conjur s'acaba.</p>"
+  ]
+}

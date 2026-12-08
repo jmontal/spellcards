@@ -1,0 +1,34 @@
+{
+  "s": "resurreccio-veritable",
+  "n": "Resurrecció veritable",
+  "e": "True Resurrection",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M, FD (diamant que valgui 25.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura morta tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "resurrection 9",
+    "Mystery": "life 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ressuscitar els morts</i>, excepte que pots ressuscitar una criatura que porti morta fins a 10 anys per nivell de llançador. Aquest conjur fins i tot pot retornar criatures els cossos de les quals han estat destruïts, sempre que identifiquis el difunt de manera inequívoca d'alguna manera (recitar l'hora i el lloc de naixement o de mort del difunt és el mètode més habitual).</p>",
+    "<p>En completar el conjur, la criatura es restaura immediatament a tots els seus punts de vida, vigor i salut, sense nivells negatius (ni <i>pèrdua de*</i> punts de Constitució) i amb tots els conjurs preparats que tenia quan va morir.</p>",
+    "<p>Pots revifar algú mort per un efecte de mort o algú que ha estat convertit en un mort viu i després destruït. Aquest conjur també pot ressuscitar elementals o foraners, però no pot ressuscitar constructes ni morts vius.</p>",
+    "<p>Ni tan sols <i>resurrecció veritable</i> pot tornar a la vida una criatura que ha mort de vellesa.</p>"
+  ]
+}

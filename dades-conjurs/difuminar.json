@@ -1,0 +1,39 @@
+{
+  "s": "difuminar",
+  "n": "Difuminar",
+  "e": "Blur",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "spiritualist": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Bloodline": "destined 2"
+  },
+  "desc": [
+    "<p>El contorn del subjecte apareix borrós, canviant i tremolós. Aquesta distorsió atorga al subjecte ocultació (20% de probabilitat de fallada).</p>",
+    "<p>Un conjur de <i>veure l'invisible</i> no contrarresta l'efecte de difuminació, però un conjur de <i>visió veritable</i> sí.</p>",
+    "<p>Els oponents que no poden veure el subjecte ignoren l'efecte del conjur (tot i que lluitar contra un oponent no vist comporta penalitzadors propis).</p>"
+  ]
+}

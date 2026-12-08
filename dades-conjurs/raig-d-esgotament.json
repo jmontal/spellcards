@@ -1,0 +1,37 @@
+{
+  "s": "raig-d-esgotament",
+  "n": "Raig d'esgotament",
+  "e": "Ray of Exhaustion",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de suor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "accursed 3"
+  },
+  "desc": [
+    "<p>Un raig negre surt del teu dit assenyalador. Has d'encertar un atac de contacte a distància amb el raig per colpejar un objectiu.</p>",
+    "<p>El subjecte queda exhaust immediatament durant la durada del conjur. Una tirada de salvació de Fortalesa superada vol dir que la criatura només queda fatigada.</p>",
+    "<p>Un personatge que ja està fatigat esdevé exhaust en canvi.</p>",
+    "<p>Aquest conjur no té cap efecte sobre una criatura que ja està exhausta. A diferència de l'esgotament o la fatiga normals, l'efecte s'acaba tan bon punt expira la durada del conjur.</p>"
+  ]
+}

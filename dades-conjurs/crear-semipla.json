@@ -1,0 +1,36 @@
+{
+  "s": "crear-semipla",
+  "n": "Crear semiplà",
+  "e": "Create Demiplane",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "summoner": 5,
+    "witch": 7
+  },
+  "c": {
+    "temps": "2 hores",
+    "components": "V, S, F (una vareta metàl·lica bifurcada valorada en almenys 500 mo)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "semiplà extradimensional, fins a tres cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un semiplà petit i finit. Has d'estar al Pla Astral o al Pla Etèri, o en un pla que tingui accés a un d'aquests plans (com el Pla Material), per llançar aquest conjur. Quan llances el conjur, decideixes si el semiplà és dins del Pla Astral o del Pla Etèri. Està ple d'aire o d'aigua (a la teva elecció). El pla és, en general, pla i sense trets distintius, com un sòl de terra, pedra, aigua o fusta. Les «parets» i el «sostre» del pla poden semblar terra, pedra, fusta o aigua sòlides, o poden acabar en boira, un buit sense trets distintius o una frontera semblant d'aspecte irreal. Les condicions ambientals del pla són les d'un dia temperat de primavera al Pla Material. Tu determines el nivell de llum del pla (brillant, normal, tènue o foscor), que afecta tot el pla.</p>",
+    "<p>No hi ha criatures ni plantes natives en aquest pla, tot i que n'hi pots portar (si la llum del pla és brillant o normal, compta com a llum solar per fer créixer plantes). L'entorn del pla compta com a terreny normal pel que fa als efectes que tenen com a objectiu terra, pedra, fusta, etc. Per exemple, podries fer servir <i>moure terra</i> per crear un turó, o un <i>mur de pedra</i> per crear una barricada.</p>",
+    "<p>Quan acabes de llançar aquest conjur, pots portar-te a tu mateix i fins a set criatures més al pla automàticament, agafant-vos de les mans en cercle. El semiplà és un altre pla d'existència i, per tant, queda fora de l'abast de qualsevol conjur o aptitud que no pugui afectar ni arribar a altres plans. Les criatures només poden entrar al pla amb màgia de viatge planar, com <i>projecció astral</i>, <i>etereïtat</i> o <i>canvi de pla</i>. Per a tu, tot el teu semiplà es considera «molt familiar».</p>",
+    "<p>Com a acció estàndard, pots expulsar una criatura del teu semiplà. La criatura s'hi pot resistir amb una tirada de salvació de Voluntat. Una criatura expulsada va al pla més proper al teu semiplà (normalment el Pla Astral o el Pla Etèri, però si has llançat aquest conjur al Pla Material, la criatura és enviada al Pla Material). Quan el conjur s'acaba, el pla es dissol i totes les criatures del pla són expulsades d'aquesta manera, sense tirada de salvació. El pla no es pot dissipar, però una criatura que hi sigui el pot destruir fent servir <i>desig limitat</i>, <i>disjunció del mag</i>, <i>miracle</i> o <i>desig</i> i superant una prova de dissipació.</p>",
+    "<p>Si ets dins del semiplà, en pots ampliar l'àrea tornant a llançar el conjur. Alternativament, pots tornar a llançar aquest conjur per restablir la durada d'una àrea existent a la del teu llançament més recent. Si la durada d'una àrea del semiplà s'acaba i altres parts resten, les criatures de l'àrea que expira són enviades a les àrees restants. Si una part del semiplà que s'ensorra deixés una secció aïllada de la resta de seccions del semiplà (per exemple, si hi hagués tres àrees connectades en línia recta i expirés la part central), les seccions aïllades compten com a semiplans separats sota el teu control. Pots tornar a connectar aquestes seccions aïllades tornant a llançar el conjur per crear una àrea enllaçada entre les dues.</p>",
+    "<p>Pots fer aquest conjur permanent amb el conjur <i>permanència</i>, a un cost de 17.500 mo. Si has llançat <i>crear semiplà menor</i> diverses vegades per ampliar el semiplà, l'àrea de cada llançament requereix el seu propi conjur de <i>permanència</i>.</p>"
+  ]
+}

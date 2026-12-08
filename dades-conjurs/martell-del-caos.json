@@ -1,0 +1,36 @@
+{
+  "s": "martell-del-caos",
+  "n": "Martell del caos",
+  "e": "Chaos Hammer",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "caòtic"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi"
+    ],
+    "durada": "instantània (1d6 assalts); vegeu el text",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "chaos 4"
+  },
+  "desc": [
+    "<p>Deixes anar poder caòtic per colpejar els teus enemics. El poder pren la forma d'una explosió multicolor d'energia que salta i rebota. Només les criatures legals i neutrals (no caòtiques) resulten danyades pel conjur.</p>",
+    "<p>El conjur causa 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) a les criatures legals (o 1d6 punts de dany per nivell de llançador, màxim 10d6, als foraners legals) i les alenteix durant 1d6 assalts (vegeu el conjur <i>alentir</i>). Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'alentiment.</p>",
+    "<p>El conjur només causa la meitat del dany a les criatures que no són ni legals ni caòtiques, i no queden alentides. Una criatura així pot tornar a reduir el dany a la meitat (fins a una quarta part) amb una tirada de salvació de Voluntat reeixida.</p>"
+  ]
+}

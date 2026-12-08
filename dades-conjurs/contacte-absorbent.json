@@ -1,0 +1,30 @@
+{
+  "s": "contacte-absorbent",
+  "n": "Contacte absorbent",
+  "e": "Absorbing Touch",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Absorbeixes dins del teu cos el proper objecte que toqui la teva mà. Si ja portes un objecte a la mà, pots intentar absorbir-lo; en cas contrari, pots tocar un objecte com a acció estàndard independent de llançar el conjur. Pots absorbir qualsevol objecte no màgic i no viu que no pesi més d'1 lliura per nivell de llançador. Un recipient i el seu contingut compten com un sol objecte. Els objectes que té en possessió una altra criatura reben una tirada de salvació de Fortalesa per evitar l'absorció. Pots continuar intentant absorbir objectes fins que n'hagis absorbit un.</p>",
+    "<p>Un objecte absorbit es fon amb la teva mà i no es pot triar com a objectiu, però el seu pes continua comptant per a la teva capacitat de càrrega. Si dissipes el conjur, l'objecte apareix a la mà que l'havia absorbit, o cau a terra si aquesta mà està plena. Llançant el conjur diverses vegades pots absorbir objectes addicionals, però només pots guardar un sol objecte per mà.</p>"
+  ]
+}

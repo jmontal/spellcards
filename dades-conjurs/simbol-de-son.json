@@ -1,0 +1,34 @@
+{
+  "s": "simbol-de-son",
+  "n": "Símbol de son",
+  "e": "Symbol of Sleep",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 1.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures de 10 Daus de Cop o menys a 60 peus o menys del <i>símbol de son</i> cauen en un son catatònic durant 3d6x10 minuts. A diferència del conjur <i>son</i>, les criatures adormides no es poden despertar per mitjans no màgics abans que s'acabi aquest temps.</p>",
+    "<p>A diferència del <i>símbol de mort</i>, el <i>símbol de son</i> no té límit de punts de vida; un cop activat, un <i>símbol de son</i> simplement continua actiu durant 10 minuts per nivell de llançador.</p>"
+  ]
+}

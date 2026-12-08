@@ -1,0 +1,31 @@
+{
+  "s": "pantalla",
+  "n": "Pantalla",
+  "e": "Screen",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "cub de 30 peus/nivell (S)"
+    ],
+    "durada": "24 hores",
+    "tirada": "cap o Voluntat descreure (si s'hi interactua); vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "trickery 7",
+    "Mystery": "streets 7"
+  },
+  "desc": [
+    "<p>Aquest conjur crea una protecció poderosa contra la clarividència i l'observació. En llançar el conjur, dictes què serà observat i què no a l'àrea del conjur. La il·lusió creada s'ha d'enunciar en termes generals. Un cop fixades les condicions, no es poden canviar. Els intents de fer clarividència sobre l'àrea detecten automàticament la imatge que has indicat, sense cap tirada de salvació. La vista i el so són els adequats a la il·lusió creada. L'observació directa pot permetre una tirada de salvació (com en una il·lusió normal), si hi ha motiu per no creure el que es veu. Ni tan sols entrar a l'àrea cancel·la la il·lusió ni permet necessàriament una tirada, suposant que els éssers amagats tinguin cura de no posar-se al camí dels afectats per la il·lusió.</p>"
+  ]
+}

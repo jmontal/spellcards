@@ -1,0 +1,32 @@
+{
+  "s": "retirar-l-afliccio",
+  "n": "Retirar l'aflicció",
+  "e": "Withdraw Affliction",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "witch": 7,
+    "spiritualist": 5,
+    "shaman": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura afligida"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Empenys la mà dins del subjecte i després en retires una aflicció del cos de qui la pateix en forma d'objecte tangible.</p>",
+    "<p>Aquesta extracció apareix com una massa viscosa de carn. La criatura objectiu queda curada com si l'afectessin <i>eliminar malaltia</i>, <i>eliminar maledicció</i> o <i>neutralitzar verí</i>.</p>",
+    "<p>A més, aquesta massa viscosa et permet lliurar l'aflicció a un altre com a atac de contacte, com si mantinguessis la càrrega d'un conjur de contacte. Té el mateix efecte que l'aflicció original, amb la mateixa tirada de salvació i CD.</p>"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "s": "crear-mort-viu",
+  "n": "Crear mort viu",
+  "e": "Create Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "shaman": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (una olla d'argila plena de terra de tomba i una gemma d'ònix que val almenys 50 mo per DC del mort viu que es crearà)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un cadàver"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "death 6, evil 6",
+    "Mystery": "juju(PAP39/PZO9039) 5"
+  },
+  "desc": [
+    "<p>Un conjur molt més potent que <i>animar els morts</i>, aquest conjur malvat et permet infondre energia negativa a un cos mort per crear tipus més poderosos de morts vivents: ghouls, ghasts, mòmies i mohrgs. El tipus o tipus de morts vivents que pots crear depenen del teu nivell de llançador, tal com mostra la taula següent.</p>",
+    "<table><thead><tr><th>Nivell de llançador</th><th>Mort viu creat</th><th>Requisits addicionals</th></tr></thead><tbody><tr><td>11è (o inferior)</td><td>Ghoul</td><td> </td></tr><tr><td>11è (o inferior)</td><td>Elm buit</td><td>El cadàver ha de portar una armadura pesant</td></tr><tr><td>11è+</td><td>Huecuva <sup>1</sup></td><td>Cadàver d'un clergue (preferiblement un clergue malvat)</td></tr><tr><td>11è+</td><td>Mà reptant</td><td>Mà tallada d'un humanoide Mitjà o més petit</td></tr><tr><td>11è+</td><td>Zombi juju<sup>4</sup></td><td><i>Enervació</i> o drenatge d'energia</td></tr><tr><td>11è+</td><td>Campió esquelètic<sup>4</sup></td><td><i>Enervació</i> o drenatge d'energia</td></tr><tr><td>12è-14è</td><td>Ghast, festrog <sup>2</sup></td><td> </td></tr><tr><td>12è+</td><td>Draugr</td><td> </td></tr><tr><td>12è+</td><td>Armadura fantasmal guardiana</td><td>El cadàver ha de portar una armadura pesant</td></tr><tr><td>13è</td><td>Xiuxiuejador de les golfes</td><td><i>Desesperació aclaparadora</i>, <i>por</i>, cadàver d'un nen humanoide</td></tr><tr><td>14è+</td><td>Ombra explosiva <sup>3</sup></td><td> </td></tr><tr><td>14è+</td><td>Mà reptant (gegant)</td><td><i>Engrandir persona</i>, mà tallada d'un humanoide Gran o més gran</td></tr><tr><td>14è+</td><td>Wight</td><td><i>Enervació</i></td></tr><tr><td>15è+</td><td>Armadura fantasmal gegant</td><td>El cadàver ha de portar una armadura pesant</td></tr><tr><td>15è-17è</td><td>Mòmia</td><td> </td></tr><tr><td>15è+</td><td>Cosa de la cripta</td><td><i>Teleportació</i></td></tr><tr><td>16è+</td><td>Llancer fantasmal</td><td>El cadàver humanoide ha de portar una armadura pesant; la muntura ha de portar barda</td></tr><tr><td>17è+</td><td>Dullahan</td><td>Cadàver humanoide decapitat</td></tr><tr><td>18è+</td><td>Mohrg</td><td> </td></tr><tr><td>18è+</td><td>Rajput Ambari</td><td>L'esquelet complet d'un elefant adult i uns adorns d'aire reial que afegeixin almenys 400 mo al cost total del conjur</td></tr></tbody></table>",
+    "<p>Pots crear morts vivents menys poderosos del que el teu nivell permetria, si ho tries. Els morts vivents creats no queden automàticament sota el control del seu animador. Si ets capaç de controlar morts vivents, pots intentar controlar la criatura morta viva a mesura que es forma.</p>",
+    "<p>Aquest conjur s'ha de llançar de nit.</p>",
+    "<p><sup>1</sup> Es pot crear un huecuva amb <i>crear mort viu</i>. El llançador ha de ser almenys de nivell 11 i el conjur fa servir normalment el cos d'un clergue malvat. El conjur es pot fer servir per crear un huecuva amb el cos d'un clergue bo, però això requereix una prova de nivell de llançador (CD 20). Crear un huecuva d'aquesta manera es considera una de les coses més abominables que es poden fer a un clergue difunt. L'aura sense fe dels huecuvas creats a partir de cossos de clergues bons d'aquesta manera atorga un bonificador profà de +4 a les tirades de salvació de Voluntat per resistir l'energia canalitzada i qualsevol efecte basat en aquesta capacitat.</p>",
+    "<p><sup>2</sup> El conjur <i>crear mort viu</i> pot crear festrogs com si fossin ghasts. El llançador ha de poder llançar <i>contagi</i>, tenir accés a aquest conjur en un pergamí o un altre objecte màgic, o treballar amb un altre llançador que hi tingui accés; crear el festrog gasta el conjur de <i>contagi</i> preparat, utilitza un espai de conjur adequat o una càrrega de la font màgica. Si el cadàver que s'ha d'animar va morir de furóncols necròtics (la malaltia que propaguen els festrogs), el conjur de <i>contagi</i> no és necessari.</p>",
+    "<p><sup>3</sup> Un llançador de nivell 14 o superior pot crear una ombra explosiva amb <i>crear mort viu</i>. A més dels components normals del conjur, el llançador ha de fer servir el cos d'una criatura que hagi mort a conseqüència d'un conjur o efecte de foc. El conjur ha de ser un que afecti una àrea. <i>Raig abrasador</i> no n'hi ha prou, però <i>bola de foc</i> sí. La criatura ha d'haver mort en les 24 hores anteriors al llançament de <i>crear mort viu</i>. Les ombres explosives creades d'aquesta manera són lleials al seu creador, però les creades per una explosió de mort no deuen res a ningú.</p>",
+    "<p><sup>4</sup> Has de tenir un nivell de llançador superior als DC del mort viu que es crearà.</p>"
+  ]
+}

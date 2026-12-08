@@ -1,0 +1,31 @@
+{
+  "s": "forma-veritable",
+  "n": "Forma veritable",
+  "e": "True Form",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "fins a una criatura per cada 3 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Forma veritable</i> elimina qualsevol efecte de <i>polimorfisme</i> d'una criatura objectiu i la retorna a la seva forma veritable, fins i tot contra la seva voluntat. Contra criatures afectades per conjurs de <i>polimorfisme</i> (com <i>polimorfisme funest</i> o <i>forma de gegant</i>), has de fer una prova de nivell de llançador (1d20 + nivell de llançador, màxim +15) contra una CD de 11 + el nivell de llançador de l'efecte. L'èxit vol dir que el <i>polimorfisme</i> s'acaba immediatament.</p>",
+    "<p>Una criatura amb l'habilitat sobrenatural de canviar de forma (com un licàntrop) ha de fer una tirada de salvació de Voluntat o tornar immediatament a la seva forma veritable. Si falla aquesta primera tirada de salvació, la criatura pot intentar una altra tirada de salvació de Voluntat per superar el conjur com a acció d'assalt complet que no provoca atacs d'oportunitat. Si aquesta tirada té èxit, el conjur s'acaba i la criatura torna a ser capaç de canviar de forma. Si la segona tirada falla, la criatura queda bloquejada en la seva forma veritable mentre duri el conjur, i cap altre efecte de <i>polimorfisme</i> no li pot canviar la forma.</p>"
+  ]
+}

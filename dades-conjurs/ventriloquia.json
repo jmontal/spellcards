@@ -1,0 +1,32 @@
+{
+  "s": "ventriloquia",
+  "n": "Ventriloquia",
+  "e": "Ventriloquism",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "spiritualist": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, F (pergamí enrotllat en forma de con)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "so intel·ligible, normalment parla"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat descreença (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots fer que la teva veu (o qualsevol so que normalment puguis fer amb la veu) sembli provenir d'un altre lloc. Pots parlar en qualsevol idioma que coneguis. Pel que fa a aquestes veus i sons, qualsevol que senti el so i superi una tirada de salvació el reconeix com a il·lusori (però continua sentint-lo).</p>"
+  ]
+}

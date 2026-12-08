@@ -1,0 +1,36 @@
+{
+  "s": "heroisme-major",
+  "n": "Heroisme major",
+  "e": "Heroism, Greater",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "summoner": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "heroisme",
+  "bn": "Heroisme",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>heroisme</i>, excepte que la criatura obté un bonificador de moral de +4 a les tirades d'atac, a les tirades de salvació i a les proves d'habilitat, immunitat als efectes de por i punts de vida temporals iguals al teu nivell de llançador (màxim 20).</p>"
+  ]
+}

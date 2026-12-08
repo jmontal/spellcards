@@ -1,0 +1,36 @@
+{
+  "s": "forma-de-parasit-i",
+  "n": "Forma de paràsit I",
+  "e": "Vermin Shape",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "druid": 3,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "outer rifts 3"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, adoptes la forma de qualsevol criatura Petita o Mitjana del tipus paràsit. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 30 peus, volar 30 peus (maniobrabilitat mitjana), nedar 30 peus, visió en la foscor 60 peus, visió amb poca llum, olfacte i envestida (lunge). No guanyes la immunitat total als efectes que afecten la ment, però sí un bonificador de resistència de +2 a totes les tirades de salvació contra aquests efectes.</p>",
+    "<ul><li><b>Paràsit Petit</b>: si adoptes la forma d'un paràsit Petit, guanyes un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +2.</li><li><b>Paràsit Mitjà</b>: si adoptes la forma d'un paràsit Mitjà, guanyes un bonificador de mida de +2 a la Força i un bonificador d'armadura natural de +3.</li></ul>"
+  ]
+}

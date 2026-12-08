@@ -1,0 +1,32 @@
+{
+  "s": "forma-de-cadell",
+  "n": "Forma de cadell",
+  "e": "Pup Shape",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una nina de drap)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (i Voluntat especial, vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transformes l'animal subjecte en una bèstia màgica Petita (o en una bèstia màgica d'una categoria de mida inferior a la de la criatura original, la que sigui més petita), creant per un curt període una versió màgica jove de si mateix. Mentre té aquesta forma, l'objectiu només té 1 DC (amb el màxim de punts de vida) i pateix un penalitzador de -4 a la Força, la Constitució, la Intel·ligència i la Saviesa (mínim 1). La criatura també guanya un bonificador de mida de +4 a la Destresa i un bonificador natural de +2.</p>",
+    "<p>Qualsevol criatura no malvada que intenti atacar una criatura amb aquesta forma ha de superar una tirada de salvació de Voluntat (amb la CD del conjur) per vèncer els sentiments de culpa i de protecció envers la criatura jove i d'aspecte innocent. Si falla la tirada de salvació, no pot dur a terme l'atac, aquesta part de l'acció es perd, i no pot atacar directament la criatura transformada durant la durada del conjur o fins que l'objectiu del conjur l'ataqui. Aquesta part del conjur és un efecte que afecta la ment (emoció). Les criatures malvades no tenen cap escrúpol a atacar l'objectiu d'aquest conjur; de fet, algunes criatures especialment abjectes poden esforçar-se a fer-li mal.</p>"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "s": "rafega-de-vent",
+  "n": "Ràfega de vent",
+  "e": "Gust of Wind",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Efecte",
+      "ràfega de vent sever en forma de línia que surt de tu fins a l'extrem de l'abast"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "catastrophe 2",
+    "Elemental School": "air 2",
+    "Mystery": "wind 2"
+  },
+  "desc": [
+    "<p>Aquest conjur crea una ràfega d'aire severa (aproximadament 50 mph) que s'origina en tu i afecta totes les criatures que hi ha en el seu camí. Totes les criatures voladores d'aquesta àrea pateixen un penalitzador de -4 a les proves d'habilitat de Volar. Les criatures voladores de mida Menuda o inferior han de fer una prova d'habilitat de Volar de CD 25 o són llançades enrere 2d6 x 10 peus i pateixen 2d6 punts de dany. Les criatures voladores de mida Petita o inferior han de fer una prova d'habilitat de Volar de CD 20 per moure's contra la força del vent.</p>",
+    "<p>Una criatura <i>Menuda o inferior</i> a terra cau i rodola 1d4 x 10 peus, i pateix 1d4 punts de dany no letal per cada 10 peus.</p>",
+    "<p>Les criatures <i>Petites</i> són tirades a terra per la força del vent.</p>",
+    "<p>Les criatures <i>Mitjanes o inferiors</i> no poden avançar contra la força del vent tret que superin una prova de Força de CD 15.</p>",
+    "<p>Les criatures <i>Grans o superiors</i> es poden moure amb normalitat dins d'un efecte de <i>ràfega de vent</i>.</p>",
+    "<p>Aquest conjur no pot moure una criatura més enllà del límit del seu abast.</p>",
+    "<p>Qualsevol criatura, sigui quina sigui la seva mida, pateix un penalitzador de -4 als atacs a distància i a les proves de Percepció a l'àrea d'una <i>ràfega de vent</i>.</p>",
+    "<p>La força de la ràfega apaga automàticament espelmes, torxes i flames desprotegides semblants. Fa que les flames protegides, com les dels fanals, dansin salvatgement i té un 50% de probabilitat d'apagar aquestes llums.</p>",
+    "<p>A més dels efectes indicats, una <i>ràfega de vent</i> pot fer qualsevol cosa que s'esperaria d'una ràfega sobtada de vent. Pot crear una polvorització punxant de sorra o pols, atiar un gran foc, bolcar tendals o draps delicats, escorar una petita barca i empènyer gasos o vapors fins al límit del seu abast.</p>",
+    "<p><i>Ràfega de vent</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

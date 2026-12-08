@@ -1,0 +1,36 @@
+{
+  "s": "roques-que-s-estavellen",
+  "n": "Roques que s'estavellen",
+  "e": "Clashing Rocks",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial, vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "deep earth 9",
+    "Elemental School": "earth 9",
+    "Mystery": "stone 9"
+  },
+  "desc": [
+    "<p>Crees dues masses de roca, terra i pedra de mida Colossal i les estavelles l'una contra l'altra sobre una sola criatura que hi ha entremig. Les <i>roques que s'estavellen</i> apareixen a un màxim de 30 peus de l'objectiu, en costats oposats, i s'hi abalancen amb un poderós estrèpit de fregament. Has de fer un atac de contacte a distància per colpejar l'objectiu amb les roques. Les <i>roques que s'estavellen</i> ignoren la dissimulació i la cobertura, i si hi ha una barrera sòlida entre l'objectiu i qualsevol de les <i>roques que s'estavellen</i>, el conjur té un bonificador de +28 a la prova de Força per travessar la barrera i continuar sense impediments fins a l'objectiu. Una criatura colpejada per les <i>roques que s'estavellen</i> rep 20d6 punts de dany contundent i queda a terra. Si l'objectiu falla una tirada de salvació de Reflexos, també queda enterrat sota les runes resultants com per un esfondrament.</p>",
+    "<p>Si les <i>roques que s'estavellen</i> fallen l'objectiu, aquest rep igualment 10d6 punts de dany contundent per les roques que cauen i queda a terra. Una tirada de salvació de Reflexos reeixida redueix aquest dany a la meitat i l'objectiu continua dret. Les criatures que no són l'objectiu i que ocupen els espais on apareixen les <i>roques que s'estavellen</i> o són dins del seu camí (de 30 peus d'amplada, 30 peus d'alçada i fins a 60 peus de llargada) també han de fer tirades de salvació de Reflexos o rebre 10d6 punts de dany contundent i quedar a terra (la meitat del dany i es queden dretes si superen la salvació). Una criatura només pot rebre dany una vegada de les <i>roques que s'estavellen</i>, per moltes vegades que les <i>roques que s'estavellen</i> passin per sobre d'una criatura objectiu.</p>"
+  ]
+}

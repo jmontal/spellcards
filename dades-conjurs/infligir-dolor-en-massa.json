@@ -1,0 +1,35 @@
+{
+  "s": "infligir-dolor-en-massa",
+  "n": "Infligir dolor en massa",
+  "e": "Inflict Pain, Mass",
+  "esc": "encantament",
+  "sub": "",
+  "d": [
+    "afecta la ment",
+    "dolor"
+  ],
+  "f": "oa",
+  "v": {
+    "witch": 7,
+    "antipaladin": 4,
+    "sorcerer/wizard": 7,
+    "spiritualist": 5,
+    "inquisitor": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir dolor</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

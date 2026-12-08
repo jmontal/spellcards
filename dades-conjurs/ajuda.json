@@ -1,0 +1,39 @@
+{
+  "s": "ajuda",
+  "n": "Ajuda",
+  "e": "Aid",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "spiritualist": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "luck 2",
+    "Subdomain": "tactics 2"
+  },
+  "desc": [
+    "<p><i>Ajuda</i> atorga a l'objectiu un bonificador de moral de +1 a les tirades d'atac i a les tirades de salvació contra efectes de por, a més de punts de vida temporals iguals a 1d8 + el nivell de llançador (fins a un màxim de 1d8+10 punts de vida temporals amb nivell de llançador 10).</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "pas-de-camaleo",
+  "n": "Pas de camaleó",
+  "e": "Chameleon Stride",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Et fons amb l'entorn, i tot i que no ets realment invisible, costa localitzar-te amb precisió a causa del teu estat translúcid. Mentre estàs sota els efectes d'aquest conjur, guanyes un bonificador de +4 a les proves de Sigil i tens dissimulació respecte a les criatures que són a més de 5 peus (els atacs tenen un 20% de probabilitat de fallar).</p>"
+  ]
+}

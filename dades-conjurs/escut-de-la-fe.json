@@ -1,0 +1,33 @@
+{
+  "s": "escut-de-la-fe",
+  "n": "Escut de la fe",
+  "e": "Shield of Faith",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pergamí amb un text sagrat escrit)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "glory 1",
+    "Subdomain": "agathion 1"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un camp màgic resplendent al voltant de l'objectiu que evita i desvia els atacs. El conjur concedeix al subjecte un bonificador de desviació de +2 a la CA, amb un +1 addicional al bonificador per cada sis nivells que tinguis (bonificador de desviació màxim de +5 al nivell 18).</p>"
+  ]
+}

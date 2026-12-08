@@ -1,0 +1,31 @@
+{
+  "s": "esvair-se",
+  "n": "Esvair-se",
+  "e": "Vanish",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell (fins a 5 assalts) (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invisibilitat</i>, excepte que l'efecte només dura 1 assalt per nivell de llançador (màxim de 5 assalts). Com la <i>invisibilitat</i>, el conjur s'acaba immediatament si el subjecte ataca qualsevol criatura.</p>"
+  ]
+}

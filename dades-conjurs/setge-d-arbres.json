@@ -1,0 +1,28 @@
+{
+  "s": "setge-d-arbres",
+  "n": "Setge d'arbres",
+  "e": "Siege of Trees",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 7
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una planta Gran per cada tres nivells de llançador"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Imbueixes plantes inanimades de mobilitat limitada i una aparença de vida. Cada planta objectiu actua com una catapulta lleugera fins al final de la durada del conjur, tot i que has de gastar una acció estàndard per apuntar cadascuna d'aquestes catapultes d'arbre abans de la primera vegada que disparin, i cada vegada posterior que vulguis que els arbres disparin contra un nou objectiu. La catapulta fa servir el teu nivell de llançador com a bonificador de punteria. Amb una acció gratuïta, pots ordenar a un arbre o a tots els que tinguis sota el teu comandament que deixin de disparar. No cal que proporcionis munició a aquestes catapultes d'arbre; es carregaran automàticament amb roques i pedrots de la zona, cavant-los a fons a terra si cal. Si ho desitges, pots donar munició als arbres. L'arbre no carregarà munició incendiària, i aquests arbres catapulta no poden ser afectats per <i>tret de setge d'energia</i> si l'energia triada és foc.</p>"
+  ]
+}

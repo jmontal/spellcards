@@ -1,0 +1,33 @@
+{
+  "s": "esclat-de-so",
+  "n": "Esclat de so",
+  "e": "Sound Burst",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (un instrument musical)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "expansió de 10 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Colpeges una àrea amb una cacofonia enorme. Totes les criatures de l'àrea reben 1d8 punts de dany sònic i han de superar una tirada de salvació de Fortalesa per evitar quedar atordides durant 1 assalt. Les criatures que no hi senten no queden atordides, però igualment pateixen el dany.</p>"
+  ]
+}

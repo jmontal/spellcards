@@ -1,0 +1,30 @@
+{
+  "s": "segrestar",
+  "n": "Segrestar",
+  "e": "Sequester",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pestanya de basilisc i goma aràbiga)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària o un objecte (fins a un cub de 2 peus/nivell) tocat"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap o Voluntat anul·la (objecte)",
+    "resistencia": "no o sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan es llança, aquest conjur impedeix que els conjurs d'endevinació detectin o localitzin l'objectiu i també fa invisible l'objectiu afectat (com el conjur d'<i>invisibilitat</i>). El conjur no impedeix que el subjecte sigui descobert per mitjans tàctils o mitjançant dispositius. Les criatures afectades per <i>segrestar</i> queden en estat comatós i, de fet, en animació suspesa fins que el conjur acaba.</p>",
+    "<p><i>Nota</i>: la tirada de salvació de Voluntat impedeix que un objecte portat o màgic sigui <i>segrestat</i>. No hi ha tirada de salvació per veure la criatura o l'objecte <i>segrestat</i> ni per detectar-lo amb un conjur d'endevinació.</p>"
+  ]
+}

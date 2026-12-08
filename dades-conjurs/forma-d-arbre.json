@@ -1,0 +1,33 @@
+{
+  "s": "forma-d-arbre",
+  "n": "Forma d'arbre",
+  "e": "Tree Shape",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "ranger": 3,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "wood 3"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet adoptar la forma d'un arbre o arbust viu Gran, o d'un tronc d'arbre mort Gran amb un petit nombre de branques. El tipus exacte d'arbre, així com el seu aspecte, queda totalment sota el teu control. Ni la inspecció més atenta no pot revelar que l'arbre en qüestió és en realitat una criatura camuflada màgicament. Per a totes les proves normals ets, de fet, un arbre o arbust, tot i que un conjur de <i>detectar màgia</i> revela una feble transmutació a l'arbre. Mentre ets en forma d'arbre, pots observar tot el que passa al teu voltant igual que si fossis en la teva forma normal, i els teus punts de vida i bonificadors de salvació no queden afectats. Obtens un bonificador d'armadura natural de +10 a la CA, però tens una puntuació de Destresa efectiva de 0 i una velocitat de 0 peus. Ets immune als cops crítics mentre ets en forma d'arbre. Tota la roba i l'equip que portes o duus canvien amb tu. Pots descartar <i>forma d'arbre</i> com a acció gratuïta (en lloc de com a acció estàndard).</p>"
+  ]
+}

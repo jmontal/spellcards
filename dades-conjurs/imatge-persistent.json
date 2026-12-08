@@ -1,0 +1,32 @@
+{
+  "s": "imatge-persistent",
+  "n": "Imatge persistent",
+  "e": "Persistent Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un floc de llana)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "aparença visual que no pot estendre's més enllà de quatre cubs de 10 peus + un cub de 10 peus/nivell (modelable)"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "efreeti 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge silenciosa</i>, excepte que la imatge il·lusòria inclou components visuals, auditius, olfactius i tèrmics, i la imatge segueix un guió determinat per tu. La imatge segueix aquest guió sense que hagis de concentrar-t'hi. La il·lusió pot incloure parla intel·ligible si ho desitges.</p>"
+  ]
+}

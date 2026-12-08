@@ -1,0 +1,33 @@
+{
+  "s": "escriptura-illusoria",
+  "n": "Escriptura il·lusòria",
+  "e": "Illusory Script",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 minut per pàgina",
+    "components": "V, S, M (tinta de base de plom per un valor de 50 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat que no pesi més de 10 lliures"
+    ],
+    "durada": "un dia/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Escrius instruccions o altra informació en pergamí, paper o qualsevol material d'escriptura adequat. L'<i>escriptura il·lusòria</i> sembla una mena d'escriptura estrangera o màgica. Només la persona (o persones) que hagis designat en el moment del llançament pot llegir l'escrit; és il·legible per a qualsevol altre personatge.</p>",
+    "<p>Qualsevol criatura no autoritzada que intenti llegir l'escrit activa un efecte il·lusori potent i ha de fer una tirada de salvació. Una tirada de salvació reeixida vol dir que la criatura pot apartar la mirada amb només una lleu sensació de desorientació. Un fracàs vol dir que la criatura queda subjecta a un suggeriment implantat a l'escrit per tu en el moment de llançar el conjur d'<i>escriptura il·lusòria</i>. El suggeriment només dura 30 minuts. Els suggeriments típics inclouen «Tanca el llibre i marxa», «Oblida l'existència d'aquesta nota» i altres de semblants. Si <i>dissipar màgia</i> la dissipa amb èxit, l'<i>escriptura il·lusòria</i> i el seu missatge secret desapareixen. El missatge amagat es pot llegir amb una combinació del conjur <i>visió veritable</i> amb el conjur <i>llegir màgia</i> o <i>comprendre idiomes</i>.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "robar-la-veu",
+  "n": "Robar la veu",
+  "e": "Steal Voice",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La gola de l'objectiu es contrau, i li provoca la plaga de conjurs <i>caster croak</i> (spellblight).</p>"
+  ]
+}

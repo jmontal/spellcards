@@ -1,0 +1,40 @@
+{
+  "s": "caminar-amb-el-vent",
+  "n": "Caminar amb el vent",
+  "e": "Wind Walk",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "cleric/oracle": 6,
+    "druid": 7,
+    "shaman": 7,
+    "investigator": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "tu i una criatura tocada per cada tres nivells"
+    ],
+    "durada": "1 hora/nivell (D); vegeu el text",
+    "tirada": "no i Voluntat anul·la (inofensiu)",
+    "resistencia": "no i sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "wind 6"
+  },
+  "desc": [
+    "<p>Alteres la substància del teu cos en un vapor semblant a un núvol (com el conjur de <i>forma gasosa</i>) i et mous per l'aire, possiblement a gran velocitat. Pots endur-te altres criatures, cadascuna de les quals actua de manera independent.</p>",
+    "<p>Normalment, un caminant del vent vola a una velocitat de 10 peus amb maniobrabilitat perfecta. Si l'objectiu ho desitja, un vent màgic transporta el caminant del vent a fins a 600 peus per assalt (60 mph) amb maniobrabilitat pobra. Els caminants del vent no són invisibles sinó que semblen boirosos i translúcids. Si van completament vestits de blanc, tenen un 80% de probabilitats de ser confosos amb núvols, boira, vapors o similars.</p>",
+    "<p>Un caminant del vent pot recuperar la forma física quan vulgui i més tard reprendre la forma de núvol. Cada canvi cap a la forma de vapor i des d'ella triga 5 assalts, que compten per a la durada del conjur (igual que qualsevol temps passat en forma física). Tal com s'ha indicat, pots descartar el conjur, i fins i tot pots descartar-lo per a alguns caminants del vent i no per a d'altres.</p>",
+    "<p>Durant l'últim minut de la durada del conjur, un caminant del vent en forma de núvol descendeix automàticament 60 peus per assalt (per a un total de 600 peus), tot i que pot descendir més de pressa si vol. Aquest descens serveix d'advertència que el conjur està a punt d'acabar.</p>"
+  ]
+}

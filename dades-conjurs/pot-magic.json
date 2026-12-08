@@ -1,0 +1,41 @@
+{
+  "s": "pot-magic",
+  "n": "Pot màgic",
+  "e": "Magic Jar",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una gemma o cristall de com a mínim 100 mo de valor)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell o fins que tornis al teu cos",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "juju(PAP39/PZO9039) 6"
+  },
+  "desc": [
+    "<p>En llançar <i>pot màgic</i>, col·loques la teva ànima en una gemma o un cristall gran (conegut com el <i>pot màgic</i>), deixant el teu cos sense vida. Aleshores pots intentar prendre el control d'un cos proper, forçant la seva ànima cap al <i>pot màgic</i>. Pots tornar al pot (retornant així l'ànima atrapada al seu cos) i intentar posseir un altre cos. El conjur s'acaba quan envies la teva ànima de nou al teu propi cos, deixant el receptacle buit. Per llançar el conjur, el <i>pot màgic</i> ha de ser dins de l'abast del conjur i has de saber on és, tot i que no cal que hi tinguis línia de visió ni línia d'efecte. Quan transfereixes la teva ànima en llançar-lo, el teu cos és, pel que qualsevol pot dir, mort.</p>",
+    "<p>Mentre ets dins del <i>pot màgic</i>, pots percebre i atacar qualsevol força vital a 10 peus per nivell de llançador (i en el mateix pla d'existència). Sí que necessites línia d'efecte des del pot fins a les criatures. No pots determinar els tipus exactes de criatura ni les posicions d'aquestes criatures. En un grup de forces vitals, pots percebre una diferència de 4 o més Daus de Cop entre una criatura i una altra i pots determinar si una força vital està alimentada per energia positiva o negativa. (Els morts vivents estan alimentats per energia negativa. Només els morts vivents conscients tenen ànima, o en són una.)</p>",
+    "<p>Pots triar prendre el control d'una criatura més forta o més feble, però quina criatura concreta més forta o més feble intentes posseir es determina a l'atzar.</p>",
+    "<p>Intentar posseir un cos és una acció d'assalt complet. El bloqueja <i>protecció contra el mal</i> o una protecció semblant. Posseeixes el cos i forces l'ànima de la criatura cap al <i>pot màgic</i> tret que el subjecte superi una tirada de salvació de Voluntat. Si no aconsegueixes prendre el control de l'amfitrió, la teva força vital es queda al <i>pot màgic</i>, i l'objectiu supera automàticament les tirades de salvació posteriors si intentes posseir el seu cos un altre cop.</p>",
+    "<p>Si ho aconsegueixes, la teva força vital ocupa el cos amfitrió i la força vital de l'amfitrió queda empresonada al <i>pot màgic</i>. Mantens la teva Intel·ligència, Saviesa, Carisma, nivell, classe, bonificador d'atac base, bonificadors de salvació base, alineament i capacitats mentals. El cos conserva la seva Força, Destresa, Constitució, punts de vida, capacitats naturals i capacitats automàtiques. Un cos amb extremitats addicionals no et permet fer més atacs (ni atacs amb dues armes més avantatjosos) del normal. No pots triar activar les capacitats extraordinàries o sobrenaturals del cos. Els conjurs i les habilitats semblants a conjurs de la criatura no es queden amb el cos.</p>",
+    "<p>Com a acció estàndard, pots passar lliurement d'un amfitrió al <i>pot màgic</i> si és dins de l'abast, enviant l'ànima atrapada de nou al seu cos. El conjur s'acaba quan passes del pot al teu propi cos.</p>",
+    "<p>Si el cos amfitrió és mort, tornes al <i>pot màgic</i>, si és dins de l'abast, i la força vital de l'amfitrió se'n va (és morta). Si el cos amfitrió és mort fora de l'abast del conjur, tant tu com l'amfitrió morireu. Qualsevol força vital que no tingui on anar es considera morta.</p>",
+    "<p>Si el conjur s'acaba mentre ets al <i>pot màgic</i>, tornes al teu cos (o mors si el teu cos és fora de l'abast o destruït). Si el conjur s'acaba mentre ets en un amfitrió, tornes al teu cos (o mors, si és fora de l'abast de la teva posició actual), i l'ànima del <i>pot màgic</i> torna al seu cos (o mor si és fora de l'abast). Destruir el receptacle acaba el conjur, i el conjur es pot dissipar tant al <i>pot màgic</i> com a la ubicació de l'amfitrió.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "pas-de-camaleo-major",
+  "n": "Pas de camaleó major",
+  "e": "Chameleon Stride, Greater",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "5 peus",
+    "objectiu": [
+      "Àrea",
+      "aliats en una emanació de 10 peus de radi centrada en tu"
+    ],
+    "durada": "1 minut/nivell (vegeu el text)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>pas de camaleó</i> (<i>Pathfinder RPG Advanced Player's Guide</i> 210), excepte que atorga els seus bonificadors a tots els aliats que siguin a 10 peus o menys de tu en el moment de llançar el conjur. Els afectats per aquest conjur poden veure's els uns als altres, i a ells mateixos, com si el conjur no els afectés. Si una criatura afectada surt de l'àrea, perd el benefici del conjur. Les criatures que entrin a l'àrea després d'haver llançat el conjur no en reben el benefici.</p>"
+  ]
+}

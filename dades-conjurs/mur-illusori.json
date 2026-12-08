@@ -1,0 +1,31 @@
+{
+  "s": "mur-illusori",
+  "n": "Mur il·lusori",
+  "e": "Illusory Wall",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "imatge d'1 peu per 10 peus per 10 peus"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat incredulitat (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "ambush 5",
+    "Mystery": "streets 4"
+  },
+  "desc": [
+    "<p>Aquest conjur crea la il·lusió d'un mur, un terra, un sostre o una superfície semblant. Sembla absolutament real quan es mira, però els objectes físics el poden travessar sense dificultat. Quan el conjur s'utilitza per amagar fosses, trampes o portes normals, qualsevol capacitat de detecció que no requereixi la vista funciona amb normalitat. El tacte o una recerca minuciosa revela la veritable naturalesa de la superfície, tot i que aquestes mesures no fan desaparèixer la il·lusió. Tot i que el llançador pot veure a través del seu <i>mur il·lusori</i>, les altres criatures no, ni que superin la seva tirada de salvació de Voluntat (però sí que s'adonen que no és real).</p>"
+  ]
+}

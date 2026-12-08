@@ -1,0 +1,35 @@
+{
+  "s": "discernir-ubicacio",
+  "n": "Discernir ubicació",
+  "e": "Discern Location",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "shaman": 8,
+    "sorcerer/wizard": 8,
+    "summoner": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o un objecte"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "knowledge 8"
+  },
+  "desc": [
+    "<p>Un conjur de <i>discernir ubicació</i> és un dels mitjans més poderosos per localitzar criatures o objectes. Res menys que un conjur de <i>ment en blanc</i> o la intervenció directa d'una deïtat t'impedeix conèixer la ubicació exacta d'un únic individu o objecte. <i>Discernir ubicació</i> esquiva els mitjans normals de protecció contra la clarividència o la localització. El conjur revela el nom de la ubicació de la criatura o l'objecte (lloc, nom, nom d'un negoci, nom d'un edifici o semblant), la comunitat, el comtat (o divisió política semblant), el país, el continent i el pla d'existència on es troba l'objectiu.</p>",
+    "<p>Per trobar una criatura amb el conjur, l'has d'haver vist o tenir algun objecte que va pertànyer-li. Per trobar un objecte, l'has d'haver tocat almenys una vegada.</p>"
+  ]
+}

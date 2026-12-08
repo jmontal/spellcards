@@ -1,0 +1,32 @@
+{
+  "s": "desig-limitat",
+  "n": "Desig limitat",
+  "e": "Limited Wish",
+  "esc": "universal",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (diamant de 1.500 mo)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu, efecte o àrea",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "construct 7"
+  },
+  "desc": [
+    "<p>Un <i>desig limitat</i> et permet crear gairebé qualsevol tipus d'efecte. Per exemple, un <i>desig limitat</i> pot fer qualsevol de les coses següents. </p>",
+    "<ul>\n<li>Duplicar qualsevol conjur de fetiller/mag de 6è nivell o inferior, sempre que el conjur no pertanyi a una de les teves escoles d'oposició.</li>\n<li>Duplicar qualsevol conjur que no sigui de fetiller/mag de 5è nivell o inferior, sempre que el conjur no pertanyi a una de les teves escoles d'oposició.</li>\n<li>Duplicar qualsevol conjur de fetiller/mag de 5è nivell o inferior, fins i tot si pertany a una de les teves escoles d'oposició.</li>\n<li>Duplicar qualsevol conjur que no sigui de fetiller/mag de 4t nivell o inferior, fins i tot si pertany a una de les teves escoles d'oposició.</li>\n<li>Desfer els efectes nocius de molts conjurs, com la bogeria.</li>\n<li>Produir qualsevol altre efecte el nivell de poder del qual sigui coherent amb els efectes anteriors, com ara que una sola criatura encerti automàticament en el seu proper atac o pateixi un penalitzador de -7 a la seva propera tirada de salvació.</li>\n</ul>",
+    "<p>Un conjur duplicat permet tirades de salvació i resistència a conjurs com de costum, però la CD de la salvació és la d'un conjur de 7è nivell. Quan un conjur de <i>desig limitat</i> duplica un conjur amb un component material que costa més de 1.000 mo, has d'aportar aquest component (a més del component de diamant de 1.500 mo d'aquest conjur).</p>"
+  ]
+}

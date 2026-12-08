@@ -1,0 +1,39 @@
+{
+  "s": "auguri",
+  "n": "Auguri",
+  "e": "Augury",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "shaman": 2,
+    "witch": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (encens valorat en almenys 25 mo), F (un joc de bastons o ossos marcats valorat en almenys 25 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "fate 2",
+    "Bloodline": "dreamspun 2, harrow 2"
+  },
+  "desc": [
+    "<p>Un <i>auguri</i> et pot dir si una acció concreta et portarà bons o mals resultats en el futur immediat.</p>",
+    "<p>La probabilitat base de rebre una resposta significativa és del 70% + l'1% per nivell de llançador, fins a un màxim del 90%; aquesta tirada es fa en secret. Una pregunta pot ser tan directa que l'èxit sigui automàtic, o tan vaga que no tingui cap possibilitat d'èxit. Si l'<i>auguri</i> té èxit, obtens un de quatre resultats:</p>",
+    "<ul><li>Benestar (si l'acció probablement portarà bons resultats).</li><li>Desgràcia (si portarà mals resultats).</li><li>Benestar i desgràcia (si portarà tots dos).</li><li>Res (per a accions que no tenen resultats especialment bons ni dolents).</li></ul>",
+    "<p>Si el conjur falla, obtens el resultat «res». Un clergue que obté el resultat «res» no té cap manera de saber si va ser la conseqüència d'un <i>auguri</i> fallit o reeixit.</p>",
+    "<p>L'<i>auguri</i> només pot veure el futur mitja hora endavant, de manera que res del que pugui passar després d'això no afecta el resultat. Així, el resultat pot no tenir en compte les conseqüències a llarg termini d'una acció que es contempla. Tots els <i>auguris</i> llançats per la mateixa persona sobre el mateix tema fan servir el mateix resultat de dau que el primer llançament.</p>"
+  ]
+}

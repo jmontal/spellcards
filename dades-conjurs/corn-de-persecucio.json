@@ -1,0 +1,35 @@
+{
+  "s": "corn-de-persecucio",
+  "n": "Corn de persecució",
+  "e": "Horn of Pursuit",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Efecte",
+      "3 tocs de corn"
+    ],
+    "durada": "1 assalt",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees el so d'un gran corn de caça, fent sonar fins a tres notes tan fortes com el rugit d'un drac. Aquestes notes es poden sentir fins a 2 milles de distància en condicions típiques a l'aire lliure. Pots emetre aquests sons en qualsevol moment de la durada del conjur com a acció gratuïta, i cada toc pot ser curt o llarg, cosa que et permet enviar missatges codificats molt senzills.</p>"
+  ]
+}

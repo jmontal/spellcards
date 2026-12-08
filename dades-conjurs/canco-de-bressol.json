@@ -1,0 +1,31 @@
+{
+  "s": "canco-de-bressol",
+  "n": "Cançó de bressol",
+  "e": "Lullaby",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures vives dins d'una explosió de 10 peus de radi"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Qualsevol criatura dins de l'àrea que falli una salvació de Voluntat queda endormiscada i desatenta, i pateix un penalitzador de -5 a les proves de Percepció i un penalitzador de -2 a les tirades de salvació de Voluntat contra efectes de son mentre la <i>cançó de bressol</i> fa efecte. <i>Cançó de bressol</i> dura mentre el llançador es concentra, més fins a 1 assalt per nivell de llançador després.</p>"
+  ]
+}

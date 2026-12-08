@@ -1,0 +1,37 @@
+{
+  "s": "flama-continua",
+  "n": "Flama contínua",
+  "e": "Continual Flame",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de robí que val 50 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat; efecte: una flama màgica sense calor"
+    ],
+    "durada": "permanent",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "day 2",
+    "Elemental School": "void 2"
+  },
+  "desc": [
+    "<p>Una flama, equivalent en brillantor a una torxa, brolla d'un objecte que toques. L'efecte sembla una flama normal, però no crea calor i no consumeix oxigen. Una <i>flama contínua</i> es pot cobrir i amagar, però no es pot sufocar ni apagar.</p>",
+    "<p>Els conjurs de llum contraresten i dissipen els conjurs de <i>foscor</i> d'un nivell igual o inferior.</p>"
+  ]
+}

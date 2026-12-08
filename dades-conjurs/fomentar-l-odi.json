@@ -1,0 +1,34 @@
+{
+  "s": "fomentar-l-odi",
+  "n": "Fomentar l'odi",
+  "e": "Foster Hatred",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció"
+  ],
+  "f": "oa",
+  "v": {
+    "antipaladin": 4,
+    "spiritualist": 5,
+    "inquisitor": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "qualsevol nombre de criatures vives, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aprofites el prejudici innat dels teus objectius i l'atises des d'un bull lent fins a la flama plena de l'odi. Tria un tipus de criatura (si tries humanoide o foraner, també has de triar un subtipus).</p>",
+    "<p>Els objectius que no senten cap mala voluntat envers les criatures triades i en tenen una opinió completament positiva superen automàticament les seves tirades de salvació, mentre que els objectius amb un odi particular envers la criatura triada (com l'aptitud racial d'odi dels nans) pateixen un penalitzador de -4 a les seves tirades de salvació. Els objectius que fallen les seves tirades de salvació es tornen hostils envers totes les criatures del tipus triat i no les tracten mai com a aliades mentre duri el conjur. Les criatures afectades interpreten tot el que fan les criatures del tipus triat de la pitjor manera possible.</p>",
+    "<p>Com que la majoria de criatures no tenen mala voluntat envers la seva pròpia raça, pots fer servir <i>fomentar l'odi</i> contra un subconjunt més petit de criatures del tipus triat, com ara els adoradors de Shelyn, per centrar l'odi en els objectius que hagis triat.</p>"
+  ]
+}

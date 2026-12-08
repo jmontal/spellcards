@@ -1,0 +1,33 @@
+{
+  "s": "intercanvi-de-ments",
+  "n": "Intercanvi de ments",
+  "e": "Mind Swap",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 6,
+    "spiritualist": 4,
+    "summoner": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur és semblant a <i>possessió</i>, excepte que intercanvies la ment amb l'objectiu, de manera que, en lloc que l'ànima de l'objectiu comparteixi el seu cos amb la teva i no pugui actuar, la ment de l'objectiu es trasllada al teu cos i el pot controlar com si cadascú hagués llançat <i>possessió</i> sobre l'altre.</p>"
+  ]
+}

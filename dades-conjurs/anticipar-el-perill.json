@@ -1,0 +1,35 @@
+{
+  "s": "anticipar-el-perill",
+  "n": "Anticipar el perill",
+  "e": "Anticipate Peril",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "hunter": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell o fins que s'activi",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una criatura afectada per <i>anticipar el perill</i> obté un sentit preternatural del perill. La primera vegada durant la durada d'aquest conjur que l'objectiu hagi de fer una prova d'iniciativa, la criatura hi afegeix un bonificador de perspicàcia igual al nivell de llançador del conjur (màxim +5). Un cop s'aplica aquest bonificador, els efectes del conjur s'acaben.</p>"
+  ]
+}

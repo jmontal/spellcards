@@ -1,0 +1,28 @@
+{
+  "s": "aixafament-psiquic-i",
+  "n": "Aixafament psíquic I",
+  "e": "Psychic Crush I",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial i Fortalesa parcial, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb el teu poder psíquic envaeixes la ment de l'objectiu i la fas miques, causant un dany intern enorme tant a la ment com al cos. Si l'objectiu supera la tirada de salvació inicial de Voluntat, queda indisposat durant 1 assalt. Si falla la tirada de Voluntat, ha de fer una tirada de salvació de Fortalesa (amb un bonificador de circumstància de +4 a aquesta tirada si li queden més de la meitat dels seus punts de vida totals). Si també falla la tirada de Fortalesa, l'objectiu queda reduït a -1 punts de vida i moribund. Si supera la tirada de Fortalesa, rep en canvi 3d6 punts de dany + 1 punt de dany per nivell de llançador, que no pot reduir l'objectiu per sota de -1 punt de vida, i queda indisposat durant 1 assalt. Aquest atac no té cap efecte sobre criatures sense puntuació d'Intel·ligència.</p>"
+  ]
+}

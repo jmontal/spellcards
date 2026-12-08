@@ -1,0 +1,31 @@
+{
+  "s": "amagar-se-dels-animals",
+  "n": "Amagar-se dels animals",
+  "e": "Hide from Animals",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una criatura tocada/nivell"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els animals no poden percebre les criatures protegides. Ni tan sols les capacitats sensorials extraordinàries o sobrenaturals, com la percepció cega, la visió cega, l'olfacte i la percepció de vibracions, poden detectar o localitzar les criatures protegides. Els animals simplement actuen com si les criatures protegides no hi fossin. Si un personatge protegit toca un animal o ataca qualsevol criatura, fins i tot amb un conjur, el conjur s'acaba per a tots els receptors.</p>"
+  ]
+}

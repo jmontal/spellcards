@@ -1,0 +1,29 @@
+{
+  "s": "reflexos-augmentats",
+  "n": "Reflexos augmentats",
+  "e": "Heightened Reflexes",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "aliats dins d'una explosió de 30 peus de radi centrada en tu"
+    ],
+    "durada": "1 min./nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Atorgues a cadascun dels teus aliats dins de l'àrea un bonificador de competència de +10 a una única tirada de salvació de Reflexos. Cada aliat ha de decidir si fa servir el bonificador abans de fer la tirada a la qual s'aplica. Quan un aliat fa servir el bonificador, el conjur s'acaba per a aquell individu.</p>"
+  ]
+}

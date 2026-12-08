@@ -1,0 +1,35 @@
+{
+  "s": "forma-de-bestia",
+  "n": "Forma de bèstia",
+  "e": "Beast Shape",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "fur 3"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, pots adoptar la forma de qualsevol criatura Petita o Mitjana del tipus animal. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 30 peus, volar 30 peus (maniobrabilitat mitjana), nedar 30 peus, visió en la foscor 60 peus, visió amb poca llum i olfacte.</p>",
+    "<p><i>Animal Petit</i>: si la forma que prens és la d'un animal Petit, guanyes un bonificador de mida de +2 a la Destresa i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Animal Mitjà</i>: si la forma que prens és la d'un animal Mitjà, guanyes un bonificador de mida de +2 a la Força i un bonificador d'armadura natural de +2.</p>"
+  ]
+}

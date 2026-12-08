@@ -1,0 +1,28 @@
+{
+  "s": "lectura-d-objectes",
+  "n": "Lectura d'objectes",
+  "e": "Object Reading",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat"
+    ],
+    "durada": "concentració, fins a 1 assalt per nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llegeixes les impressions psíquiques que han deixat en un objecte esdeveniments carregats d'emoció o d'energia psíquica de la història de l'objecte, o la informació impresa pels conjurs <i>carregar objecte</i> o <i>implantar lectura falsa</i>. Aquest conjur proporciona la mateixa informació que el desbloqueig d'habilitat ocultista de psicometria, però dona 1 informació en llançar-lo i requereix 1 assalt de concentració per cada informació addicional en lloc d'1 minut. Encara has de fer una prova de Taxació per veure quanta informació obtens. Obtens un bonificador de competència de +10 a la prova.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c221a" />
+      <stop offset="55%" stop-color="#221a14" />
+      <stop offset="100%" stop-color="#140f0c" />
+    </linearGradient>
+
+    
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eeeeee" />
+      <stop offset="100%" stop-color="#e1e1e1" />
+    </linearGradient>
+
+    
+    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b81709" />
+      <stop offset="100%" stop-color="#ae1100" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
+
+  
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="3.6" opacity="0.85" />
+
+  
+  <circle cx="315" cy="440" r="105" fill="none" stroke="url(#gradLinia)" stroke-width="3.4" />
+  <circle cx="315" cy="440" r="68" fill="none" stroke="url(#gradAccent)" stroke-width="2.6" />
+  <circle cx="315" cy="440" r="10" fill="url(#gradAccent)" />
+</svg>

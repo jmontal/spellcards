@@ -1,0 +1,33 @@
+{
+  "s": "sangonera-de-ki",
+  "n": "Sangonera de ki",
+  "e": "Ki Leech",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Col·loques el teu esperit en un estat receptiu de manera que, quan confirmes un cop crític contra un enemic viu o redueixes un enemic viu a 0 punts de vida o menys, pots robar part del ki d'aquella criatura. Això reposa 1 punt de ki sempre que tinguis almenys 1 punt de ki a la teva reserva de ki. Això no et permet superar el màxim de la teva reserva de ki. Aquesta habilitat no s'acumula amb habilitats semblants (com l'habilitat de robar ki del monjo fantasma famolenc). Aquest conjur no té cap efecte si no tens una reserva de ki.</p>"
+  ]
+}

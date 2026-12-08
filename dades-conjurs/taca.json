@@ -1,0 +1,32 @@
+{
+  "s": "taca",
+  "n": "Taca",
+  "e": "Blot",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "cleric/oracle": 3,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de tela mullat amb saliva)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 10 peus de radi"
+    ],
+    "durada": "24 hores",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur redueix tota mena d'escriptura i altres símbols reconeixibles que es trobin sobre qualsevol mena de superfície dins de l'abast a taques il·legibles. Afecta llibres, gravats en pedra o fins i tot tatuatges amb la mateixa facilitat. No afecta l'escriptura que no és realment sobre una superfície, com una il·lusió, una projecció, un reflex o qualsevol cosa semblant. Els llibres de conjurs i els objectes màgics que contenen escriptura (com els pergamins) tenen dret a una tirada de salvació per resistir els efectes d'aquest conjur. Contra l'escriptura màgica creada per efectes de conjur (com els <i>glifs de protecció</i> o els <i>símbols</i>), <i>taca</i> funciona en canvi com un conjur de <i>dissipar màgia</i> capaç de dirigir-se a tots aquests efectes de conjur de l'àrea. Aquest conjur no té cap efecte sobre l'escriptura que hi ha en artefactes o superfícies igualment úniques.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "llengua-de-mel",
+  "n": "Llengua de mel",
+  "e": "Honeyed Tongue",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "paladin": 1,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (una gota de mel)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur potencia les teves proves de Persuadir. Mentre estàs sota els efectes del conjur, tires dos daus cada cop que fas una prova de Persuadir per canviar l'actitud d'una criatura i et quedes amb la tirada més alta.</p>",
+    "<p>Si això dóna una tirada prou baixa per reduir l'actitud de la criatura un graó, aquella criatura intueix que la manipules amb un conjur. Alternativament, pots llançar aquest conjur abans de fer una prova de Persuadir per recollir informació, i obtenir un bonificador de competència de +5 a la prova.</p>"
+  ]
+}

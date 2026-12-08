@@ -1,0 +1,33 @@
+{
+  "s": "infligir-ferides-moderades-en-massa",
+  "n": "Infligir ferides moderades en massa",
+  "e": "Inflict Moderate Wounds, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "shaman": 6,
+    "witch": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "infligir-ferides-moderades",
+  "bn": "Infligir ferides moderades",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>infligir ferides lleus en massa</i>, excepte que causa 2d8 punts de dany + 1 punt per nivell de llançador (màxim +30).</p>"
+  ]
+}

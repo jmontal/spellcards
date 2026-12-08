@@ -1,0 +1,32 @@
+{
+  "s": "teleport-interplanetari",
+  "n": "Teleport interplanetari",
+  "e": "Interplanetary Teleport",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal i contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu i els objectes tocats o altres criatures voluntàries tocades"
+    ],
+    "durada": "instantània",
+    "tirada": "cap i Voluntat anul·la (objecte)",
+    "resistencia": "no i sí (objecte)"
+  },
+  "x": {
+    "Domain": "void 9",
+    "Mystery": "dark tapestry 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>teleportació</i>, excepte que realment no hi ha cap límit d'abast i no cal que hagis vist la teva destinació, tot i que has de tenir una idea clara de a quin món vols viatjar («el tercer planeta des del sol» és una destinació acceptable, però «un món habitable a prop d'aquella estrella brillant» no ho és). Si tens al cap un lloc concret d'un planeta, hi arribes sense cap possibilitat de fallada; en cas contrari, arribes a un lloc que no posi immediatament la teva vida en perill. Si al món no existeix cap zona d'aterratge segura d'aquesta mena, com quan algú intenta viatjar cap al sol sense les precaucions adequades, el conjur simplement falla.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "marca-de-justicia",
+  "n": "Marca de justícia",
+  "e": "Mark of Justice",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "paladin": 4,
+    "witch": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "permanent; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "judgment 5"
+  },
+  "desc": [
+    "<p>Marques un subjecte i enuncies algun comportament del subjecte que activarà la marca. Quan s'activa, la marca maleeix el subjecte. Normalment designes algun tipus de comportament indesitjable que activa la marca, però pots triar qualsevol acte que vulguis. L'efecte de la marca és idèntic a l'efecte d'<i>atorgar maledicció</i>.</p>",
+    "<p>Com que aquest conjur triga 10 minuts a llançar-se i implica escriure sobre l'objectiu, només el pots llançar sobre una criatura que ho consenti o que estigui immobilitzada.</p>",
+    "<p>Igual que l'efecte d'<i>atorgar maledicció</i>, una <i>marca de justícia</i> no es pot dissipar, però es pot eliminar amb un conjur de <i>trencar encanteri</i>, <i>desig limitat</i>, <i>miracle</i>, <i>eliminar maledicció</i> o <i>desig</i>. <i>Eliminar maledicció</i> només funciona si el seu nivell de llançador és igual o superior al nivell de llançador de la teva <i>marca de justícia</i>. Aquestes restriccions s'apliquen tant si la marca s'ha activat com si no.</p>"
+  ]
+}

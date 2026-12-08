@@ -1,0 +1,33 @@
+{
+  "s": "estela-de-llum",
+  "n": "Estela de llum",
+  "e": "Wake of Light",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "120 peus",
+    "objectiu": [
+      "Efecte",
+      "un camí de 10 peus d'ample en línia recta, de fins a 120 peus de llarg"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tu i la teva muntura deixeu enrere, mentre us moveu, un rastre de boira celestial brillant que facilita el pas a les criatures bones però el dificulta a les criatures malvades. Aquest rastre brillant de boira apareix darrere de la teva muntura en línia recta, començant on has llançat el conjur i acabant on la muntura acaba el seu moviment. La boira pren la forma d'un camí de 10 peus d'ample i fins a 120 peus de llarg, i sempre flota just per sobre del terra, fins a una alçada d'1 peu. Després, la boira persisteix durant 1 assalt per nivell.</p>",
+    "<p>Les criatures bones poden caminar per sobre de la boira com si fos sòlida, i tracten com a terreny normal els quadres de terreny difícil que contenen la boira. Les criatures malvades troben la boira espessa i enganxosa, i tracten com a terreny difícil els quadres de terreny normal que contenen la boira. Les criatures neutrals passen per la boira sense cap efecte. La boira no té cap efecte sobre els obstacles ni sobre el terreny que sigui d'una altra manera impassable, i no bloqueja la vista ni proporciona dissimulació.</p>",
+    "<p>Llevat de circumstàncies molt especials (com una muntura celestial o infernal), les muntures fan servir l'alineament del seu genet per determinar com els afecta aquest conjur. Has d'anar muntat per gaudir dels beneficis d'aquest conjur. Si desmuntes, et fan caure o fas qualsevol altra acció que et separi de la teva muntura, el conjur s'acaba immediatament, tot i que la boira roman durant la durada normal del conjur.</p>",
+    "<p>Una <i>estela de llum</i> no pot seguir a través de l'aigua, sota l'aigua ni a través de l'aire en el cas d'una muntura capaç de caminar sobre l'aigua, nedar o volar.</p>"
+  ]
+}

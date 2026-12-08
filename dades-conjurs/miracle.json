@@ -1,0 +1,37 @@
+{
+  "s": "miracle",
+  "n": "Miracle",
+  "e": "Miracle",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S; vegeu el text",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu, efecte o àrea",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "community 9, luck 9",
+    "Subdomain": "divine 9"
+  },
+  "desc": [
+    "<p>No tant llances un <i>miracle</i> com en demanes un. Expliques què voldries que passés i demanes que la teva deïtat (o el poder al qual resis per obtenir conjurs) intercedeixi.</p>",
+    "<p>Un <i>miracle</i> pot fer qualsevol de les coses següents. </p>",
+    "<ul>\n<li>Duplicar qualsevol conjur de clergue de 8è nivell o inferior. </li>\n<li>Duplicar qualsevol altre conjur de 7è nivell o inferior.</li>\n<li>Desfer els efectes nocius de certs conjurs, com <i>feblesa mental</i> o <i>bogeria</i>.</li>\n<li>Tenir qualsevol efecte el nivell de poder del qual sigui coherent amb els efectes anteriors.</li>\n</ul>",
+    "<p>Alternativament, un clergue pot fer una petició molt poderosa. Llançar un <i>miracle</i> així costa al clergue 25.000 mo en diamant en pols per les poderoses energies divines que hi intervenen. Exemples de <i>miracles</i> especialment poderosos d'aquest tipus podrien ser els següents:</p>",
+    "<ul>\n<li>Fer canviar la sort d'una batalla a favor teu aixecant aliats caiguts perquè continuïn lluitant.</li>\n<li>Moure't a tu i als teus aliats, amb tot el vostre equip, d'un pla a un indret concret a través de barreres planars sense cap possibilitat d'error.</li>\n<li>Protegir una ciutat d'un terratrèmol, una erupció volcànica, una inundació o un altre desastre natural important.</li>\n</ul>",
+    "<p>En qualsevol cas, una petició que no s'ajusti a la naturalesa de la deïtat (o de l'alineament) és rebutjada.</p>",
+    "<p>Un conjur duplicat permet tirades de salvació i resistència a conjurs com de costum, però les CD de salvació són les d'un conjur de 9è nivell. Quan un conjur de <i>miracle</i> duplica un conjur amb un component material que costa més de 100 mo, has d'aportar aquest component.</p>"
+  ]
+}

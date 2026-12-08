@@ -1,0 +1,45 @@
+{
+  "s": "cercle-magic-contra-el-mal",
+  "n": "Cercle màgic contra el mal",
+  "e": "Magic Circle against Evil",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un cercle de plata en pols de 3 peus de diàmetre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi des de la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "good 3",
+    "Bloodline": "celestial 3"
+  },
+  "desc": [
+    "<p>Totes les criatures dins de l'àrea obtenen els efectes d'un conjur de <i>protecció contra el mal</i>, i les criatures convocades malvades tampoc no hi poden entrar. Les criatures dins de l'àrea, o que hi entrin més tard, només reben un intent de suprimir els efectes que les controlen. Si té èxit, aquests efectes queden suprimits mentre es quedin dins de l'àrea. Les criatures que surten de l'àrea i hi tornen no estan protegides. Has de superar la resistència a conjurs d'una criatura per mantenir-la allunyada (com en la tercera funció de <i>protecció contra el mal</i>), però els bonificadors de desviació i de resistència i la protecció contra el control mental s'apliquen sigui quina sigui la resistència a conjurs dels enemics.</p>",
+    "<p>Aquest conjur té una versió alternativa que pots triar en llançar-lo. Un <i>cercle màgic contra el mal</i> es pot enfocar cap a dins en comptes de cap a fora. Quan s'enfoca cap a dins, el conjur lliga una criatura cridada que no sigui bona (com les cridades pels conjurs de <i>lligam planar menor</i>, <i>lligam planar</i> i <i>lligam planar major</i>) durant un màxim de 24 hores per nivell de llançador, sempre que llancis el conjur que crida la criatura dins d'1 assalt després de llançar el <i>cercle màgic</i>. La criatura no pot creuar els límits del cercle. Si una criatura massa gran per cabre a l'àrea del conjur n'és el subjecte, el conjur actua com un conjur normal de <i>protecció contra el mal</i> només per a aquella criatura.</p>",
+    "<p>Un <i>cercle màgic</i> deixa molt a desitjar com a trampa. Si el cercle de plata en pols traçat durant el llançament es trenca, l'efecte s'acaba immediatament. La criatura atrapada no pot fer res que alteri el cercle, directament o indirectament, però altres criatures sí. Si la criatura cridada té resistència a conjurs, pot posar a prova la trampa un cop al dia. Si no superes la seva resistència a conjurs, la criatura s'allibera i destrueix el cercle. Una criatura capaç de qualsevol forma de viatge dimensional (<i>projecció astral, parpelleig, porta dimensional, etereïtat, portal, canvi de pla, caminar per l'ombra, teleportació</i> i capacitats semblants) pot simplement abandonar el cercle per aquests mitjans. Pots impedir l'escapada extradimensional de la criatura llançant-li un conjur d'<i>àncora dimensional</i>, però has de llançar el conjur abans que la criatura actuï. Si ho aconsegueixes, l'efecte d'àncora dura tant com el <i>cercle màgic</i>. La criatura no pot allargar-se més enllà del <i>cercle màgic</i>, però els seus atacs a distància (armes a distància, conjurs, habilitats màgiques i similars) sí que poden. La criatura pot atacar qualsevol objectiu que pugui assolir amb els seus atacs a distància excepte el cercle mateix.</p>",
+    "<p>Pots afegir un diagrama especial (una figura delimitada bidimensional sense forats al llarg de la circumferència, augmentada amb diversos sigils màgics) perquè el <i>cercle màgic</i> sigui més segur. Dibuixar el diagrama a mà triga 10 minuts i requereix una prova de Saber (Màgia) CD 20. No saps el resultat d'aquesta prova. Si la prova falla, el diagrama és ineficaç. Pots prendre 10 en dibuixar el diagrama si no tens cap pressa especial per completar la tasca. Aquesta tasca també triga 10 minuts complets. Si el temps no és cap factor, i hi dediques 3 hores i 20 minuts, pots prendre 20.</p>",
+    "<p>Un diagrama reeixit et permet llançar un conjur d'<i>àncora dimensional</i> sobre el <i>cercle màgic</i> durant l'assalt abans de llançar qualsevol conjur de convocació. L'àncora reté qualsevol criatura cridada dins del <i>cercle màgic</i> durant 24 hores per nivell de llançador. Una criatura no pot fer servir la seva resistència a conjurs contra un <i>cercle màgic</i> preparat amb un diagrama, i cap de les seves habilitats o atacs pot creuar el diagrama. Si la criatura intenta una prova de Carisma per alliberar-se de la trampa (vegeu el conjur de <i>lligam planar menor</i>), la CD augmenta en 5. La criatura és alliberada immediatament si res altera el diagrama (ni que sigui una palla posada a sobre). La criatura mateixa tampoc no pot alterar el diagrama, ni directament ni indirectament, com s'ha dit abans.</p>",
+    "<p>Aquest conjur no és acumulatiu amb <i>protecció contra el mal</i> i viceversa.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "virtut",
+  "n": "Virtut",
+  "e": "Virtue",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "paladin": 1,
+    "shaman": 0,
+    "spiritualist": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min.",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un contacte, infons en una criatura una petita onada de vida, concedint a l'objectiu 1 punt de vida temporal.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "alinear-arma-comunal",
+  "n": "Alinear arma comunal",
+  "e": "Align Weapon, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "see text"
+  ],
+  "f": "acg",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "armes o projectils tocats"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>alinear arma</i>, excepte que reparteixes la durada en increments d'1 minut entre qualsevol nombre d'armes tocades. Cada grup de fins a 50 projectils (que han d'estar junts en el moment del llançament) compta com una sola arma a l'efecte de repartir la durada del conjur.</p>"
+  ]
+}

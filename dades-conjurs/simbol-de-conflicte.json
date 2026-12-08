@@ -1,0 +1,33 @@
+{
+  "s": "simbol-de-conflicte",
+  "n": "Símbol de conflicte",
+  "e": "Symbol of Strife",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 15.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que totes les criatures dins del radi d'un <i>símbol de conflicte</i> se senten obligades a atacar la criatura conscient més propera durant 1 assalt per nivell de llançador (de manera semblant al resultat «ataca la criatura més propera» del conjur <i>confusió</i>), fins i tot després d'abandonar l'àrea d'efecte del símbol. Si no hi ha cap altra criatura visible, una criatura afectada pot actuar amb normalitat. Un cop activat, el símbol continua actiu durant 10 minuts per nivell de llançador.</p>",
+    "<p>El <i>símbol de conflicte</i> es pot fer permanent amb el conjur <i>permanència</i> si el llançador és de nivell 18 o superior, pel cost de 25.000 mo.</p>"
+  ]
+}

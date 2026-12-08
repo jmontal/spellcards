@@ -1,0 +1,34 @@
+{
+  "s": "polimorfisme-de-qualsevol-objecte",
+  "n": "Polimorfisme de qualsevol objecte",
+  "e": "Polymorph Any Object",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (mercuri, goma aràbiga i fum)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura, o un objecte no màgic de fins a 100 peus cúbics/nivell"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Fortalesa anul·la (objecte); vegeu el text",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>polimorfisme major</i>, excepte que canvia un objecte o criatura en un altre. Pots fer servir aquest conjur per transformar tota mena d'objectes i criatures en noves formes: no et limites a transformar una criatura viva en una altra forma viva. La durada del conjur depèn de com de radical sigui el canvi entre l'estat original i l'estat transmutat. La durada es determina seguint les directrius següents.</p>",
+    "<table><thead><tr><th>El subjecte canviat és</th><th>Augment del factor de durada*</th></tr></thead><tbody><tr><td>Mateix regne (animal, vegetal, mineral)</td><td>+5</td></tr><tr><td>Mateixa classe (mamífers, fongs, metalls, etc.)</td><td>+2</td></tr><tr><td>Mateixa mida</td><td>+2</td></tr><tr><td>Relacionat (una branqueta és a l'arbre, la pell de llop és al llop, etc.)</td><td>+2</td></tr><tr><td>Mateixa Intel·ligència o inferior</td><td>+2</td></tr></tbody></table>",
+    "<p>*Suma tots els que s'apliquin. Busca el total a la taula següent.</p>",
+    "<table><thead><tr><th>Factor de durada</th><th>Durada</th><th>Exemple</th></tr></thead><tbody><tr><td>0</td><td>20 minuts</td><td>De còdol a humà</td></tr><tr><td>2</td><td>1 hora</td><td>De titella a humà</td></tr><tr><td>4</td><td>3 hores</td><td>D'humà a titella</td></tr><tr><td>5</td><td>12 hores</td><td>De sargantana a mantícora</td></tr><tr><td>6</td><td>2 dies</td><td>D'ovella a abric de llana</td></tr><tr><td>7</td><td>1 setmana</td><td>De musaranya a mantícora</td></tr><tr><td>9+</td><td>Permanent</td><td>De mantícora a musaranya</td></tr></tbody></table>",
+    "<p>Si l'objectiu del conjur no té puntuacions de característica físiques (Força, Destresa o Constitució), aquest conjur concedeix una puntuació base de 10 a cada característica que falti. Si l'objectiu del conjur no té puntuacions de característica mentals (Intel·ligència, Saviesa o Carisma), aquest conjur concedeix una puntuació de 5 a aquestes característiques. El dany que pateix la nova forma pot causar ferides o la mort de la criatura polimorfada. En general, el dany es produeix quan la nova forma és alterada per força física. Un objecte no màgic no es pot convertir en un objecte màgic amb aquest conjur. Els objectes màgics no són afectats per aquest conjur.</p>",
+    "<p>Aquest conjur no pot crear material de gran valor intrínsec, com ara coure, plata, gemmes, seda, or, platí, mithril o adamantina. Tampoc pot reproduir les propietats especials del ferro fred per superar la reducció de dany de certes criatures.</p>",
+    "<p>Aquest conjur també es pot fer servir per duplicar els efectes de <i>polimorfisme funest</i>, <i>polimorfisme major</i>, <i>carn a pedra</i>, <i>pedra a carn</i>, <i>transmutar fang en roca</i>, <i>transmutar metall en fusta</i> o <i>transmutar roca en fang</i>.</p>"
+  ]
+}

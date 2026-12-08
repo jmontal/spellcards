@@ -1,0 +1,33 @@
+{
+  "s": "retrocognicio",
+  "n": "Retrocognició",
+  "e": "Retrocognition",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "concentració, fins a 1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet obtenir impressions psíquiques d'esdeveniments passats ocorreguts al teu lloc actual. <i>Retrocognició</i> revela impressions psíquiques d'esdeveniments ocorreguts durant l'última hora al llarg del primer minut de durada, seguides d'impressions de l'hora anterior el minut següent que et concentris, i així successivament. Si durant aquell període va tenir lloc un esdeveniment psíquicament traumàtic o turbulent, has de superar una prova de concentració (CD = 20, 30 o 40, segons la gravetat de la pertorbació psíquica) o perdre la concentració en el conjur.</p>",
+    "<p>Amb nivell de llançador 13è o superior, pots optar per recollir impressions d'un interval de temps més llarg que una hora, començant per 1 setmana per minut de concentració (tal com s'indica a la taula següent). La quantitat de detall que reps disminueix, de manera que això acaba fent més difícil distingir impressions deixades per qualsevol cosa que no sigui els esdeveniments més importants.</p>",
+    "<p>Nivell de llançador Període de temps</p>",
+    "<p>13è a 15è 1 setmana per minut</p>",
+    "<p>16è a 18è 1 any per minut</p>",
+    "<p>19è o superior 1 segle per minut</p>"
+  ]
+}

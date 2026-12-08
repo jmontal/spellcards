@@ -1,0 +1,29 @@
+{
+  "s": "allegro",
+  "n": "Allegro",
+  "e": "Allegro",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D) o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet actuar amb més rapidesa mentre mantens una interpretació de bard. Has d'estar mantenint ja una interpretació de bard abans de poder llançar <i>allegro</i>. Obtens els beneficis del conjur <i>pressa</i> mentre mantinguis aquesta interpretació de bard. Si deixes de mantenir la interpretació de bard o és interrompuda, la durada d'aquest conjur s'acaba. Com a acció immediata mentre mantens una interpretació de bard, pots descartar <i>allegro</i> per tornar a tirar una salvació de Reflexos o una prova d'habilitat basada en la Destresa. Has de triar tornar a tirar abans que es conegui el resultat de la tirada original. Has d'acceptar el resultat de la nova tirada, encara que sigui pitjor que el de l'original. <i>Allegro</i> dissipa <i>alentir</i> i és dissipat per <i>alentir</i>.</p>"
+  ]
+}

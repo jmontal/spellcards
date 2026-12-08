@@ -1,0 +1,30 @@
+{
+  "s": "perseguidors-incansables",
+  "n": "Perseguidors incansables",
+  "e": "Tireless Pursuers",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 4,
+    "ranger": 3,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una galeta dura trencada a trossos)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "tu més una criatura tocada per cada 3 nivells"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>persecució incansable</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

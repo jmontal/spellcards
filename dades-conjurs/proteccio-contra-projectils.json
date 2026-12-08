@@ -1,0 +1,36 @@
+{
+  "s": "proteccio-contra-projectils",
+  "n": "Protecció contra projectils",
+  "e": "Bullet Ward",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (d'una a quatre bales d'adamantina, de 61 mo cadascuna)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances diverses bales d'adamantina a l'aire, que després suren protectores a prop teu i intercepten els atacs d'armes de foc dirigits contra tu. El nombre de bales que et protegeixen és igual a la meitat del teu nivell de llançador (màxim 4). Quan un oponent et dispara amb una arma de foc, com a acció immediata pots designar una bala flotant perquè intenti bloquejar l'atac, i augmentes la teva CA en 10 contra aquell atac. Fer-ho destrueix la bala d'adamantina, tant si l'atac encerta com si no. El conjur es descarrega quan totes les bales d'adamantina afectades són destruïdes o te les prenen. Cada bala d'adamantina té CA 24, 20 punts de vida i duresa 20.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "detectar-veri",
+  "n": "Detectar verí",
+  "e": "Detect Poison",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "paladin": 1,
+    "ranger": 1,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "witch": 0,
+    "hunter": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu o àrea",
+      "una criatura, un objecte o un cub de 5 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Determines si una criatura, un objecte o una àrea ha estat enverinat o és verinós. Pots determinar el tipus exacte de verí amb una prova de Saviesa de CD 20. Un personatge amb l'habilitat Artesania (alquímia) pot intentar una prova d'Artesania (alquímia) de CD 20 si la prova de Saviesa falla, o pot provar l'Artesania (alquímia) abans de la prova de Saviesa. El conjur pot travessar barreres, però el bloquegen 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra.</p>"
+  ]
+}

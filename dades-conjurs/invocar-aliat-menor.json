@@ -1,0 +1,30 @@
+{
+  "s": "invocar-aliat-menor",
+  "n": "Invocar aliat menor",
+  "e": "Summon Minor Ally",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "1d3 criatures invocades"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar aliat de la natura I</i>, excepte que pots invocar 1d3 animals Menuts o més petits, com ara ratpenats, sargantanes, micos, rates, corbs, gripaus o mostel·les. Tots els animals invocats han de ser del mateix tipus de criatura.</p>"
+  ]
+}

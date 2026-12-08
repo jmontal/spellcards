@@ -1,0 +1,34 @@
+{
+  "s": "fuet-de-formigues",
+  "n": "Fuet de formigues",
+  "e": "Whip of Ants",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 6,
+    "druid": 6,
+    "sorcerer/wizard": 6,
+    "summoner": 6,
+    "witch": 6,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un quadrat de drap vermell)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "eixam amb forma de fuet"
+    ],
+    "durada": "1 assalt/nivell (D) (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>fuet d'aranyes</i>, tret que invoca formigues soldat, i qualsevol criatura que colpegis amb el fuet pateix dany d'eixam com si l'ataqués un eixam de formigues soldat (3d6 punts de dany més verí i distracció). Si transformes el fuet en un eixam de formigues soldat, té 16 punts de vida.</p>"
+  ]
+}

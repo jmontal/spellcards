@@ -1,0 +1,41 @@
+{
+  "s": "controlar-el-temps",
+  "n": "Controlar el temps",
+  "e": "Control Weather",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "druid": 7,
+    "shaman": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "10 minuts; vegeu el text",
+    "components": "V, S",
+    "abast": "2 milles",
+    "objectiu": [
+      "Àrea",
+      "cercle de 2 milles de radi, centrat en tu; vegeu el text"
+    ],
+    "durada": "4d12 hores; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "weather 7",
+    "Subdomain": "catastrophe 7",
+    "Elemental School": "air 7, water 7, wood 7",
+    "Mystery": "battle 7"
+  },
+  "desc": [
+    "<table><thead><tr><th>Estació</th><th>Temps possible</th></tr></thead><tbody><tr><td>Primavera</td><td>Tornado, tempesta amb trons, tempesta d'aiguaneu o temps calorós</td></tr><tr><td>Estiu</td><td>Pluja torrencial, onada de calor o tempesta de calamarsa</td></tr><tr><td>Tardor</td><td>Temps calorós o fred, boira o aiguaneu</td></tr><tr><td>Hivern</td><td>Fred glacial, ventisca o desgel</td></tr><tr><td>Final de l'hivern</td><td>Vents de força d'huracà o primavera primerenca</td></tr></tbody></table>",
+    "<p>Canvies el temps a la zona local. Triga 10 minuts a llançar-se el conjur i 10 minuts addicionals perquè els efectes es manifestin. Pots convocar un temps adequat al clima i a l'estació de l'àrea on et trobes. També pots fer servir aquest conjur perquè el temps de l'àrea esdevingui calmat i normal per a l'estació.</p>",
+    "<p>Controles les tendències generals del temps, com la direcció i la intensitat del vent. No pots controlar aplicacions concretes del temps (per exemple, on cau un llamp o la trajectòria exacta d'un tornado). El temps continua tal com el vas deixar durant la durada, o fins que fas servir una acció estàndard per designar un nou tipus de temps (que es manifesta del tot 10 minuts més tard). No són possibles condicions contradictòries simultàniament.</p>",
+    "<p><i>Controlar el temps</i> pot eliminar fenòmens atmosfèrics (naturals o no) i també crear-ne.</p>",
+    "<p>Un druida que llanci aquest conjur duplica la durada i afecta un cercle de 3 milles de radi.</p>"
+  ]
+}

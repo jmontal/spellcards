@@ -1,0 +1,37 @@
+{
+  "s": "ira-de-l-ordre",
+  "n": "Ira de l'ordre",
+  "e": "Order’s Wrath",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures no legals dins d'una explosió que omple un cub de 30 peus"
+    ],
+    "durada": "instantània (1 assalt); vegeu el text",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "law 4",
+    "Mystery": "godclaw 4"
+  },
+  "desc": [
+    "<p>Canalitzes poder legal per colpejar els enemics. El poder pren la forma d'una graella tridimensional d'energia. Només les criatures caòtiques i neutrals (no legals) són danyades pel conjur.</p>",
+    "<p>El conjur causa 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) a les criatures caòtiques (o 1d6 punts de dany per nivell de llançador, màxim 10d6, als foraners caòtics) i les deixa estabornides durant 1 assalt. Una salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte que les deixa estabornides.</p>",
+    "<p>El conjur només causa la meitat del dany a les criatures que no són ni caòtiques ni legals, i no queden estabornides. Poden reduir el dany a la meitat un altre cop (fins a una quarta part de la tirada) amb una salvació de Voluntat reeixida.</p>"
+  ]
+}

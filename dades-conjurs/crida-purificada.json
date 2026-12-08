@@ -1,0 +1,29 @@
+{
+  "s": "crida-purificada",
+  "n": "Crida purificada",
+  "e": "Purified Calling",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una vareta d'encens)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu eidolon queda restaurat amb tota la seva salut quan l'invoques. Quan llances aquest conjur, has de començar immediatament el ritual per invocar el teu eidolon. Quan el ritual s'acaba, el teu eidolon apareix amb tots els seus punts de vida i sense cap dany ni penalitzador a les seves puntuacions de característica, sigui quin sigui el seu estat anterior. A més, qualsevol condició negativa temporal que afecti el teu eidolon s'elimina immediatament.</p>",
+    "<p>Les condicions permanents i el drenatge de característica no queden afectats per aquest conjur.</p>"
+  ]
+}

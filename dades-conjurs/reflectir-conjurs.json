@@ -1,0 +1,37 @@
+{
+  "s": "reflectir-conjurs",
+  "n": "Reflectir conjurs",
+  "e": "Spell Turning",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un petit mirall de plata de 100 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "fins que s'esgoti o 10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "luck 7, magic 7",
+    "Bloodline": "destined 7",
+    "Mystery": "spellscar 7"
+  },
+  "desc": [
+    "<p>Els conjurs i els efectes semblants a conjurs dirigits contra tu es retornen al llançador original. L'abjuració només retorna els conjurs que et tenen com a objectiu. Els conjurs d'efecte i d'àrea no es veuen afectats. <i>Reflectir conjurs</i> tampoc no atura els conjurs d'abast de contacte. Es veuen afectats de set a deu (1d4+6) nivells de conjur. El nombre exacte es tira en secret.</p>",
+    "<p>Quan et dirigeixen un conjur de nivell superior a la quantitat de reflexió de conjurs que et queda, aquest conjur es reflecteix parcialment. Resta la quantitat de reflexió que et queda al nivell del conjur entrant i divideix el resultat pel nivell del conjur entrant per veure quina fracció de l'efecte arriba. En els conjurs que causen dany, tu i el llançador rebeu cadascú una fracció del dany. En els conjurs que no en causen, cadascun de vosaltres té una probabilitat proporcional de ser qui resulti afectat. Si tu i un atacant llançador esteu tots dos protegits per efectes de <i>reflectir conjurs</i> en funcionament, es crea un camp ressonant. Tira a l'atzar per determinar el resultat.</p>",
+    "<p>Si tu i un atacant llançador esteu tots dos protegits per efectes de <i>reflectir conjurs</i> en funcionament, es crea un camp ressonant.</p>",
+    "<p>Tira a l'atzar per determinar el resultat.</p>",
+    "<table><thead><tr><th>d%</th><th>Efecte</th></tr></thead><tbody><tr><td>01-70</td><td>El conjur s'esvaeix sense efecte.</td></tr><tr><td>71-80</td><td>El conjur us afecta a tots dos amb ple efecte per igual.</td></tr><tr><td>81-97</td><td>Tots dos efectes de reflexió queden inoperants durant 1d4 minuts.</td></tr><tr><td>98-100</td><td>Tots dos travesseu una escletxa cap a un altre pla.</td></tr></tbody></table>"
+  ]
+}

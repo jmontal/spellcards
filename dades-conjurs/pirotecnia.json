@@ -1,0 +1,37 @@
+{
+  "s": "pirotecnia",
+  "n": "Pirotècnia",
+  "e": "Pyrotechnics",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una font de foc)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una font de foc, de fins a un cub de 20 peus"
+    ],
+    "durada": "1d4+1 assalts, o 1d4+1 assalts després que les criatures surtin del núvol de fum; vegeu el text",
+    "tirada": "Voluntat anul·la o Fortalesa anul·la; vegeu el text",
+    "resistencia": "sí o no; vegeu el text"
+  },
+  "x": {
+    "Subdomain": "smoke 2",
+    "Elemental School": "fire 2"
+  },
+  "desc": [
+    "<p>La <i>pirotècnia</i> converteix un foc en una explosió de focs artificials enlluernadors o en un núvol espès de fum asfixiant, segons la teva elecció. El conjur utilitza una font de foc, que s'extingeix immediatament. Un foc tan gran que superi un cub de 20 peus només s'extingeix en part. Els focs màgics no s'extingeixen, tot i que una criatura basada en el foc que es faci servir com a font pateix 1 punt de dany per nivell de llançador.</p>",
+    "<p><b>Focs artificials</b>: Els focs artificials són una explosió fugaç, centellejant i ardent de llums aèries lluents i de colors. Aquest efecte fa que les criatures dins de 120 peus de la font de foc quedin cegues durant 1d4+1 assalts (Voluntat anul·la). Aquestes criatures han de tenir línia de visió cap al foc per ser afectades. La resistència a conjurs pot evitar la ceguesa.</p>",
+    "<p><b>Núvol de fum</b>: Un raig de fum surt a borbolls del foc i forma un núvol asfixiant que s'escampa 20 peus en totes direccions i dura 1 assalt per nivell de llançador. Tota visió, fins i tot la visió en la foscor, és ineficaç dins del núvol o a través seu. Tothom dins del núvol pateix penalitzadors -4 a la Força i a la Destresa (Fortalesa anul·la). Aquests efectes duren 1d4+1 assalts després que el núvol es dissipi o després que la criatura surti de l'àrea del núvol. La resistència a conjurs no s'aplica.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "lletania-de-visio",
+  "n": "Lletania de visió",
+  "e": "Litany of Sight",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "antipaladin": 3,
+    "inquisitor": 4,
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquesta lletania et revela l'invisible. Pots veure criatures i objectes invisibles a 30 peus o menys. Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

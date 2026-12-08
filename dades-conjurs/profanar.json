@@ -1,0 +1,37 @@
+{
+  "s": "profanar",
+  "n": "Profanar",
+  "e": "Desecrate",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un flascó d'aigua profana i pols de plata per valor de 25 mo (5 lliures), que s'ha d'escampar al voltant de l'àrea), FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi"
+    ],
+    "durada": "2 hores/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur impregna una àrea d'energia negativa. La CD per resistir l'energia negativa canalitzada dins d'aquesta àrea obté un bonificador profà de +3. Cada mort viu que entra en una àrea <i>profanada</i> obté un bonificador profà de +1 a totes les tirades d'atac, tirades de dany i tirades de salvació. Un mort viu creat o invocat dins d'una àrea així obté +1 punt de vida per DC.</p>",
+    "<p>Si l'àrea <i>profanada</i> conté un altar, santuari o una altra instal·lació permanent dedicada a la teva deïtat o a un poder superior del teu alineament, els modificadors anteriors es dupliquen (bonificador profà de +6 a les CD d'energia negativa canalitzada, bonificador profà de +2 i +2 punts de vida per DC per als morts vivents creats a l'àrea).</p>",
+    "<p>A més, qualsevol que llanci <i>animar els morts</i> dins d'aquesta àrea pot crear fins al doble de la quantitat normal de morts vivents (és a dir, 4 DC per nivell de llançador en lloc de 2 DC per nivell de llançador).</p>",
+    "<p>Si l'àrea conté un altar, santuari o una altra instal·lació permanent d'una deïtat, panteó o poder superior que no sigui el teu patró, el conjur <i>profanar</i> maleeix l'àrea, tallant-ne la connexió amb la deïtat o el poder associat. Aquesta funció secundària, si s'utilitza, no atorga també els bonificadors i penalitzadors relacionats amb els morts vivents, tal com s'ha indicat abans.</p>",
+    "<p><i>Profanar</i> contraresta i dissipa <i>consagrar</i>.</p>"
+  ]
+}

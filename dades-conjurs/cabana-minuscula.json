@@ -1,0 +1,34 @@
+{
+  "s": "cabana-minuscula",
+  "n": "Cabana minúscula",
+  "e": "Tiny Hut",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una petita perla de cristall)",
+    "abast": "20 peus",
+    "objectiu": [
+      "Efecte",
+      "esfera de 20 peus de radi centrada en la teva ubicació"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees al teu voltant una esfera de força immòbil i opaca de qualsevol color que desitgis. La meitat de l'esfera sobresurt per sobre del terra, i l'hemisferi inferior travessa el terra. Hi caben al camp amb tu fins a nou criatures Mitjanes més; poden entrar i sortir lliurement de la cabana sense fer-li mal. Tanmateix, si te'n retires, el conjur s'acaba.</p>",
+    "<p>La temperatura dins de la cabana és de 70° F si la temperatura exterior està entre 0° i 100° F. Una temperatura exterior per sota de 0° o per sobre de 100° abaixa o puja la temperatura interior a raó d'1 grau per cada grau. La cabana també ofereix protecció contra els elements, com la pluja, la pols i les tempestes de sorra. La cabana resisteix qualsevol vent de força inferior a la d'un huracà, però un huracà (vent de 75+ mph) o de força superior la destrueix.</p>",
+    "<p>L'interior de la cabana és un hemisferi. Pots il·luminar-lo tènuement a voluntat o apagar la llum quan vulguis. Tot i que el camp de força és opac des de l'exterior, és transparent des de l'interior. Els projectils, les armes i la majoria dels efectes de conjur poden travessar la cabana sense afectar-la, tot i que els ocupants no es poden veure des de fora de la cabana (tenen dissimulació total).</p>"
+  ]
+}

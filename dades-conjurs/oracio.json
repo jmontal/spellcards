@@ -1,0 +1,36 @@
+{
+  "s": "oracio",
+  "n": "Oració",
+  "e": "Prayer",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "40 peus",
+    "objectiu": [
+      "Àrea",
+      "tots els aliats i enemics dins d'una explosió de 40 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "community 3",
+    "Subdomain": "archon (good, law) 3, leadership 3"
+  },
+  "desc": [
+    "<p>Atreus un favor especial sobre tu i els teus aliats mentre atreus el desfavor sobre els teus enemics. Tu i cadascun dels teus aliats obteniu un bonificador de sort +1 a les tirades d'atac, a les tirades de dany amb arma, a les tirades de salvació i a les proves d'habilitat, mentre que cadascun dels teus enemics pateix un penalitzador -1 a aquestes tirades.</p>"
+  ]
+}

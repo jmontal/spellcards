@@ -1,0 +1,33 @@
+{
+  "s": "ull-arca",
+  "n": "Ull arcà",
+  "e": "Arcane Eye",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un floc de pèl de ratpenat)",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Efecte",
+      "sensor màgic"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "arcane 4"
+  },
+  "desc": [
+    "<p>Crees un sensor màgic invisible que t'envia informació visual. Pots crear l'<i>ull arcà</i> en qualsevol punt que puguis veure, però després pot viatjar fora de la teva línia de visió sense impediments. Un <i>ull arcà</i> viatja a 30 peus per assalt (300 peus per minut) si observa una àrea al davant com ho faria un humà (mirant sobretot el terra) o a 10 peus per assalt (100 peus per minut) si examina també el sostre i les parets, a més del terra que té al davant. Veu exactament com veuries tu si hi fossis.<br/><br/> L'ull pot viatjar en qualsevol direcció mentre duri el conjur. Les barreres sòlides li bloquegen el pas, però pot passar per un forat o un espai de només 1 polzada de diàmetre. L'ull no pot entrar en un altre pla d'existència, ni tan sols a través d'una porta o un portal màgic semblant.<br/><br/> Has de concentrar-te per fer servir un <i>ull arcà</i>. Si no et concentres, l'ull queda inert fins que tornis a concentrar-te.</p>"
+  ]
+}

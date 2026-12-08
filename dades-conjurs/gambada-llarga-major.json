@@ -1,0 +1,30 @@
+{
+  "s": "gambada-llarga-major",
+  "n": "Gambada llarga major",
+  "e": "Longstrider, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una engruna de terra)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>gambada llarga</i>, excepte que et concedeix un bonificador de millora de +20 peus a la velocitat base i un bonificador de millora de +10 peus als teus altres modes de moviment (excavar, escalar, volar, nedar, etc.). No afecta els modes de moviment que no tens realment; per exemple, si no tens velocitat de nedar, aquest conjur no te'n concedeix cap.</p>"
+  ]
+}

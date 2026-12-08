@@ -1,0 +1,37 @@
+{
+  "s": "invisibilitat-major",
+  "n": "Invisibilitat major",
+  "e": "Invisibility, Greater",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "summoner": 3,
+    "antipaladin": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4,
+    "inquisitor": 4,
+    "bard": 4,
+    "magus": 4,
+    "investigator": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu o criatura tocada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invisibilitat</i>, excepte que no s'acaba si el subjecte ataca.</p>"
+  ]
+}

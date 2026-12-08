@@ -1,0 +1,35 @@
+{
+  "s": "contacte-d-inepcia",
+  "n": "Contacte d'inèpcia",
+  "e": "Touch of Gracelessness",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un sol toc, converteixes una criatura en un pallasso maldestre.</p>",
+    "<p>L'objectiu pateix un penalitzador a la Destresa igual a 1d6+1 per cada dos nivells de llançador (màxim 1d6+5). Aquest penalitzador no pot fer baixar la puntuació de Destresa de l'objectiu per sota d'1.</p>",
+    "<p>A més, si el subjecte es mou més de la meitat de la seva velocitat, cau a terra. Si el subjecte vola, la seva maniobrabilitat es redueix un pas (la maniobrabilitat perfecta passa a bona, la bona a mitjana, i així successivament).</p>",
+    "<p>Una tirada de Fortalesa reeixida redueix a la meitat el penalitzador a la Destresa i anul·la la possibilitat de caure a terra o la reducció de la maniobrabilitat de vol.</p>"
+  ]
+}

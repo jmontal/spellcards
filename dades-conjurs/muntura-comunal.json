@@ -1,0 +1,31 @@
+{
+  "s": "muntura-comunal",
+  "n": "Muntura comunal",
+  "e": "Mount, Communal",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "summoner": 2,
+    "witch": 2,
+    "sorcerer/wizard": 2,
+    "magus": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una mica de pèl de cavall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "fins a sis muntures"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>muntura</i>, excepte que pots invocar fins a sis cavalls lleugers o ponis, i divideixes la durada en increments de 2 hores entre les muntures invocades.</p>"
+  ]
+}

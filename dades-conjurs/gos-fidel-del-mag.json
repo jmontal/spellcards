@@ -1,0 +1,33 @@
+{
+  "s": "gos-fidel-del-mag",
+  "n": "Gos fidel del mag",
+  "e": "Mage’s Faithful Hound",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un xiulet de plata diminut, un tros d'os i un fil)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "gos de guarda fantasma"
+    ],
+    "durada": "1 hora/nivell de llançador o fins que es descarregui, després 1 assalt/nivell de llançador; vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Convoques un gos de guarda fantasma que és invisible per a tothom excepte per a tu. Aleshores vigila l'àrea on ha estat convocat (no es mou). El gos comença immediatament a bordar fort si qualsevol criatura Petita o més gran s'acosta a 30 peus o menys. (Els qui són a 30 peus del gos quan és convocat es poden moure per l'àrea, però si surten i tornen, activen els lladrucs.) El gos veu les criatures invisibles i eteries. No reacciona a les imatges il·lusòries, però sí a les il·lusions d'ombra.</p>",
+    "<p>Si un intrús s'acosta a 5 peus o menys del gos, aquest deixa de bordar i fa una mossegada ferotge (+10 de bonificador d'atac, 2d6+3 punts de dany perforant) un cop per assalt. El gos també obté els bonificadors propis d'una criatura invisible (vegeu <i>invisibilitat</i>).</p>",
+    "<p>Es considera que el gos està a punt per mossegar els intrusos, de manera que fa la seva primera mossegada en el torn de l'intrús. La seva mossegada equival a una arma màgica a l'efecte de la reducció de dany. No es pot atacar el gos, però es pot dissipar.</p>",
+    "<p>El conjur dura 1 hora per nivell de llançador, però un cop el gos comença a bordar, només dura 1 assalt per nivell de llançador. Si en algun moment ets a més de 100 peus del gos, el conjur s'acaba.</p>"
+  ]
+}

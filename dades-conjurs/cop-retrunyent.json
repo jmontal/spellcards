@@ -1,0 +1,37 @@
+{
+  "s": "cop-retrunyent",
+  "n": "Cop retrunyent",
+  "e": "Resounding Blow",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "antipaladin": 4,
+    "inquisitor": 5,
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Has de tenir una arma cos a cos a la mà per llançar aquest conjur.</p>",
+    "<p>Quan encertes un atac cos a cos, la teva arma ressona amb un esclat atronador. L'objectiu rep 1d6 punts de dany sònic. La teva arma no pateix cap dany amb aquest atac.</p>",
+    "<p>Si fas servir la teva habilitat de judici o de càstig contra l'objectiu, aquest queda trontollat durant 1 assalt si l'atac encerta. Una tirada de salvació de Fortalesa reeixida anul·la l'efecte de trontollament.</p>",
+    "<p>Si encertes un cop crític, l'objectiu queda atordit durant 1 assalt i sord durant 1d6 assalts. Una tirada de salvació de Fortalesa reeixida anul·la els efectes d'atordiment i de sordesa. Si també fas servir judici o càstig, el teu enemic només fa una única tirada de salvació contra tots els efectes.</p>",
+    "<p>Aquest conjur s'acaba immediatament si la teva arma et surt de la mà.</p>",
+    "<p><i>Cop retrunyent</i> s'acumula amb la propietat d'arma <i>tronadora</i>.</p>"
+  ]
+}

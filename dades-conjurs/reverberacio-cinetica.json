@@ -1,0 +1,30 @@
+{
+  "s": "reverberacio-cinetica",
+  "n": "Reverberació cinètica",
+  "e": "Kinetic Reverberation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "sorcerer/wizard": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (saba d'arbre del cautxú)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur converteix l'impuls i la força dels atacs cos a cos fets contra l'objectiu del conjur, i els reflecteix de tornada sobre l'arma de l'atacant. Després de fer un atac cos a cos amb èxit contra l'objectiu, un atacant ha de fer una tirada de salvació de Fortalesa per a l'arma utilitzada. Si l'arma falla la tirada de salvació, rep un dany igual al dany obtingut contra l'objectiu. Les criatures que fan servir atacs naturals o atacs desarmats no queden afectades per aquest conjur.</p>"
+  ]
+}

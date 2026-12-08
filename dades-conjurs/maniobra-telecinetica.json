@@ -1,0 +1,30 @@
+{
+  "s": "maniobra-telecinetica",
+  "n": "Maniobra telecinètica",
+  "e": "Telekinetic Maneuver",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "concentració (fins a 1 assalt/nivell)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>telecinesi</i>, però només es pot fer servir per fer una maniobra de combat d'empenta, desarmar, arrossegar, presa (incloent-hi immobilitzar), reposicionar, robar o ensopegada.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "proteccio-contra-conjurs",
+  "n": "Protecció contra conjurs",
+  "e": "Protection from Spells",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un diamant per valor de 500 mo), F (un diamant de 1.000 mo per objectiu. Cada subjecte ha de portar la gemma durant tota la durada del conjur. Si un subjecte perd la gemma, el conjur deixa d'afectar-lo.)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "fins a una criatura tocada per cada quatre nivells"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "magic 8"
+  },
+  "desc": [
+    "<p>El subjecte obté un bonificador de resistència +8 a les tirades de salvació contra conjurs i aptituds sortílegues (però no contra aptituds sobrenaturals i extraordinàries).</p>"
+  ]
+}

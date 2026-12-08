@@ -1,0 +1,34 @@
+{
+  "s": "sentits-aguditzats",
+  "n": "Sentits aguditzats",
+  "e": "Acute Senses",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "inquisitor": 2,
+    "ranger": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una lent de vidre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu obté un bonificador de millora de +10 a les proves de Percepció. El bonificador augmenta a +20 amb nivell de llançador 8 i a +30 (el màxim) amb nivell de llançador 16.</p>"
+  ]
+}

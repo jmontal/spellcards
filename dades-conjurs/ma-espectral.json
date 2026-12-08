@@ -1,0 +1,33 @@
+{
+  "s": "ma-espectral",
+  "n": "Mà espectral",
+  "e": "Spectral Hand",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "una mà espectral"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "occult 2"
+  },
+  "desc": [
+    "<p>Una mà fantasmal modelada amb la teva força vital es materialitza i es mou com tu desitges, permetent-te fer arribar a distància conjurs d'abast de contacte de nivell baix. En llançar el conjur, perds 1d4 punts de vida que tornen quan el conjur s'acaba (fins i tot si es dissipa), però no si la mà és destruïda. (Aquests punts de vida es poden curar amb normalitat.) Mentre duri el conjur, qualsevol conjur d'abast de contacte de 4t nivell o inferior que llancis pot ser lliurat per la <i>mà espectral</i>. El conjur et dona un bonificador de +2 a la tirada d'atac de contacte cos a cos, i atacar amb la mà compta amb normalitat com un atac. La mà sempre colpeja des de la teva direcció. La mà no pot flanquejar objectius com ho pot fer una criatura. Després de lliurar un conjur, o si surt de l'abast del conjur o de la teva vista, la mà torna cap a tu i es queda flotant.</p>",
+    "<p>La mà és incorpòria i, per tant, les armes normals no la poden danyar. Té evasió millorada (la meitat del dany si falla la tirada de salvació de Reflexos i cap dany si la supera), els teus bonificadors de salvació i una CA de 22 (+8 de mida, +4 d'armadura natural). El teu modificador d'Intel·ligència s'aplica a la CA de la mà com si fos el modificador de Destresa de la mà. La mà té de 1 a 4 punts de vida, el mateix nombre que has perdut en crear-la.</p>"
+  ]
+}

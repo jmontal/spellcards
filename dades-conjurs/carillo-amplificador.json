@@ -1,0 +1,31 @@
+{
+  "s": "carillo-amplificador",
+  "n": "Carilló amplificador",
+  "e": "Magnifying Chime",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "acg",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte que ningú no porta o un objecte en possessió teva"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa la meitat (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que l'objecte tocat vibri i alliberi energia sònica un cop per assalt en forma d'un carilló fort i perillós. El so va guanyant força a mesura que passa el temps. En el teu torn de l'assalt posterior al llançament del conjur, el carilló causa 1d6 punts de dany sònic a totes les criatures i objectes a 5 peus o menys de l'objectiu. Cada assalt següent, el dany augmenta en 1d6 i arriba 5 peus més lluny en totes direccions. Una tirada de salvació de Fortalesa superada redueix el dany a la meitat només durant aquell assalt.</p>"
+  ]
+}

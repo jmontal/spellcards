@@ -1,0 +1,29 @@
+{
+  "s": "esculpir-cadaver",
+  "n": "Esculpir cadàver",
+  "e": "Sculpt Corpse",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de cera)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura morta tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb una carícia freda i una paraula adreçada als poders que s'amaguen més enllà de la mort, pots remodelar un cadàver perquè s'assembli a una altra criatura o fins i tot a una persona concreta, sempre que sàpigues de primera mà quin aspecte té realment aquella criatura o persona.</p>",
+    "<p>Pots fer el cadàver una mida més gran o més petit i canviar-ne qualsevol altra cosa, incloent-hi el seu tipus aparent, el gènere o l'edat. Les criatures que tinguin motius per sospitar un engany poden fer una tirada de salvació de Voluntat per adonar-se que el cadàver ha estat alterat. Si decideixes fer que el cadàver s'assembli a un individu concret, qualsevol que conegui aquest individu pot fer una tirada de salvació de Voluntat per adonar-se que el cadàver no és realment aquella persona. Tanmateix, si una criatura falla la seva tirada de salvació de Voluntat per 5 o menys, creu que el cadàver és el d'algú que s'assemblava molt a la persona que coneixia, en lloc d'una falsificació deliberada. Aquest conjur només canvia l'aparença del cadàver. Qualsevol conjur o efecte que tingui el cadàver com a objectiu (com <i>parlar amb els morts</i> o <i>ressuscitar els morts</i>) el tracta com si encara tingués el seu aspecte original.</p>"
+  ]
+}

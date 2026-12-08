@@ -1,0 +1,31 @@
+{
+  "s": "paraula-de-retorn",
+  "n": "Paraula de retorn",
+  "e": "Word of Recall",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "druid": 8,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "tu i els objectes tocats o altres criatures voluntàries"
+    ],
+    "durada": "instantània",
+    "tirada": "cap o Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "no o sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Paraula de retorn</i> et teleporta a l'instant de tornada al teu santuari quan es pronuncia la paraula. Has de designar el santuari quan prepares el conjur, i ha de ser un lloc molt familiar. El punt d'arribada real és una àrea designada no més gran de 10 peus per 10 peus. Pots ser transportat a qualsevol distància dins d'un pla però no pots viatjar entre plans. A més de tu mateix, pots transportar qualsevol objecte que portis, sempre que el seu pes no superi la teva càrrega màxima. També pots endur-te una criatura voluntària addicional de mida Mitjana o més petita (que porti equip o objectes fins a la seva càrrega màxima), o l'equivalent, per cada tres nivells de llançador. Una criatura Gran compta com dues criatures Mitjanes, una criatura Enorme compta com dues criatures Grans, i així successivament. Totes les criatures que s'han de transportar han d'estar en contacte entre elles, i almenys una d'aquestes criatures ha d'estar en contacte amb tu. Superar aquest límit fa que el conjur falli.</p>",
+    "<p>Una criatura reticent no pot ser teleportada per <i>paraula de retorn</i>. De la mateixa manera, la tirada de salvació de Voluntat d'una criatura (o la seva resistència a conjurs) impedeix que els objectes que té en possessió siguin teleportats. Els objectes sense propietari i no màgics no tenen dret a tirada de salvació.</p>"
+  ]
+}

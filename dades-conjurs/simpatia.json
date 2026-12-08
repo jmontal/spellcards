@@ -1,0 +1,36 @@
+{
+  "s": "simpatia",
+  "n": "Simpatia",
+  "e": "Sympathy",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 9,
+    "sorcerer/wizard": 8,
+    "summoner": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (una gota de mel i perles triturades per valor de 1.500 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una ubicació (fins a un cub de 10 peus/nivell) o un objecte"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que un objecte o una ubicació emanin vibracions màgiques que atrauen o bé un tipus concret de criatura intel·ligent o bé criatures d'un alineament concret, segons el que defineixis. El tipus concret de criatura que s'ha d'afectar s'ha de nomenar específicament. Un subtipus de criatura no és prou específic. De la mateixa manera, s'ha de nomenar l'alineament concret.</p>",
+    "<p>Les criatures del tipus o alineament especificat se senten eufòriques i satisfetes d'estar a l'àrea o desitgen tocar o posseir l'objecte. La compulsió de quedar-se a l'àrea o tocar l'objecte és aclaparadora. Si la tirada de salvació s'aconsegueix, la criatura queda alliberada de l'encantament, però s'ha de fer una altra tirada 1d6 x 10 minuts més tard. Si aquesta tirada falla, la criatura afectada intenta tornar a l'àrea o a l'objecte.</p>",
+    "<p><i>Simpatia</i> contraresta i dissipa <i>antipatia</i>.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "obligar-a-la-hostilitat",
+  "n": "Obligar a la hostilitat",
+  "e": "Compel Hostility",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "summoner": 1,
+    "witch": 1,
+    "cleric/oracle": 1,
+    "hunter": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de la teva sang)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Sempre que una criatura que pots veure i que t'amenaça faci un atac contra un dels teus aliats, com a acció immediata, pots obligar aquesta criatura a atacar-te a tu en comptes de l'aliat. Quan obligues una criatura a atacar-te, primer has de superar la resistència a conjurs d'aquesta criatura, i la criatura pot intentar una tirada de salvació de Voluntat per ignorar la compulsió. Un convocador que llança aquest conjur pot triar el seu eidolon com a objectiu del conjur.</p>"
+  ]
+}

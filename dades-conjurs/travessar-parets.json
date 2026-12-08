@@ -1,0 +1,30 @@
+{
+  "s": "travessar-parets",
+  "n": "Travessar parets",
+  "e": "Passwall",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (llavors de sèsam)",
+    "abast": "contacte",
+    "objectiu": [
+      "Efecte",
+      "obertura de 5 peus per 8 peus, de 10 peus de fondària més 5 peus de fondària per cada tres nivells addicionals"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 5"
+  },
+  "desc": [
+    "<p>Crees un passatge a través de parets de fusta, guix o pedra, però no de metall ni d'altres materials més durs. El passatge té 10 peus de fondària més 5 peus addicionals de fondària per cada tres nivells de llançador per sobre del 9è (15 peus al 12è, 20 peus al 15è i un màxim de 25 peus de fondària al 18è nivell). Si el gruix de la paret és més gran que la fondària del passatge creat, un sol conjur de <i>travessar parets</i> només fa un nínxol o un túnel curt. Diversos conjurs de <i>travessar parets</i> poden formar llavors un passatge continu per travessar parets molt gruixudes. Quan <i>travessar parets</i> s'acaba, les criatures que són dins del passatge són expulsades per la sortida més propera. Si algú dissipa <i>travessar parets</i> o tu l'acomiades, les criatures del passatge són expulsades per la sortida de l'altre costat, si n'hi ha, o per l'única sortida si només n'hi ha una.</p>"
+  ]
+}

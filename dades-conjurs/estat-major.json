@@ -1,0 +1,29 @@
+{
+  "s": "estat-major",
+  "n": "Estat major",
+  "e": "Status, Greater",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura tocada per cada tres nivells"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "b": "estat",
+  "bn": "Estat",
+  "desc": [
+    "<p>Com <i>estat</i>, però a més pots llançar una selecció limitada de conjurs a través de l'enllaç, com si toquessis l'objectiu. Pots llançar qualsevol conjur que compleixi totes les condicions següents:</p>",
+    "<p><b>Nivell</b> 0, 1r o 2n; <b>Abast</b> contacte; <b>Objectiu</b> criatura tocada; <b>Tirada de salvació</b> inofensiu</p>"
+  ]
+}

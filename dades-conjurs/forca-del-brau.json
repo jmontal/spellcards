@@ -1,0 +1,44 @@
+{
+  "s": "forca-del-brau",
+  "n": "Força del brau",
+  "e": "Bull’s Strength",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "magus": 2,
+    "paladin": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (uns quants pèls, o una pessic d'excrement, d'un brau)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "strength 2",
+    "Subdomain": "rage 2",
+    "Bloodline": "abyssal 2"
+  },
+  "desc": [
+    "<p>El subjecte es torna més fort. El conjur atorga un bonificador de millora de +4 a la Força, que afegeix els beneficis habituals a les tirades d'atac cos a cos, a les tirades de dany cos a cos i a altres usos del modificador de Força.</p>"
+  ]
+}

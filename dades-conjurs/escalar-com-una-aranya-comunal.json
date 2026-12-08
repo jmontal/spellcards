@@ -1,0 +1,33 @@
+{
+  "s": "escalar-com-una-aranya-comunal",
+  "n": "Escalar com una aranya comunal",
+  "e": "Spider Climb, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "summoner": 3,
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "hunter": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una aranya viva)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>escalar com una aranya</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

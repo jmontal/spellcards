@@ -1,0 +1,28 @@
+{
+  "s": "vida-segellada",
+  "n": "Vida segellada",
+  "e": "Sealed Life",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Segelles la força vital dins de l'objectiu, i li impedeixes compartir la seva vitalitat amb altres. Les criatures afectades no poden transferir dany a una altra ni rebre'n d'una altra, com ara mitjançant <i>escudar un altre</i>, el vincle vital d'un espiritista o l'enllaç vital d'un convocador. Els efectes com <i>contacte vampíric</i> que roben vitalitat als altres causen dany amb normalitat, però no proporcionen cap benefici.</p>"
+  ]
+}

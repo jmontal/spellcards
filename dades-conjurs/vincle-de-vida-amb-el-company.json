@@ -1,0 +1,32 @@
+{
+  "s": "vincle-de-vida-amb-el-company",
+  "n": "Vincle de vida amb el company",
+  "e": "Companion Life Link",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una gota d'icor d'eidolon)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un dels teus companys animals o el teu familiar"
+    ],
+    "durada": "1 min./nivell (vegeu més avall)",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un vincle de vida entre tu i l'objectiu. Notes sempre que l'objectiu és ferit i t'assabentes immediatament si és mort. Si tu ets ferit o mort, l'objectiu se n'assabenta. Com a acció gratuïta, pots cridar l'objectiu perquè torni cap a tu (si pot i vol); això posa fi al conjur.</p>"
+  ]
+}

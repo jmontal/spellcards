@@ -1,0 +1,34 @@
+{
+  "s": "frustracio-d-encantaments",
+  "n": "Frustració d'encantaments",
+  "e": "Enchantment Foil",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 4,
+    "inquisitor": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "cleric/oracle": 4,
+    "investigator": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (vegeu el text)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes un bonificador de +4 a les tirades de salvació contra efectes d'encantament. Si superes una salvació contra un efecte d'encantament, identifiques l'efecte com si haguessis superat una prova de Saber (Màgia) per fer-ho. A més, pots triar actuar com si haguessis fallat la tirada de salvació. Si ho fas, guanyes un bonificador de +20 a les proves d'Enganyar per convèncer els altres que has fallat la salvació i estàs sota els efectes de l'encantament. Una criatura que intenti fer servir la màgia per detectar aquest parany o per fer-te parlar amb sinceritat sobre això ha de superar una prova de nivell de llançador (CD 15 + el teu nivell de llançador) per aconseguir-ho.</p>"
+  ]
+}

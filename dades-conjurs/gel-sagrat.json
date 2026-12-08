@@ -1,0 +1,35 @@
+{
+  "s": "gel-sagrat",
+  "n": "Gel sagrat",
+  "e": "Holy Ice",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred",
+    "bo",
+    "aigua"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un flascó d'aigua beneïda o 5 lliures de plata en pols valorades en 25 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de gel o javelines de gel voladores (vegeu el text)"
+    ],
+    "durada": "1 min./nivell, instantània o fins que s'esgoti (vegeu el text)",
+    "tirada": "Reflexos anul·la o cap (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea una gran massa d'aigua beneïda congelada que es pot fer servir per a un de dos efectes.</p>",
+    "<p><b>Mur de gel sagrat</b>: funciona com <i>mur de gel</i> (hemisferi o pla). Qualsevol criatura que pateixi dany per l'aigua beneïda pateix 1 punt de dany cada vegada que toca el mur de gel o l'ataca amb atacs cos a cos; el contacte prolongat amb el mur (com ara estar-s'hi dempeus o caminar-hi) causa 1d6 punts de dany. Fins i tot quan s'ha travessat el gel, hi queda una làmina d'aire sagrat gèlid. Qualsevol criatura que hi passi a través (inclosa la que ha trencat el mur) pateix 1d6 punts de dany + 1 punt per nivell de llançador (sense salvació); la meitat d'aquest dany és dany de fred i l'altra meitat és dany d'aigua beneïda (les criatures que no pateixen dany per l'aigua beneïda no reben aquest dany).</p>",
+    "<p><b>Javelines de gel sagrat</b>: el conjur crea a la teva casella un nombre de javelines d'aigua beneïda congelada igual al teu nivell de llançador (màxim 15), que es llancen elles soles cap a un o més objectius que no estiguin a més de 10 peus l'un de l'altre. Has de superar tirades d'atac (una per javelina) per encertar l'objectiu amb la javelina, fent servir el teu bonificador d'atac base + el teu modificador de Saviesa. Les javelines causen 1d6 de dany cadascuna, més 1 punt de dany de fred i 1 punt de dany d'aigua beneïda. Les javelines queden destruïdes amb aquest atac.</p>"
+  ]
+}

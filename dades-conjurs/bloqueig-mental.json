@@ -1,0 +1,32 @@
+{
+  "s": "bloqueig-mental",
+  "n": "Bloqueig mental",
+  "e": "Mental Block",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Bloqueges l'accés a les memòries procedimentals de l'objectiu, i li impedeixes recórrer a la seva experiència i els seus coneixements.</p>",
+    "<p>L'objectiu perd tots els rangs d'habilitat, els conjurs coneguts, els conjurs preparats i els dots <span>activats</span>, així com les seves aptituds extraordinàries, sobrenaturals i sortílegues. Cada assalt, al final del torn de l'objectiu, aquest pot intentar una altra tirada de salvació de Voluntat per posar fi a aquest efecte.</p>"
+  ]
+}

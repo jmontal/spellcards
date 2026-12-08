@@ -1,0 +1,30 @@
+{
+  "s": "amagatall-del-mirall",
+  "n": "Amagatall del mirall",
+  "e": "Mirror Hideaway",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bola de vidre o de metall i un llaç retorçat de pergamí)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un mirall"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transformes un mirall en un portal a un espai extradimensional. L'espai pot encabir fins a vuit criatures de mida Mitjana. Les criatures que entren en aquest espai queden amagades i fora de l'abast dels conjurs (incloent-hi les endevinacions), tret que aquests conjurs funcionin a través dels plans. Si el mirall està tapat (per exemple amb un drap, o perquè està posat cara avall o contra una paret), el portal queda inactiu. Si el mirall es trenca o es mou a més de 5 peus d'on era quan vas llançar el conjur, el conjur s'acaba; les criatures que hi hagi a l'espai extradimensional en són expulsades (vegeu més avall) i queden nauseades durant 1d6 assalts.</p>",
+    "<p>No es poden llançar conjurs a través de la interfície extradimensional, ni la poden creuar els efectes d'àrea. Els qui són a l'espai hi poden veure i sentir a través com si miressin per una finestra oberta de la mateixa mida que el mirall. Les criatures de fora de l'espai extradimensional només veuen el que normalment es reflecteix al mirall. Qualsevol criatura de l'espai es pot fer visible al reflex del mirall durant 1 assalt cada cop; tanmateix, les criatures de fora de l'espai no poden sentir cap so que s'originí a dins. Tot el que hi ha dins l'espai extradimensional n'és expulsat quan s'acaba el conjur (fins i tot si el mirall està tapat). Només una criatura alhora pot entrar al mirall, i les criatures només hi poden entrar si caben per una obertura de la mateixa mida que el mirall. Per exemple, un mirall de mà no és prou gran perquè una criatura de mida Petita o més gran l'utilitzi com a portal. Els objectes només poden entrar a l'espai extradimensional si els porta una criatura capaç de travessar completament el mirall.</p>"
+  ]
+}

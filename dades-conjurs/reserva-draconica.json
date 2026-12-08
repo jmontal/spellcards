@@ -1,0 +1,42 @@
+{
+  "s": "reserva-draconica",
+  "n": "Reserva dracònica",
+  "e": "Draconic Reservoir",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "fred",
+    "electricitat",
+    "or fire"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata d'un drac que produeixi l'energia que vols absorbir)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui; vegeu el text",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "dragon 3",
+    "Elemental School": "air 3, earth 3, fire 3, water 3"
+  },
+  "desc": [
+    "<p><i>Reserva dracònica</i> funciona com <i>protecció contra l'energia</i>, i absorbeix 6 punts d'un tipus de dany d'energia per nivell de llançador (àcid, fred, electricitat o foc, màxim 60 punts). Cada assalt, com a acció ràpida, el subjecte pot alliberar 1d6 punts de l'energia absorbida i aplicar-los a qualsevol atac cos a cos, com si fes servir una arma <i>àcida</i>, <i>flamígera</i>, <i>congeladora</i> o <i>electrificant</i>. La primera criatura que el subjecte colpegi amb aquest atac rep el dany d'energia a més de qualsevol altra conseqüència de l'atac.</p>",
+    "<p>Alliberar energia d'aquesta manera no «allibera» espai per absorbir encara més energia; la quantitat màxima d'energia que el conjur pot absorbir continua sent fixa. El subjecte no pot alliberar més energia de la que té absorbida en aquell moment. Un cop el subjecte ha absorbit tota l'energia que permet el conjur, rep dany amb normalitat d'aquest tipus d'energia. Un cop s'ha alliberat l'energia, el conjur es descarrega.</p>",
+    "<p><i>Reserva dracònica</i> no s'acumula amb <i>protecció contra l'energia</i>.</p>",
+    "<p><i>Reserva dracònica</i> se superposa amb <i>resistir energia</i> (i no s'hi acumula). Si un personatge està protegit per <i>reserva dracònica</i> i per <i>resistir energia</i>, <i>reserva dracònica</i> absorbeix dany fins que arriba al seu límit màxim.</p>"
+  ]
+}

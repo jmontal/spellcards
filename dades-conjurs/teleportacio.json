@@ -1,0 +1,44 @@
+{
+  "s": "teleportacio",
+  "n": "Teleportació",
+  "e": "Teleport",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "summoner": 4,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal i contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu i objectes tocats o altres criatures voluntàries tocades"
+    ],
+    "durada": "instantània",
+    "tirada": "cap i Voluntat anul·la (objecte)",
+    "resistencia": "no i sí (objecte)"
+  },
+  "x": {
+    "Domain": "travel 5",
+    "Elemental School": "void 5"
+  },
+  "desc": [
+    "<p>Aquest conjur et transporta a l'instant a una destinació designada, que pot estar tan lluny com 100 milles per nivell de llançador. El viatge interplanar no és possible. Pots portar objectes sempre que el seu pes no superi la teva càrrega màxima. També pots portar una criatura voluntària addicional de mida Mitjana o menor (que porti equip o objectes fins a la seva càrrega màxima) o l'equivalent per cada tres nivells de llançador. Una criatura Gran compta com dues criatures Mitjanes, una criatura Enorme compta com quatre criatures Mitjanes, i així successivament. Totes les criatures que s'han de transportar han d'estar en contacte entre elles, i almenys una d'aquestes criatures ha d'estar en contacte amb tu. Com en tots els conjurs en què l'abast és personal i l'objectiu ets tu, no has de fer cap tirada de salvació, ni et és aplicable la resistència a conjurs. Només els objectes sostinguts o en ús (portats) per una altra persona reben tirades de salvació i resistència a conjurs.</p>",
+    "<p>Has de tenir alguna idea clara de la ubicació i la disposició de la destinació. Com més clara sigui la teva imatge mental, més probable és que la teleportació funcioni. Les àrees amb energia física o màgica forta poden fer que la teleportació sigui més perillosa o fins i tot impossible.</p>",
+    "<table><thead><tr><th>Familiaritat</th><th>A l'objectiu</th><th>Fora de l'objectiu</th><th>Zona semblant</th><th>Contratemps</th></tr></thead><tbody><tr><td>Molt familiar</td><td>01–97</td><td>98–99</td><td>100</td><td>—</td></tr><tr><td>Estudiat amb atenció</td><td>01–94</td><td>95–97</td><td>98–99</td><td>100</td></tr><tr><td>Vist de passada</td><td>01–88</td><td>89–94</td><td>95–98</td><td>99–100</td></tr><tr><td>Vist una vegada</td><td>01–76</td><td>77–88</td><td>89–96</td><td>97–100</td></tr><tr><td>Destinació falsa</td><td>—</td><td>—</td><td>81–92</td><td>93–100</td></tr></tbody></table>",
+    "<p>Per veure com funciona la teleportació, tira d% i consulta la taula següent. Consulta la informació següent per a les definicions dels termes de la taula.</p>",
+    "<p><i>Familiaritat</i>: «Molt familiar» és un lloc on has estat molt sovint i on et sents com a casa. «Estudiat amb atenció» és un lloc que coneixes bé, ja sigui perquè el pots veure físicament en aquest moment o perquè hi has estat sovint. «Vist de passada» és un lloc que has vist més d'una vegada però amb el qual no estàs gaire familiaritzat. «Vist una vegada» és un lloc que has vist una vegada, possiblement fent servir màgia com la <i>clarividència</i>.</p>",
+    "<p>«Destinació falsa» és un lloc que no existeix realment, o bé una ubicació que d'altra manera et seria familiar però que ja no existeix com a tal o ha estat tan completament alterada que ja no et resulta familiar. Quan viatges a una destinació falsa, tira 1d20+80 per obtenir resultats a la taula, en comptes de tirar d%, ja que no hi ha cap destinació real on esperar arribar ni de la qual estar fora de l'objectiu.</p>",
+    "<p><i>A l'objectiu</i>: Apareixes on vols ser.</p>",
+    "<p><i>Fora de l'objectiu</i>: Apareixes amb seguretat a una distància aleatòria de la destinació en una direcció aleatòria. La distància fora de l'objectiu és d% de la distància que s'havia de recórrer. La direcció fora de l'objectiu es determina a l'atzar.</p>",
+    "<p><i>Zona semblant</i>: Acabes en una zona visualment o temàticament semblant a la zona objectiu. En general, apareixes al lloc semblant més proper dins de l'abast. Si no existeix cap zona així dins de l'abast del conjur, el conjur simplement falla.</p>",
+    "<p><i>Contratemps</i>: Tu i qualsevol altre que es teleporti amb tu us heu «barrejat». Cadascú rep 1d10 punts de dany, i tornes a tirar a la taula per veure on acabes. Per a aquestes noves tirades, tira 1d20+80. Cada vegada que surt «Contratemps», els personatges reben més dany i han de tornar a tirar.</p>"
+  ]
+}

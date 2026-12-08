@@ -1,0 +1,37 @@
+{
+  "s": "riure-horrible",
+  "n": "Riure horrible",
+  "e": "Hideous Laughter",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 2,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (petites tartes de fruita i una ploma)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "revelry 2, whimsy 1",
+    "Bloodline": "fey 2",
+    "Mystery": "juju(PAP39/PZO9039) 2, juju(PZO9436) 2, whimsy 2"
+  },
+  "desc": [
+    "<p>Aquest conjur afligeix el subjecte amb un riure incontrolable. S'enfonsa en onades de riure maníac i cau a terra. El subjecte no pot fer cap acció mentre riu, però no es considera indefens. Quan el conjur s'acaba, pot actuar amb normalitat. En el torn següent de la criatura, aquesta pot intentar una nova tirada de salvació per posar fi a l'efecte. Això és una acció d'assalt complet que no provoca atacs d'oportunitat. Si aquesta salvació té èxit, l'efecte s'acaba. Si no, la criatura continua rient durant tota la durada.</p>",
+    "<p>Una criatura amb una puntuació d'Intel·ligència de 2 o inferior no queda afectada. Una criatura d'un tipus diferent del del llançador rep un bonificador de +4 a la seva tirada de salvació, perquè l'humor no «es tradueix» bé.</p>"
+  ]
+}

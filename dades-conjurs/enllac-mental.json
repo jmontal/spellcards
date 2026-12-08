@@ -1,0 +1,32 @@
+{
+  "s": "enllac-mental",
+  "n": "Enllaç mental",
+  "e": "Mindlink",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 1,
+    "spiritualist": 1,
+    "shaman": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Enllaces la teva ment amb la d'una criatura tocada per comunicar-li ràpidament, en un instant, una gran quantitat d'informació complexa. Tu decideixes què aprèn l'objectiu, limitat a qualsevol quantitat d'informació que d'una altra manera es podria comunicar en 10 minuts. Aquesta informació arriba en una sèrie d'imatges visuals i sensacions emocionals, i no depèn de l'idioma.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "mur-de-lava",
+  "n": "Mur de lava",
+  "e": "Wall of Lava",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra",
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 8,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros de lava eixuta)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "mur de lava amb una àrea de fins a un quadre de 5 peus per nivell (S)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 8",
+    "Mystery": "volcano 8"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un <i>mur de lava</i> vertical d'1 polzada de gruix per cada 4 nivells de llançador i format per fins a un quadre de 5 peus per nivell. L'alçada màxima d'un <i>mur de lava</i> no pot superar la meitat de la seva amplada (amb una alçada mínima de 5 peus). El mur no es pot conjurar de manera que ocupi el mateix espai que una criatura o un objecte. Una secció d'un <i>mur de lava</i> pot ser destruïda per dany (duresa 4, 90 punts de vida), però si una secció és destruïda, la lava restant del mur omple immediatament qualsevol forat creat, i redueix la mida total del mur en un quadre de 5 peus però continua sent una barrera contigua. Cada cop que una arma colpeja un <i>mur de lava</i>, rep 2d6 punts de dany de foc (o la criatura que colpeja el mur rep 2d6 de dany de foc si l'atac era un cop sense armes o un atac natural).</p>",
+    "<p>Una criatura pot travessar un <i>mur de lava</i> com a acció d'assalt complet superant una prova de Força CD 25 (si falla, la criatura és empesa fora del mur, fins al punt que acabava d'intentar abandonar). Una criatura amb velocitat d'excavar pot travessar el mur fent servir la seva velocitat d'excavar. Un intent de travessar un <i>mur de lava</i> causa 20d6 de dany de foc. Un <i>mur de lava</i> també irradia calor com un <i>mur de foc</i>, tot i que la calor d'un <i>mur de lava</i> s'irradia per tots dos costats.</p>",
+    "<p>Un cop per assalt com a acció de moviment, pots ordenar al <i>mur de lava</i> que entri en erupció. Això fa que un doll de lava es dispari contra qualsevol objectiu a 60 peus o menys d'un dels dos costats del mur, però redueix la mida total del mur en 1d4 seccions de quadres de 5 peus. Has de fer un atac de contacte a distància per encertar l'objectiu, que rep 10d6 punts de dany de foc si és encertat. Els forats creats en un <i>mur de lava</i> per aquest efecte es tornen a segellar a l'instant, i redueixen la mida total del mur.</p>",
+    "<p>Tot el dany causat pel contacte físic amb un <i>mur de lava</i> continua durant 1d3 assalts després que cessi l'exposició, però aquest dany addicional és només la meitat del que es causa durant el contacte real (és a dir, 1d6 o 5d6 o 10d6 punts per assalt).</p>"
+  ]
+}

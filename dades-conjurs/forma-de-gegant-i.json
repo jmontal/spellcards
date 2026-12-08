@@ -1,0 +1,36 @@
+{
+  "s": "forma-de-gegant-i",
+  "n": "Forma de gegant I",
+  "e": "Giant Form",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "boreal 7"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur pots adoptar la forma de qualsevol criatura humanoide de mida Gran del subtipus gegant (aquests són: <i>gegant de gel, gegant de foc, ciclop, ettin, gegant dels turons, ogre, gegant de pedra o trol</i>). Un cop adoptada la teva nova forma, guanyes les habilitats següents:</p>",
+    "<ul><li>bonificador de mida de +6 a la Força</li><li>penalitzador de -2 a la Destresa</li><li>bonificador de mida de +4 a la Constitució</li><li>bonificador d'armadura natural de +4</li><li>visió amb poca llum</li></ul>",
+    "<p>Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada:</p>",
+    "<ul><li>visió en la foscor 60 peus</li><li>esquinçar (2d6 de dany)</li><li>regeneració 5</li><li>atrapar roques</li><li>llançar roques (abast 60 peus, 2d6 de dany)</li></ul>",
+    "<p>Si la criatura té immunitat o resistència a algun element, guanyes resistència 20 a aquests elements.</p>",
+    "<p>Si la criatura té vulnerabilitat a un element, guanyes aquesta vulnerabilitat.</p>"
+  ]
+}

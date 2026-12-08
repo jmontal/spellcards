@@ -1,0 +1,48 @@
+{
+  "s": "malson",
+  "n": "Malson",
+  "e": "Nightmare",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment",
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "investigator": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 5",
+    "Subdomain": "sleep 6"
+  },
+  "desc": [
+    "<p>Envies una visió fantasmal horrible i inquietant a una criatura concreta que anomenes o designes d'una altra manera específica.</p>",
+    "<p>El <i>malson</i> impedeix el son reparador i causa 1d10 punts de dany. El <i>malson</i> deixa el subjecte fatigat i incapaç de recuperar conjurs arcans durant les 24 hores següents.</p>",
+    "<p>La dificultat de la salvació depèn del que coneguis el subjecte i de la connexió física (si n'hi ha) que tinguis amb aquesta criatura.</p>",
+    "<table>\n<thead>\n<tr>\n<th>Coneixement</th>\n<th>Modificador a la salvació de Voluntat</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cap*</td>\n<td>+10</td>\n</tr>\n<tr>\n<td>De segona mà (n'has sentit parlar)</td>\n<td>+5</td>\n</tr>\n<tr>\n<td>De primera mà (has conegut el subjecte)</td>\n<td>+0</td>\n</tr>\n<tr>\n<td>Familiar (coneixes bé el subjecte)</td>\n<td>-5</td>\n</tr>\n<tr>\n<th>Connexió</th>\n<th>Modificador a la salvació de Voluntat</th>\n</tr>\n</tbody><tbody>\n<tr>\n<td>Retrat o imatge</td>\n<td>-2</td>\n</tr>\n<tr>\n<td>Possessió o peça de roba</td>\n<td>-4</td>\n</tr>\n<tr>\n<td>Part del cos, un floc de cabell, un tros d'ungla, etc.</td>\n<td>-10</td>\n</tr>\n</tbody>\n</table>",
+    "<p>*Has de tenir algun tipus de connexió amb una criatura de la qual no tens cap coneixement.</p>",
+    "<p>Si es llança <i>dissipar mal</i> sobre el subjecte mentre llances el conjur, dissipa el <i>malson</i> i fa que quedis atordit durant 10 minuts per nivell de llançador del <i>dissipar mal</i>.</p>",
+    "<p>Si el receptor és despert quan el conjur comença, pots triar deixar de llançar-lo (acabant el conjur) o entrar en un trànsit fins que el receptor s'adormi, moment en què tornes a estar alerta i completes el llançament. Si et pertorben durant el trànsit, has de superar una prova de concentració com si fossis enmig de llançar un conjur o el conjur s'acaba.</p>",
+    "<p>Si tries entrar en un trànsit, no ets conscient del teu entorn ni de les activitats al teu voltant mentre ets en el trànsit.</p>",
+    "<p>Estàs indefens, tant física com mentalment, mentre ets en el trànsit. (Per exemple, falles sempre les tirades de salvació de Voluntat.)</p>",
+    "<p>Les criatures que no dormen (com els elfs, però no els semielfs) o no somien són immunes a aquest conjur.</p>"
+  ]
+}

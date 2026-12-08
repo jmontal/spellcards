@@ -1,0 +1,34 @@
+{
+  "s": "invocar-monstre-vi",
+  "n": "Invocar monstre VI",
+  "e": "Summon Monster VI",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 6è nivell, 1d3 criatures del mateix tipus de la llista de 5è nivell o 1d4+1 criatures del mateix tipus d'una llista de nivell inferior.</p>"
+  ]
+}

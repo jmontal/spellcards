@@ -1,0 +1,29 @@
+{
+  "s": "sacrifici-del-paladi",
+  "n": "Sacrifici del paladí",
+  "e": "Paladin’s Sacrifice",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Obres un conducte diví breu però poderós entre tu i una altra criatura, i assumeixes el dany i qualsevol altre efecte que aquesta criatura pateixi. Quan una criatura que és a l'abast rep l'impacte d'un atac o falla una tirada de salvació, pots llançar aquest conjur i les ferides o els efectes et són transmesos màgicament a tu en lloc de l'objectiu. Quedes afectat com si l'atac t'hagués encertat o haguessis fallat la tirada de salvació, i reps tot el dany i pateixes tots els efectes adversos. Les resistències o immunitats que tinguis s'apliquen amb normalitat, però no pots reduir ni anul·lar d'altra manera el dany o els efectes de cap manera.</p>",
+    "<p>Si fas servir aquest conjur contra un efecte que també et té com a objectiu o t'inclou a la seva àrea, pateixes els efectes tant per tu mateix com per l'objectiu que has estalviat, i potser reps dany o pateixes altres conseqüències dues vegades.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "punys-eterics",
+  "n": "Punys etèrics",
+  "e": "Ethereal Fists",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "magus": 4,
+    "spiritualist": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "ascetic 4"
+  },
+  "desc": [
+    "<p>Les teves mans arriben alhora als plans Etèric i Material, i et permeten causar dany normal amb urpes, cops sense armes i conjurs o efectes de contacte a criatures etèries.</p>",
+    "<p>La probabilitat de fallar per ser etèri (com la del conjur <i>parpelleig</i>) no s'aplica, tot i que la probabilitat de fallar basada en la dissimulació sí que s'aplica.</p>"
+  ]
+}

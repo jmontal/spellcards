@@ -1,0 +1,33 @@
+{
+  "s": "baluard",
+  "n": "Baluard",
+  "e": "Rampart",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 7,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un grapat de terra)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de terra de 10 peus d'alçada, en una línia de fins a 10 peus de llargada/2 nivells, o en un cercle amb un radi de fins a 3 peus + 1 peu/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 7"
+  },
+  "desc": [
+    "<p>Crees un <i>baluard</i> massís de terra i pedra piconades de 5 peus de gruix. El <i>baluard</i> no es pot conjurar de manera que ocupi el mateix espai que una altra criatura o objecte. Cada secció del <i>baluard</i> de 5 peus d'amplada té duresa 0 i 180 punts de vida. Una secció del <i>baluard</i> els punts de vida de la qual baixen a 0 queda oberta. Si una criatura intenta obrir-se pas pel <i>baluard</i> amb un sol atac, la CD de la prova de Força és 60. Una criatura pot pujar per damunt del <i>baluard</i> amb una prova d'Escalar de CD 20.</p>"
+  ]
+}

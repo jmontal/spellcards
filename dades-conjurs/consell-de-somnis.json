@@ -1,0 +1,31 @@
+{
+  "s": "consell-de-somnis",
+  "n": "Consell de somnis",
+  "e": "Dream Council",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 7,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "una o més criatures vives"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>somni</i>, però tu i l'objectiu del teu somni podeu conversar de manera limitada sempre que el receptor també estigui adormit. Pots enviar o rebre un nombre de missatges de somni igual al teu nivell de llançador. Cada missatge pot tenir fins a 25 paraules o ser una sola imatge vaga que no pot transmetre detalls fins com ara paraules. Pots enviar i rebre aquests missatges de somni amb un sol objectiu o amb diversos objectius, però cada missatge que enviïs o rebis compta contra el total de missatges permesos. Enviar un missatge triga 1 assalt. El conjur s'acaba i et despertes quan t'has quedat sense missatges.</p>",
+    "<p>Si fas servir <i>consell de somnis</i> per enviar un missatge a una criatura adormida que té preparat <i>somni</i> o <i>consell de somnis</i> (o que els pot llançar de manera espontània o com a aptitud sortílega), el receptor pot gastar un dels missatges que tens assignats per llançar aquest conjur mentre continua adormit. Això consumeix el conjur preparat, el conjur diari o l'ús de l'aptitud sortílega d'aquella criatura, com és habitual. En lloc de respondre al teu missatge, aquell personatge pot entrar al teu paisatge de somnis. Si el receptor adormit té el dot Somiador lúcid, hi pot entrar sense llançar cap d'aquests dos conjurs. Mentre són al paisatge de somnis del llançador original, els qui participen en el consell poden interactuar entre ells i amb aquell paisatge de somnis durant 10 minuts per cada missatge restant. Quan s'acaba aquest temps, el conjur s'acaba.</p>"
+  ]
+}

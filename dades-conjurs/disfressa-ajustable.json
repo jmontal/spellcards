@@ -1,0 +1,35 @@
+{
+  "s": "disfressa-ajustable",
+  "n": "Disfressa ajustable",
+  "e": "Adjustable Disguise",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 3,
+    "antipaladin": 3,
+    "bard": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>disfressar-se</i>, excepte que com a acció ràpida pots alterar la disfressa (dins dels límits de <i>disfressar-se</i>). Per exemple, podries fer que semblessis un jove guàrdia humà de la ciutat, després un vell mag elf del sexe oposat, després un lladre mitgerol, i així successivament. Pots canviar la disfressa un nombre de vegades igual al teu nivell de llançador.</p>"
+  ]
+}

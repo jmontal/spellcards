@@ -1,0 +1,32 @@
+{
+  "s": "santificar-armadura",
+  "n": "Santificar armadura",
+  "e": "Sanctify Armor",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 4,
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "armadura tocada"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes la teva armadura amb una aura justa. Guanya un bonificador de millora de +1 per cada quatre nivells de llançador (màxim +5 al nivell 20). Quan fas servir la teva habilitat de judici o de càstig, guanyes RD 5/malvat.</p>",
+    "<p>Un vestit de roba normal compta com una armadura que no atorga cap bonificador a la CA a efectes d'aquest conjur.</p>"
+  ]
+}

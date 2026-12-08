@@ -1,0 +1,31 @@
+{
+  "s": "adoracio",
+  "n": "Adoració",
+  "e": "Adoration",
+  "esc": "encantament",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu d'aquest conjur esdevé objecte d'adoració per part d'aquells sobre els quals intenta influir amb Persuadir o durant el combat d'interpretació. Si l'objectiu és fora de combat, rep un bonificador de moral de +2 a totes les proves de Persuadir que fa per influir en criatures. Si la criatura participa en un combat d'interpretació, l'objectiu guanya un bonificador de moral de +2 a totes les proves de combat d'interpretació.</p>"
+  ]
+}

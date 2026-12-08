@@ -1,0 +1,44 @@
+{
+  "s": "mur-de-pedra",
+  "n": "Mur de pedra",
+  "e": "Wall of Stone",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 6,
+    "magus": 5,
+    "shaman": 6,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "hunter": 6,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un petit bloc de granit)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de pedra l'àrea del qual és de fins a un quadrat de 5 peus/nivell (S)"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "earth 5",
+    "Elemental School": "earth 5",
+    "Mystery": "stone 4"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un mur de roca que es fusiona amb les superfícies rocoses adjacents. Un <i>mur de pedra</i> té 1 polzada de gruix per cada quatre nivells de llançador i està compost per fins a un quadrat de 5 peus per nivell. Pots doblar l'àrea del mur reduint el gruix a la meitat. El mur no es pot conjurar de manera que ocupi el mateix espai que una criatura o un altre objecte.</p>",
+    "<p>A diferència d'un <i>mur de ferro</i>, pots crear un <i>mur de pedra</i> en gairebé qualsevol forma que vulguis. El mur creat no cal que sigui vertical ni que reposi sobre cap fonament sòlid; tanmateix, ha de fusionar-se amb la pedra existent i estar-hi sòlidament sostingut. Es pot fer servir per travessar un abisme, per exemple, o com a rampa. Per a aquest ús, si el tram supera els 20 peus, el mur ha de ser arquejat i contrafortat. Aquest requisit redueix l'àrea del conjur a la meitat. El mur es pot modelar de manera tosca per permetre merlets, baluards i similars, reduint igualment l'àrea.</p>",
+    "<p>Com qualsevol altre mur de pedra, aquest es pot destruir amb un conjur de <i>desintegrar</i> o per mitjans normals com trencar-lo i picar-lo. Cada quadrat de 5 peus del mur té duresa 8 i 15 punts de vida per polzada de gruix. Una secció de mur els punts de vida de la qual baixen a 0 queda foradada. Si una criatura intenta trencar el mur amb un sol atac, la CD de la prova de Força és 20 + 2 per polzada de gruix.</p>",
+    "<p>És possible, però difícil, atrapar oponents mòbils dins o sota d'un <i>mur de pedra</i>, sempre que el mur tingui una forma que pugui retenir les criatures. Les criatures poden evitar quedar atrapades superant tirades de salvació de Reflexos.</p>"
+  ]
+}

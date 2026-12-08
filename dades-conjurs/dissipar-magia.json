@@ -1,0 +1,56 @@
+{
+  "s": "dissipar-magia",
+  "n": "Dissipar màgia",
+  "e": "Dispel Magic",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bard": 3,
+    "cleric/oracle": 3,
+    "druid": 4,
+    "inquisitor": 3,
+    "magus": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "witch": 3,
+    "hunter": 4,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu o àrea",
+      "un llançador de conjurs, una criatura o un objecte"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "magic 3",
+    "Subdomain": "entropy 3",
+    "Bloodline": "arcane 3",
+    "Elemental School": "void 3",
+    "Mystery": "spellscar 3"
+  },
+  "desc": [
+    "<p>Pots fer servir <i>dissipar màgia</i> per acabar un conjur en curs que s'ha llançat sobre una criatura o un objecte, per suprimir temporalment les habilitats màgiques d'un objecte màgic o per contrarestar el conjur d'un altre llançador. Un conjur dissipat s'acaba com si la seva durada hagués expirat. Alguns conjurs, tal com detallen les seves descripcions, no es poden vèncer amb <i>dissipar màgia</i>. <i>Dissipar màgia</i> pot dissipar (però no contrarestar) efectes semblants a conjurs igual que ho fa amb els conjurs. L'efecte d'un conjur de durada instantània no es pot dissipar, perquè l'efecte màgic ja ha acabat abans que <i>dissipar màgia</i> pugui fer efecte.</p>",
+    "<p>Tries fer servir <i>dissipar màgia</i> d'una de dues maneres: una <i>dissipació dirigida</i> o un <i>contraconjur</i>.</p>",
+    "<p><i>Dissipació dirigida</i>: un objecte, criatura o conjur és l'objectiu del conjur de <i>dissipar màgia</i>. Fas una prova de dissipació (1d20 + el teu nivell de llançador) i la compares amb el conjur de nivell de llançador més alt (CD = 11 + el nivell de llançador del conjur). Si tens èxit, aquest conjur s'acaba. Si no, compara el mateix resultat amb el conjur amb el següent nivell de llançador més alt. Repeteix aquest procés fins que hagis dissipat un conjur que afecta l'objectiu, o hagis fallat en dissipar-los tots.</p>",
+    "<p>Per exemple, un llançador de 7è nivell llança <i>dissipar màgia</i> contra una criatura afectada per <i>pell de pedra</i> (nivell de llançador 12è) i <i>volar</i> (nivell de llançador 6è). La prova de nivell de llançador dona un 19. Aquesta prova no és prou alta per acabar <i>pell de pedra</i> (que n'hauria requerit un 23 o més), però sí que ho és per acabar <i>volar</i> (que només en requeria un 17). Si la prova de dissipació hagués donat un 23 o més, <i>pell de pedra</i> s'hauria dissipat, deixant <i>volar</i> intacte. Si la prova de dissipació hagués estat un 16 o menys, cap conjur no s'hauria vist afectat.</p>",
+    "<p>També pots fer servir una dissipació dirigida per acabar específicament un conjur que afecta l'objectiu o un conjur que afecta una àrea (com un <i>mur de foc</i>). Has de nomenar l'efecte de conjur concret al qual apuntes d'aquesta manera. Si la teva prova de nivell de llançador és igual o superior a la CD d'aquest conjur, s'acaba. Cap altre conjur o efecte sobre l'objectiu es dissipa si la teva prova no és prou alta per acabar l'efecte escollit.</p>",
+    "<p>Si apuntes a un objecte o criatura que és l'efecte d'un conjur en curs (com un monstre invocat amb <i>invocar monstre</i>), fas una prova de dissipació per acabar el conjur que va fer aparèixer l'objecte o la criatura.</p>",
+    "<p>Si l'objecte al qual apuntes és un objecte màgic, fas una prova de dissipació contra el nivell de llançador de l'objecte (CD = 11 + el nivell de llançador de l'objecte). Si tens èxit, totes les propietats màgiques de l'objecte queden suprimides durant 1d4 assalts, passats els quals l'objecte recupera les seves propietats màgiques. Un objecte suprimit esdevé no màgic mentre dura l'efecte. Una obertura interdimensional (com una bossa de contenció) es tanca temporalment. Les propietats físiques d'un objecte màgic no canvien: una espasa màgica suprimida continua sent una espasa (de fet, una espasa d'obra mestra). Els artefactes i les deïtats no són afectats per una màgia mortal com aquesta.</p>",
+    "<p>Tens èxit automàticament en la teva prova de dissipació contra qualsevol conjur que hagis llançat tu mateix.</p>",
+    "<p><i>Contraconjur</i>: quan <i>dissipar màgia</i> es fa servir d'aquesta manera, el conjur té com a objectiu un llançador de conjurs i es llança com a contraconjur. A diferència d'un contraconjur autèntic, però, <i>dissipar màgia</i> pot no funcionar; has de fer una prova de dissipació per contrarestar el conjur de l'altre llançador.</p>"
+  ]
+}

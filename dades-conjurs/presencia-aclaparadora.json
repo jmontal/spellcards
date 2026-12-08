@@ -1,0 +1,38 @@
+{
+  "s": "presencia-aclaparadora",
+  "n": "Presència aclaparadora",
+  "e": "Overwhelming Presence",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 9,
+    "inquisitor": 6,
+    "sorcerer/wizard": 9,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una ploma de cigne)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "imperious 9",
+    "Mystery": "dragon 9, intrigue 9"
+  },
+  "desc": [
+    "<p>La teva presència inspira una reverència increïble en els qui són a prop. Una criatura que falli una tirada de salvació contra aquest conjur cau a terra i es prosterna davant teu, creient que s'inclina davant d'una presència divina. Una criatura voladora incapaç de planar ha d'aterrar immediatament per poder prosternar-se. Aquestes criatures es consideren indefenses mentre duri el conjur. Cada assalt, en el seu torn, un objectiu d'aquest conjur pot intentar una nova tirada de salvació per acabar l'efecte; això és una acció d'assalt complet que no provoca atacs d'oportunitat. Una criatura que es recupera d'aquest conjur abans d'hora, després d'haver estat afectada per ell durant almenys 1 assalt, pateix 1d6 punts de drenatge de Saviesa i queda trontollada durant 1d4 assalts. Una criatura que supera la tirada de salvació inicial per resistir aquest conjur només queda trontollada durant 1 assalt.</p>"
+  ]
+}

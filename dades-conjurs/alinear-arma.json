@@ -1,0 +1,36 @@
+{
+  "s": "alinear-arma",
+  "n": "Alinear arma",
+  "e": "Align Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "see text"
+  ],
+  "f": "acg",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada o 50 projectils (tots junts en el moment del llançament)"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Domain": "chaos 2, evil 2, good 2, law 2",
+    "Subdomain": "demodand (chaos, evil) 2"
+  },
+  "desc": [
+    "<p><i>Alinear arma</i> fa que una arma sigui caòtica, malvada, bona o legal, segons triïs. Una arma alineada pot superar la RD de certes criatures. Aquest conjur no té cap efecte sobre una arma que ja tingui un alineament.</p>",
+    "<p>No pots llançar aquest conjur sobre una arma natural, com un atac sense armes. Quan fas que una arma sigui caòtica, malvada, bona o legal, <i>alinear arma</i> és un conjur caòtic, malvat, bo o legal, respectivament.</p>"
+  ]
+}

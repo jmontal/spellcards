@@ -1,0 +1,32 @@
+{
+  "s": "magnifica-mansio-del-mag",
+  "n": "Magnífica mansió del mag",
+  "e": "Mage’s Magnificent Mansion",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una porta en miniatura d'ivori, un tros de marbre polit i una cullera de plata, cadascun de 5 mo de valor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "mansió extradimensional, fins a tres cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "streets 8"
+  },
+  "desc": [
+    "<p>Convoques una residència extradimensional que té una única entrada al pla des del qual s'ha llançat el conjur. El punt d'entrada sembla un feble espurneig a l'aire de 4 peus d'amplada i 8 peus d'alçada. Només hi poden entrar els qui designis, i el portal es tanca i es torna invisible darrere teu quan entres. El pots tornar a obrir des del teu costat a voluntat. Un cop els observadors han passat l'entrada, es troben en un magnífic vestíbul amb nombroses cambres al darrere. L'ambient és net, fresc i càlid.</p>",
+    "<p>Pots crear la distribució que vulguis dins del límit de l'efecte del conjur. El lloc està moblat i conté aliments suficients per servir un banquet de nou plats a una dotzena de persones per nivell de llançador. Un personal de servents gairebé transparents (fins a dos per nivell de llançador), amb lliurea i obedients, atén tots els qui entren. Els servents funcionen com els conjurs de <i>servent invisible</i>, excepte que són visibles i poden anar a qualsevol lloc de la mansió.</p>",
+    "<p>Com que al lloc només s'hi pot entrar pel seu portal especial, les condicions de l'exterior no afecten la mansió, ni les de l'interior passen al pla de fora.</p>"
+  ]
+}

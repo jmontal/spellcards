@@ -1,0 +1,32 @@
+{
+  "s": "alteracio-d-aura",
+  "n": "Alteració d'aura",
+  "e": "Aura Alteration",
+  "esc": "il·lusió",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte o una criatura voluntària"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emmascares i manipules l'aura de la criatura o l'objecte objectiu, i confons els qui intentin obtenir-ne informació útil amb el desbloqueig d'habilitat oculta de llegir aura o amb el conjur <i>analitzar aura</i>. Amb un sol llançament d'<i>alteració d'aura</i> pots canviar cadascuna de les quatre auras següents.</p>",
+    "<p><b>Aura d'alineament</b>: Pots canviar l'alineament aparent de l'objectiu per frustrar els conjurs que detecten l'alineament, com <i>detectar mal</i>. Pots alterar l'alineament fins a un pas en cada eix d'alineament, però no pots fer que la criatura sembli tenir un alineament diametralment oposat. Per exemple, no podries fer que un personatge legal malvat semblés caòtic o bo. També pots ajustar la potència de l'aura d'alineament, pujant-la o baixant-la de nivell, en un nombre de passos igual o inferior a 1/2 del teu nivell.</p>",
+    "<p><b>Aura d'emoció</b>: Les teves manipulacions emmascaren les emocions reals de l'objectiu i en mostren, en lloc seu, qualsevol combinació de colors de l'espectre emocional que vulguis. Les criatures que facin proves d'Enganyar, Persuadir, Intimidar o Esbrinar intencions contra l'objectiu no reben cap bonificador a les proves a partir de la informació obtinguda de l'aura de l'objectiu.</p>",
+    "<p><b>Aura de salut</b>: Adulteres l'aura de l'objectiu per emmascarar l'estat del seu cos físic i hi reveles, en lloc seu, un estat de ferit, un estat d'enverinament o malaltia i les condicions que triïs. De la mateixa manera, emmascares els punts de ki disponibles de l'objectiu o recursos semblants, i manipules la seva aura perquè suggereixi qualsevol nombre dins de l'interval que l'objectiu tingui normalment disponible.</p>",
+    "<p><b>Aura màgica</b>: Alteres l'aura màgica d'una criatura o objecte de manera que, per a <i>detectar màgia</i> (i els conjurs amb capacitats semblants, com <i>analitzar aura</i>), es registri com si no fos màgic, com un objecte màgic del tipus que especifiquis o com el subjecte d'un conjur que especifiquis. Un sol llançament d'<i>alteració d'aura</i> n'hi ha prou per emmascarar totes les auras màgiques de l'objectiu. Si algú llança <i>identificar</i> sobre un objecte que porta <i>alteració d'aura</i>, o l'examina d'una manera semblant, l'examinador reconeix que l'aura és falsa i detecta les qualitats reals de l'objecte si supera una tirada de salvació de Voluntat. Si l'aura pròpia de l'objecte és aclaparadora, <i>alteració d'aura</i> no la pot alterar.</p>"
+  ]
+}

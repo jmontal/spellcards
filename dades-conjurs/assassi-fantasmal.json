@@ -1,0 +1,40 @@
+{
+  "s": "assassi-fantasmal",
+  "n": "Assassí fantasmal",
+  "e": "Phantasmal Killer",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat (descreure), després Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 6",
+    "Subdomain": "nightmare 4"
+  },
+  "desc": [
+    "<p>Crees una imatge fantasmal de la criatura més temible que el subjecte pugui imaginar, simplement donant forma als temors de la seva ment subconscient perquè la seva ment conscient els pugui visualitzar: aquesta bèstia horrible. Només el subjecte del conjur pot veure l'<i>assassí fantasmal</i>. Tu només en veus una forma vaga. L'objectiu fa primer una tirada de salvació de Voluntat per reconèixer que la imatge és irreal. Si falla la tirada, el fantasma toca el subjecte, i aquest ha de superar una tirada de salvació de Fortalesa o morir de por. Fins i tot si supera la tirada de Fortalesa, el subjecte pateix 3d6 punts de dany.</p>",
+    "<p>Si el subjecte d'un atac d'<i>assassí fantasmal</i> aconsegueix descreure'l i posseeix telepatia o porta un <i>elm de telepatia,</i> la bèstia es pot girar contra tu. Llavors has de descreure-la o quedaràs subjecte al seu mortal atac de por.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "mur-d-espines",
+  "n": "Mur d'espines",
+  "e": "Wall of Thorns",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "shaman": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de matoll espinós, de fins a un cub de 10 peus/nivell (S)"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 5",
+    "Subdomain": "blood 5"
+  },
+  "desc": [
+    "<p>Un conjur de <i>mur d'espines</i> crea una barrera de matoll molt dur, flexible i enredat que té espines afilades com agulles, tan llargues com un dit humà. Qualsevol criatura forçada a entrar en un <i>mur d'espines</i> o que intenti moure's a través d'ell pateix dany perforant per assalt de moviment igual a 25 menys la CA de la criatura. Els bonificadors de Destresa i d'esquiva a la CA no compten per a aquest càlcul. (Les criatures amb una CA de 25 o més, sense tenir en compte els bonificadors de Destresa i d'esquiva, no reben cap dany pel contacte amb el mur.)</p>",
+    "<p>Pots fer el mur tan prim com 5 peus de gruix, cosa que et permet modelar el mur com un nombre de blocs de 10 per 10 per 5 peus igual al doble del teu nivell de llançador. Això no afecta el dany causat per les espines, però qualsevol criatura que intenti obrir-s'hi pas tarda tant menys a forçar el seu camí a través de la barrera.</p>",
+    "<p>Les criatures poden forçar el seu pas lentament a través del mur superant una prova de Força com a acció d'assalt complet. Per cada 5 punts pels quals la prova supera 20, una criatura es mou 5 peus (fins a una distància màxima igual a la seva velocitat normal a terra). Evidentment, moure's o intentar moure's a través de les espines comporta dany tal com s'ha descrit abans. Una criatura atrapada a les espines pot optar per romandre immòbil per evitar rebre més dany.</p>",
+    "<p>Qualsevol criatura dins de l'àrea del conjur quan es llança pateix dany com si s'hagués mogut dins del mur i hi quedés atrapada. Per escapar, ha d'intentar obrir-se pas a empentes, o bé pot esperar que acabi el conjur. Les criatures amb la capacitat de travessar zones atapeïdes de vegetació sense obstacles poden travessar un <i>mur d'espines</i> a velocitat normal sense rebre dany.</p>",
+    "<p>Un <i>mur d'espines</i> es pot foradar amb un treball lent amb armes de tall. Tallar el mur crea un pas segur d'1 peu de fondària per cada 10 minuts de feina. El foc normal no pot danyar la barrera, però el foc màgic la crema en 10 minuts.</p>"
+  ]
+}

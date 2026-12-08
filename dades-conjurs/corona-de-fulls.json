@@ -1,0 +1,32 @@
+{
+  "s": "corona-de-fulls",
+  "n": "Corona de fulls",
+  "e": "Wreath of Blades",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 5,
+    "summoner": 5,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (quatre dagues de mithril, cadascuna amb un valor d'almenys 502 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu (àrea: emanació de 5 peus de radi centrada en tu)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos la meitat (especial, vegeu més avall)",
+    "resistencia": "no (especial, vegeu més avall)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Les dagues que serveixen de focus d'aquest conjur adquireixen un tall mortal mentre s'animen i giren al teu voltant, i creen una emanació de 5 peus de radi de fulls de mithril giratoris que es mou amb tu. Qualsevol criatura que comenci el seu torn dins de l'àrea dels fulls giratoris pateix 1d4 punts de dany per cada dos nivells de llançador (màxim 10d4 al nivell 20) i el dany ignora la RD/plata. A més, les dagues desvien alguns atacs, d'una manera semblant al conjur <i>arma protectora</i>. Mentre estàs subjecte a aquest conjur, no provoques atacs d'oportunitat per llançar conjurs, ni tan sols de criatures amb el dot Disruptive. Les criatures amb el dot Spellbreaker poden esquivar fàcilment aquesta propietat defensiva, tot i que continuen rebent dany del conjur. El teu llançament (fins i tot si no llances a la defensiva) encara provoca atacs d'oportunitat de les criatures amb aquest dot. Finalment, els fulls que serveixen de focus d'aquest conjur es poden encantar per a un efecte més gran. Quan tots els fulls comparteixen el mateix bonificador de millora i les mateixes qualitats especials d'arma, una criatura que rep dany d'aquest conjur també es tracta com si l'hagués colpejada una d'aquestes armes. Per exemple, si un magus de nivell 12 llança aquest conjur amb quatre dagues de mithril gèlides +1 com a focus, el dany causat pels fulls seria 6d4+1 més 1d6 de dany de fred, sempre que s'hagués ordenat a les dagues que s'embolcallessin de gel. Sigui quina sigui la modificació feta a les armes focus, sempre han de ser dagues de mithril. Cap altre tipus d'arma pot servir de focus per a aquest conjur.</p>"
+  ]
+}

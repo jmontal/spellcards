@@ -1,0 +1,33 @@
+{
+  "s": "fabricar",
+  "n": "Fabricar",
+  "e": "Fabricate",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "vegeu el text",
+    "components": "V, S, M (el material original, que costa el mateix que les matèries primeres necessàries per fabricar l'objecte que es vol crear)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "fins a 10 peus cúbics/nivell; vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 5",
+    "Elemental School": "void 5, wood 5"
+  },
+  "desc": [
+    "<p>Converteixes material d'una classe en un producte del mateix material. El conjur de <i>fabricar</i> no pot crear ni transmutar criatures ni objectes màgics. La qualitat dels objectes fets amb aquest conjur és proporcional a la qualitat del material emprat com a base de la nova fabricació. Si treballes amb un mineral, l'objectiu es redueix a 1 peu cúbic per nivell en lloc de 10 peus cúbics.</p>",
+    "<p>Has de fer una prova d'Artesania adequada per fabricar articles que requereixen un alt grau d'habilitat artesana.</p>",
+    "<p>El llançament requereix 1 assalt per cada 10 peus cúbics de material que ha d'afectar el conjur.</p>"
+  ]
+}

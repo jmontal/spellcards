@@ -1,0 +1,34 @@
+{
+  "s": "immobilitzar-animal",
+  "n": "Immobilitzar animal",
+  "e": "Hold Animal",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un animal"
+    ],
+    "durada": "1 assalt/nivell (D); vegeu el text",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "animal 2"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immobilitzar persona</i>, excepte que afecta un animal en lloc d'un humanoide.</p>"
+  ]
+}

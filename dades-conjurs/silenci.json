@@ -1,0 +1,35 @@
+{
+  "s": "silenci",
+  "n": "Silenci",
+  "e": "Silence",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en una criatura, un objecte o un punt de l'espai"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text o cap (objecte)",
+    "resistencia": "sí; vegeu el text o no (objecte)"
+  },
+  "x": {
+    "Subdomain": "solitude 2"
+  },
+  "desc": [
+    "<p>En llançar aquest conjur, preval un silenci complet a l'àrea afectada. Tot so s'atura: la conversa és impossible, no es poden llançar conjurs amb components verbals i cap soroll no surt de l'àrea, hi entra ni la travessa. El conjur es pot llançar sobre un punt de l'espai, però l'efecte és estacionari tret que es llanci sobre un objecte mòbil. El conjur es pot centrar en una criatura, i aleshores l'efecte irradia de la criatura i es mou quan ella es mou. Una criatura no voluntària pot intentar una tirada de salvació de Voluntat per anul·lar el conjur i pot fer servir la resistència a conjurs, si en té. Els objectes en possessió d'una criatura o els objectes màgics que emeten so reben els beneficis de les tirades de salvació i de la resistència a conjurs, però els objectes no portats per ningú i els punts de l'espai no. Les criatures a l'àrea d'un conjur de <i>silenci</i> són immunes als atacs, conjurs i efectes sònics o basats en l'idioma.</p>"
+  ]
+}

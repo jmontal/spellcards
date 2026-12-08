@@ -1,0 +1,32 @@
+{
+  "s": "sang-adhesiva",
+  "n": "Sang adhesiva",
+  "e": "Adhesive Blood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Reflexos anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva sang s'espesseix i esdevé una substància enganxosa com la cola en contacte amb l'aire. Una arma perforant o tallant que et causi dany en punts de vida queda enganxada, tret que qui la maneja superi una tirada de salvació de Reflexos. Una criatura pot arrencar l'arma enganxada en el seu torn com a acció estàndard amb una prova de Força reeixida contra la CD del conjur. L'alcohol fort o el dissolvent universal dissolen l'adhesiu. La cola es desfà 5 assalts després que moris, o quan s'acaba la durada. Aquesta cola no té cap efecte sota l'aigua ni en entorns sense aire.</p>"
+  ]
+}

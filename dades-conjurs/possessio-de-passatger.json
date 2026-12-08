@@ -1,0 +1,31 @@
+{
+  "s": "possessio-de-passatger",
+  "n": "Possessió de passatger",
+  "e": "Riding Possession",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 4,
+    "spiritualist": 3,
+    "summoner": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D); vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Projectes sigil·losament la teva ànima dins del cos de l'amfitrió com a observador, amb una capacitat limitada d'influir en l'objectiu. Funciona com <i>possessió</i>, excepte que l'amfitrió continua tenint el control total del seu cos i no sap que el poseeixes. No pots comunicar-te directament amb l'amfitrió, però pots llançar sobre ell conjurs que afecten la ment o <i>possessió de passatger</i>, sempre que puguis llançar aquests conjurs com a accions purament mentals. Fins i tot si el conjur que llances afectaria normalment més d'un objectiu o una àrea, només pot afectar l'amfitrió. Si l'amfitrió supera una tirada de salvació contra un conjur que llances d'aquesta manera, s'adona immediatament que està posseït, i si ja n'era conscient, rep una altra tirada de salvació contra <i>possessió de passatger</i>. <i>Protecció contra el mal</i> i efectes semblants no t'expulsen de l'amfitrió, però t'impedeixen llançar més conjurs des de dins seu fins que n'acabi la durada.</p>"
+  ]
+}

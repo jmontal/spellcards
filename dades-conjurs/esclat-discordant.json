@@ -1,0 +1,32 @@
+{
+  "s": "esclat-discordant",
+  "n": "Esclat discordant",
+  "e": "Discordant Blast",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "10 peus o 30 peus",
+    "objectiu": [
+      "Àrea",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una onada de tro i força, ja sigui en una explosió de 10 peus de radi centrada en tu o en una explosió en forma de con de 30 peus.</p>",
+    "<p>Les criatures de l'àrea reben 3d6 punts de dany sònic i són empeses cap enrere com per una empenta. Fes una prova de maniobra de combat i aplica'n els resultats a cada criatura de l'àrea. El teu BMC per a aquesta empenta és igual al teu nivell de llançador més el teu modificador de Carisma. Aquesta empenta no provoca cap atac d'oportunitat. Un <i>esclat discordant</i> no pot penetrar un conjur de <i>silenci</i> (ni cap efecte màgic de silenci semblant).</p>"
+  ]
+}

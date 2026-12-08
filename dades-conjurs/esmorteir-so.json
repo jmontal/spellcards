@@ -1,0 +1,32 @@
+{
+  "s": "esmorteir-so",
+  "n": "Esmorteir so",
+  "e": "Muffle Sound",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "bard": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "1 aliat/nivell"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Suprimeixes els sons que fan els objectius, i això els dona un bonificador de +4 a les proves de Sigil. Els objectius tenen un 20% de probabilitat de fallada de conjur en llançar conjurs amb components verbals o en fer servir aptituds que tinguin components audibles (com algunes actuacions de bard). Aquest conjur no entorpeix la capacitat dels objectius d'escoltar altres sons i no ofereix cap protecció contra els conjurs i efectes que depenen de l'idioma o que són sònics.</p>"
+  ]
+}

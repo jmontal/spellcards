@@ -1,0 +1,31 @@
+{
+  "s": "simbol-de-debilitat",
+  "n": "Símbol de debilitat",
+  "e": "Symbol of Weakness",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 5.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures a 60 peus o menys d'un <i>símbol de debilitat</i> pateixen una debilitat invalidant que causa 3d6 punts de dany a la Força.</p>",
+    "<p>A diferència del <i>símbol de mort</i>, el <i>símbol de debilitat</i> no té límit de punts de vida; un cop activat, un <i>símbol de debilitat</i> simplement continua actiu durant 10 minuts per nivell de llançador. Una criatura només pot ser afectada per aquest símbol una vegada.</p>"
+  ]
+}

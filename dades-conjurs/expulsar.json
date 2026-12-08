@@ -1,0 +1,28 @@
+{
+  "s": "expulsar",
+  "n": "Expulsar",
+  "e": "Cast Out",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un atac de contacte cos a cos copeges una sola criatura i trenques qualsevol màgia que la controli. L'objectiu rep 2d8 punts de dany + 1 punt per nivell de llançador (màxim +15). A més, fas una prova de dissipació contra qualsevol efecte de <i>pot màgic</i> (incloent-hi l'aptitud de malevolència d'un fantasma) o conjur d'encantament (compulsió) sobre la criatura objectiu, començant pels conjurs de nivell més alt i continuant pels de nivell més baix. Tracta això com un conjur de <i>dissipar màgia</i> dirigit, excepte que <i>expulsar</i> pot dissipar un d'aquests conjurs per cada quatre nivells de llançador que tinguis. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i limita la dissipació a un sol conjur o efecte.</p>"
+  ]
+}

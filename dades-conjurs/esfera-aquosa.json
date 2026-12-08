@@ -1,0 +1,40 @@
+{
+  "s": "esfera-aquosa",
+  "n": "Esfera aquosa",
+  "e": "Aqueous Orb",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota d'aigua i una perla de vidre)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "esfera de 10 peus de diàmetre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "aquatic 3",
+    "Elemental School": "water 3"
+  },
+  "desc": [
+    "<p>Crees una esfera rodolant d'aigua remolinant que pot engolir els qui colpeja. L'<i>esfera aquosa</i> es pot moure fins a 30 peus per assalt i rodar per sobre de barreres de menys de 10 peus d'alçada. Apaga automàticament qualsevol foc no màgic i funciona com <i>dissipar màgia</i> contra els focs màgics sempre que siguin de mida Gran o més petita.</p>",
+    "<p>Qualsevol criatura que es trobi en el camí de l'<i>esfera aquosa</i> rep 2d6 punts de dany no letal. Una tirada de salvació de Reflexos reeixida anul·la aquest dany, però una criatura de mida Gran o més petita que falli la salvació ha de fer-ne una segona o quedarà engolida per l'<i>esfera aquosa</i> i serà arrossegada amb ella. Les criatures engolides queden immerses en aigua i han de contenir la respiració tret que puguin respirar aigua. Obtenen cobertura contra els atacs des de fora de l'<i>esfera aquosa</i>, però es consideren enredades pels seus corrents remolinants, i reben 2d6 punts de dany no letal al començament del seu torn cada assalt que continuïn atrapades. Les criatures dins de l'esfera poden intentar una nova tirada de salvació de Reflexos cada assalt per escapar-ne cap a una casella a l'atzar adjacent a l'<i>esfera aquosa</i>. L'esfera pot contenir una criatura Gran, 4 de Mitjanes o 16 de Petites o més petites.</p>",
+    "<p>L'esfera es mou mentre la dirigeixis activament (una acció de moviment per a tu); en cas contrari, simplement es queda quieta i remolina al mateix lloc. Una <i>esfera aquosa</i> s'atura si surt de l'abast del conjur.</p>"
+  ]
+}

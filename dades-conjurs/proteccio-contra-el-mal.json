@@ -1,0 +1,41 @@
+{
+  "s": "proteccio-contra-el-mal",
+  "n": "Protecció contra el mal",
+  "e": "Protection from Evil",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "good 1",
+    "Subdomain": "purity 1"
+  },
+  "desc": [
+    "<p>Aquest conjur protegeix una criatura dels atacs de criatures malvades, del control mental i de les criatures invocades. Crea una barrera màgica al voltant del subjecte a una distància d'1 peu. La barrera es mou amb el subjecte i té tres efectes principals.</p>",
+    "<p><b>Primer</b>, el subjecte obté un bonificador de desviació +2 a la CA i un bonificador de resistència +2 a les tirades de salvació. Tots dos bonificadors s'apliquen contra els atacs fets o els efectes creats per criatures malvades.</p>",
+    "<p><b>Segon</b>, el subjecte rep immediatament una altra tirada de salvació (si se n'havia permès una en origen) contra qualsevol conjur o efecte que posseeixi o exerceixi control mental sobre la criatura (inclosos els efectes d'encantament [encís] i els d'encantament [compulsió], com <i>encisar persona</i>, <i>ordre</i> i <i>dominar persona</i>). Aquesta tirada de salvació es fa amb un bonificador de moral +2, utilitzant la mateixa CD que l'efecte original. Si la supera, aquests efectes queden suprimits mentre duri aquest conjur. Els efectes es reprenen quan s'acaba la durada d'aquest conjur. Mentre és sota els efectes d'aquest conjur, l'objectiu és immune a qualsevol nou intent de posseir-lo o d'exercir-hi control mental. Aquest conjur no expulsa una força vital controladora (com un fantasma o un llançador que faci servir <i>pot màgic</i>), però els impedeix controlar l'objectiu. Aquest segon efecte només funciona contra conjurs i efectes creats per criatures o objectes malvats, a criteri del màster.</p>",
+    "<p><b>Tercer</b>, el conjur impedeix el contacte corporal de criatures invocades malvades. Això fa que els atacs amb armes naturals d'aquestes criatures fallin i que les criatures es retirin si aquests atacs requereixen tocar la criatura protegida. Les criatures invocades que no són malvades són immunes a aquest efecte. La protecció contra el contacte de criatures invocades s'acaba si la criatura protegida ataca la criatura bloquejada o intenta forçar-hi la barrera. La resistència a conjurs pot permetre que una criatura superi aquesta protecció i toqui la criatura protegida.</p>"
+  ]
+}

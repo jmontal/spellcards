@@ -1,0 +1,34 @@
+{
+  "s": "favor-divi",
+  "n": "Favor diví",
+  "e": "Divine Favor",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "nobility 1",
+    "Subdomain": "archon (good, law) 1"
+  },
+  "desc": [
+    "<p>Invocant la força i la saviesa d'una deïtat, obtens un bonificador de sort de +1 a les tirades d'atac i de dany d'arma per cada tres nivells de llançador que tinguis (almenys +1, màxim +3). El bonificador no s'aplica al dany de conjurs.</p>"
+  ]
+}

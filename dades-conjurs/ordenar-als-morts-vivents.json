@@ -1,0 +1,33 @@
+{
+  "s": "ordenar-als-morts-vivents",
+  "n": "Ordenar als morts vivents",
+  "e": "Command Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de carn crua i una estella d'os)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura morta viva"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "inevitable 3"
+  },
+  "desc": [
+    "<p>Aquest conjur et dona cert grau de control sobre una criatura morta viva. Si el subjecte és intel·ligent, percep les teves paraules i accions favorablement (tracta la seva actitud com a amistosa). No t'atacarà mentre duri el conjur. Pots donar ordres al subjecte, però has de guanyar una prova oposada de Carisma per convèncer-lo de fer qualsevol cosa que normalment no faria. No es permeten reintents. Un mort viu intel·ligent controlat mai no obeeix ordres suïcides o clarament perjudicials, però es pot deixar convèncer que val la pena fer una cosa molt perillosa.</p>",
+    "<p>Un mort viu no intel·ligent no obté cap tirada de salvació contra aquest conjur. Quan controles un ésser sense ment, només pots comunicar-li ordres bàsiques, com «vine aquí», «ves allà», «lluita», «queda't quiet», etc. Els morts vivents no intel·ligents no es resistiran a ordres suïcides o clarament perjudicials.</p>",
+    "<p>Qualsevol acte teu o dels teus aparents aliats que amenaci el mort viu controlat (sigui quina sigui la seva Intel·ligència) trenca el conjur.</p>",
+    "<p>Les teves ordres no són telepàtiques. La criatura morta viva ha de poder sentir-te.</p>"
+  ]
+}

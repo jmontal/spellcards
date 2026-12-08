@@ -1,0 +1,34 @@
+{
+  "s": "dominar-monstre",
+  "n": "Dominar monstre",
+  "e": "Dominate Monster",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9,
+    "summoner": 6,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>dominar persona</i>, excepte que el conjur no està restringit pel tipus de criatura.</p>"
+  ]
+}

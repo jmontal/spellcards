@@ -1,21 +1,39 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fonsAbismeContra" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#23163b" />
-      <stop offset="55%" stop-color="#120b21" />
-      <stop offset="100%" stop-color="#080510" />
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17162b" />
+      <stop offset="100%" stop-color="#070712" />
     </linearGradient>
-    <linearGradient id="violetaAbismeContra" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e9d5ff" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#581c87" />
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="gradAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#312e81" />
     </linearGradient>
   </defs>
 
-  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#fonsAbismeContra)" stroke="#05030a" stroke-width="3" />
-  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.6" />
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
 
-  <polygon points="120,122 162,170 120,218 78,170" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.6" />
-  <circle cx="120" cy="170" r="14" fill="none" stroke="url(#violetaAbismeContra)" stroke-width="1.3" />
-  <circle cx="120" cy="170" r="4" fill="#e9d5ff" />
+  
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="4.2" />
+
+  
+  <path d="M 56 112 L 56 68 Q 56 56 68 56 L 112 56" fill="none" stroke="url(#gradLinia)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M 518 56 L 562 56 Q 574 56 574 68 L 574 112" fill="none" stroke="url(#gradLinia)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M 56 768 L 56 812 Q 56 824 68 824 L 112 824" fill="none" stroke="url(#gradLinia)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M 518 824 L 562 824 Q 574 824 574 812 L 574 768" fill="none" stroke="url(#gradLinia)" stroke-width="2.6" stroke-linecap="round" />
+
+  
+  <g transform="translate(315, 440)">
+    <circle cx="0" cy="0" r="88" fill="none" stroke="url(#gradLinia)" stroke-width="2.8" opacity="0.55" />
+    <circle cx="0" cy="0" r="56" fill="none" stroke="url(#gradLinia)" stroke-width="3.2" />
+    <circle cx="0" cy="0" r="24" fill="#070712" stroke="url(#gradAccent)" stroke-width="2.8" />
+    <circle cx="0" cy="0" r="5" fill="url(#gradAccent)" />
+  </g>
 </svg>

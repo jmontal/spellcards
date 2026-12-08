@@ -1,0 +1,35 @@
+{
+  "s": "cos-d-espines",
+  "n": "Cos d'espines",
+  "e": "Thorn Body",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "druid": 4,
+    "shaman": 4,
+    "hunter": 4,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "wood 4"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que et creixin espines de la pell exposada, que fereixen les criatures que et colpegen. Qualsevol criatura que et colpegi amb una arma cos a cos, un cop sense armes o una arma natural rep 1d6 punts de dany perforant +1 punt per nivell de llançador (màxim +15). Les criatures que fan servir armes cos a cos amb abast no queden afectades per aquest conjur. Les criatures que et fan una presa amb èxit reben 2d6 punts de dany perforant +1 punt per nivell de llançador (màxim +15). A més, els teus atacs naturals i cops sense armes causen 1d6 punts addicionals de dany perforant.</p>",
+    "<p>Les espines creades per aquest conjur persisteixen en qualsevol forma física nova que adoptis, com ara amb la Forma salvatge o qualsevol efecte de polimorfisme.</p>"
+  ]
+}

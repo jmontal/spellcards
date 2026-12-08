@@ -1,0 +1,31 @@
+{
+  "s": "esclat-d-ortigues",
+  "n": "Esclat d'ortigues",
+  "e": "Burst of Nettles",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 10 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Alliberes una explosió d'ortigues amb punxes plenes d'àcid. Les criatures atrapades en l'explosió pateixen 3d6 punts de dany més 1d6 punts de dany d'àcid l'assalt següent. Les que superen la salvació pateixen la meitat del dany de l'explosió inicial i cap dany l'assalt següent.</p>"
+  ]
+}

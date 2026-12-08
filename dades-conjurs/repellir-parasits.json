@@ -1,0 +1,38 @@
+{
+  "s": "repellir-parasits",
+  "n": "Repel·lir paràsits",
+  "e": "Repel Vermin",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "dolor"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "cleric/oracle": 4,
+    "druid": 4,
+    "ranger": 3,
+    "shaman": 4,
+    "hunter": 3,
+    "skald": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi centrada en tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap o Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una barrera invisible reté els paràsits. Un paràsit amb menys d'un terç del teu nivell en DC no pot travessar la barrera.</p>",
+    "<p>Un paràsit amb un terç del teu nivell en DC o més pot travessar la barrera si supera una tirada de salvació de Voluntat. Tot i així, travessar la barrera causa al paràsit 2d6 punts de dany, i pressionar contra la barrera provoca dolor, cosa que dissuadeix la majoria de paràsits.</p>"
+  ]
+}

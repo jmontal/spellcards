@@ -1,0 +1,33 @@
+{
+  "s": "onades-d-esgotament",
+  "n": "Onades d'esgotament",
+  "e": "Waves of Exhaustion",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "repose 8",
+    "Subdomain": "toil 7",
+    "Bloodline": "daemon 7"
+  },
+  "desc": [
+    "<p>Onades d'energia negativa fan que totes les criatures vives de l'àrea del conjur quedin exhaustes. Aquest conjur no té cap efecte sobre una criatura que ja està exhausta.</p>"
+  ]
+}

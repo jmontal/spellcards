@@ -1,0 +1,33 @@
+{
+  "s": "apanyar",
+  "n": "Apanyar",
+  "e": "Jury-Rig",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una engruna de resina d'arbre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte trencat de fins a 2 lliures/nivell"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, una força espectral lliga una arma trencada, i alleuja la condició de trencat durant una breu estona. Mentre està sota els efectes d'aquest conjur, un objecte amb la condició de trencat no pateix cap efecte advers d'aquesta condició, i és tractat com si no estigués trencat. L'objecte no recupera cap punt de vida, i el dany encara pot destruir l'objecte.</p>"
+  ]
+}

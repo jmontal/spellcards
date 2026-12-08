@@ -1,0 +1,37 @@
+{
+  "s": "proteccio-contra-la-llei",
+  "n": "Protecció contra la llei",
+  "e": "Protection from Law",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "caòtic"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "chaos 1",
+    "Subdomain": "purity 1"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>protecció contra la llei</i>, excepte que reparteixes la durada en intervals d'1 minut entre les criatures tocades.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "nota-gelada",
+  "n": "Nota gelada",
+  "e": "Frozen Note",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi, centrada en tu; objectius: qualsevol nombre de criatures dins de l'àrea"
+    ],
+    "durada": "concentració (fins a 1 assalt/nivell); vegeu el text",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Produeixes i sostens una única nota musical perfecta que manté les criatures properes, amics i enemics per igual, completament embadalides fins que deixes de cantar. Les criatures afectades queden paralitzades i alienes al seu entorn mentre mantinguis la nota.</p>",
+    "<p>Mantenir aquesta nota requereix la teva atenció absoluta; si pateixes dany o fas qualsevol altra acció, fins i tot moure't de la casella on ets, el conjur s'acaba a l'instant. Les criatures que superin la tirada de salvació inicial n'han de fer una de nova cada assalt que passin dins de l'àrea del conjur, fins que en fallin una i quedin captivades. Les criatures amb 4 o més Daus de Cop per sobre del teu nivell de llançador no queden afectades per aquest conjur. En canvi, les que tenen 4 o més Daus de Cop per sota del teu nivell de llançador no tenen dret a tirada de salvació per resistir-lo. La nota és tan clara i perfecta que els intents de no sentir-la que no siguin extraordinaris només atorguen als objectius un bonificador a les tirades de salvació. Els objectius reben un bonificador de circumstància de +2 a la tirada de salvació per cada barrera entre la teva veu i les seves orelles. Això inclou coses com una criatura que es tapa les orelles amb cera, que tanca totes les finestres i portes d'un edifici proper, o fins i tot que s'arrossega dins d'un barril i en baixa la tapa.</p>",
+    "<p>Si un objectiu que havia superat abans la seva tirada de salvació perd el benefici d'una o més de les seves barreres, ha de fer immediatament una nova tirada de salvació. De la mateixa manera, qualsevol objectiu que hagi fallat abans la seva tirada de salvació en fa una de nova cada cop que guanya la protecció d'una barrera.</p>"
+  ]
+}

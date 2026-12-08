@@ -1,0 +1,33 @@
+{
+  "s": "possessio",
+  "n": "Possessió",
+  "e": "Possession",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5,
+    "spiritualist": 4,
+    "summoner": 5,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Intentes posseir una criatura projectant la teva ànima dins del seu cos. La criatura objectiu ha de ser dins de l'abast del conjur i has de saber on és, tot i que no necessites línia de visió ni línia d'efecte fins a ella. Quan transfereixes la teva ànima en llançar el conjur, el teu cos sembla mort. Si no aconsegueixes apoderar-te d'un hoste, el conjur s'acaba.</p>",
+    "<p>Si tens èxit, la teva força vital ocupa el cos de l'hoste. L'ànima de l'hoste queda empresonada amb tu, però encara pot fer servir els seus propis sentits (tot i que no pot exercir cap influència ni fer servir ni tan sols habilitats purament mentals). Pots comunicar-te telepàticament amb l'hoste com si compartíssiu un idioma comú, però només amb el teu consentiment. Conserves la teva Intel·ligència, Saviesa, Carisma, nivell, classe, bonificador d'atac base, bonificadors base de salvació, alineament i habilitats mentals. El cos conserva la seva Força, Destresa, Constitució, punts de vida, habilitats naturals i habilitats automàtiques. Un cos amb membres addicionals no et permet fer més atacs (ni atacs amb dues armes més avantatjosos) del normal. No pots activar les habilitats extraordinàries ni sobrenaturals del cos, ni llançar cap dels seus conjurs o aptituds sortílegues.</p>",
+    "<p>Com a acció estàndard, pots tornar lliurement al teu propi cos sigui quina sigui la distància, sempre que continuï al mateix pla. Si el cos de l'hoste mor, tornes al teu propi cos i la força vital de l'hoste se'n va (és mort). Si el teu cos mor, quan el conjur expira o el cos de l'hoste mor, mors tu. És possible llançar aquest conjur sobre un objectiu nou des de dins del cos d'una altra criatura; això reinicia la durada. Continues tornant al teu cos original (no a cap cos intermedi) quan fas una acció estàndard per fer-ho o quan expira la durada del conjur. Tornar al teu cos posa fi al conjur. Les criatures l'ànima de les quals és el seu cos, com els morts vivents incorporis i els foraners no nadius, fan servir els efectes de <i>possessió major</i>.</p>"
+  ]
+}

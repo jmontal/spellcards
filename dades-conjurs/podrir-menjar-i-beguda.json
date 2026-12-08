@@ -1,0 +1,31 @@
+{
+  "s": "podrir-menjar-i-beguda",
+  "n": "Podrir menjar i beguda",
+  "e": "Putrefy Food and Drink",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "apg",
+  "v": {
+    "witch": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "10 peus",
+    "objectiu": [
+      "Objectiu",
+      "1 peu cúbic/nivell de menjar i aigua o una poció; vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que el menjar que d'altra manera seria comestible es podreixi i faci malbé a l'instant, i que l'aigua i altres líquids es tornin salobres i no es puguin beure. L'aigua beneita i altres menjars i begudes similars amb un significat especial es fan malbé amb <i>podrir menjar i beguda</i>, però el conjur no té cap efecte sobre criatures de cap tipus, ni sobre l'aigua profana. L'aigua pesa unes 8 lliures per galó. Un peu cúbic d'aigua conté aproximadament 8 galons i pesa unes 60 lliures.</p>",
+    "<p>Encara que les pocions i els elixirs no queden afectats per l'ús normal del conjur, pots optar per tenir com a objectiu un únic objecte d'aquest tipus, que queda destruït si falla una tirada de salvació.</p>"
+  ]
+}

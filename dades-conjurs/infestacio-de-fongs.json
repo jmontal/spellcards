@@ -1,0 +1,31 @@
+{
+  "s": "infestacio-de-fongs",
+  "n": "Infestació de fongs",
+  "e": "Fungal Infestation",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1d3 dies",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Cobreixes l'objectiu amb un fong necròtic que fa la seva carn tova i fràgil. De la pell li broten bolets, tinya i altres creixements fúngics repugnants. L'objectiu pateix 1d3 punts de dany de Carisma. Qualsevol atac físic contra l'objectiu hi afegeix automàticament 1d6 punts de dany per sagnat.</p>"
+  ]
+}

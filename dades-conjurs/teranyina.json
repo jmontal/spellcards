@@ -1,0 +1,36 @@
+{
+  "s": "teranyina",
+  "n": "Teranyina",
+  "e": "Web",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (teranyina d'aranya)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "teranyines en una expansió de 20 peus de radi"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Reflexos anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 2"
+  },
+  "desc": [
+    "<p><i>Teranyina</i> crea una massa de moltes capes de fils forts i enganxosos. Aquests fils atrapen els qui hi queden enganxats. Els fils són semblants a les teranyines d'aranya, però molt més grans i resistents. Aquestes masses han d'estar ancorades en dos o més punts sòlids i diametralment oposats, o si no la teranyina s'ensorra sobre si mateixa i desapareix. Les criatures atrapades dins d'una teranyina queden agafades per les fibres enganxoses. Atacar una criatura en una teranyina no fa que quedis agafat.</p>",
+    "<p>Qualsevol que sigui a l'àrea de l'efecte quan es llança el conjur ha de fer una tirada de salvació de Reflexos. Si aquesta salvació té èxit, la criatura és dins de la teranyina però no queda afectada d'una altra manera. Si la salvació falla, la criatura obté la condició d'agafat, però pot alliberar-se superant una prova de maniobra de combat o una prova d'Escapisme com a acció estàndard contra la CD d'aquest conjur. Tota l'àrea de la teranyina es considera terreny difícil. Qualsevol que es mogui entre les teranyines ha de fer una prova de maniobra de combat o una prova d'Escapisme com a part de la seva acció de moviment, amb una CD igual a la CD del conjur. Les criatures que fallin perden el seu moviment i queden agafades al primer quadrat de teranyina on entrin.</p>",
+    "<p>Si tens almenys 5 peus de teranyina entre tu i un oponent, aquesta proporciona cobertura. Si en tens almenys 20 peus entre vosaltres, proporciona cobertura total.</p>",
+    "<p>Els fils d'un conjur de <i>teranyina</i> són inflamables. Una <i>arma flamejant</i> els pot tallar tan fàcilment com una mà aparta les teranyines. Qualsevol foc pot encendre les teranyines i cremar un quadrat de 5 peus en 1 assalt. Totes les criatures dins de teranyines en flames pateixen 2d4 punts de dany de foc per les flames.</p>",
+    "<p><i>Teranyina</i> es pot fer permanent amb un conjur de <i>permanència</i>. Una teranyina permanent que es danya (però no es destrueix) torna a créixer en 10 minuts.</p>"
+  ]
+}

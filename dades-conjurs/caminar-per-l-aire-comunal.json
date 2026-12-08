@@ -1,0 +1,35 @@
+{
+  "s": "caminar-per-l-aire-comunal",
+  "n": "Caminar per l'aire comunal",
+  "e": "Air Walk, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 5,
+    "druid": 5,
+    "cleric/oracle": 5,
+    "hunter": 5,
+    "investigator": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>caminar per l'aire</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "marca-de-foc-major",
+  "n": "Marca de foc major",
+  "e": "Brand, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "permanent",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>marca de foc</i>, excepte que causa 1d6 punts de dany en aplicar-se i no es pot eliminar, ni tan sols temporalment. A més, una <i>marca de foc major</i> resplendeix amb tanta claredat com una torxa quan s'acosta a 30 peus o menys d'un símbol visible de la teva fe. Mentre el símbol resplendeix, el receptor queda indisposat. Com els efectes d'<i>atorgar maledicció</i>, una <i>marca de foc major</i> no es pot dissipar, però es pot eliminar per qualsevol mitjà que elimini una <i>marca de justícia</i>.</p>"
+  ]
+}

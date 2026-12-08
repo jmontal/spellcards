@@ -1,0 +1,35 @@
+{
+  "s": "aturar-el-temps",
+  "n": "Aturar el temps",
+  "e": "Time Stop",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1d4+1 assalts (temps aparent); vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "trickery 9",
+    "Bloodline": "astral 9",
+    "Elemental School": "void 9",
+    "Mystery": "lore 9"
+  },
+  "desc": [
+    "<p>Aquest conjur sembla fer que el temps deixi de fluir per a tothom menys per a tu. En realitat, t'acceleres tant que totes les altres criatures semblen congelades, tot i que en realitat es continuen movent a les seves velocitats normals. Ets lliure d'actuar durant 1d4+1 assalts de temps aparent. El foc, el fred, el gas i similars, normals i màgics, et poden fer mal igualment. Mentre l'<i>aturar el temps</i> és en vigor, les altres criatures són invulnerables als teus atacs i conjurs; no pots tenir aquestes criatures com a objectiu de cap atac ni conjur. Un conjur que afecta una àrea i té una durada més llarga que la durada restant de l'<i>aturar el temps</i> té els seus efectes normals sobre altres criatures un cop s'acaba l'<i>aturar el temps</i>. La majoria dels llançadors de conjurs fan servir el temps addicional per millorar les seves defenses, invocar aliats o fugir del combat.</p>",
+    "<p>No pots moure ni fer mal als objectes sostinguts, portats o vestits per una criatura atrapada en el temps normal, però pots afectar qualsevol objecte que no sigui en possessió d'una altra criatura.</p>",
+    "<p>Ets indetectable mentre dura l'<i>aturar el temps</i>. No pots entrar en una àrea protegida per un <i>camp antimàgic</i> mentre estàs sota l'efecte d'<i>aturar el temps</i>.</p>"
+  ]
+}

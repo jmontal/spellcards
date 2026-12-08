@@ -1,0 +1,35 @@
+{
+  "s": "paraula-de-poder-atordir",
+  "n": "Paraula de poder: atordir",
+  "e": "Power Word Stun",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura amb 150 punts de vida o menys"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "war 8",
+    "Bloodline": "arcane 8"
+  },
+  "desc": [
+    "<p>Pronuncies una sola paraula de poder que fa que una criatura de la teva elecció quedi atordida a l'instant, tant si la criatura pot sentir la paraula com si no. La durada del conjur depèn dels punts de vida actuals de l'objectiu. Qualsevol criatura que tingui actualment 151 o més punts de vida no és afectada per <i>paraula de poder: atordir</i>.</p>",
+    "<table><thead><tr><th>Punts de vida</th><th>Durada</th></tr></thead><tbody><tr><td>50 o menys</td><td>4d4 assalts</td></tr><tr><td>51-100</td><td>2d4 assalts</td></tr><tr><td>101-150</td><td>1d4 assalts</td></tr></tbody></table>"
+  ]
+}

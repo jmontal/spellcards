@@ -1,0 +1,33 @@
+{
+  "s": "udol-del-cacador",
+  "n": "Udol del caçador",
+  "e": "Hunter’s Howl",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "20 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb un sol udol primitiu, infons por als teus oponents. Fins al final de la durada del conjur, tractes els afectats com si fossin el teu enemic predilecte, obtenint un bonificador de +2 a les tirades d'atac i de dany amb armes contra ells, i un bonificador de +2 a les proves d'Enganyar, Saber, Percepció, Esbrinar intencions i Supervivència contra ells. Si una criatura afectada ja és un dels teus enemics predilectes, queda esporuguida. Aquest és un efecte de por que afecta la ment.</p>"
+  ]
+}

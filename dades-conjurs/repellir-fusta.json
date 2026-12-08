@@ -1,0 +1,33 @@
+{
+  "s": "repellir-fusta",
+  "n": "Repel·lir fusta",
+  "e": "Repel Wood",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de línia de 60 peus des de tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 6"
+  },
+  "desc": [
+    "<p>Ones d'energia s'escampen des de tu en la direcció que determines i fan que tots els objectes de fusta que hi ha al camí del conjur siguin empesos lluny de tu fins al límit de l'abast. Els objectes de fusta de més de 3 polzades de diàmetre que estan ben fixats no resulten afectats, però els objectes solts sí. Els objectes de 3 polzades de diàmetre o menys que estan fixats al seu lloc s'estellen i es trenquen, i els trossos es mouen amb l'ona d'energia. Els objectes afectats pel conjur són repel·lits a raó de 40 peus per assalt.</p>",
+    "<p>Objectes com ara escuts de fusta, llances, astes i mànecs d'armes de fusta, i fletxes i virots són empesos enrere i arrosseguen els qui els porten. Una criatura arrossegada per un objecte que porta pot deixar-lo anar. Una criatura arrossegada per un escut el pot deslligar com a acció de moviment i deixar-lo caure com a acció gratuïta. Si una llança està plantada (preparada) de manera que impedeix aquest moviment forçat, s'estella. Fins i tot els objectes màgics amb parts de fusta són repel·lits, tot i que un <i>camp antimàgic</i> en bloqueja els efectes.</p>",
+    "<p>Les ones d'energia continuen escombrant el camí fixat mentre duri el conjur. Un cop has llançat el conjur, el camí queda fixat, i després pots fer altres coses o anar a un altre lloc sense afectar el poder del conjur.</p>"
+  ]
+}

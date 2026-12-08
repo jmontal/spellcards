@@ -1,0 +1,39 @@
+{
+  "s": "creixement-de-plantes",
+  "n": "Creixement de plantes",
+  "e": "Plant Growth",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu o àrea",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 3",
+    "Elemental School": "wood 4"
+  },
+  "desc": [
+    "<p>El <i>creixement de plantes</i> té efectes diferents segons la versió escollida.</p>",
+    "<p><b>Sobrecreixement</b>: Aquest efecte fa que la vegetació normal (herbes, esbarzers, arbustos, plantes enfiladisses, cards, arbres, lianes, etc.) dins de l'abast llarg (400 peus + 40 peus per nivell de llançador) es torni espessa i atapeïda. Les plantes s'entrellacen per formar un matollar o una selva que les criatures han de tallar o obrir-s'hi pas a la força. La velocitat baixa a 5 peus, o a 10 peus per a criatures de mida Gran o més grans. L'àrea ha de tenir malesa i arbres perquè el conjur faci efecte. Si es llança aquest conjur sobre una àrea que ja és afectada per qualsevol conjur o efecte que potenciï les plantes, com <i>enredar</i> o <i>mur d'espines</i>, qualsevol CD implicada en aquests conjurs augmenta en 4. Aquest bonificador s'atorga durant 1 dia després del llançament de <i>creixement de plantes</i>.</p>",
+    "<p>A voluntat teva, l'àrea pot ser un cercle de 100 peus de radi, un semicercle de 150 peus de radi o un quart de cercle de 200 peus de radi.</p>",
+    "<p>Pots designar llocs dins de l'àrea que no siguin afectats.</p>",
+    "<p><b>Enriquiment</b>: Aquest efecte s'adreça a les plantes dins d'un abast de mitja milla, i n'eleva la productivitat potencial durant l'any següent a un terç per sobre del normal.</p>",
+    "<p>El <i>creixement de plantes</i> contraresta <i>reduir plantes</i>.</p>",
+    "<p>Aquest conjur no té cap efecte sobre criatures planta.</p>"
+  ]
+}

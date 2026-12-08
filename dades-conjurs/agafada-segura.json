@@ -1,0 +1,33 @@
+{
+  "s": "agafada-segura",
+  "n": "Agafada segura",
+  "e": "Certain Grip",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una boleta de quitrà minúscula)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'agafada i la posició dels peus del subjecte es tornen segures, i això li atorga un bonificador de competència de +4 a les proves d'Escalar, a les proves d'Acrobàcies per mantenir l'equilibri i a la DMC contra els intents d'empenta, arrossegament, reposicionament i ensopegada. Mentre està afectat per aquest conjur, l'objectiu també és immune a la maniobra de combat de desarmar.</p>"
+  ]
+}

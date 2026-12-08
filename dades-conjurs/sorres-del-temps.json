@@ -1,0 +1,37 @@
+{
+  "s": "sorres-del-temps",
+  "n": "Sorres del temps",
+  "e": "Sands of Time",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "shaman": 4,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "10 min./nivell o instantània (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "astral 3",
+    "Mystery": "reaper 3"
+  },
+  "desc": [
+    "<p>Envelleixes temporalment l'objectiu, i l'avances immediatament a la categoria d'edat següent. L'objectiu pateix immediatament els penalitzadors d'edat a la Força, la Destresa i la Constitució de la seva nova categoria d'edat, però no obté els bonificadors d'aquesta categoria. Una criatura de la qual es desconeix l'edat es tracta com si el conjur l'avancés fins a la mitjana edat. Les criatures sense edat o immortals són immunes a aquest conjur.</p>",
+    "<p>Si el llances sobre un objecte, un constructe o un mort viu, pateix 3d6 punts de dany + 1 punt per nivell de llançador (màxim +15) a mesura que el temps l'erosiona i el corroeix. Aquesta versió del conjur té una durada instantània.</p>"
+  ]
+}

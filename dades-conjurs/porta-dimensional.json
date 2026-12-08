@@ -1,0 +1,40 @@
+{
+  "s": "porta-dimensional",
+  "n": "Porta dimensional",
+  "e": "Dimension Door",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "tu i els objectes tocats o altres criatures voluntàries tocades"
+    ],
+    "durada": "instantània",
+    "tirada": "cap i Voluntat anul·la (objecte)",
+    "resistencia": "no i sí (objecte)"
+  },
+  "x": {
+    "Domain": "travel 4",
+    "Bloodline": "arcane 4",
+    "Mystery": "solar 4"
+  },
+  "desc": [
+    "<p>Et transfereixes a l'instant de la teva ubicació actual a qualsevol altre lloc dins de l'abast. Sempre arribes exactament al lloc desitjat, ja sigui visualitzant l'àrea o indicant-ne la direcció. Després de fer servir aquest conjur, no pots fer cap altra acció fins al teu proper torn. Pots portar objectes sempre que el seu pes no superi la teva càrrega màxima. També pots portar una criatura voluntària addicional Mitjana o més petita (que porti equipament o objectes fins a la seva càrrega màxima) o l'equivalent per cada tres nivells de llançador. Una criatura Gran compta com dues criatures Mitjanes, una criatura Enorme compta com dues criatures Grans, i així successivament. Totes les criatures que s'han de transportar han d'estar en contacte entre elles, i almenys una d'aquestes criatures ha d'estar en contacte amb tu.</p>",
+    "<p>Si arribes a un lloc que ja és ocupat per un cos sòlid, tu i cada criatura que viatja amb tu rebeu 1d6 punts de dany i sou desplaçats a un espai lliure a l'atzar sobre una superfície adequada dins de 100 peus de la ubicació prevista.</p>",
+    "<p>Si no hi ha cap espai lliure dins de 100 peus, tu i cada criatura que viatja amb tu rebeu 2d6 punts de dany addicionals i sou desplaçats a un espai lliure dins de 1.000 peus. Si no hi ha cap espai lliure dins de 1.000 peus, tu i cada criatura que viatja amb tu rebeu 4d6 punts de dany addicionals i el conjur simplement falla.</p>"
+  ]
+}

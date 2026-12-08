@@ -1,0 +1,35 @@
+{
+  "s": "presa-electritzant",
+  "n": "Presa electritzant",
+  "e": "Shocking Grasp",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "djinni 1",
+    "Elemental School": "air 1, metal 1"
+  },
+  "desc": [
+    "<p>El teu atac de contacte cos a cos que encerti causa 1d6 punts de dany d'electricitat per nivell de llançador (màxim 5d6). En descarregar la sacsejada, obtens un bonificador de +3 a les tirades d'atac si l'oponent porta armadura de metall (o duu una arma de metall o és de metall).</p>"
+  ]
+}

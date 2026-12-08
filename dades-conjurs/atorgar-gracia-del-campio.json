@@ -1,0 +1,32 @@
+{
+  "s": "atorgar-gracia-del-campio",
+  "n": "Atorgar gràcia del campió",
+  "e": "Bestow Grace of the Champion",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "bo",
+    "law"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 7,
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura legal i bona tocada"
+    ],
+    "durada": "1 assalt/nivell (vegeu el text)",
+    "tirada": "sí (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canalitzes el poder del bé i la llei cap a l'objectiu i li concedeixes temporalment poders semblants als d'un paladí. L'objectiu obté la capacitat de fer servir <i>detectar mal</i> a voluntat com a aptitud sortílega, immunitat a les malalties (que suprimeix qualsevol malaltia que l'afecti en aquell moment) i immunitat a la por (que posa fi a qualsevol efecte de por que l'afecti en aquell moment); pot fer servir una vegada la imposició de mans (només sobre ell mateix) com un paladí amb 1/2 del teu nivell de llançador, i pot fer una vegada un càstig del mal com un paladí amb 1/2 del teu nivell de llançador. Afegeix el seu bonificador de Carisma a totes les seves tirades de salvació. Pot fer servir objectes màgics de finalització de conjur, d'activació de conjur o altres que requereixin la capacitat de llançar conjurs com un paladí. Les habilitats que no s'hagin fet servir quan el conjur expiri es perden. Aquest conjur no té cap efecte si es llança sobre un paladí.</p>"
+  ]
+}

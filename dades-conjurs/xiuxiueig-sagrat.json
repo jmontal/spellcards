@@ -1,0 +1,30 @@
+{
+  "s": "xiuxiueig-sagrat",
+  "n": "Xiuxiueig sagrat",
+  "e": "Holy Whisper",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Xiuxiueges una sola paraula en la llengua primordial del bé que és anatema per als sequaços del mal i enforteix la determinació de les criatures bones. Les criatures malvades dins de l'explosió han de fer una tirada de salvació de Fortalesa o queden indisposades durant 1 assalt/nivell. Els foraners malvats amb el subtipus malvat, els dracs d'alineament malvat i els morts vivents dins de l'explosió també pateixen 2d8 punts de dany si fallen les seves salvacions. Les criatures d'alineament bo dins de l'explosió obtenen un bonificador sagrat de +2 a les tirades d'atac i de dany durant 1 assalt.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "vibracio-simpatica",
+  "n": "Vibració simpàtica",
+  "e": "Sympathetic Vibration",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, F (un diapasó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una estructura independent"
+    ],
+    "durada": "fins a 1 assalt/nivell",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En sintonitzar-te amb una estructura independent, hi pots crear una vibració destructiva. Un cop comença, la vibració causa 2d10 punts de dany per assalt a l'estructura objectiu, ignorant la duresa. En el moment de llançar el conjur pots triar de limitar-ne la durada; si no, dura 1 assalt per nivell. Si el conjur es llança sobre un objectiu que no és independent, la pedra circumdant dissipa l'efecte i no es causa cap dany.</p>",
+    "<p><i>Vibració simpàtica</i> no pot afectar criatures (inclosos els constructes). Com que una estructura és un objecte que ningú no porta, no té tirada de salvació per resistir l'efecte.</p>"
+  ]
+}

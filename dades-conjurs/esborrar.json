@@ -1,0 +1,33 @@
+{
+  "s": "esborrar",
+  "n": "Esborrar",
+  "e": "Erase",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un pergamí o dues pàgines"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "rune 1"
+  },
+  "desc": [
+    "<p><i>Esborrar</i> elimina escrits de naturalesa màgica o corrent d'un pergamí o d'una o dues pàgines de paper, pergamí o superfícies semblants. Amb aquest conjur pots eliminar <i>runes explosives</i>, un <i>glif de protecció</i>, un <i>segell de la serp sèpia</i> o una <i>marca arcana</i>, però no <i>escriptura il·lusòria</i> ni un conjur de <i>símbol</i>. L'escriptura no màgica s'esborra automàticament si la toques i ningú més no la té a la mà. En cas contrari, la probabilitat d'esborrar l'escriptura no màgica és del 90%.</p>",
+    "<p>L'escriptura màgica s'ha de tocar per esborrar-la, i també has de superar una prova de nivell de llançador (1d20 + nivell de llançador) contra CD 15. Un 1 natural sempre és un fracàs en aquesta prova. Si falles en esborrar <i>runes explosives</i>, un <i>glif de protecció</i> o un <i>segell de la serp sèpia</i>, n'actives accidentalment l'escriptura.</p>"
+  ]
+}

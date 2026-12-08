@@ -1,0 +1,32 @@
+{
+  "s": "penetrar-disfressa",
+  "n": "Penetrar disfressa",
+  "e": "Pierce Disguise",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Veus a través de les disfresses màgiques (ja siguin il·lusions o efectes de polimorfisme) del mateix nivell de conjur o d'un nivell inferior. Això et permet veure les formes veritables de les criatures disfressades màgicament per aquests mètodes. La forma veritable apareix com una superposició espectral sobre l'aparença disfressada de la criatura.</p>"
+  ]
+}

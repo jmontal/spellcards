@@ -1,0 +1,36 @@
+{
+  "s": "saltar",
+  "n": "Saltar",
+  "e": "Jump",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pota posterior de saltamartí)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>El subjecte obté un bonificador de millora de +10 a les proves d'Acrobàcies fetes per intentar salts d'alçada o de longitud. El bonificador de millora augmenta a +20 al nivell de llançador 5è, i a +30 (el màxim) al nivell de llançador 9è.</p>"
+  ]
+}

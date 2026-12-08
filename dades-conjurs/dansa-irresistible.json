@@ -1,0 +1,38 @@
+{
+  "s": "dansa-irresistible",
+  "n": "Dansa irresistible",
+  "e": "Irresistible Dance",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "shaman": 8,
+    "sorcerer/wizard": 8,
+    "witch": 8,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1d4+1 assalts",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "revelry 8",
+    "Bloodline": "fey 8",
+    "Mystery": "whimsy 8"
+  },
+  "desc": [
+    "<p>El subjecte sent una necessitat innegable de ballar i comença a fer-ho, amb passos arrossegats i cops de peu inclosos. L'efecte del conjur fa impossible que el subjecte faci res més que saltar i cabriolar al lloc. L'efecte imposa un penalitzador de -4 a la Classe d'Armadura i un penalitzador de -10 a les tirades de salvació de Reflexos, i anul·la qualsevol bonificador a la Classe d'Armadura concedit per un escut que l'objectiu empunyi. El subjecte que dansa provoca atacs d'oportunitat cada assalt en el seu torn. Una tirada de salvació de Voluntat reeixida redueix la durada d'aquest efecte a 1 assalt.</p>"
+  ]
+}

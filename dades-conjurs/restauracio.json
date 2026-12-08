@@ -1,0 +1,38 @@
+{
+  "s": "restauracio",
+  "n": "Restauració",
+  "e": "Restoration",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "paladin": 4,
+    "shaman": 4,
+    "spiritualist": 4,
+    "investigator": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "3 assalts",
+    "components": "V, S, M (pols de diamant valorada en 100 mo o 1.000 mo, vegeu el text)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Mystery": "life 4"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>restauració menor</i>, excepte que també dissipa nivells negatius temporals o un nivell negatiu permanent. Si aquest conjur es fa servir per dissipar un nivell negatiu permanent, té un component material de pols de diamant valorada en 1.000 mo. Aquest conjur no es pot fer servir per dissipar més d'un nivell negatiu permanent que tingui un objectiu en un període d'1 setmana.</p>",
+    "<p><i>Restauració</i> cura tot el dany temporal a característiques, i restaura tots els punts drenats permanentment d'una sola puntuació de característica (a elecció teva si n'hi ha més d'una de drenada). També elimina qualsevol fatiga o esgotament que pateixi l'objectiu.</p>"
+  ]
+}

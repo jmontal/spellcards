@@ -1,0 +1,35 @@
+{
+  "s": "anticipar-pensaments",
+  "n": "Anticipar pensaments",
+  "e": "Anticipate Thoughts",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur es connecta amb la ment de l'objectiu i t'arriba una impressió de les accions que farà. Obtens un bonificador de perspicàcia de +2 a la CA contra els atacs de l'objectiu. Si l'objectiu falla la tirada de salvació de Voluntat, també veus com reaccionarà als teus atacs, i el bonificador s'aplica a les teves tirades d'atac i de dany contra ell. Aquests bonificadors només s'apliquen mentre l'objectiu és dins de l'abast del conjur, tot i que, si en surt, els bonificadors tornen quan hi torna a entrar. Cada cop que l'objectiu et falla amb un atac, els bonificadors del conjur augmenten en 1 fins que el conjur s'acabi (fins a un màxim de +5).</p>"
+  ]
+}

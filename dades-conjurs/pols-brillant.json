@@ -1,0 +1,37 @@
+{
+  "s": "pols-brillant",
+  "n": "Pols brillant",
+  "e": "Glitterdust",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (mica mòlta)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "criatures i objectes dins d'una dispersió de 10 peus de radi"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (només la ceguesa)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 2, metal 2"
+  },
+  "desc": [
+    "<p>Un núvol de partícules daurades cobreix tothom i tot el que hi ha a l'àrea, fa que les criatures quedin cegues i delimita visiblement les coses invisibles mentre duri el conjur. Tot el que hi ha dins l'àrea queda cobert per la pols, que no es pot eliminar i continua brillant fins que s'esvaeix. Cada assalt, al final del seu torn, les criatures cegues poden intentar noves tirades de salvació per acabar amb l'efecte de ceguesa.</p>",
+    "<p>Qualsevol criatura coberta per la pols pateix un penalitzador de -40 a les proves de Sigil.</p>"
+  ]
+}

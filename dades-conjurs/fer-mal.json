@@ -1,0 +1,37 @@
+{
+  "s": "fer-mal",
+  "n": "Fer mal",
+  "e": "Harm",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "shaman": 7,
+    "witch": 7,
+    "spiritualist": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "destruction 6",
+    "Subdomain": "decay 6"
+  },
+  "desc": [
+    "<p><i>Fer mal</i> carrega un subjecte amb energia negativa que causa 10 punts de dany per nivell de llançador (fins a un màxim de 150 punts al nivell 15). Si la criatura supera la tirada de salvació, <i>fer mal</i> causa la meitat d'aquesta quantitat. <i>Fer mal</i> no pot reduir els punts de vida de l'objectiu a menys d'1.</p>",
+    "<p>Si s'utilitza sobre una criatura morta viva, <i>fer mal</i> actua com <i>guarir</i>.</p>"
+  ]
+}

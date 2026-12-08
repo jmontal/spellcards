@@ -1,0 +1,30 @@
+{
+  "s": "contacte-mutagenic",
+  "n": "Contacte mutagènic",
+  "e": "Mutagenic Touch",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una ungla sencera)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "especial (vegeu més avall)",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan estàs sota els efectes del teu mutàgen, pots llançar aquest conjur per passar-lo de manera segura a una altra criatura amb un toc. Has d'encertar un atac de contacte contra l'objectiu. Si l'encertes, l'efecte del mutàgen passa a l'objectiu tocat, tot i que de forma atenuada. L'efecte del mutàgen s'acaba per a tu i passa a la criatura tocada, però l'objectiu només obté la meitat del bonificador alquímic al modificador de la característica física que vas triar en prendre el mutàgen, i el doble del penalitzador a la puntuació de característica mental corresponent. Si la puntuació de característica mental de l'objectiu baixa de 3, l'objectiu també queda confús durant la resta de la durada del mutàgen. El mutàgen continua fins que s'acaba la durada. Es pot acabar abans si l'objectiu beu, o se li fa prendre, el contingut d'un vial d'antitoxina, però només amb un 50% de probabilitat d'èxit.</p>",
+    "<p>Pots fer servir aquest conjur sobre un mutàgen amb els descobriments de mutàgen major o de mutàgen avançat. Quan ho fas, sempre passes la meitat del bonificador alquímic a les característiques físiques i el doble del penalitzador a la puntuació de característica mental.</p>"
+  ]
+}

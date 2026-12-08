@@ -1,0 +1,32 @@
+{
+  "s": "sonda-mental",
+  "n": "Sonda mental",
+  "e": "Mind Probe",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Accedeixes als records i als coneixements del subjecte. Pots intentar esbrinar la resposta a una pregunta per assalt.</p>",
+    "<p>Una tirada de salvació de Voluntat reeixida posa fi al conjur. En cas contrari, la criatura pot intentar una prova d'Enganyar amb una CD igual a 11 + el teu modificador d'Esbrinar intencions. Si falla la seva prova d'Enganyar, obtens la resposta que desitges. Si la supera, no obtens cap informació.</p>",
+    "<p>Si la supera per 5 o més, respon el que vulgui, i tu creus que aquesta resposta errònia és certa. Les teves preguntes són pura indagació telepàtica, i les respostes t'arriben directament a la ment. Tu i l'objectiu no heu de parlar el mateix idioma, tot i que les criatures menys intel·ligents poden oferir només imatges sensorials adequades com a resposta a les teves preguntes.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "animar-objectes",
+  "n": "Animar objectes",
+  "e": "Animate Objects",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 6,
+    "witch": 6,
+    "skald": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "un objecte Petit per nivell de llançador; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "chaos 6",
+    "Subdomain": "flotsam 6"
+  },
+  "desc": [
+    "<p>Dones mobilitat i una aparença de vida a objectes inanimats. Cada objecte animat ataca immediatament qui o què hagis designat inicialment.</p>",
+    "<p>Un objecte animat pot ser de qualsevol material no màgic. Pots animar un objecte Petit o més petit, o un nombre corresponent d'objectes més grans, de la manera següent: un objecte Mitjà compta com dos objectes Petits o més petits, un objecte Gran com quatre, un objecte Enorme com vuit, un objecte Gegantí com 16 i un objecte Colossal com 32. Pots canviar l'objectiu o els objectius designats com a acció de moviment, com si dirigissis un conjur actiu.</p>",
+    "<p>Aquest conjur no pot afectar objectes que una criatura porti a sobre o dugui posats.</p>",
+    "<p><i>Animar objectes</i> es pot fer permanent amb el conjur <i>permanència</i>.</p>"
+  ]
+}

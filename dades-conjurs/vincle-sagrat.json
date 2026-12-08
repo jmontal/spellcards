@@ -1,0 +1,32 @@
+{
+  "s": "vincle-sagrat",
+  "n": "Vincle sagrat",
+  "e": "Sacred Bond",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 2,
+    "paladin": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, F (un parell de braçalets d'or valorats en 100 mo cadascun, que portareu tant tu com l'objectiu)",
+    "abast": "contacte; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Per fer servir aquest conjur, primer has de tocar el receptor previst, i així crees un camp de simpatia d'energies curatives entre tots dos.</p>",
+    "<p>Un cop llançat el conjur, tu i l'objectiu podeu llançar l'un sobre l'altre conjurs de conjuració (curació) amb un abast de contacte sempre que us trobeu a abast curt (25 peus + 5 peus/2 nivells). Si tu o l'objectiu us traieu el braçalet, el conjur s'acaba immediatament.</p>"
+  ]
+}

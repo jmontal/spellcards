@@ -1,0 +1,28 @@
+{
+  "s": "reparar-mort-viu",
+  "n": "Reparar mort viu",
+  "e": "Repair Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un mort viu tocat (vegeu el text)"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan toques un mort viu, canalitzes energia negativa que cura 1d8 punts de dany + 1 punt per nivell de llançador (màxim +5). Aquest conjur no té cap efecte sobre les criatures vives, tret que les que es curen amb energia negativa també es curen amb el conjur.</p>"
+  ]
+}

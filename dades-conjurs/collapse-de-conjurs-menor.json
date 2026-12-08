@@ -1,0 +1,33 @@
+{
+  "s": "collapse-de-conjurs-menor",
+  "n": "Col·lapse de conjurs menor",
+  "e": "Spellcrash, Lesser",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una ràfega discordant d'energia que trastoca la màgia disponible de l'objectiu. Si l'objectiu prepara conjurs, ha de triar un dels seus conjurs preparats de nivell 3, que es perd immediatament; si l'objectiu no té cap conjur de nivell 3 preparat, ha de perdre un conjur de nivell 2 que tingui preparat (i, si no en té cap de nivell 2 preparat, un de nivell 1), cada assalt a l'inici del seu torn.</p>",
+    "<p>Si l'objectiu és un llançador espontani, perd un dels seus espais de conjur de nivell 3 disponibles; si l'objectiu no té cap espai de conjur de nivell 3 disponible, ha de perdre un espai de conjur de nivell 2 (i, si no en té cap de nivell 2 disponible, un de nivell 1).</p>",
+    "<p>Si l'objectiu té més d'una classe amb què llança conjurs, tria'n una a l'atzar perquè en resulti afectada. Aquest conjur no té cap efecte sobre les aptituds sortílegues.</p>",
+    "<p>Qualsevol conjur o espai de conjur que es perdi a causa d'aquest conjur es tracta com si el llançador hagués fallat una prova de concentració en intentar llançar-lo: el conjur o l'espai de conjur es malgasta i no té cap efecte, però es recupera amb normalitat la propera vegada que el personatge prepari conjurs o recuperi espais de conjur.</p>",
+    "<p>Aquest conjur no té cap tirada de salvació inicial, però l'objectiu pot intentar una tirada de salvació de Voluntat cada assalt al final del seu torn.</p>"
+  ]
+}

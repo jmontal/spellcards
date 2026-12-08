@@ -1,0 +1,32 @@
+{
+  "s": "pedra-parlant",
+  "n": "Pedra parlant",
+  "e": "Stone Tell",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "shaman": 7
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "deep earth 6",
+    "Mystery": "nature 6, stone 6"
+  },
+  "desc": [
+    "<p>Obtens la capacitat de parlar amb les pedres, que et relaten qui o què les ha tocat i et revelen què hi ha cobert o amagat darrere seu o sota seu. Les pedres donen descripcions completes si se'ls ho demana. La perspectiva, la percepció i el coneixement d'una pedra poden impedir que et doni els detalls que busques. Pots parlar amb pedra natural o treballada.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "controlar-plantes",
+  "n": "Controlar plantes",
+  "e": "Control Plants",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a 2 DC/nivell de criatures vegetals, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "plant 8",
+    "Elemental School": "wood 9"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet controlar les accions d'una o més criatures vegetals durant un breu període de temps. Dones ordres a les criatures de viva veu i et comprenen, sigui quin sigui l'idioma que parlis. Fins i tot si la comunicació vocal és impossible, les plantes controlades no t'ataquen. Quan s'acaba el conjur, els subjectes tornen al seu comportament normal.</p>",
+    "<p>Les ordres suïcides o autodestructives simplement s'ignoren.</p>"
+  ]
+}

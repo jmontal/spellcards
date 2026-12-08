@@ -1,0 +1,30 @@
+{
+  "s": "vel-d-energia-positiva",
+  "n": "Vel d'energia positiva",
+  "e": "Veil of Positive Energy",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal o 5 peus; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "tu o totes les criatures a 5 peus o menys; vegeu el text"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>T'envoltes d'un vel d'energia positiva, que fa més difícil que els morts vivents et facin mal. Sota l'efecte d'aquest conjur, guanyes un bonificador sagrat de +2 a la CA i un bonificador sagrat de +2 a les salvacions. Tots dos bonificadors només s'apliquen contra atacs o efectes creats per criatures mortes vivents. Pots descartar aquest conjur abans de la seva durada normal com a acció ràpida en el teu torn per causar un nombre de punts de dany d'energia positiva igual al teu nivell a totes les criatures mortes vivents que siguin a 5 peus o menys de tu.</p>"
+  ]
+}

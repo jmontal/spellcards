@@ -1,0 +1,33 @@
+{
+  "s": "caminar-per-l-espai",
+  "n": "Caminar per l'espai",
+  "e": "Walk through Space",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 6,
+    "magus": 6,
+    "sorcerer/wizard": 7,
+    "summoner": 6,
+    "witch": 7,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ou de cargolet)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Sota els efectes d'aquest conjur, pots teletransportar-te fins a 30 peus com a acció de moviment. Has d'acabar aquest moviment en un espai desocupat on puguis posar-te dret i que sigui dins de la teva línia de visió. Alternativament, pots gastar una acció de moviment per teletransportar-te a una posició dreta des d'estar a terra. Teletransportar-se no provoca atacs d'oportunitat.</p>"
+  ]
+}

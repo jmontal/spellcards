@@ -1,0 +1,35 @@
+{
+  "s": "raig-polar",
+  "n": "Raig polar",
+  "e": "Polar Ray",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un con o un prisma de ceràmica blanca)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "ice 9",
+    "Bloodline": "boreal 8",
+    "Elemental School": "water 8",
+    "Mystery": "winter 8"
+  },
+  "desc": [
+    "<p>Un raig blau i blanc d'aire gelat i gel surt de la teva mà. Has d'encertar un atac de contacte a distància amb el raig per causar dany a un objectiu. El raig causa 1d6 punts de dany de fred per nivell de llançador (màxim 25d6) i 1d4 punts de drenatge de Destresa.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "acomiadament",
+  "n": "Acomiadament",
+  "e": "Dismissal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "spiritualist": 5,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura extraplanar"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "abyssal 5"
+  },
+  "desc": [
+    "<p>Aquest conjur obliga una criatura extraplanar a tornar al seu pla propi si falla una tirada de salvació de Voluntat. Si el conjur té èxit, la criatura és enviada lluny a l'instant, però hi ha un 20% de probabilitat d'enviar el subjecte realment a un pla diferent del seu.</p>"
+  ]
+}

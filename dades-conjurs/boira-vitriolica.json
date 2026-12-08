@@ -1,0 +1,34 @@
+{
+  "s": "boira-vitriolica",
+  "n": "Boira vitriòlica",
+  "e": "Vitriolic Mist",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de pell de llimona)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Això funciona com <i>escut de foc</i>, excepte que t'embolcalla amb una boira àcida groga o verda en lloc de flames càlides o gèlides. El conjur causa dany d'àcid als atacants i et protegeix contra el dany d'àcid. Aquest conjur no emet llum.</p>"
+  ]
+}

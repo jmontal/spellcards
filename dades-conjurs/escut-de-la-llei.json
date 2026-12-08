@@ -1,0 +1,37 @@
+{
+  "s": "escut-de-la-llei",
+  "n": "Escut de la llei",
+  "e": "Shield of Law",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un reliquiari valorat en 500 mo)",
+    "abast": "20 peus",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell en una explosió de 20 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "law 8",
+    "Mystery": "godclaw 8"
+  },
+  "desc": [
+    "<p>Una llum blava tènue envolta els subjectes, protegint-los dels atacs, concedint-los resistència als conjurs llançats per criatures caòtiques i <i>alentint</i> les criatures caòtiques quan colpegen els subjectes. Aquesta abjuració té quatre efectes.</p>",
+    "<p>Primer, cada criatura protegida obté un bonificador de desviació de +4 a la CA i un bonificador de resistència de +4 a les tirades de salvació. A diferència de <i>protecció contra el caos</i>, aquest benefici s'aplica contra tots els atacs, no només contra els atacs de criatures caòtiques.</p>",
+    "<p>Segon, una criatura protegida obté resistència a conjurs 25 contra els conjurs caòtics i els conjurs llançats per criatures caòtiques.</p>",
+    "<p>Tercer, l'abjuració et protegeix de la possessió i de la influència mental, igual que <i>protecció contra el caos</i>.</p>",
+    "<p>Finalment, si una criatura caòtica encerta un atac cos a cos contra una criatura protegida, l'atacant queda <i>alentit</i> (la tirada de salvació de Voluntat l'anul·la, com el conjur d'<i>alentir</i>, però contra la CD de la tirada de l'<i>escut de la llei</i>).</p>"
+  ]
+}

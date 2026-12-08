@@ -1,0 +1,37 @@
+{
+  "s": "remordiment-terrible",
+  "n": "Remordiment terrible",
+  "e": "Terrible Remorse",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 4,
+    "cleric/oracle": 4,
+    "spiritualist": 4,
+    "inquisitor": 3,
+    "bard": 3,
+    "skald": 3,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 criatura viva"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Omples un objectiu d'un remordiment tan profund que comença a fer-se mal a si mateix. Cada assalt, l'objectiu ha de fer una tirada de salvació o es causa 1d8 punts de dany + el seu modificador de Força amb un objecte que tingui a la mà o amb atacs sense armes. Si la criatura supera la salvació, queda trontollada durant 1 assalt i pateix un penalitzador de -2 a la CA, i després el conjur s'acaba.</p>"
+  ]
+}

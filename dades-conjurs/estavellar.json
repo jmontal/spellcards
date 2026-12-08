@@ -1,0 +1,41 @@
+{
+  "s": "estavellar",
+  "n": "Estavellar",
+  "e": "Shatter",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una estella de mica)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea o objectiu",
+      "dispersió de 5 peus de radi; o un objecte sòlid o una criatura cristal·lina"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte); Voluntat anul·la (objecte) o Fortalesa la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "destruction 2",
+    "Elemental School": "earth 2, metal 2"
+  },
+  "desc": [
+    "<p><i>Estavellar</i> crea un soroll fort i ressonant que trenca objectes fràgils no màgics; parteix un únic objecte sòlid no màgic; o fa mal a una criatura cristal·lina.</p>",
+    "<p>Usat com a atac d'àrea, <i>estavellar</i> destrueix objectes no màgics de cristall, vidre, ceràmica o porcellana. Tots aquests objectes no portats per ningú dins d'un radi de 5 peus del punt d'origen queden fets miques en desenes de trossos pel conjur. Els objectes que pesen més d'1 lliura per nivell teu no resulten afectats, però tots els altres objectes de composició adequada s'esmicolen.</p>",
+    "<p>Alternativament, pots dirigir <i>estavellar</i> contra un únic objecte sòlid no màgic, sigui quina sigui la composició, que pesi fins a 10 lliures per nivell de llançador. Dirigit contra una criatura cristal·lina (de qualsevol pes), <i>estavellar</i> causa 1d6 punts de dany sònic per nivell de llançador (màxim 10d6), amb una tirada de salvació de Fortalesa per a la meitat del dany.</p>"
+  ]
+}

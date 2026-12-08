@@ -1,0 +1,42 @@
+{
+  "s": "proteccio-contra-el-be",
+  "n": "Protecció contra el bé",
+  "e": "Protection from Good",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no; vegeu el text"
+  },
+  "x": {
+    "Domain": "evil 1",
+    "Subdomain": "purity 1"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>protecció contra el mal</i>, excepte que els bonificadors de desviació i de resistència s'apliquen als atacs fets per criatures bones. L'objectiu rep una nova tirada de salvació contra el control per part de criatures bones, i les criatures invocades bones no poden tocar l'objectiu.</p>",
+    "<h4>Protecció contra el bé, comunal</h4>",
+    "<p><b>Nivell</b> antipaladí 2, clergue/oracle 2, inquisidor 2, fetiller/mag 2, convocador/convocador desencadenat 2</p>",
+    "<p><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>protecció contra el bé</i>, excepte que reparteixes la durada en intervals d'1 minut entre les criatures tocades.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "retribucio",
+  "n": "Retribució",
+  "e": "Retribution",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura que t'acaba de colpejar amb un atac"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Retribució</i> fulmina els qui tenen l'atreviment d'agredir la teva persona. Pots escollir com a objectiu qualsevol que t'hagi colpejat amb un atac durant l'assalt anterior, ja sigui amb una arma cos a cos, a distància o natural, o amb un conjur que requereixi una tirada d'atac. L'objectiu queda turmentat per dolors punyents que imposen un penalitzador de -4 a les tirades d'atac, a les proves d'habilitat i a les proves de característica. Si supera la tirada de salvació de Fortalesa, el penalitzador només dura 1 assalt.</p>",
+    "<p>Un objectiu que adora el mateix déu que tu pateix un penalitzador de -2 a la seva tirada de salvació.</p>"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "s": "ajornar-el-veri",
+  "n": "Ajornar el verí",
+  "e": "Delay Poison",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "cleric/oracle": 2,
+    "druid": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "ranger": 1,
+    "shaman": 2,
+    "witch": 2,
+    "hunter": 1,
+    "investigator": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>El subjecte esdevé temporalment immune al verí. Qualsevol verí que tingui al cos o al qual s'exposi durant la durada del conjur no l'afecta fins que la durada s'acabi. <i>Ajornar el verí</i> no cura cap dany que el verí hagi pogut causar ja.</p>"
+  ]
+}

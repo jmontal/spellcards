@@ -1,0 +1,36 @@
+{
+  "s": "marca-de-foc",
+  "n": "Marca de foc",
+  "e": "Brand",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Marca de foc</i> grava una runa o marca indeleble de no més de 6 caràcters sobre una criatura, i li causa 1 punt de dany. La marca es pot posar en qualsevol part exposada de la criatura, normalment el cap o l'avantbraç. Una <i>marca de foc</i> es pot amagar amb roba o eliminar rascant-la (cosa que causa 1d6 punts de dany), tot i que la <i>marca de foc</i> torna si el dany es cura.</p>",
+    "<h4>Marca de foc, major</h4>",
+    "<p><b>Escola</b> transmutació [maledicció]; <b>Nivell</b> inquisidor 4</p>",
+    "<p><b>Temps de llançament</b> 1 assalt</p>",
+    "<p><b>Durada</b> permanent</p>",
+    "<p>Aquest conjur funciona com <i>marca de foc</i>, excepte que causa 1d6 punts de dany en aplicar-se i no es pot eliminar, ni tan sols temporalment. A més, una <i>marca de foc</i> major resplendeix tan brillant com una torxa quan s'acosta a 30 peus o menys d'un símbol visible de la teva fe. Mentre el símbol resplendeix, el receptor queda indisposat.</p>",
+    "<p>Com els efectes d'<i>atorgar maledicció</i>, una <i>marca de foc</i> major no es pot dissipar, però es pot eliminar per qualsevol mitjà que elimini una <i>marca de justícia</i>.</p>"
+  ]
+}

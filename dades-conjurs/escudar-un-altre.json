@@ -1,0 +1,34 @@
+{
+  "s": "escudar-un-altre",
+  "n": "Escudar un altre",
+  "e": "Shield Other",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un parell d'anells de platí valorats en 50 mo que portis tu i l'objectiu)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "community 2, protection 2",
+    "Subdomain": "friendship 2, martyr 2"
+  },
+  "desc": [
+    "<p>Aquest conjur protegeix el subjecte i crea una connexió mística entre tu i el subjecte de manera que part de les seves ferides et són transferides. El subjecte obté un bonificador de desviació de +1 a la CA i un bonificador de resistència de +1 a les tirades de salvació. A més, el subjecte només rep la meitat del dany de totes les ferides i atacs (incloent-hi els causats per habilitats especials) que causin dany als punts de vida. La quantitat de dany que no rep la criatura protegida la reps tu. Les formes de mal que no impliquen punts de vida, com els efectes d'<i>encís</i>, el dany temporal a característiques, el dren de nivell i els efectes de mort, no resulten afectades. Si el subjecte pateix una reducció de punts de vida a causa d'una puntuació de Constitució reduïda, la reducció no es reparteix amb tu perquè no és dany als punts de vida. Quan el conjur acaba, el dany posterior ja no es divideix entre el subjecte i tu, però el dany ja repartit no es torna a assignar al subjecte.</p>",
+    "<p>Si tu i el subjecte del conjur us allunyeu fora de l'abast l'un de l'altre, el conjur acaba.</p>"
+  ]
+}

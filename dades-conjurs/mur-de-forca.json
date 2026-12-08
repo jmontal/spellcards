@@ -1,0 +1,36 @@
+{
+  "s": "mur-de-forca",
+  "n": "Mur de força",
+  "e": "Wall of Force",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (quars en pols)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "mur l'àrea del qual és de fins a un quadrat de 10 peus/nivell"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "isolation 6"
+  },
+  "desc": [
+    "<p>Un <i>mur de força</i> crea un mur invisible de força pura. El mur no es pot moure i no es destrueix amb facilitat. Un <i>mur de força</i> és immune a <i>dissipar màgia</i>, tot i que la <i>disjunció del mag</i> encara el pot dissipar. Un <i>mur de força</i> pot ser danyat per conjurs de manera normal, tret de <i>desintegrar</i>, que el destrueix automàticament. Pot ser danyat per armes i habilitats sobrenaturals, però un <i>mur de força</i> té duresa 30 i un nombre de punts de vida igual a 20 per nivell de llançador. El contacte amb una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> destrueix a l'instant un <i>mur de força</i>.</p>",
+    "<p>Les armes de buf i els conjurs no poden travessar un <i>mur de força</i> en cap direcció, tot i que <i>porta dimensional</i>, <i>teleportació</i> i efectes semblants poden esquivar la barrera. Bloqueja tant les criatures etèries com les materials (tot i que les criatures etèries normalment poden eludir el mur rodejant-lo, a través de terres i sostres materials). Els atacs de mirada poden operar a través d'un <i>mur de força</i>.</p>",
+    "<p>El llançador pot donar al mur la forma d'una superfície plana i vertical l'àrea de la qual és de fins a un quadrat de 10 peus per nivell. El mur ha de ser continu i sense trencaments quan es forma. Si la seva superfície es trenca per qualsevol objecte o criatura, el conjur falla.</p>",
+    "<p>Un <i>mur de força</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "reduir-persona-en-massa",
+  "n": "Reduir persona en massa",
+  "e": "Reduce Person, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "summoner": 3,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "magus": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una pessigada de ferro en pols)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide/nivell, de les quals no n'hi ha dues que puguin estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>reduir persona</i>, excepte que afecta diverses criatures.</p>"
+  ]
+}

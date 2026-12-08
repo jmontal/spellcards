@@ -1,0 +1,35 @@
+{
+  "s": "crit-esgarrifos",
+  "n": "Crit esgarrifós",
+  "e": "Ear-Piercing Scream",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 1,
+    "bloodrager": 1,
+    "inquisitor": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Deixes anar un crit poderós, inaudible per a tothom llevat d'un únic objectiu. L'objectiu queda estabornit durant 1 assalt i pateix 1d6 punts de dany sònic per cada dos nivells de llançador (màxim 5d6). Una salvació reeixida anul·la l'efecte d'estabornit i redueix el dany a la meitat.</p>"
+  ]
+}

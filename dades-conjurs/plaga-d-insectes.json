@@ -1,0 +1,36 @@
+{
+  "s": "plaga-d-insectes",
+  "n": "Plaga d'insectes",
+  "e": "Insect Plague",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 5,
+    "shaman": 5,
+    "summoner": 4,
+    "hunter": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un eixam de vespes per cada tres nivells, cadascun dels quals ha d'estar adjacent a almenys un altre eixam"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "div 5",
+    "Mystery": "apocalypse 5"
+  },
+  "desc": [
+    "<p>Convoques un nombre d'eixams de vespes (un per cada tres nivells, fins a un màxim de sis eixams al nivell 18). Els eixams s'han de convocar de manera que cadascun sigui adjacent a almenys un altre eixam (és a dir, els eixams han d'omplir una sola àrea contigua). Pots convocar els eixams de vespes de manera que comparteixin l'àrea d'altres criatures. Cada eixam ataca qualsevol criatura que ocupi la seva àrea. Els eixams són estacionaris després de ser convocats i no perseguiran les criatures que fugin.</p>"
+  ]
+}

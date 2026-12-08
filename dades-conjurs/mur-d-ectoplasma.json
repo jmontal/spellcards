@@ -1,0 +1,36 @@
+{
+  "s": "mur-d-ectoplasma",
+  "n": "Mur d'ectoplasma",
+  "e": "Wall of Ectoplasm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un petit tros de gasa)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una làmina opaca d'ectoplasma de fins a 10 peus quadrats/nivell o una esfera o hemisferi amb un radi de fins a 1 peu/nivell"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap, i Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ectoplasm 5"
+  },
+  "desc": [
+    "<p>Fas sorgir un vel massiu d'ectoplasma que bull d'esperits inquiets. Immòbil un cop format, el <i>mur d'ectoplasma</i> fa 1 polzada de gruix per nivell de llançador i cobreix una àrea de fins a 10 peus quadrats per nivell de llançador (així, un mag de 10è nivell pot crear un <i>mur d'ectoplasma</i> de 100 peus de llarg i 10 peus d'alt, un mur de 25 peus de llarg i 40 peus d'alt, o qualsevol altra combinació de llargada i alçada que no superi els 1.000 peus quadrats). El pla es pot orientar de qualsevol manera i no cal que estigui ancorat, però s'ha de crear continu i sense interrupcions. El mur no pot incloure caselles que tinguin criatures a dins, ni tan sols si les criatures són al Pla Etèri. El mur existeix tant al Pla Material com al Pla Etèri, i impedeix que les criatures etèries i incorpòries el travessin.</p>",
+    "<p>Un costat del mur, que selecciones tu, irradia una aura profundament ominosa i amenaçadora dels esperits que s'hi retorcen. L'abast d'aquest efecte de por que afecta la ment és de 10 peus des de la superfície del mur, i les criatures que són a l'abast quan es crea el mur o que s'hi acosten més tard a 10 peus o menys han de superar una tirada de salvació de Voluntat o quedar esporuguides (o aterrides si tenen 4 Daus de Cop o menys) durant 1 assalt per nivell de llançador teu.</p>",
+    "<p>Cada tros de mur de 10 peus quadrats té 2 punts de vida per polzada de gruix.</p>",
+    "<p>Una secció del mur els punts de vida de la qual baixen a 0 queda foradada, però si una secció és destruïda, l'ectoplasma restant del mur omple immediatament qualsevol forat així creat, i redueix la mida total del mur en un quadrat de 10 peus però continua sent una barrera contigua. El mur també pot adoptar la forma d'una esfera o hemisferi amb un radi màxim d'1 peu per nivell de llançador, i que és tan difícil de travessar com la forma plana d'ectoplasma.</p>"
+  ]
+}

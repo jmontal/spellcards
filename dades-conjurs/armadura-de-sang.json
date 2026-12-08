@@ -1,0 +1,33 @@
+{
+  "s": "armadura-de-sang",
+  "n": "Armadura de sang",
+  "e": "Blood Armor",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva sang esdevé dura com el ferro en contacte amb l'aire. Cada cop que reps almenys 5 punts de dany perforant o tallant, la teva armadura guanya un bonificador de millora de +1 a la CA. Un conjunt de roba normal compta com una armadura que no atorga cap bonificador a la CA a efectes d'aquest conjur. Aquest bonificador de millora s'acumula amb si mateix, però no amb un bonificador de millora existent, fins a un bonificador de millora màxim de +5. Aquest conjur no té cap efecte sota l'aigua ni en entorns sense aire.</p>"
+  ]
+}

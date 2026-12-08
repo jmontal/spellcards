@@ -1,0 +1,32 @@
+{
+  "s": "gambada-llarga",
+  "n": "Gambada llarga",
+  "e": "Longstrider",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un polsim de terra)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "travel 1"
+  },
+  "desc": [
+    "<p>Aquest conjur et dona un bonificador de millora de +10 peus a la teva velocitat base. No té cap efecte sobre altres formes de moviment, com excavar, escalar, volar o nedar.</p>"
+  ]
+}

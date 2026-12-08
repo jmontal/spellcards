@@ -1,0 +1,32 @@
+{
+  "s": "pas-de-ploma",
+  "n": "Pas de ploma",
+  "e": "Feather Step",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Mentre duri aquest conjur, el subjecte ignora els efectes adversos de moviment del terreny difícil, i fins i tot pot fer passos de 5 peus en terreny difícil.</p>"
+  ]
+}

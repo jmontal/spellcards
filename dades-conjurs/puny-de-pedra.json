@@ -1,0 +1,40 @@
+{
+  "s": "puny-de-pedra",
+  "n": "Puny de pedra",
+  "e": "Stone Fist",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "hunter": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una estella de granit)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "earth 1",
+    "Mystery": "ascetic 1"
+  },
+  "desc": [
+    "<p>Aquest conjur transforma les teves mans en pedra viva. Mentre el conjur és en vigor, els teus cops sense armes no provoquen atacs d'oportunitat i causen 1d6 punts de dany contundent letal (1d4 si ets Petit). A més, els teus cops sense armes ignoren la duresa de qualsevol objecte amb una duresa inferior a 8.</p>",
+    "<p><i>Pedra a carn</i> dissipa a l'instant <i>puny de pedra</i>. Si ets l'objectiu de <i>transmutar roca en fang</i>, aquest conjur s'acaba immediatament i reps 4d6 punts de dany.</p>"
+  ]
+}

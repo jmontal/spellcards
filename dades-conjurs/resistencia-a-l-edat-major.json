@@ -1,0 +1,32 @@
+{
+  "s": "resistencia-a-l-edat-major",
+  "n": "Resistència a l'edat major",
+  "e": "Age Resistance, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 5,
+    "witch": 7,
+    "druid": 7,
+    "sorcerer/wizard": 7,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "24 hores",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>resistència a l'edat menor</i>, excepte que ignores tots els penalitzadors a la Força, la Destresa i la Constitució que s'acumulen en arribar a l'edat madura, a la vellesa i a l'edat venerable.</p>"
+  ]
+}

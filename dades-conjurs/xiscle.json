@@ -1,0 +1,30 @@
+{
+  "s": "xiscle",
+  "n": "Xiscle",
+  "e": "Screech",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "apg",
+  "v": {
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "propagació de 30 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emets un xiscle agut i penetrant que sobresalta els qui t'envolten i els fa abaixar la guàrdia. Els enemics a l'àrea han de superar una tirada de salvació o provoquen immediatament atacs d'oportunitat dels enemics que els amenacen. Tu i els teus aliats no resteu afectats pel teu propi <i>xiscle</i>.</p>"
+  ]
+}

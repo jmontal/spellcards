@@ -1,0 +1,35 @@
+{
+  "s": "cos-de-foc",
+  "n": "Cos de foc",
+  "e": "Fiery Body",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "ash 9",
+    "Elemental School": "fire 9",
+    "Mystery": "flame 9"
+  },
+  "desc": [
+    "<p>Aquest conjur transforma el teu cos en flama viva. Tu i el teu equip sou immunes al dany de foc. De fet, cada cop que normalment rebries dany de foc, en lloc d'això et cures de dany a raó d'1 punt per cada 3 punts de dany que l'atac de foc hauria infligit normalment. Ets immune a la ceguesa, als cops crítics, al dany a les puntuacions de característica, a la sordesa, a la malaltia, a l'ofegament, a l'electricitat, al <i>verí</i>, a l'atordiment i a tots els conjurs que afecten la teva fisiologia o respiració. Només reps la meitat del dany de l'àcid o de l'electricitat. Reps un 150% del dany normal pel fred.</p>",
+    "<p>Guanyes un bonificador de millora de +6 a la teva puntuació de Destresa i una velocitat de volar de 40 peus (maniobrabilitat perfecta). El teu atac sense armes causa 3d6 punts addicionals de dany de foc, i es considera que vas armat quan fas atacs sense armes. El teu cos crema tan intensament que les criatures que no aparten la mirada de tu queden enlluernades. Els conjurs de foc que llances tenen les seves CD de salvació augmentades en +1. Si entres a l'aigua, t'envolta un radi de 5 peus de vapor i bombolles que et proporcionen dissimulació (50% de probabilitat de fallada), però reps 2d6 punts de dany cada assalt que romanguis a l'aigua.</p>"
+  ]
+}

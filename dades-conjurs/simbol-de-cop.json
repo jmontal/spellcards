@@ -1,0 +1,33 @@
+{
+  "s": "simbol-de-cop",
+  "n": "Símbol de cop",
+  "e": "Symbol of Striking",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una arma cos a cos d'obra mestra amb un cost d'almenys 300 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat la meitat, vegeu el text",
+    "resistencia": "sí, vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que, fent servir el component material, inscrius un símbol de cop de manera que omple un quadrat de 5 peus. Un cop activat, el símbol de cop brilla i dura 10 minuts per nivell de llançador o fins que hagi fet un nombre d'atacs d'oportunitat igual al teu nivell, el que passi primer. Quan s'activa, el símbol amenaça la seva àrea i l'àrea que l'envolta com si fos una criatura Mitjana que empunyés una versió màgica de l'arma que vas fer servir com a component material. Fent servir com a bonificador d'atac el teu nivell de llançador + 1 + el teu modificador d'Intel·ligència (magus, bruixa, mag) o de Saviesa (clergue) o de Carisma (oracle, fetiller), el símbol pot fer cada assalt un nombre d'atacs d'oportunitat igual a 1 + el mateix modificador de puntuació de característica que vas fer servir per determinar el seu bonificador d'atac. Guanya un bonificador a les tirades de dany igual al mateix modificador de puntuació de característica que vas fer servir per determinar el seu bonificador d'atac. Una versió ombrívola de tu que empunya el component material apareix per fer aquests atacs. El símbol ataca qualsevol criatura no sintonitzada que provoqui un atac d'oportunitat del símbol. Tanmateix, quan el símbol ataca per primer cop una criatura, ha de superar la resistència a conjurs d'aquella criatura o queda incapaç de fer-li mal. El símbol no torna a atacar mai aquestes criatures. A més, quan el símbol ataca per primer cop una criatura, una tirada de salvació de Voluntat superada permet a la criatura veure la naturalesa ombrívola dels atacs i rebre la meitat del dany quan aquests atacs l'encertin.</p>",
+    "<p><i>Símbol de cop</i> es pot fer permanent amb un conjur de <i>permanència</i> llançat per un llançador de nivell 13 o superior pel cost de 10.000 mo.</p>"
+  ]
+}

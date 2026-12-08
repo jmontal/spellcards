@@ -1,0 +1,32 @@
+{
+  "s": "arc-de-llamps",
+  "n": "Arc de llamps",
+  "e": "Lightning Arc",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pèl i dues figuretes de vidre)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "dues criatures o objectes que no han d'estar a més de 60 peus l'un de l'altre"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí (vegeu el text)"
+  },
+  "x": {
+    "Elemental School": "metal 5"
+  },
+  "desc": [
+    "<p>Generes un arc de llamps entre dos objectius. El llamp causa 1d6 punts de dany d'electricitat per nivell de llançador (màxim 15d6) als dos objectius i a qualsevol criatura que hi hagi en una línia que els connecti. El conjur falla si no hi ha línia d'efecte entre els objectius. <i>Arc de llamps</i> encén els combustibles i danya els objectes al seu pas. Pot fondre metalls amb un punt de fusió baix, com ara el plom, l'or, el coure, la plata o el bronze.</p>"
+  ]
+}

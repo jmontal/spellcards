@@ -1,0 +1,44 @@
+{
+  "s": "caminar-per-l-ombra",
+  "n": "Caminar per l'ombra",
+  "e": "Shadow Walk",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "bard": 5,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "investigator": 6,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "fins a una criatura tocada/nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "darkness 6",
+    "Bloodline": "dreamspun 6",
+    "Mystery": "shadow 6"
+  },
+  "desc": [
+    "<p>Per fer servir el conjur de <i>caminar per l'ombra</i>, has de ser en una àrea de penombra. Aleshores tu i qualsevol criatura que toquis sou transportats per un camí serpentejant de matèria d'ombra fins a la vora del Pla Material on limita amb el Pla de l'Ombra. L'efecte és en gran part il·lusori, però el camí és quasi real. Pots portar més d'una criatura amb tu (subjecte al límit del teu nivell), però totes s'han de tocar entre elles.</p>",
+    "<p>A la regió de l'ombra, et mous a una velocitat de 50 milles per hora, movent-te amb normalitat a les vores del Pla de l'Ombra però molt més ràpidament respecte al Pla Material. Així, pots fer servir aquest conjur per viatjar ràpidament entrant al Pla de l'Ombra, avançant la distància desitjada i tornant a sortir al Pla Material.</p>",
+    "<p>Com que la realitat s'esborrona entre el Pla de l'Ombra i el Pla Material, no pots distingir els detalls del terreny o de les àrees que travesses durant el trànsit, ni pots predir perfectament on acabarà el viatge. És impossible jutjar les distàncies amb exactitud, cosa que fa que el conjur sigui pràcticament inútil per explorar o espiar. A més, quan l'efecte del conjur acaba, ets desviat 1d10 x 100 peus en una direcció horitzontal aleatòria respecte al punt final desitjat. Si això et col·loqués dins d'un objecte sòlid, ets desviat 1d10 x 1.000 peus en la mateixa direcció. Si això encara et col·loqués dins d'un objecte sòlid, tu (i qualsevol criatura que t'acompanyi) sou desviats a l'espai buit més proper disponible, però l'esforç d'aquesta activitat deixa cada criatura fatigada (sense tirada de salvació).</p>",
+    "<p><i>Caminar per l'ombra</i> també es pot fer servir per viatjar a altres plans que limiten amb el Pla de l'Ombra, però aquest ús requereix el trànsit pel Pla de l'Ombra per arribar a una frontera amb un altre pla de la realitat. El trànsit pel Pla de l'Ombra requereix 1d4 hores.</p>",
+    "<p>Qualsevol criatura que toquis quan es llança <i>caminar per l'ombra</i> també fa la transició a les vores del Pla de l'Ombra.</p>",
+    "<p>Poden optar per seguir-te, vagar pel pla o ensopegar de tornada al Pla Material (50% de probabilitat per a qualsevol dels dos darrers resultats si es perden o les abandones). Les criatures que no volen acompanyar-te al Pla de l'Ombra reben una tirada de salvació de Voluntat, que anul·la l'efecte si la superen.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "proteccio-contra-fletxes",
+  "n": "Protecció contra fletxes",
+  "e": "Protection from Arrows",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un tros de closca de tortuga)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "wood 2"
+  },
+  "desc": [
+    "<p>La criatura protegida obté resistència a les armes a distància. El subjecte obté reducció de dany 10/màgia contra armes a distància. Aquest conjur no et concedeix la capacitat de fer mal a criatures amb una reducció de dany semblant. Quan el conjur ha evitat un total de 10 punts de dany per nivell de llançador (màxim 100 punts), es descarrega.</p>",
+    "<h4>Protecció contra fletxes, comunal</h4>",
+    "<p><b>Nivell</b> alquimista 3, psíquic 3, fetiller/mag 3, convocador/convocador desencadenat 3<br/> <b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>protecció contra fletxes</i>, excepte que reparteixes la durada en intervals d'1 hora entre les criatures tocades. Quan el conjur ha absorbit 10 punts de dany per nivell de llançador (màxim 100 punts) per a un subjecte, els efectes del conjur s'acaben per a aquest subjecte.</p>"
+  ]
+}

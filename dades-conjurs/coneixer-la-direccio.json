@@ -1,0 +1,32 @@
+{
+  "s": "coneixer-la-direccio",
+  "n": "Conèixer la direcció",
+  "e": "Know Direction",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "druid": 0,
+    "shaman": 0,
+    "hunter": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar aquest conjur, coneixes a l'instant la direcció del nord des de la teva posició actual. El conjur és efectiu en qualsevol entorn on existeixi el «nord», però pot no funcionar en entorns extraplanars. El teu coneixement del nord és correcte en el moment del llançament, però et pots tornar a perdre en pocs moments si no trobes algun punt de referència extern que t'ajudi a mantenir la direcció.</p>"
+  ]
+}

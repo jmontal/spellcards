@@ -1,0 +1,32 @@
+{
+  "s": "transmutar-sang-en-acid",
+  "n": "Transmutar sang en àcid",
+  "e": "Transmute Blood to Acid",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una nina de cera i un vial d'àcid valorat en 10 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "concentració (màxim 1 assalt/5 nivells)",
+    "tirada": "Fortalesa la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transmutes la sang del cos de l'objectiu en àcid, cosa que causa 1d6 punts de dany d'àcid per cada 2 nivells (màxim 12d6) cada assalt. La criatura queda trontollada i indisposada pel dolor debilitant. Una tirada de salvació de Fortalesa reeixida cada assalt redueix el dany a la meitat i anul·la la condició de trontollat durant 1 assalt. Si aquest dany redueix la criatura a 0 punts de vida o menys, es dissol i només en queden unes restes mínimes. L'equip d'una criatura dissolta no queda afectat. Qualsevol que colpegi l'objectiu amb una arma cos a cos sense allargada, una arma natural o un atac sense armes pateix 3d6 punts de dany d'àcid quan la sang àcida esquitxa l'atacant. Si l'atac és d'una arma manufacturada perforant o tallant, l'arma també pateix aquest dany.</p>",
+    "<p>Aquest conjur no té cap efecte sobre les criatures immunes als cops crítics o als efectes d'hemorràgia.</p>"
+  ]
+}

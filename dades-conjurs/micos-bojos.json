@@ -1,0 +1,33 @@
+{
+  "s": "micos-bojos",
+  "n": "Micos bojos",
+  "e": "Mad Monkeys",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "hunter": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un eixam de micos"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques un eixam de micos xisclaires i entremaliats. L'eixam entén i obeeix les teves ordres i té les estadístiques d'un eixam de micos. Les criatures que fallin una tirada de salvació contra l'atac de distracció dels <i>micos bojos</i> queden sordes durant 1 minut, a més de nauseades. Els micos intenten una maniobra de combat de desarmar o de robar cada torn com a acció gratuïta contra qualsevol criatura que comenci el seu torn dins de l'eixam, i fan servir el teu nivell de llançador més el bonificador de la teva puntuació de característica de llançament (Intel·ligència per als mags; Saviesa per als druides i els oracles; Carisma per als bards, els fetillers i els convocadors) com a BMC. Recuperar un objecte dels micos requereix una maniobra de desarmar o de robar reeixida contra aquest BMC +10. Un objecte robat pels micos pateix el dany de l'eixam cada assalt que l'eixam el tingui en possessió.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "apagar",
+  "n": "Apagar",
+  "e": "Quench",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea o objectiu",
+      "un cub de 20 peus/nivell (modelable) o un objecte màgic basat en el foc"
+    ],
+    "durada": "instantània",
+    "tirada": "cap o Voluntat anul·la (objecte)",
+    "resistencia": "no o sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Apagar</i> sovint es fa servir per extingir incendis forestals i altres conflagracions. Extingeix tots els focs no màgics de la seva àrea. El conjur també dissipa qualsevol conjur de foc de la seva àrea, tot i que has de superar una prova de dissipar (1d20 +1 per nivell de llançador, màxim +15) contra cada conjur per dissipar-lo. La CD per dissipar aquests conjurs és 11 + el nivell de llançador del conjur de foc.</p>",
+    "<p>Cada criatura amb el subtipus foc dins de l'àrea d'un conjur d'<i>apagar</i> pateix 1d6 punts de dany per nivell de llançador (màxim 10d6, sense tirada de salvació).</p>",
+    "<p>Alternativament, pots dirigir el conjur contra un sol objecte màgic que crea o controla flames. L'objecte perd totes les seves habilitats màgiques basades en el foc durant 1d4 hores tret que superi una tirada de salvació de Voluntat. Els artefactes són immunes a aquest efecte.</p>"
+  ]
+}

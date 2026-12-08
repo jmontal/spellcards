@@ -1,0 +1,35 @@
+{
+  "s": "vel-lunar",
+  "n": "Vel lunar",
+  "e": "Lunar Veil",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "foscor",
+    "ombra"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 120 peus de radi"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la, vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "lunar 7"
+  },
+  "desc": [
+    "<p>Conjures una àrea enorme d'ombra que enfosqueix la llum de la lluna dins de l'àrea, i crea una cosa semblant a un eclipsi lunar. El nivell de llum baixa dos graus (tot i que, a diferència de <i>foscor més profunda</i>, les àrees amb llum normal o més tènue passen a ser de foscor normal i no de foscor sobrenatural). Els licàntrops de l'àrea han de fer una tirada de salvació de Voluntat cada assalt o tornar a la seva forma humanoide. A més, els licàntrops que intentin adoptar la forma animal o híbrida dins de l'àrea afectada pateixen un penalitzador de -5 a les proves de Constitució per fer-ho.</p>"
+  ]
+}

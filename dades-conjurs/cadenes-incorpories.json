@@ -1,0 +1,32 @@
+{
+  "s": "cadenes-incorpories",
+  "n": "Cadenes incorpòries",
+  "e": "Incorporeal Chains",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "oa",
+  "v": {
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura incorpòria per nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "concentració",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques cadenes espectrals per lligar criatures incorpòries. El BMC de les cadenes és igual al teu nivell de llançador + el teu modificador d'Intel·ligència. Fes només una tirada per a tot l'efecte del conjur i aplica'n el resultat a totes les criatures incorpòries objectiu.</p>",
+    "<p>Si les cadenes aconsegueixen agafar una criatura incorpòria, la criatura pateix una quantitat de dany igual a 1d8 + el modificador de la teva puntuació de característica clau per llançar conjurs i queda agafada. Els oponents agafats no es poden moure sense trencar primer la presa. El conjur prohibeix tot altre moviment tret que la criatura trenqui primer la presa (tot i que la màgia dimensional i similars continuen funcionant amb normalitat). Cada assalt que et concentres, les cadenes continuen agafant els seus objectius actuals (tot i que no busquen objectius que no estiguin agafant en aquell moment). Les cadenes incorpòries reben un bonificador de +5 a les proves de maniobra de combat de presa contra oponents que ja estan agafant, però no poden moure els enemics ni immobilitzar-los.</p>",
+    "<p>Cada assalt que les cadenes incorpòries superin una prova de maniobra de combat de presa, causen una quantitat addicional de dany igual a 1d8 + el modificador de la teva puntuació de característica clau per llançar conjurs. La DMC de les cadenes incorpòries, a l'efecte d'escapar de la presa, és igual a 10 + el seu BMC. Si t'allunyes fora de l'abast de qualsevol de les criatures agafades, les cadenes deixen d'agafar aquestes criatures.</p>"
+  ]
+}

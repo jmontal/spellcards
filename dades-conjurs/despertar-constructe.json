@@ -1,0 +1,33 @@
+{
+  "s": "despertar-constructe",
+  "n": "Despertar constructe",
+  "e": "Awaken Construct",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "shaman": 6,
+    "sorcerer/wizard": 7,
+    "cleric/oracle": 7
+  },
+  "c": {
+    "temps": "24 hores",
+    "components": "V, S, M (herbes i olis valorats en 2.000 mo per DC de l'objectiu), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "constructe sense ment tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amplifiques la força animadora d'un constructe perquè s'assembli més a una ànima de debò, i li concedeixes una consciència semblant a la humana. Per fer-ho, has de superar una prova de Saber (Màgia) (CD = 15 + els Daus de Cop actuals del constructe). Si l'amo del constructe (si en té) és present, es tracta d'una prova oposada de Saber (Màgia).</p>",
+    "<p>No tens cap empatia ni connexió especial amb una criatura que despertes: és una criatura amb voluntat pròpia. Els gòlems que abans estaven sota el control d'una altra criatura, ja sigui com a guardians d'escut o com a creacions d'un creador de gòlems, trenquen totes les connexions amb aquesta criatura.</p>",
+    "<p>Tira 3d6 per determinar la puntuació d'Intel·ligència del constructe despertat i augmenta'n la puntuació de Carisma en 2d6. Guanya dots i punts d'habilitat segons la seva nova puntuació d'Intel·ligència, i els punts d'habilitat s'assignen de manera adequada a la seva funció, tal com determini el màster.</p>",
+    "<p>Un constructe despertat parla un idioma que parlava el seu creador, més un idioma addicional que el seu creador coneixia per cada punt del seu bonificador d'Intel·ligència (si en té). El seu alineament el determina el màster, però normalment és a un pas de l'alineament del seu creador. Aquest conjur no funciona sobre un constructe que tingui una puntuació d'Intel·ligència.</p>"
+  ]
+}

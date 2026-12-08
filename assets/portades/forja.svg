@@ -1,26 +1,31 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="ferroForja" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#374151" />
       <stop offset="50%" stop-color="#1f2937" />
       <stop offset="100%" stop-color="#111827" />
     </linearGradient>
-    <linearGradient id="coureForja" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fdba74" />
       <stop offset="50%" stop-color="#ea580c" />
       <stop offset="100%" stop-color="#7c2d12" />
     </linearGradient>
   </defs>
 
-  <rect x="10" y="10" width="220" height="320" rx="15" fill="url(#ferroForja)" stroke="#090d14" stroke-width="3" />
-  <rect x="18" y="18" width="204" height="304" rx="10" fill="none" stroke="url(#coureForja)" stroke-width="1.8" />
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
 
   
-  <path d="M 120 84 L 176 112 L 166 196 C 160 226, 140 246, 120 258 C 100 246, 80 226, 74 196 L 64 112 Z" fill="#111827" stroke="url(#coureForja)" stroke-width="2.4" stroke-linejoin="round" />
-  <path d="M 120 96 L 164 118 L 155 190 C 150 215, 135 232, 120 242 C 105 232, 90 215, 85 190 L 76 118 Z" fill="none" stroke="#9ca3af" stroke-width="0.9" opacity="0.55" />
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="4.7" />
 
   
-  <line x1="120" y1="116" x2="120" y2="222" stroke="url(#coureForja)" stroke-width="2.4" stroke-linecap="round" />
-  <path d="M 120 132 L 142 150 L 120 168 L 98 150 Z" fill="none" stroke="url(#coureForja)" stroke-width="1.8" stroke-linejoin="round" />
-  <path d="M 120 180 L 138 196 M 120 180 L 102 196" stroke="url(#coureForja)" stroke-width="2" stroke-linecap="round" />
+  <path d="M 315 217.4 L 462 289.9 L 435.8 507.3 C 420 584.9, 367.5 636.7, 315 667.8 C 262.5 636.7, 210 584.9, 194.3 507.3 L 168 289.9 Z" fill="#111827" stroke="url(#gradLinia)" stroke-width="6.3" stroke-linejoin="round" />
+  <path d="M 315 248.5 L 430.5 305.4 L 406.9 491.8 C 393.8 556.5, 354.4 600.5, 315 626.4 C 275.6 600.5, 236.3 556.5, 223.1 491.8 L 199.5 305.4 Z" fill="none" stroke="#9ca3af" stroke-width="2.3" opacity="0.55" />
+
+  
+  <line x1="315" y1="300.2" x2="315" y2="574.6" stroke="url(#gradLinia)" stroke-width="6.3" stroke-linecap="round" />
+  <path d="M 315 341.6 L 372.8 388.2 L 315 434.8 L 257.3 388.2 Z" fill="none" stroke="url(#gradLinia)" stroke-width="4.7" stroke-linejoin="round" />
+  <path d="M 315 465.9 L 362.3 507.3 M 315 465.9 L 267.8 507.3" stroke="url(#gradLinia)" stroke-width="5.2" stroke-linecap="round" />
 </svg>

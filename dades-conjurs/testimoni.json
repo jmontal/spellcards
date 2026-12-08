@@ -1,0 +1,31 @@
+{
+  "s": "testimoni",
+  "n": "Testimoni",
+  "e": "Witness",
+  "esc": "endevinació",
+  "sub": "clarividència",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "inquisitor": 3,
+    "witch": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Vincules els teus sentits a l'objectiu, cosa que et permet veure i sentir a través dels seus ulls i orelles. Com a acció de moviment pots passar els teus sentits de tu a l'objectiu o a l'inrevés. Quan fas servir els sentits de l'objectiu, ets cec i sord. Quan perceps a través de l'objectiu, fas servir els seus sentits normals i especials (com la visió en la foscor), no els teus.</p>"
+  ]
+}

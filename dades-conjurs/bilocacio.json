@@ -1,0 +1,36 @@
+{
+  "s": "bilocacio",
+  "n": "Bilocació",
+  "e": "Bilocation",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un duplicat"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>El conjur crea una còpia idèntica de tu, juntament amb tot el que portes posat i a sobre, on triïs dins de l'abast; existeixes en dos llocs alhora fins que el conjur s'acaba. Tu i el duplicat feu servir les mateixes estadístiques i compartiu els mateixos recursos.</p>",
+    "<p>Si el duplicat rep dany, per exemple, tu dedueixes el dany del teu total de punts de vida. De manera semblant, si el teu duplicat gasta una càrrega o un ús diari d'un objecte màgic que tots dos empunyeu, la càrrega o l'ús diari es gasta de l'objecte que portes tu. Si tu o el duplicat deixeu caure o doneu alguna cosa que porteu, l'objecte també desapareix de l'altre cos. Aquest conjur no duplica artefactes; els que posseeixis es queden a sobre teu.</p>",
+    "<p>Perceps alhora la informació sensorial del teu cos i la del teu duplicat. El conjur et permet processar les sensacions perquè no et desorientin.</p>",
+    "<p>Quan fas qualsevol acció, tries quin dels teus cossos la du a terme, però tots dos cossos comparteixen la mateixa reserva d'accions. Per exemple, si fas una acció estàndard per llançar un conjur, pots usar qualsevol dels dos cossos com a punt d'origen, però l'altre cos no pot fer també una acció estàndard aquell assalt. De la mateixa manera, si el duplicat fa una acció d'assalt complet, tu no podries fer una acció estàndard ni de moviment. Els dos cossos poden fer qualsevol nombre d'accions gratuïtes, com és habitual; per exemple, tots dos cossos podrien dir coses diferents o deixar caure objectes diferents. Si un dels cossos no es mou durant l'assalt, aquest cos pot fer un pas de 5 peus o moure's a la teva velocitat una vegada com a acció gratuïta.</p>",
+    "<p>Els dos cossos es veuen afectats per atacs, conjurs i efectes com si fossin una sola persona, i pateixen el pitjor efecte quan escaigui (per exemple, si els cossos estiguessin subjectes a efectes diferents per trobar-se a abasts diferents). Si tots dos cossos són a l'àrea de la mateixa <i>bola de foc</i>, només faries la tirada de salvació una vegada i només rebries el dany una vegada. Si un cos és objectiu d'<i>immobilitzar persona</i>, tots dos quedarien paralitzats si falles la tirada de salvació.</p>",
+    "<p>Tots dos cossos compten com una sola criatura per als efectes que tenen com a objectiu un nombre concret de criatures, i no es poden triar més d'una vegada per a aquests efectes. Sí que comptes l'altre cos com una altra criatura per a la majoria dels efectes de combat, com ara el flanqueig o la determinació de la cobertura. Tanmateix, no comptes com dues criatures diferents als efectes dels dots de treball en equip ni dels efectes que facis servir que només poden afectar criatures que no siguis tu.</p>",
+    "<p>Qualsevol efecte màgic amb durada que t'afecti té la durada reduïda a la meitat mentre ets en bilocació. Per exemple, el conjur <i>immobilitzar persona</i> esmentat abans perdria 2 assalts de durada per assalt fins que el teu duplicat desaparegués.</p>",
+    "<p>Si estiguessis sota l'efecte d'<i>esplendor de l'àguila</i> amb 1 minut restant quan llances <i>bilocació</i>, l'efecte s'acabaria al cap de 5 assalts en lloc de 10. Un efecte escurçat d'aquesta manera dura un mínim d'1 assalt en total, i si un efecte que dura un nombre senar d'assalts té 1 assalt restant, té el seu efecte complet sobre tots dos cossos durant aquest assalt.</p>",
+    "<p>Quan el conjur s'acaba, tries si desapareixes tu o el teu duplicat. Si desapareixes tu, et converteixes en el teu duplicat. Si portes artefactes quan ho fas, es transfereixen amb la teva consciència.</p>"
+  ]
+}

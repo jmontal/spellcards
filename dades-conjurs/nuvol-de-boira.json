@@ -1,0 +1,39 @@
+{
+  "s": "nuvol-de-boira",
+  "n": "Núvol de boira",
+  "e": "Fog Cloud",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "magus": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "la boira s'escampa en un radi de 20 peus"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "water 2, weather 2",
+    "Elemental School": "water 2",
+    "Mystery": "battle 2"
+  },
+  "desc": [
+    "<p>Un banc de boira s'escampa a partir del punt que designis. La boira oculta tota la visió, inclosa la visió en la foscor, més enllà de 5 peus. Una criatura a 5 peus o menys té dissimulació (els atacs tenen un 20% de probabilitat de fallar). Les criatures més allunyades tenen dissimulació total (50% de probabilitat de fallar, i l'atacant no pot fer servir la vista per localitzar l'objectiu).</p>",
+    "<p>Un vent moderat (11+ mph) dispersa la boira en 4 assalts; un vent fort (21+ mph) la dispersa en 1 assalt.</p>",
+    "<p>El conjur no funciona sota l'aigua.</p>"
+  ]
+}

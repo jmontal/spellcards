@@ -1,0 +1,38 @@
+{
+  "s": "cop-encertat",
+  "n": "Cop encertat",
+  "e": "True Strike",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 1,
+    "bloodrager": 1,
+    "inquisitor": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, F (una petita rèplica de fusta d'una diana de tir amb arc)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "destruction 1, luck 1",
+    "Subdomain": "fist 1",
+    "Bloodline": "astral 1",
+    "Elemental School": "void 1"
+  },
+  "desc": [
+    "<p>Obtens una percepció temporal i intuïtiva del futur immediat durant el teu proper atac. La teva propera tirada d'atac única (si es fa abans del final de l'assalt següent) obté un bonificador de perspicàcia de +20. A més, no et veus afectat per la probabilitat de fallada que s'aplica als atacants que intenten colpejar un objectiu amb dissimulació.</p>"
+  ]
+}

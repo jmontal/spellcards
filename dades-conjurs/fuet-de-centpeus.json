@@ -1,0 +1,32 @@
+{
+  "s": "fuet-de-centpeus",
+  "n": "Fuet de centpeus",
+  "e": "Whip of Centipedes",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 5,
+    "druid": 5,
+    "sorcerer/wizard": 5,
+    "summoner": 5,
+    "witch": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>fuet d'aranyes</i>, tret que invoca centpeus, i qualsevol criatura que colpegis amb el fuet pateix dany d'eixam com si l'ataqués un eixam de centpeus (2d6 punts de dany més verí i distracció). Si transformes el fuet en un eixam de centpeus, té 10 punts de vida.</p>"
+  ]
+}

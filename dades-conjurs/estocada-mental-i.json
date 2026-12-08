@@ -1,0 +1,28 @@
+{
+  "s": "estocada-mental-i",
+  "n": "Estocada mental I",
+  "e": "Mind Thrust I",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Endevines les parts més vulnerables de la ment del teu oponent i les sobrecarregues amb un excés d'informació psíquica. Aquest atac causa 1d6 punts de dany per nivell de llançador (màxim 5d6). L'objectiu té dret a una tirada de salvació de Voluntat per rebre la meitat del dany. Aquest atac no té cap efecte sobre criatures sense puntuació d'Intel·ligència.</p>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "torxa-del-descobriment",
+  "n": "Torxa del descobriment",
+  "e": "Discovery Torch",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "cleric/oracle": 3,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un objecte que toques emana llum brillant en un radi de 20 peus. L'efecte sembla una flama normal però no crea calor ni gasta oxigen. Els aliats dins de l'àrea d'aquesta llum guanyen un bonificador de millora de +2 a les proves de Percepció i d'Esbrinar intencions, així com a les proves de Saber per identificar monstres que també siguin dins de l'àrea i els seus poders especials i vulnerabilitats.</p>",
+    "<p>Quan un inquisidor llança aquest conjur, l'emanació de llum es duplica (emanació de 40 peus de radi) mentre aquest inquisidor tingui un judici actiu.</p>",
+    "<p>Els conjurs de llum contraresten i dissipen els conjurs de foscor d'un nivell igual o inferior.</p>"
+  ]
+}

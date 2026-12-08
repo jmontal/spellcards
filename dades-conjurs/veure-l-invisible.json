@@ -1,0 +1,41 @@
+{
+  "s": "veure-l-invisible",
+  "n": "Veure l'invisible",
+  "e": "See Invisibility",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bard": 3,
+    "bloodrager": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (talc i plata en pols)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "revelation 2",
+    "Bloodline": "aberrant 2",
+    "Elemental School": "void 2"
+  },
+  "desc": [
+    "<p>Pots veure qualsevol objecte o ésser que sigui invisible dins del teu camp de visió, així com els que siguin etèris, com si fossin normalment visibles. Aquestes criatures et són visibles com a formes translúcides, cosa que et permet distingir fàcilment la diferència entre criatures visibles, invisibles i etèries.</p>",
+    "<p>El conjur no revela el mètode utilitzat per obtenir la invisibilitat. No revela les il·lusions ni et permet veure a través d'objectes opacs. No revela les criatures que simplement s'amaguen, estan dissimulades o són difícils de veure d'una altra manera.</p>",
+    "<p><i>Veure l'invisible</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

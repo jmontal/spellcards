@@ -1,0 +1,32 @@
+{
+  "s": "flotabilitat",
+  "n": "Flotabilitat",
+  "e": "Buoyancy",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "un objecte o criatura de mida Mitjana o inferior per nivell, de les quals no n'hi ha dues a més de 20 peus l'una de l'altra"
+    ],
+    "durada": "fins a 1 assalt/nivell (vegeu el text)",
+    "tirada": "Voluntat anul·la (inofensiu) o Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Les criatures o els objectes afectats esdevenen increïblement flotants. Les criatures afectades (inclòs l'equip i els objectes que porten, fins a la càrrega màxima de cada criatura) i els objectes suren de manera natural sobre qualsevol aigua d'almenys 1 peu de fondària. Una criatura afectada que intenti submergir-se deliberadament ha de superar una prova de Nedar CD 20 cada assalt per mantenir-se sota l'aigua. El conjur s'acaba si la criatura o l'objecte passa almenys 1 assalt en terra seca.</p>"
+  ]
+}

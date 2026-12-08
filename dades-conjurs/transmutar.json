@@ -1,0 +1,29 @@
+{
+  "s": "transmutar",
+  "n": "Transmutar",
+  "e": "Transmogrify",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 4
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (un flascó de mercuri valorat en 1.000 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "el teu eidolon"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>La forma del teu eidolon canvia i es transforma. Aquest conjur et permet canviar qualsevol de les evolucions de l'eidolon reassignant la seva reserva d'evolució a evolucions noves. Si tens l'aptitud d'aspecte o la d'aspecte major, aquest conjur també et permet canviar els punts d'evolució gastats per modificar-te a tu, i treure'n o afegir-n'hi segons permetin aquestes aptituds.</p>",
+    "<p>El teu eidolon no es pot beneficiar d'aquest conjur més d'un cop al dia. Aquest conjur no et permet canviar la forma base del teu eidolon.</p>"
+  ]
+}

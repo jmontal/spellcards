@@ -1,0 +1,32 @@
+{
+  "s": "santuari-privat-del-mag",
+  "n": "Santuari privat del mag",
+  "e": "Mage’s Private Sanctum",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (una làmina de plom, un tros de vidre, un floc de cotó i crisòlit en pols)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "cub de 30 peus/nivell (S)"
+    ],
+    "durada": "24 hores (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur garanteix la intimitat. Qualsevol que miri dins de l'àrea des de fora només veu una massa fosca i boirosa. La visió en la foscor no hi pot penetrar. Cap so, per fort que sigui, no pot sortir de l'àrea, de manera que ningú no pot espiar des de fora. Els qui són a dins hi veuen cap a fora amb normalitat.</p>",
+    "<p>Els conjurs d'endevinació (clarividència) no poden percebre res dins de l'àrea, i els qui hi són a dins són immunes a <i>detectar pensaments</i>. La protecció impedeix la parla entre els de dins i els de fora (perquè bloqueja el so), però no impedeix altres comunicacions, com un conjur d'<i>enviament</i> o de <i>missatge</i>, ni la comunicació telepàtica, com la que hi ha entre un mag i el seu familiar.</p>",
+    "<p>El conjur no impedeix que criatures o objectes entrin a l'àrea o en surtin.</p>",
+    "<p>El <i>santuari privat del mag</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

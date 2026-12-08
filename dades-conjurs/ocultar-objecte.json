@@ -1,0 +1,36 @@
+{
+  "s": "ocultar-objecte",
+  "n": "Ocultar objecte",
+  "e": "Obscure Object",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "sorcerer/wizard": 2,
+    "spiritualist": 3,
+    "skald": 1,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pell de camaleó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat de fins a 100 lliures/nivell"
+    ],
+    "durada": "8 hores (D)",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Mystery": "spellscar 2"
+  },
+  "desc": [
+    "<p>Aquest conjur amaga un objecte de la localització per efectes d'endevinació (clarividència), com el conjur de <i>clarividència</i> o una <i>bola de cristall</i>. Un intent així falla automàticament (si l'endevinació s'adreça a l'objecte) o no aconsegueix percebre l'objecte (si l'endevinació s'adreça a un lloc, objecte o persona propers).</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "fusio-amb-el-familiar",
+  "n": "Fusió amb el familiar",
+  "e": "Familiar Melding",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "el teu familiar"
+    ],
+    "durada": "1 hora/nivell o fins que tornis al teu cos",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Projectes la teva ànima al teu familiar, prenent el control del seu cos però deixant-ne intacta la consciència. Quan transfereixes la teva ànima en llançar el conjur, el teu cos queda, per a tothom qui el miri, mort.</p>",
+    "<p>Mentre posseeixes el teu familiar, pots comunicar-t'hi telepàticament. Conserves la teva Intel·ligència, Saviesa, Carisma, nivell, classe, bonificador d'atac base, bonificadors base de salvació, alineament i capacitats mentals. El cos del familiar conserva la seva pròpia Força, Destresa, Constitució, punts de vida, capacitats naturals i automàtiques. Un cos amb membres addicionals no et permet fer més atacs (ni atacs amb dues armes més avantatjosos) del normal. Pots fer servir qualsevol capacitat que tingui el familiar, incloent-hi conjurs i aptituds sortílegues. No pots parlar tret que el familiar tingui la capacitat de parlar un idioma. No pots llançar conjurs amb components somàtics si el teu familiar no té membres antropomorfs que puguin fer els moviments adequats.</p>",
+    "<p>Com a acció estàndard, pots tornar al teu cos sempre que sigui dins de l'abast. Si el teu familiar mor mentre la teva ànima hi és i el teu cos és dins de l'abast, la teva ànima torna al teu propi cos, il·lesa. Si el familiar és fora de l'abast quan mor, mors. El conjur s'acaba quan passes del familiar al teu propi cos.</p>"
+  ]
+}

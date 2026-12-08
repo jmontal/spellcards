@@ -1,0 +1,28 @@
+{
+  "s": "deslligar",
+  "n": "Deslligar",
+  "e": "Unfetter",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una cadena trencada)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "el teu eidolon"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur trenca el vincle vital entre tu i el teu eidolon. Aquest conjur permet que el teu eidolon s'aventuri a més de 100 peus de tu sense penalització. Pot viatjar qualsevol distància mentre aquest conjur sigui en vigor sense penalització, però si el conjur expira mentre l'eidolon és a més de 100 peus, perd immediatament punts de vida normalment per la distància i possiblement és enviat de tornada al seu pla d'origen. Mentre aquest conjur és en vigor, no pots sacrificar punts de vida per evitar dany al teu eidolon. El dany que es transferiria a causa de l'aptitud de vincle vital no es transfereix. Si intentes fer servir l'aptitud de transposició mentre aquest conjur és en vigor, has de tirar a la taula de contratemps de <i>teleportació</i>, fent servir la fila «estudiat amb atenció».</p>"
+  ]
+}

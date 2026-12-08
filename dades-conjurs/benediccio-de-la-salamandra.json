@@ -1,0 +1,30 @@
+{
+  "s": "benediccio-de-la-salamandra",
+  "n": "Benedicció de la salamandra",
+  "e": "Blessing of the Salamander",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 5,
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances això sobre una criatura, la seva pell es torna llisa i humida i és capaç de regenerar dany cada assalt. Mentre estigui sota els efectes del conjur, la criatura obté curació ràpida 5, resistència al foc 20 i un bonificador de competència de +2 a la seva Defensa de Maniobra de Combat.</p>"
+  ]
+}

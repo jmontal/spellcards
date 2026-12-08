@@ -1,0 +1,30 @@
+{
+  "s": "aspecte-de-l-os",
+  "n": "Aspecte de l'ós",
+  "e": "Aspect of the Bear",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Adoptes un aspecte d'ós. Obtens un bonificador de millora de +2 a l'armadura natural i un bonificador de millora de +2 a les tirades de BMC. També pots fer maniobres de combat d'empenta, presa i atropellament sense provocar atacs d'oportunitat.</p>"
+  ]
+}

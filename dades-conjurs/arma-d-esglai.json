@@ -1,0 +1,35 @@
+{
+  "s": "arma-d-esglai",
+  "n": "Arma d'esglai",
+  "e": "Weapon of Awe",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "emoció"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transformes una sola arma en un instrument que inspira temor reverencial. L'arma guanya un bonificador sagrat de +2 a les tirades de dany, i si l'arma aconsegueix un cop crític, l'objectiu d'aquest crític queda esporuguit durant 1 assalt sense tirada de salvació.</p>",
+    "<p>Aquest és un efecte de por que afecta la ment. Una arma a distància afectada per aquest conjur aplica aquests efectes a la seva munició.</p>",
+    "<p>No pots llançar aquest conjur sobre una arma natural, però sí sobre un cop sense armes.</p>"
+  ]
+}

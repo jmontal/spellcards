@@ -1,0 +1,35 @@
+{
+  "s": "de-la-no-mort-a-la-mort",
+  "n": "De la no-mort a la mort",
+  "e": "Undeath to Death",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pols de diamant que valgui 500 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "diverses morts vius dins d'una explosió de 40 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "glory 6, repose 6",
+    "Mystery": "reaper 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cercle de mort</i>, excepte que destrueix les morts vius tal com s'ha indicat anteriorment.</p>"
+  ]
+}

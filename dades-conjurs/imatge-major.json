@@ -1,0 +1,35 @@
+{
+  "s": "imatge-major",
+  "n": "Imatge major",
+  "e": "Major Image",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un floc de llana)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "aparença visual que no pot estendre's més enllà de quatre cubs de 10 peus + un cub de 10 peus/nivell (modelable)"
+    ],
+    "durada": "concentració + 3 assalts",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "imagination 3",
+    "Mystery": "whimsy 4"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>imatge silenciosa</i>, excepte que l'efecte del conjur inclou il·lusions de so, olor i temperatura. Mentre et concentres, pots moure la imatge dins de l'abast.</p>",
+    "<p>La imatge desapareix quan la colpeja un adversari tret que facis que la il·lusió hi reaccioni de manera adequada.</p>"
+  ]
+}

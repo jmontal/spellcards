@@ -1,0 +1,31 @@
+{
+  "s": "eixam-de-pergamins",
+  "n": "Eixam de pergamins",
+  "e": "Parchment Swarm",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M (pergamí en blanc o pergamí màgic; vegeu el text)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, esquinces ràpidament un pergamí en tires i deixes anar els fragments voladors perquè s'arremolinin al voltant d'una criatura objectiu i li facin milers de petits talls de paper.</p>",
+    "<p>Amb pergamí normal, el conjur causa 1d6 punts de dany màgic de tall per nivell de llançador (màxim 15d6).</p>",
+    "<p>Si fas servir un pergamí màgic com a component material, tria un dels conjurs que hi ha emmagatzemats al pergamí. Si el conjur és de 1r nivell, pots triar aplicar l'efecte d'aquell conjur a l'objectiu de l'<i>eixam de pergamins</i> si falla la tirada de salvació de Reflexos (si el conjur del pergamí té la seva pròpia tirada de salvació, l'objectiu la fa llavors amb normalitat). Si el conjur del pergamí és almenys de 2n nivell, pots triar en canvi que l'<i>eixam de pergamins</i> afecti una dispersió de 20 peus de radi en lloc d'un únic objectiu.</p>"
+  ]
+}

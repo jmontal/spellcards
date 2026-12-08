@@ -1,0 +1,34 @@
+{
+  "s": "presa-oxidant",
+  "n": "Presa oxidant",
+  "e": "Rusting Grasp",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte ferrós no màgic (o el volum de l'objecte dins de 3 peus del punt tocat) o una criatura ferrosa"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "metal 5"
+  },
+  "desc": [
+    "<p>Qualsevol objecte de ferro o d'aliatge de ferro que toquis es desfà en rovell. Si l'objecte és tan gran que no cap dins d'un radi de 3 peus, un volum de metall d'un radi de 3 peus s'oxida i queda destruït. Els objectes màgics fets de metall són immunes a aquest conjur.</p>",
+    "<p>Pots fer servir <i>presa oxidant</i> en combat amb un atac de contacte cos a cos que encerti. <i>Presa oxidant</i> usada d'aquesta manera destrueix a l'instant 1d6 punts de CA obtinguts d'una armadura de metall (fins al màxim de protecció que ofereix l'armadura) per corrosió.</p>",
+    "<p>Les armes que fa servir un oponent objectiu del conjur són més difícils d'agafar. Has d'encertar un atac de contacte cos a cos contra l'arma. Una arma de metall que és colpejada queda destruïda. Atacar l'arma d'un oponent provoca un atac d'oportunitat. A més, has de tocar l'arma i no a la inversa.</p>",
+    "<p>Contra una criatura ferrosa, <i>presa oxidant</i> causa a l'instant 3d6 punts de dany + 1 per nivell de llançador (màxim +15) per cada atac que encerti. El conjur dura 1 assalt per nivell, i pots fer un atac de contacte cos a cos per assalt.</p>"
+  ]
+}

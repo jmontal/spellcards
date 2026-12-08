@@ -1,0 +1,28 @@
+{
+  "s": "paraula-de-determinacio",
+  "n": "Paraula de determinació",
+  "e": "Word of Resolve",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un aliat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Concentres la teva aura en un aliat, cosa que li permet tornar a tirar una tirada de salvació fallida contra un efecte d'encís o de por amb un bonificador sagrat de +4. Si no tens l'habilitat de classe d'aura de coratge, aquest conjur no té cap efecte sobre la por de l'objectiu. Si no tens l'habilitat de classe d'aura de determinació, aquest conjur no té cap efecte sobre cap efecte d'encís de l'objectiu.</p>"
+  ]
+}

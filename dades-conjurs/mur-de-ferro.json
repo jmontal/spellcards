@@ -1,0 +1,38 @@
+{
+  "s": "mur-de-ferro",
+  "n": "Mur de ferro",
+  "e": "Wall of Iron",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una petita làmina de ferro més pols d'or per un valor de 50 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de ferro l'àrea del qual és de fins a un quadrat de 5 peus/nivell; vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 7",
+    "Subdomain": "metal 6",
+    "Elemental School": "earth 6, metal 6",
+    "Mystery": "metal 6"
+  },
+  "desc": [
+    "<p>Fas sorgir un mur de ferro pla i vertical. El mur s'insereix en qualsevol material no viu circumdant si la seva àrea és suficient per fer-ho. El mur no es pot conjurar de manera que ocupi el mateix espai que una criatura o un altre objecte. Ha de ser sempre una superfície plana, tot i que en pots modelar les vores per encaixar a l'espai disponible.</p>",
+    "<p>Un <i>mur de ferro</i> té 1 polzada de gruix per cada quatre nivells de llançador. Pots doblar l'àrea del mur reduint el gruix a la meitat. Cada quadrat de 5 peus del mur té 30 punts de vida per polzada de gruix i duresa 10. Una secció de mur els punts de vida de la qual baixen a 0 queda foradada. Si una criatura intenta trencar el mur amb un sol atac, la CD de la prova de Força és 25 + 2 per polzada de gruix.</p>",
+    "<p>Si ho desitges, el mur es pot crear en vertical, recolzat sobre una superfície plana però no unit a la superfície, de manera que es pugui bolcar i caure sobre les criatures que hi ha a sota i aixafar-les. El mur té un 50% de probabilitat de bolcar en qualsevol direcció si no se l'empeny. Les criatures poden empènyer el mur en una direcció en lloc de deixar que caigui a l'atzar. Una criatura ha de superar una prova de Força de CD 40 per fer caure el mur. Les criatures amb espai per fugir del mur que cau poden fer-ho superant tirades de salvació de Reflexos. Qualsevol criatura Gran o més petita que falli pateix 10d6 punts de dany mentre fuig del mur. El mur no pot aixafar criatures Enormes ni més grans.</p>",
+    "<p>Com qualsevol mur de ferro, aquest mur és susceptible a l'oxidació, la perforació i altres fenòmens naturals. El ferro creat per aquest conjur no és adequat per a la creació d'altres objectes i no es pot vendre.</p>"
+  ]
+}

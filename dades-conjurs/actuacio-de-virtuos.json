@@ -1,0 +1,30 @@
+{
+  "s": "actuacio-de-virtuos",
+  "n": "Actuació de virtuós",
+  "e": "Virtuoso Performance",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Mentre aquest conjur és actiu, pots començar una segona actuació bàrdica mentre en mantens una altra. Començar la segona actuació costa 2 assalts d'actuació bàrdica en lloc d'1. Mantenir totes dues actuacions costa un total de 3 assalts d'actuació bàrdica per cada assalt que es mantinguin. Quan aquest conjur s'acaba, una de les actuacions s'acaba immediatament (a la teva elecció).</p>",
+    "<p><i>Actuació de virtuós</i> no s'acumula amb cap altre mètode per mantenir actuacions bàrdiques simultànies.</p>"
+  ]
+}

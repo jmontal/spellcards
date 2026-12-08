@@ -1,0 +1,29 @@
+{
+  "s": "poliment-de-mirall",
+  "n": "Poliment de mirall",
+  "e": "Mirror Polish",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un drap suau)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte de metall d'un màxim d'1 peu quadrat"
+    ],
+    "durada": "instantània",
+    "tirada": "sí (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Poleixes un objecte de metall fins que és prou reflectant per fer-lo servir com a mirall. Això no impedeix que l'objecte pateixi més endavant danys o corrosió que n'espatllin la superfície especular. El conjur només es pot llançar sobre un objecte de metall amb una superfície força llisa i contínua, com una cuirassa, un elm, un escut o una espasa, però no una maça, una cota de malla o una cota d'escames.</p>"
+  ]
+}

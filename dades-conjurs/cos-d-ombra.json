@@ -1,0 +1,31 @@
+{
+  "s": "cos-d-ombra",
+  "n": "Cos d'ombra",
+  "e": "Shadow Body",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "witch": 7,
+    "sorcerer/wizard": 7,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Intercanvies la matèria tosca del teu cos material per l'essència immaterial del Pla de l'Ombra, i et converteixes tu mateix en una ombra viva. Ets visible com una ombra deslligada amb llum brillant o llum normal, però guanyes dissimulació total amb llum tènue o foscor. Contra criatures amb visió en la foscor, guanyes dissimulació en lloc de dissimulació total. El teu cos d'ombra és incorpori per a la majoria d'efectes, tot i que no pots volar ni travessar objectes sòlids ni criatures. Tanmateix, pots moure't a la teva velocitat normal per qualsevol superfície, incloent-hi superfícies horitzontals i verticals i líquids, i mai no t'alenteix el terreny difícil. La teva mida no canvia.</p>",
+    "<p>Pots parlar, llançar conjurs i fer accions mentals, però no tens substància física i no pots manipular objectes ni atacar físicament. Pots lliurar conjurs i efectes de contacte com si fessis un atac de contacte incorpori. El teu equip es fon amb el teu cos d'ombra, de manera que no pots llançar conjurs amb component material tret que aquests conjurs estiguin preparats amb Prescindir de materials.</p>"
+  ]
+}

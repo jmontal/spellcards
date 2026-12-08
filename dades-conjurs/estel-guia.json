@@ -1,0 +1,33 @@
+{
+  "s": "estel-guia",
+  "n": "Estel guia",
+  "e": "Guiding Star",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "ranger": 2,
+    "shaman": 2,
+    "witch": 3,
+    "hunter": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (una bobina de fil o de cordill)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Formes un vincle amb l'entorn quan llances aquest conjur. Durant la resta de la durada del conjur pots sempre, com a acció estàndard, determinar la teva distància aproximada respecte d'aquella àrea, així com la direcció que has de seguir per arribar-hi. No pots determinar la ubicació de l'àrea si ets en un pla diferent. L'àrea compta com a «molt familiar» als efectes de <i>teleportació</i> o conjurs semblants. Només et pots sintonitzar amb una ubicació alhora. Si llances el conjur en un altre indret, perds la capacitat de localitzar l'àrea original.</p>"
+  ]
+}

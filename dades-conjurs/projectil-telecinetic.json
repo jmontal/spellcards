@@ -1,0 +1,28 @@
+{
+  "s": "projectil-telecinetic",
+  "n": "Projectil telecinètic",
+  "e": "Telekinetic Projectile",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "N/D (no consta al conjur; se suposa una criatura o objecte)"
+    ],
+    "durada": "instantània",
+    "tirada": "no",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llances un objecte que pesa fins a 5 lliures contra l'objectiu. Has d'encertar un atac a distància (no un atac de contacte a distància) per colpejar el teu objectiu; si l'encertes, causes 1d6 punts de dany contundent tant a l'objectiu com a l'objecte. El tipus d'objecte llançat no canvia el tipus de dany ni cap altra propietat de l'atac, encara que llancis d'aquesta manera una arma o un objecte màgic.</p>"
+  ]
+}

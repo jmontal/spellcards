@@ -1,0 +1,34 @@
+{
+  "s": "prohibir-accio-major",
+  "n": "Prohibir acció major",
+  "e": "Forbid Action, Greater",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "prohibir-accio",
+  "bn": "Prohibir acció",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>prohibir acció</i>, excepte que es pot afectar fins a una criatura per nivell. Cada criatura ha de rebre la mateixa acció prohibida.</p>"
+  ]
+}

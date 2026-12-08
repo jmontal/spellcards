@@ -1,0 +1,44 @@
+{
+  "s": "atorgar-malediccio",
+  "n": "Atorgar maledicció",
+  "e": "Bestow Curse",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bloodrager": 4,
+    "cleric/oracle": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 4,
+    "spiritualist": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "curse 3, tyranny 3",
+    "Bloodline": "accursed 4"
+  },
+  "desc": [
+    "<p>Poses una maledicció sobre el subjecte. Tria una de les següents.</p>",
+    "<ul><li>Reducció de -6 a una puntuació de característica (mínim 1).</li><li>Penalitzador de -4 a les tirades d'atac, a les tirades de salvació, a les proves de característica i a les proves d'habilitat.</li><li>Cada torn, l'objectiu té un 50% de probabilitat d'actuar amb normalitat; en cas contrari, no fa cap acció.</li></ul>",
+    "<p>També pots inventar la teva pròpia maledicció, però no hauria de ser més poderosa que les descrites més amunt.</p>",
+    "<p>La maledicció atorgada per aquest conjur no es pot dissipar, però es pot eliminar amb un conjur de <i>trencar encanteri</i>, <i>desig limitat</i>, <i>miracle</i>, <i>eliminar maledicció</i> o <i>desig</i>.</p>",
+    "<p><i>Atorgar maledicció</i> contraresta <i>eliminar maledicció</i>.</p>"
+  ]
+}

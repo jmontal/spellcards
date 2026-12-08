@@ -1,0 +1,36 @@
+{
+  "s": "santificar-cadaver",
+  "n": "Santificar cadàver",
+  "e": "Sanctify Corpse",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD, M (una pessic de pols de plata)",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "cadàver tocat"
+    ],
+    "durada": "24 hores",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur beneeix un cadàver amb energia positiva, i impedeix que es converteixi en un mort viu. Els intents de reanimar el cadàver com a mort viu fallen automàticament. Si el cadàver és d'una persona morta per una criatura que crea morts vivents a partir dels seus enemics morts (com una ombra, un vampir o un wraith), aquest efecte es retarda fins al final d'aquest conjur. És possible protegir un cadàver durant un temps prolongat llançant aquest conjur cada dia.</p>",
+    "<p>El conjur <i>santificar cadàver</i> es pot fer permanent amb un conjur de <i>permanència</i> si el llança un llançador de nivell 9 o superior, pel cost de 500 mo.</p>"
+  ]
+}

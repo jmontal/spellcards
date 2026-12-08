@@ -1,0 +1,36 @@
+{
+  "s": "esfera-prismatica",
+  "n": "Esfera prismàtica",
+  "e": "Prismatic Sphere",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "10 peus",
+    "objectiu": [
+      "Efecte",
+      "esfera de 10 peus de radi centrada en tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Domain": "artifice 9, protection 9, sun 9",
+    "Mystery": "solar 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>mur prismàtic</i>, excepte que conjures un globus immòbil i opac de llum centellejant i multicolor que t'envolta i et protegeix de tota mena d'atacs. L'esfera llampega amb tots els colors de l'espectre visible.</p>",
+    "<p>L'efecte de <i>ceguesa</i> de l'esfera sobre criatures amb menys de 8 DC dura 2d4 x 10 minuts.</p>",
+    "<p>Pots entrar a l'<i>esfera prismàtica</i> i sortir-ne, i quedar-te a prop, sense patir cap mal. Quan hi ets a dins, però, l'esfera bloqueja qualsevol intent de projectar res a través seu (conjurs inclosos). Les altres criatures que intentin atacar-te o travessar-la pateixen els efectes de cada color, un a un.</p>",
+    "<p>Normalment només existeix l'hemisferi superior del globus, ja que tu ets al centre de l'esfera, de manera que la meitat inferior sol quedar ocultada per la superfície del terra on et trobes.</p>",
+    "<p>Els colors de l'esfera tenen els mateixos efectes que els colors d'un <i>mur prismàtic</i>.</p>",
+    "<p>L'<i>esfera prismàtica</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

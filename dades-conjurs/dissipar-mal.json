@@ -1,0 +1,39 @@
+{
+  "s": "dissipar-mal",
+  "n": "Dissipar mal",
+  "e": "Dispel Evil",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "paladin": 4,
+    "shaman": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu o objectius",
+      "tu i una criatura malvada d'un altre pla tocada, o tu i un encantament o conjur malvat sobre una criatura o objecte tocat"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui, el que passi primer",
+    "tirada": "vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Domain": "good 5"
+  },
+  "desc": [
+    "<p>Una energia santa blanca i centellejant t'envolta. Aquesta energia té tres efectes.</p>",
+    "<p>Primer, obtens un bonificador de desviació de +4 a la CA contra els atacs de criatures malvades.</p>",
+    "<p>Segon, en encertar un atac de contacte cos a cos contra una criatura malvada d'un altre pla, pots decidir fer-la retrocedir al seu pla d'origen. La criatura pot anul·lar els efectes amb una tirada de salvació de Voluntat reeixida (s'aplica la resistència a conjurs). Aquest ús descarrega i acaba el conjur.</p>",
+    "<p>Tercer, amb un toc pots dissipar automàticament qualsevol conjur d'encantament llançat per una criatura malvada o qualsevol conjur malvat. Els conjurs que no es poden dissipar amb <i>dissipar màgia</i> tampoc no es poden dissipar amb <i>dissipar mal</i>. A aquest efecte no s'apliquen les tirades de salvació ni la resistència a conjurs. Aquest ús descarrega i acaba el conjur.</p>"
+  ]
+}

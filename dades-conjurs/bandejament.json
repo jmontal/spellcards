@@ -1,0 +1,38 @@
+{
+  "s": "bandejament",
+  "n": "Bandejament",
+  "e": "Banishment",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 5,
+    "shaman": 6,
+    "sorcerer/wizard": 7,
+    "summoner": 5,
+    "spiritualist": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (vegeu el text)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures extraplanars, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "celestial 7"
+  },
+  "desc": [
+    "<p>Un conjur de <i>bandejament</i> és una versió més poderosa del conjur <i>acomiadament</i>. Et permet obligar criatures extraplanars a abandonar el teu pla d'origen. Es poden bandejar fins a 2 Daus de Cop de criatures per nivell de llançador.</p>",
+    "<p>Pots millorar la probabilitat d'èxit del conjur presentant almenys un objecte o una substància que l'objectiu odiï, temi o a què s'oposi d'alguna altra manera. Per cada objecte o substància d'aquest tipus, guanyes un bonificador de +1 a la teva prova de nivell de llançador per superar la resistència a conjurs de l'objectiu (si en té), i la CD de la tirada de salvació augmenta en 2.</p>",
+    "<p>Certs objectes rars poden funcionar el doble de bé que un objecte normal pel que fa als bonificadors (cadascun proporciona un bonificador de +2 a la prova de nivell de llançador contra la resistència a conjurs i augmenta la CD de la salvació en 4).</p>"
+  ]
+}

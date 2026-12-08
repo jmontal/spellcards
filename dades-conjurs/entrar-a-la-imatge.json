@@ -1,0 +1,38 @@
+{
+  "s": "entrar-a-la-imatge",
+  "n": "Entrar a la imatge",
+  "e": "Enter Image",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una gota de pintura i una bola d'argila)",
+    "abast": "50 peus/nivell",
+    "objectiu": [
+      "Efecte",
+      "transfereix la consciència a qualsevol objecte que porti la teva semblança"
+    ],
+    "durada": "concentració",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "aristocracy 3"
+  },
+  "desc": [
+    "<p>Tens una impressió confusa de les activitats al voltant de qualsevol objecte que mostri la teva cara o la teva forma, i també pots projectar la teva consciència dins d'un d'aquests objectes alhora, cosa que et permet observar o fins i tot interactuar amb les criatures properes. Aquest conjur et permet abandonar el teu cos i vigilar subconscientment l'àrea immediata al voltant de qualsevol representació de la teva imatge, siguin una, centenars o fins i tot milers. Cada imatge d'aquest tipus té tot l'abast dels teus sentits normals (vista, oïda, olfacte, etc.) i pots fer una prova de Percepció per notar qualsevol cosa que passi a prop. La CD d'aquesta prova és sempre 10 punts superior a la que seria si fossis realment present en aquell lloc, de manera que, fins i tot si normalment notaries alguna cosa automàticament (com una conversa, normalment una CD 0), hauries de fer una prova de Percepció CD 10 per notar-la.</p>",
+    "<p>En qualsevol moment pots triar omplir amb la teva consciència una imatge concreta dins de l'abast. Mentre ets dins d'una imatge perds la capacitat de vigilar qualsevol altra imatge dins de l'abast, però continues sent plenament conscient de l'entorn del teu propi cos. El teu cos està indefens (i falla sempre qualsevol tirada de salvació) mentre la teva consciència omple una imatge, però hi pots tornar en qualsevol moment com a acció immediata.</p>",
+    "<p>Quan omples una imatge amb la teva consciència, guanya una forma limitada d'animació. Les estàtues i representacions tridimensionals semblants poden moure el cap, fer gestos i parlar, però no poden atacar ni sortir de la seva casella sense ajuda.</p>",
+    "<p>Els retrats o representacions bidimensionals semblants que mostrin la teva semblança també poden parlar, i la teva imatge es pot moure per qualsevol lloc dins del quadre o fins i tot alterar-lo temporalment (com collir una flor del quadre). No pots fer servir cap conjur ni cap altra habilitat mentre ets dins d'una imatge.</p>",
+    "<p>Pots abandonar la imatge en qualsevol moment i tornar al teu cos. Quan la teva consciència surt d'un objecte que mostra la teva semblança, aquest recupera immediatament l'aparença que tenia abans que hi entressis. Si algú destrueix o fa mal a la imatge, tornes al teu cos sense cap dany. El conjur dura fins que deixis de concentrar-te o fins que s'acabi per algun mitjà extern, com ara un <i>dissipar màgia</i> llançat sobre la imatge o sobre el teu cos, o si el teu cos mor.</p>"
+  ]
+}

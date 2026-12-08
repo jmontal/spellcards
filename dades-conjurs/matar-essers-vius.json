@@ -1,0 +1,38 @@
+{
+  "s": "matar-essers-vius",
+  "n": "Matar éssers vius",
+  "e": "Slay Living",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "cleric/oracle": 5,
+    "shaman": 6,
+    "witch": 6,
+    "spiritualist": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "death 5, repose 5",
+    "Mystery": "bones 5"
+  },
+  "desc": [
+    "<p>Pots intentar matar qualsevol criatura viva. Quan llances aquest conjur, la teva mà bull amb un foc fosc i sinistre. Has d'encertar un atac de contacte cos a cos per tocar l'objectiu. L'objectiu rep 12d6 punts de dany + 1 punt per nivell de llançador. Si l'objectiu supera la tirada de salvació de Fortalesa, en comptes d'això rep 3d6 punts de dany + 1 punt per nivell de llançador. El subjecte podria morir pel dany encara que superi la tirada de salvació.</p>"
+  ]
+}

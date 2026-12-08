@@ -1,0 +1,33 @@
+{
+  "s": "crear-mort-viu-major",
+  "n": "Crear mort viu major",
+  "e": "Create Greater Undead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "cleric/oracle": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M (una olla d'argila plena de terra de tomba i una gemma d'ònix valorada en almenys 50 mo per DC del mort viu que es crearà)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un cadàver"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crear mort viu</i>, excepte que pots crear tipus de morts vivents més poderosos i intel·ligents: shadows, wraiths, spectres i devourers. El tipus o tipus de morts vivents creats depèn del nivell de llançador, tal com mostra la taula següent.</p>",
+    "<p><table><thead><tr><th>Nivell de llançador</th><th>Mort viu creat</th></tr></thead><tbody><tr><td>15è o inferior</td><td>Shadow</td></tr><tr><td>16è-17è</td><td>Wraith</td></tr><tr><td>18è-19è</td><td>Spectre</td></tr><tr><td>20è o superior</td><td>Devourer</td></tr></tbody></table></p>"
+  ]
+}

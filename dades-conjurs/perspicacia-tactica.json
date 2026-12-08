@@ -1,0 +1,35 @@
+{
+  "s": "perspicacia-tactica",
+  "n": "Perspicàcia tàctica",
+  "e": "Tactical Acumen",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "paladin": 1,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros petit d'un mapa)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "el llançador i tots els aliats dins d'una explosió de 30 peus de radi, centrada en el llançador"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Perspicàcia tàctica</i> et concedeix a tu i als teus aliats un domini de les tàctiques de camp de batalla. Cada vegada que guanyis un bonificador a les tirades d'atac o a la CA a causa de la posició al camp de batalla, com ara flanquejar, terreny elevat o cobertura, guanyes un bonificador d'intuïció addicional de +1. Aquest bonificador augmenta en +1 per cada cinc nivells de llançador per sobre del 5è que tinguis (màxim +4).</p>"
+  ]
+}

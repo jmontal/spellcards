@@ -1,0 +1,39 @@
+{
+  "s": "levitar",
+  "n": "Levitar",
+  "e": "Levitate",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "magus": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "summoner": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un llaç de cuir o un fil d'or doblegat en forma de copa)",
+    "abast": "personal o curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "tu, o una criatura voluntària o un objecte (pes total fins a 100 lliures/nivell)"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "void 2",
+    "Elemental School": "air 2"
+  },
+  "desc": [
+    "<p><i>Levitar</i> et permet moure't a tu mateix, una altra criatura o un objecte amunt i avall al teu gust. Una criatura ha d'estar disposada a ser aixecada, i un objecte no ha de ser vigilat per ningú o ha de ser en possessió d'una criatura voluntària. Pots dirigir mentalment el receptor perquè es mogui amunt o avall fins a 20 peus cada assalt; fer-ho és una acció de moviment. No pots moure el receptor horitzontalment, però el receptor podria enfilar-se per la paret d'un penya-segat, per exemple, o empènyer contra un sostre per moure's lateralment (generalment a la meitat de la seva velocitat base per terra).</p>",
+    "<p>Una criatura que levita i ataca amb una arma cos a cos o a distància es troba cada cop més inestable; el primer atac té un penalitzador de -1 a les tirades d'atac, el segon -2, i així successivament, fins a un penalitzador màxim de -5. Dedicar un assalt complet a estabilitzar-se permet que la criatura torni a començar a -1.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "animal-antropomorf",
+  "n": "Animal antropomorf",
+  "e": "Anthropomorphic Animal",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un os del polze d'un humanoide)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "animal tocat"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transformes l'animal tocat en un híbrid bípede de la seva forma original i una forma humanoide, de manera semblant a com la forma híbrida d'un llicantrop és una barreja de forma humanoide i animal. La mida, el tipus i les puntuacions de característiques de l'animal no canvien. Perd els atacs naturals tret de la mossegada (si en tenia una com a animal), tots els tipus de moviment tret de la velocitat a terra i els atacs especials que depenen dels seus atacs naturals. Un parell dels seus membres pot manipular objectes i armes tan bé com ho fan les mans humanes; els animals sense membres, com les serps, desenvolupen temporalment un parell de braços. La Intel·ligència de la criatura augmenta a 3 i obté la capacitat de parlar un idioma que coneguis. No es considera competent amb cap arma manufacturada. Pot atacar amb cops sense armes, i causa el dany de cop sense armes d'una criatura de la seva mida (tret que tingui un atac de mossegada, que és un atac natural).</p>",
+    "<p><i>Animal antropomorf</i> es pot fer permanent amb un conjur de <i>permanència</i> llançat per un llançador de nivell 11 o superior, amb un cost de 7.500 mo.</p>"
+  ]
+}

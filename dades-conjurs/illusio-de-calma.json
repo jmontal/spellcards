@@ -1,0 +1,32 @@
+{
+  "s": "illusio-de-calma",
+  "n": "Il·lusió de calma",
+  "e": "Illusion of Calm",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat (descreure) (en cas d'impacte; vegeu a continuació)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar aquest conjur, crees un doble il·lusori que ocupa el mateix espai que tu. Aquest doble fa que sembli que estàs quiet, fins i tot quan no ho estàs. Mentre estàs sota els efectes d'aquest conjur, no provoques atacs d'oportunitat quan llances un conjur, fas un atac a distància amb una arma de llançament o et mous fora de la teva primera casella durant una acció de moviment. No amaga els atacs a distància fets amb qualsevol tipus d'arma de projectils.</p>",
+    "<p>Quan una criatura et colpeja amb un atac de qualsevol tipus, té dret a una tirada de salvació per no creure's la il·lusió. Si supera la tirada de salvació, no s'ho creu amb èxit i l'efecte del conjur s'acaba per a aquesta criatura.</p>"
+  ]
+}

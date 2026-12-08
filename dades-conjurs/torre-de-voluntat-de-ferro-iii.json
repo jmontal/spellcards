@@ -1,0 +1,26 @@
+{
+  "s": "torre-de-voluntat-de-ferro-iii",
+  "n": "Torre de voluntat de ferro III",
+  "e": "Tower of Iron Will III",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi centrada en tu"
+    ],
+    "durada": "3 assalts",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Funciona com <i>torre de voluntat de ferro I</i>, tret del que s'indica més amunt. Aquest conjur es pot llançar a un nivell inferior.</p>"
+  ]
+}

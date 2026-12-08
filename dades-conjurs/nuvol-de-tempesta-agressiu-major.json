@@ -1,0 +1,35 @@
+{
+  "s": "nuvol-de-tempesta-agressiu-major",
+  "n": "Núvol de tempesta agressiu major",
+  "e": "Aggressive Thundercloud, Greater",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat",
+    "sònic"
+  ],
+  "f": "acg",
+  "v": {
+    "witch": 4,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "magus": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros d'un arbre colpejat per un llamp)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "esfera de 5 peus de diàmetre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos anul·la i Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>núvol de tempesta agressiu</i>, excepte que causa 6d6 punts de dany d'electricitat a qualsevol criatura que colpeja. La primera criatura que pateix dany del núvol també queda atordida durant 1 assalt (Fortalesa anul·la); és un efecte sònic.</p>"
+  ]
+}

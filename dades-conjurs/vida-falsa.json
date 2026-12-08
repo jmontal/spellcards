@@ -1,0 +1,37 @@
+{
+  "s": "vida-falsa",
+  "n": "Vida falsa",
+  "e": "False Life",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "spiritualist": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de sang)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "astral 2",
+    "Mystery": "bones 2"
+  },
+  "desc": [
+    "<p>Aprofites el poder de la no-vida per atorgar-te una capacitat limitada d'evitar la mort. Mentre aquest conjur fa efecte, guanyes punts de vida temporals iguals a 1d10 + 1 per nivell de llançador (màxim +10).</p>"
+  ]
+}

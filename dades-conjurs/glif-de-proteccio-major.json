@@ -1,0 +1,32 @@
+{
+  "s": "glif-de-proteccio-major",
+  "n": "Glif de protecció major",
+  "e": "Glyph of Warding, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols de diamant valorada en 200 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no (objecte) i sí; vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>glif de protecció</i>, excepte que un <i>glif d'explosió major</i> causa fins a 10d8 punts de dany, i un <i>glif de conjur major</i> pot emmagatzemar un conjur de 6è nivell o inferior.</p>",
+    "<p><i>Llegir màgia</i> et permet identificar un <i>glif de protecció major</i> amb una prova de Saber (Màgia) de CD 16.</p>",
+    "<p><i>Component material</i>: traces el glif amb encens, que primer s'ha d'escampar amb pols de diamant valorada en almenys 400 mo.</p>"
+  ]
+}

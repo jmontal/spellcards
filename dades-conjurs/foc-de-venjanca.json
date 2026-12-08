@@ -1,0 +1,30 @@
+{
+  "s": "foc-de-venjanca",
+  "n": "Foc de venjança",
+  "e": "Fire of Vengeance",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 4
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "especial; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Després de llançar aquest conjur, la propera criatura que ataquis amb la teva habilitat de classe de càstig del mal queda engolida per flames sagrades que s'aviven quan l'objectiu ataca algú que no siguis tu. Si en qualsevol moment durant la durada del teu efecte de càstig del mal l'objectiu fa un atac que no et té inclòs, rep 3d8 punts de dany de foc. Un cop activat d'aquesta manera, o quan la teva habilitat de càstig del mal expiri, el conjur s'acaba.</p>"
+  ]
+}

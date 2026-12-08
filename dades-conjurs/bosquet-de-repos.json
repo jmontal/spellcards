@@ -1,0 +1,34 @@
+{
+  "s": "bosquet-de-repos",
+  "n": "Bosquet de repòs",
+  "e": "Grove of Respite",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "ranger": 4,
+    "shaman": 5,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M/FD (una fulla o un brí d'herba i una gota d'aigua)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un bosquet de 20 peus de radi"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "nature 4"
+  },
+  "desc": [
+    "<p>Conjures un bosquet protegit d'arbres que envolta una font poc profunda. El bosquet apareix del no-res fins i tot en el sòl més àrid i rocós, sigui quina sigui l'estació, però el conjur s'ha de llançar a l'aire lliure, en terreny obert.</p>",
+    "<p>L'àrea dins del bosquet és temperada i còmoda, com la d'una <i>cabana minúscula</i>, tot i que el bosquet no proporciona il·luminació ni cap protecció contra els elements. L'aigua de la font del bosquet és neta i potable. A més, els arbres ofereixen una varietat de fruita madura, sigui quina sigui l'estació, que actua com un conjur de <i>baia bona</i> per a fins a vuit persones. El bosquet està protegit amb un conjur d'<i>alarma</i> que t'avisa sempre que una criatura entri a l'àrea. Quan el conjur expira, el bosquet s'esvaeix, juntament amb tota la fruita, l'aigua i la resta de materials que en provenen, tot i que qualsevol nutrició o curació obtinguda dels seus efectes es manté.</p>"
+  ]
+}

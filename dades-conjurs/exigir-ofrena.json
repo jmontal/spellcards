@@ -1,0 +1,35 @@
+{
+  "s": "exigir-ofrena",
+  "n": "Exigir ofrena",
+  "e": "Demand Offering",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "antipaladin": 1,
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "5 peus",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània o 1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Una criatura que falla la tirada de salvació usa una acció immediata per lliurar-te qualsevol objecte que empunyi o tingui a les mans en aquell moment. Si l'objectiu no té cap acció immediata disponible, fa servir una acció de moviment al començament del seu torn següent per lliurar-te l'objecte. Si en aquell moment té o empunya més d'un objecte, determina a l'atzar quin et lliura. Si ja no ets adjacent a la criatura quan ha de donar-te l'objecte, el conjur s'acaba sense efecte. Una criatura que no tingui cap objecte a les mans quan llances aquest conjur no es veu afectada.</p>"
+  ]
+}

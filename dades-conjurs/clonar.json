@@ -1,0 +1,34 @@
+{
+  "s": "clonar",
+  "n": "Clonar",
+  "e": "Clone",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (subministraments de laboratori que valen 1.000 mo), F (equip especial de laboratori que costa 500 mo)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "un clon"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "streets 9"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un duplicat inert d'una criatura. Si l'individu original ha estat mort, la seva ànima es transfereix immediatament al clon, creant-ne un substitut (sempre que l'ànima sigui lliure i vulgui tornar). Les restes físiques de l'original, si encara existeixen, esdevenen inerts i no es poden tornar a ressuscitar mai més. Si la criatura original ha arribat al final de la seva vida natural (és a dir, ha mort per causes naturals), qualsevol intent de clonació fracassa.</p>",
+    "<p>Per crear el duplicat, has de tenir un tros de carn (no cabells, ungles, escates o similars) amb un volum d'almenys 1 polzada cúbica que hagi estat extret del cos viu de la criatura original. El tros de carn no cal que sigui fresc, però s'ha d'evitar que es podreixi. Un cop llançat el conjur, el duplicat s'ha de fer créixer en un laboratori durant 2d4 mesos.</p>",
+    "<p>Quan el clon està acabat, l'ànima de l'original hi entra immediatament, si aquella criatura ja és morta. El clon és físicament idèntic a l'original i té la mateixa personalitat i els mateixos records. En els altres aspectes, tracta el clon com si fos el personatge original ressuscitat, incloent-hi l'obtenció de dos nivells negatius permanents, com si l'hagués colpejat una criatura que drena energia. Si el subjecte és de 1r nivell, pateix en canvi 2 punts de drenatge de Constitució (si això reduís la seva Con a 0 o menys, no es pot clonar). Si la criatura original va obtenir nivells negatius permanents des que es va prendre la mostra de carn, el clon també obté aquests nivells negatius.</p>",
+    "<p>El conjur només duplica el cos i la ment de l'original, no el seu equip. Es pot fer créixer un duplicat mentre l'original encara viu, o quan l'ànima original no està disponible, però el cos resultant és només un tros de carn inert sense ànima que es podreix si no es conserva.</p>"
+  ]
+}

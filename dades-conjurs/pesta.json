@@ -1,0 +1,36 @@
+{
+  "s": "pesta",
+  "n": "Pesta",
+  "e": "Blight",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "planta tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "radiation 4, seasons 4",
+    "Bloodline": "daemon 5"
+  },
+  "desc": [
+    "<p>Aquest conjur asseca una sola planta de qualsevol mida. Una criatura vegetal afectada rep 1d6 punts de dany per nivell (màxim 15d6) i pot intentar una tirada de salvació de Fortalesa per reduir el dany a la meitat. Una planta que no és una criatura no té dret a salvació i s'asseca i mor a l'instant.</p>",
+    "<p>Aquest conjur no té cap efecte sobre el sòl ni sobre la vida vegetal circumdant.</p>"
+  ]
+}

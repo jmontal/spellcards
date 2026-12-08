@@ -1,0 +1,35 @@
+{
+  "s": "flaix",
+  "n": "Flaix",
+  "e": "Flare",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "druid": 0,
+    "magus": 0,
+    "sorcerer/wizard": 0,
+    "hunter": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "explosió de llum"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest truc crea una explosió de llum. Si fas esclatar la llum davant d'una sola criatura, aquesta queda enlluernada durant 1 minut tret que superi una tirada de salvació de Fortalesa. Les criatures sense vista, així com les criatures ja enlluernades, no es veuen afectades pel <i>flaix</i>.</p>"
+  ]
+}

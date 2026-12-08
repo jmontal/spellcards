@@ -1,0 +1,33 @@
+{
+  "s": "flexibilitat-extrema",
+  "n": "Flexibilitat extrema",
+  "e": "Extreme Flexibility",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes un bonificador d'esquiva de +1 a la CA, un bonificador de circumstància de +4 a les proves d'Escapisme i a les proves de maniobra de combat per escapar d'una presa, i un bonificador de circumstància de +4 a la teva DMC contra intents de presa.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "capa-de-vespes",
+  "n": "Capa de vespes",
+  "e": "Cape of Wasps",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 4,
+    "witch": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques un eixam de vespes, que omple el teu espai (fins a 5 peus per 5 peus) però no t'ataca. El núvol dens de paràsits et dona dissimulació parcial contra els atacs a distància. Qualsevol criatura que et faci un atac cos a cos reeixit pateix 2d6 punts de dany d'eixam i el verí de l'eixam de vespes, però no és afectada per l'aptitud de distracció de l'eixam. Com a acció gratuïta en el teu torn, pots fer que l'eixam s'aferri fort a tu, cosa que et dona una velocitat de volar de 20 peus (maniobrabilitat deficient); quan fas servir l'eixam per volar, no proporciona dissimulació ni fa mal a les criatures que et colpegen. Pots fer tornar l'eixam a la seva forma protectora com a acció gratuïta en el teu torn.</p>"
+  ]
+}

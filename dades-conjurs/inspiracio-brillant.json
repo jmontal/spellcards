@@ -1,0 +1,33 @@
+{
+  "s": "inspiracio-brillant",
+  "n": "Inspiració brillant",
+  "e": "Brilliant Inspiration",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell i especial (vegeu a continuació)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "leadership 6"
+  },
+  "desc": [
+    "<p>Obres un vincle entre la teva ment i la del subjecte, donant-li consell i ànims mentre el conjur sigui actiu. Cada cop que el subjecte del conjur fa una tirada d'atac, una prova de característica o una prova d'habilitat, tira dos d20 i es queda amb el millor resultat. Si qualsevol tirada és un 20 natural, l'efecte del conjur s'acaba: el teu consell brillant s'ha esgotat.</p>"
+  ]
+}

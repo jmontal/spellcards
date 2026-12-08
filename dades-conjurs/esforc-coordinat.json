@@ -1,0 +1,33 @@
+{
+  "s": "esforc-coordinat",
+  "n": "Esforç coordinat",
+  "e": "Coordinated Effort",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 3,
+    "inquisitor": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "tu més una criatura voluntària per cada 3 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "cooperation 3",
+    "Mystery": "succor 3"
+  },
+  "desc": [
+    "<p>Tries un dot de treball en equip que posseeixis. Estableixes un vincle amb els teus aliats, que els permet gaudir dels beneficis del dot triat encara que ells no el tinguin. Has de formar part del grup que compleix els requisits per obtenir un bonificador determinat perquè els teus aliats en gaudeixin. Per exemple, dos dels teus aliats que flanquegin un orc no obtindrien cap benefici del teu dot Flanqueig en grup, però un aliat que flanquegi l'orc amb tu sí. La posició i les accions dels teus aliats han de complir igualment els requisits previs que indica el dot de treball en equip perquè qualsevol de vosaltres rebi el bonificador indicat.</p>"
+  ]
+}

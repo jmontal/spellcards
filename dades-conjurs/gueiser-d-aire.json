@@ -1,0 +1,36 @@
+{
+  "s": "gueiser-d-aire",
+  "n": "Guèiser d'aire",
+  "e": "Air Geyser",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "acg",
+  "v": {
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "shaman": 4,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o objecte de mida Gran o inferior"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una potent ràfega d'aire capaç de llançar un oponent cap amunt. Si l'objectiu falla la tirada de salvació de Reflexos, la força de l'aire causa 2d6 punts de dany contundent i projecta l'objectiu cap amunt un nombre de peus igual a 5 × el teu nivell de llançador. Si troba un objecte sòlid (com un sostre), l'objectiu hi impacta de la mateixa manera que en una caiguda normal. Quan aquesta ràfega d'aire cessa, l'objectiu cau (tret que volés) i pateix el dany per caiguda habitual. Una salvació reeixida vol dir que l'objectiu rep la meitat del dany de la ràfega d'aire però no és desplaçat per aquesta.</p>"
+  ]
+}

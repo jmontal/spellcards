@@ -1,0 +1,37 @@
+{
+  "s": "pas-d-arbre",
+  "n": "Pas d'arbre",
+  "e": "Tree Stride",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "ranger": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell o fins a esgotar-se; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "fey 5",
+    "Elemental School": "wood 6",
+    "Mystery": "wood 5"
+  },
+  "desc": [
+    "<p>Quan llances aquest conjur, obtens la capacitat d'entrar dins d'un arbre, impregnant-te màgicament de la planta. Un cop dins d'un arbre, pots teleportar-te d'aquell arbre concret a un altre arbre. Els arbres als quals entres han de ser de la mateixa mena, han d'estar vius i han de tenir un gruix almenys igual al teu. En entrar a un roure (per exemple), coneixes a l'instant la ubicació de tots els altres roures dins de l'abast de transport (vegeu més avall) i pots triar si vols passar a un d'ells o simplement tornar a sortir de l'arbre on has entrat. Pots triar passar a qualsevol arbre de la mena adequada dins de l'abast de transport, tal com es mostra a la taula següent.</p>",
+    "<table><thead><tr><th>Tipus d'arbre</th><th>Abast de transport</th></tr></thead><tbody><tr><td>Roure, freixe, teix</td><td>3.000 peus</td></tr><tr><td>Om, tell</td><td>2.000 peus</td></tr><tr><td>Altres caducifolis</td><td>1.500 peus</td></tr><tr><td>Qualsevol conífer</td><td>1.000 peus</td></tr></tbody></table>",
+    "<p>Pots entrar en un arbre fins a una vegada per nivell de llançador (passar d'un arbre a un altre compta només com entrar en un arbre). El conjur dura fins que s'esgota la durada o surts d'un arbre. Cada transport és una acció d'assalt complet.</p>",
+    "<p>Si ho prefereixes, pots romandre dins d'un arbre sense transportar-te, però ets expulsat quan el conjur acaba. Si l'arbre on ets amagat és talat o cremat, mors si no en surts abans que acabi el procés.</p>"
+  ]
+}

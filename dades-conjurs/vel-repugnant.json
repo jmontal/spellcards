@@ -1,0 +1,36 @@
+{
+  "s": "vel-repugnant",
+  "n": "Vel repugnant",
+  "e": "Loathsome Veil",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "witch": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un cabdell de fils multicolors)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "patró transparent de 40 peus de llarg i 20 peus d'alt"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea un vel transparent de fils de llum multicolors canviants que formen patrons infinitament variats i d'aspecte estrany. Un costat del vel, que tries tu en el moment de llançar el conjur, és inofensiu. L'altre costat es retorça i es corba en formes impossibles, i afecta qualsevol criatura que vegi el vel a 60 peus o menys. El vel afecta un màxim de 24 Daus de Cop de criatures. Les criatures amb menys DC són les primeres a ser afectades. Entre criatures amb els mateixos DC, són afectades primer les que són més a prop del conjur. L'efecte depèn dels DC de la criatura.</p>",
+    "<p>4 DC o menys: la criatura queda nauseada mentre pot veure el vel, nauseada durant 1d4 assalts després de l'última vegada que el va veure, i després indisposada durant 2d4 assalts després de l'última vegada que el va veure.</p>",
+    "<p>8 DC o menys: la criatura queda nauseada durant 1d4 assalts, indisposada mentre pot veure el vel, i després indisposada durant 1d4 assalts després de l'última vegada que el va veure.</p>",
+    "<p>9 DC o més: la criatura queda indisposada mentre pot veure el vel.</p>",
+    "<p>Una tirada de salvació reeixida ignora tots els efectes del vel. Les criatures sense vista no queden afectades pel <i>vel repugnant</i>. Les criatures afectades poden desviar o tancar els ulls per no veure el vel, de manera semblant a com s'evita un atac de mirada.</p>",
+    "<p>El <i>vel repugnant</i> es pot fer permanent amb el conjur <i>permanència</i> si el llança un llançador de nivell 10 o superior, pel cost de 7.500 mo.</p>"
+  ]
+}

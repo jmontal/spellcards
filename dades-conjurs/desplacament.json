@@ -1,0 +1,37 @@
+{
+  "s": "desplacament",
+  "n": "Desplaçament",
+  "e": "Displacement",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M (un petit llaç de cuir)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "protean 3"
+  },
+  "desc": [
+    "<p>El subjecte d'aquest conjur sembla estar a uns 2 peus de la seva ubicació real. La criatura gaudeix d'una probabilitat de fallada del 50% com si tingués dissimulació total. A diferència de la dissimulació total real, <i>desplaçament</i> no impedeix que els enemics apuntin a la criatura amb normalitat. <i>Visió veritable</i> en revela la ubicació real i anul·la la probabilitat de fallada.</p>"
+  ]
+}

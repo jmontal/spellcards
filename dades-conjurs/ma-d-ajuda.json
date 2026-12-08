@@ -1,0 +1,37 @@
+{
+  "s": "ma-d-ajuda",
+  "n": "Mà d'ajuda",
+  "e": "Helping Hand",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "5 milles",
+    "objectiu": [
+      "Efecte",
+      "mà fantasmal"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees la imatge fantasmal d'una mà, que pots enviar a trobar una criatura que sigui a 5 milles o menys. La mà fa senyals a aquella criatura i la guia fins a tu si la criatura vol seguir-la.</p>",
+    "<p>En llançar el conjur, especifiques una persona (o qualsevol criatura) mitjançant una descripció física, que pot incloure raça, gènere i aspecte, però no factors ambigus com el nivell, l'alineament o la classe. Quan has acabat la descripció, la mà surt disparada a la recerca d'un subjecte que s'ajusti a la descripció. El temps que triga a trobar el subjecte depèn de la distància a què sigui, tal com es detalla a la taula següent.</p>",
+    "<table><thead><tr><th>Distància</th><th>Temps per localitzar</th></tr></thead><tbody><tr><td>100 peus o menys</td><td>1 assalt</td></tr><tr><td>1.000 peus</td><td>1 minut</td></tr><tr><td>1 milla</td><td>10 minuts</td></tr><tr><td>2 milles</td><td>1 hora</td></tr><tr><td>3 milles</td><td>2 hores</td></tr><tr><td>4 milles</td><td>3 hores</td></tr><tr><td>5 milles</td><td>4 hores</td></tr></tbody></table>",
+    "<p>Quan la mà localitza el subjecte, li fa senyals perquè la segueixi. Si el subjecte ho fa, la mà assenyala en la teva direcció, indicant la ruta més directa i practicable. La mà flota a 10 peus davant del subjecte, movent-se davant seu a una velocitat de fins a 240 peus per assalt. Quan la mà ha guiat el subjecte fins a tu, desapareix.</p>",
+    "<p>El subjecte no està obligat a seguir la mà ni a actuar de cap manera concreta cap a tu. Si el subjecte decideix no seguir-la, la mà continua fent senyals durant la durada del conjur i després desapareix. Si el conjur s'acaba mentre el subjecte és de camí cap a tu, la mà desapareix; el subjecte llavors ha de valer-se per si mateix per localitzar-te.</p>",
+    "<p>Si més d'un subjecte en un radi de 5 milles s'ajusta a la descripció, la mà localitza la criatura més propera. Si aquesta criatura es nega a seguir la mà, la mà no busca un segon subjecte.</p>",
+    "<p>Si, al cap de 4 hores de cerca, la mà no ha trobat cap subjecte que s'ajusti a la descripció dins de 5 milles, torna a tu, mostra la palma estesa (indicant que no s'ha trobat cap criatura així) i desapareix.</p>",
+    "<p>La mà fantasmal no té forma física. És invisible per a tothom excepte per a tu i per a un possible subjecte. No pot entrar en combat ni executar cap altra tasca que no sigui localitzar un subjecte i guiar-lo fins a tu. La mà no pot travessar objectes sòlids, però es pot esmunyir per esquerdes i escletxes petites. La mà no pot viatjar a més de 5 milles del punt on va aparèixer quan vas llançar el conjur.</p>"
+  ]
+}

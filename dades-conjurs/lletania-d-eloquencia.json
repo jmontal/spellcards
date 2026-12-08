@@ -1,0 +1,34 @@
+{
+  "s": "lletania-d-eloquencia",
+  "n": "Lletania d'eloqüència",
+  "e": "Litany of Eloquence",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 3,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva lletania és una diatriba fascinant de gràcia, que fa que el teu objectiu no faci res més que escoltar. L'objectiu queda fascinat. Com és habitual, el perill evident impedeix la fascinació i el perill potencial concedeix una tirada de salvació.</p>",
+    "<p>Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

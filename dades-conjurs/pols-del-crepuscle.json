@@ -1,0 +1,35 @@
+{
+  "s": "pols-del-crepuscle",
+  "n": "Pols del crepuscle",
+  "e": "Dust of Twilight",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [
+    "foscor"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols de carbó)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "criatures i objectes en un escampament de 10 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (només fatiga)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "dark tapestry 2"
+  },
+  "desc": [
+    "<p>Una pluja de partícules negres iridescents s'enganxa a les torxes, les llanternes, les barres solars i altres fonts de llum corrents semblants i les apaga, i dissipa qualsevol conjur de 2n nivell o inferior amb el descriptor de llum (com <i>dissipar màgia</i>). Les criatures de l'àrea han de fer una tirada de salvació de Fortalesa o quedar fatigades.</p>"
+  ]
+}

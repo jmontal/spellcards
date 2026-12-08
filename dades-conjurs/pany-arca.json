@@ -1,0 +1,30 @@
+{
+  "s": "pany-arca",
+  "n": "Pany arcà",
+  "e": "Arcane Lock",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols d'or valorada en 25 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "porta, cofre o portal tocat, de fins a 30 peus quadrats/nivell de mida"
+    ],
+    "durada": "permanent",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "wards 1"
+  },
+  "desc": [
+    "<p>Un conjur de <i>pany arcà</i> llançat sobre una porta, un cofre o un portal el tanca amb màgia. Pots passar lliurement pel teu propi <i>pany arcà</i> sense afectar-lo. Si l'objecte tancat té pany, la CD per obrir aquest pany augmenta en 10 mentre continuï unit a l'objecte. Si l'objecte no té pany, aquest conjur en crea un que només es pot obrir amb una prova d'habilitat de Mecanismes CD 20. Una porta o un objecte assegurat amb aquest conjur només es pot obrir forçant-lo o amb un conjur de <i>dissipar màgia</i> o d'<i>obrir</i> reeixit. Afegeix 10 a la CD normal per forçar una porta o un portal afectat per aquest conjur. Un conjur d'<i>obrir</i> no elimina un <i>pany arcà</i>; només en suprimeix l'efecte durant 10 minuts.</p>"
+  ]
+}

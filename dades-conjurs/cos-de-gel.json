@@ -1,0 +1,35 @@
+{
+  "s": "cos-de-gel",
+  "n": "Cos de gel",
+  "e": "Ice Body",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "shaman": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "winter 7"
+  },
+  "desc": [
+    "<p>La teva forma es transmuta en gel viu, la qual cosa et concedeix diverses habilitats. Guanyes el subtipus fred i RD 5/màgia. Ets immune al dany a les puntuacions de característica, la ceguesa, els cops crítics, la sordesa, la malaltia, l'ofegament, l'electricitat, el verí, l'atordiment i tots els conjurs o atacs que afecten la teva fisiologia o respiració, perquè no tens fisiologia ni respiració mentre aquest conjur és en vigor. No pots beure (i per tant no pots fer servir pocions) ni tocar instruments de vent.</p>",
+    "<p>El teu atac sense armes causa un dany igual al d'una porra de la teva mida (1d4 per als personatges Petits o 1d6 per als Mitjans) més 1 punt de dany de fred, i es considera que estàs armat quan fas atacs sense armes. Pots excavar a través de gel o neu no màgics a la teva velocitat base amb tanta facilitat com un peix neda per l'aigua. Pots moure't a través de gel i neu màgics si superes una prova de nivell de llançador (1d20 + nivell de llançador) contra una CD de 11 + el nivell de llançador de l'efecte; superes automàticament les proves de nivell de llançador contra efectes que has creat tu. El teu pas per la neu i el gel d'aquesta manera no deixa cap túnel ni forat.</p>"
+  ]
+}

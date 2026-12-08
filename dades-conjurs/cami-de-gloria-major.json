@@ -1,0 +1,31 @@
+{
+  "s": "cami-de-gloria-major",
+  "n": "Camí de glòria major",
+  "e": "Path of Glory, Greater",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "cleric/oracle": 4,
+    "bard": 4,
+    "skald": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte (vegeu el text)",
+    "objectiu": [
+      "Àrea",
+      "quatre quadrats de 5 peus/nivell (vegeu el text)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>camí de glòria</i>, excepte com s'indica més amunt, i cada quadrat ofereix 5 punts de curació en lloc d'1.</p>"
+  ]
+}

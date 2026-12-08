@@ -1,0 +1,34 @@
+{
+  "s": "cop-de-dolor-en-massa",
+  "n": "Cop de dolor en massa",
+  "e": "Pain Strike, Mass",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 5,
+    "witch": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva/nivell, cap parell de les quals pot estar a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "cop-de-dolor",
+  "bn": "Cop de dolor",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cop de dolor</i>, excepte pel que s'indica més amunt.</p>"
+  ]
+}

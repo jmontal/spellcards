@@ -1,0 +1,31 @@
+{
+  "s": "pilar-de-vida",
+  "n": "Pilar de vida",
+  "e": "Pillar of Life",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un pilar d'energia positiva d'un quadrat de 5 peus, de 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Conjures un pilar d'energia positiva en un sol quadrat de 5 peus dins de l'abast, que irradia llum com si fos una vara solar. Les criatures vives adjacents al pilar poden gastar una acció estàndard per tocar-lo i curar 2d8 punts de dany + 1 punt per nivell de llançador (màxim +20). Les criatures poden entrar al quadrat que conté el pilar, però si un mort viu hi entra, rep 1d6 punts de dany per nivell de llançador (màxim 10d6). Els morts vius vulnerables a la llum intensa reben 1d8 punts de dany per nivell de llançador (màxim 10d8). Una criatura no es pot beneficiar ni patir més d'una vegada d'un mateix llançament d'aquest conjur.</p>"
+  ]
+}

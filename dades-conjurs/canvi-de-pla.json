@@ -1,0 +1,35 @@
+{
+  "s": "canvi-de-pla",
+  "n": "Canvi de pla",
+  "e": "Plane Shift",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "shaman": 7,
+    "sorcerer/wizard": 7,
+    "summoner": 5,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una vareta de metall bifurcada sintonitzada amb el pla de destinació)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada, o fins a vuit criatures voluntàries que es donin les mans"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "freedom 5",
+    "Bloodline": "aberrant 7"
+  },
+  "desc": [
+    "<p>Et mous a tu mateix o mous una altra criatura cap a un altre pla d'existència o dimensió alternativa. Si diverses persones voluntàries es donen les mans en cercle, fins a vuit poden ser afectades pel <i>canvi de pla</i> alhora. La precisió exacta pel que fa a un lloc d'arribada concret del pla desitjat és gairebé impossible. Des del Pla Material pots arribar a qualsevol altre pla, tot i que apareixeràs entre 5 i 500 milles (5d%) del teu destí previst. El <i>canvi de pla</i> transporta les criatures a l'instant i després s'acaba. Les criatures han de trobar altres mitjans si volen tornar (inclòs llançar de nou <i>canvi de pla</i>).</p>"
+  ]
+}

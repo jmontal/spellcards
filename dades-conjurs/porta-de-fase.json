@@ -1,0 +1,35 @@
+{
+  "s": "porta-de-fase",
+  "n": "Porta de fase",
+  "e": "Phase Door",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Efecte",
+      "obertura etèria de 5 peus per 8 peus, de 10 peus de fondària + 5 peus de fondària per cada tres nivells"
+    ],
+    "durada": "un ús per cada dos nivells",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "travel 8",
+    "Bloodline": "fey 7"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un passatge etèri a través de parets de fusta, guix o pedra, però no d'altres materials. La <i>porta de fase</i> és invisible i inaccessible per a totes les criatures excepte tu, i només tu pots fer servir el passatge. Desapareixes quan entres a la <i>porta de fase</i> i reapareixes quan en surts. Si ho desitges, pots portar una altra criatura (de mida Mitjana o menor) a través de la porta. Això compta com dos usos de la porta. La porta no deixa passar ni llum, ni so, ni efectes de conjur, i tampoc no hi pots veure a través sense fer-la servir. Així, el conjur pot oferir una via d'escapament, tot i que algunes criatures, com les aranyes de fase, poden seguir-te amb facilitat. Una <i>gemma de visió veritable</i> o una màgia semblant revela la presència d'una <i>porta de fase</i>, però no en permet l'ús.</p>",
+    "<p>Una <i>porta de fase</i> és vulnerable a <i>dissipar màgia</i>. Si algú és dins del passatge quan es dissipa, és expulsat sense fer-se mal, com si fos dins d'un efecte de <i>travessar parets</i>.</p>",
+    "<p>Pots permetre que altres criatures facin servir la <i>porta de fase</i> establint una condició desencadenant per a la porta. Aquestes condicions poden ser tan simples o elaborades com vulguis. Poden basar-se en el nom, la identitat o l'alineament d'una criatura, però per la resta s'han de basar en accions o qualitats observables. Els intangibles com el nivell, la classe, els DC i els punts de vida no són vàlids.</p>",
+    "<p>La <i>porta de fase</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

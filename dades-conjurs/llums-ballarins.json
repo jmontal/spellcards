@@ -1,0 +1,37 @@
+{
+  "s": "llums-ballarins",
+  "n": "Llums ballarins",
+  "e": "Dancing Lights",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "magus": 0,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "witch": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "fins a quatre llums, totes dins d'una àrea de 10 peus de radi"
+    ],
+    "durada": "1 minut (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Segons la versió triada, crees fins a quatre llums que s'assemblen a llanternes o torxes (i fan aquesta quantitat de llum), o fins a quatre esferes lluminoses brillants (que semblen focs follets), o una figura vagament humanoide que brilla feblement. Les <i>llums ballarins</i> han de romandre dins d'una àrea de 10 peus de radi les unes respecte de les altres, però per la resta es mouen com vulguis (no cal concentració): endavant o endarrere, amunt o avall, en línia recta o girant cantonades, o semblants. Les llums es poden moure fins a 100 peus per assalt. Una llum s'apaga si la distància entre tu i ella supera l'abast del conjur.</p>",
+    "<p>Només pots tenir un conjur de <i>llums ballarins</i> actiu alhora. Si llances aquest conjur mentre un altre llançament encara fa efecte, l'anterior es dissipa. Si fas permanent aquest conjur, no compta per a aquest límit.</p>",
+    "<p>Les <i>llums ballarins</i> es poden fer permanents amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

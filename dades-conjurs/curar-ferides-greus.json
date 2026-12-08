@@ -1,0 +1,43 @@
+{
+  "s": "curar-ferides-greus",
+  "n": "Curar ferides greus",
+  "e": "Cure Serious Wounds",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "cleric/oracle": 3,
+    "druid": 4,
+    "inquisitor": 3,
+    "paladin": 4,
+    "shaman": 3,
+    "ranger": 4,
+    "witch": 4,
+    "spiritualist": 3,
+    "hunter": 4,
+    "investigator": 3,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu)",
+    "resistencia": "sí (inofensiu); vegeu el text"
+  },
+  "x": {
+    "Domain": "healing 3"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>curar ferides lleus</i>, excepte que cura 3d8 punts de dany + 1 punt per nivell de llançador (màxim +15).</p>"
+  ]
+}

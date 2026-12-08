@@ -1,0 +1,30 @@
+{
+  "s": "aparenca",
+  "n": "Aparença",
+  "e": "Seeming",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura per cada dos nivells, sense que n'hi hagi dues separades per més de 30 peus"
+    ],
+    "durada": "12 hores (D)",
+    "tirada": "Voluntat anul·la o Voluntat descreure (si s'hi interactua)",
+    "resistencia": "sí o no; vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>disfressar-se</i>, excepte que també pots canviar l'aparença d'altres persones. Les criatures afectades recuperen la seva aparença normal si moren. Els objectius no voluntaris poden anul·lar l'efecte del conjur sobre ells superant tirades de salvació de Voluntat o amb la resistència a conjurs.</p>"
+  ]
+}

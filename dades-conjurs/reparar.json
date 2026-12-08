@@ -1,0 +1,34 @@
+{
+  "s": "reparar",
+  "n": "Reparar",
+  "e": "Make Whole",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte de fins a 10 peus cúbics/nivell o una criatura constructe de qualsevol mida"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Subdomain": "flotsam 2",
+    "Elemental School": "metal 2"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>remendar</i>, excepte que repara 1d6 punts de dany per nivell quan es llança sobre un objecte o una criatura constructe (màxim 5d6).</p>",
+    "<p><i>Reparar</i> pot arreglar objectes màgics destruïts (a 0 punts de vida o menys), i restaura les propietats màgiques de l'objecte si el teu nivell de llançador és com a mínim el doble del de l'objecte. Els objectes amb càrregues (com les varetes) i els objectes d'un sol ús (com les pocions i els pergamins) no es poden reparar d'aquesta manera. Quan es fa servir <i>reparar</i> sobre una criatura constructe, el conjur supera qualsevol immunitat a la màgia com si el conjur no permetés resistència a conjurs.</p>"
+  ]
+}

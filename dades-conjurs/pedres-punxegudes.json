@@ -1,0 +1,37 @@
+{
+  "s": "pedres-punxegudes",
+  "n": "Pedres punxegudes",
+  "e": "Spike Stones",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 4,
+    "shaman": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "un quadrat de 20 peus/nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "earth 4",
+    "Bloodline": "deep earth 5"
+  },
+  "desc": [
+    "<p>El terra rocós, els paviments de pedra i les superfícies semblants es modelen en puntes llargues i afilades que es confonen amb l'entorn.</p>",
+    "<p><i>Pedres punxegudes</i> dificulten el pas per una àrea i causen dany. Qualsevol criatura que es mogui a peu cap a l'àrea del conjur o per dins seu es mou a mitja velocitat. A més, cada criatura que es mogui per l'àrea rep 1d8 punts de dany perforant per cada 5 peus de moviment per la zona d'espines.</p>",
+    "<p>Qualsevol criatura que rebi dany d'aquest conjur també ha de superar una tirada de salvació de Reflexos per evitar ferides als peus i a les cames. Si falla la tirada, la velocitat de la criatura es redueix a la meitat de la normal durant 24 hores o fins que la criatura ferida rebi un conjur de <i>curar</i> (que també restitueix els punts de vida perduts). Un altre personatge pot eliminar el penalitzador dedicant 10 minuts a embenar les ferides i superant una prova de Primers Auxilis contra la CD de salvació del conjur.</p>"
+  ]
+}

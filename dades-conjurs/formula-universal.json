@@ -1,0 +1,29 @@
+{
+  "s": "formula-universal",
+  "n": "Fórmula universal",
+  "e": "Universal Formula",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (mercuri i platí en pols valorats en 100 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan ingereixes aquest extracte, es transforma en l'extracte corresponent a qualsevol fórmula que coneguis de nivell 3 o inferior i fa efecte immediatament. Si la fórmula triada té un component material car, s'ha de proporcionar juntament amb el component d'aquesta fórmula. No pots crear un extracte infós amb aquesta fórmula.</p>"
+  ]
+}

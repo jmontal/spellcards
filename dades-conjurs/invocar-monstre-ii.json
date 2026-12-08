@@ -1,0 +1,36 @@
+{
+  "s": "invocar-monstre-ii",
+  "n": "Invocar monstre II",
+  "e": "Summon Monster II",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "spiritualist": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 2n nivell o 1d3 criatures del mateix tipus de la llista de 1r nivell.</p>"
+  ]
+}

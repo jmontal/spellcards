@@ -1,0 +1,32 @@
+{
+  "s": "cavalcar-el-llamp",
+  "n": "Cavalcar el llamp",
+  "e": "Ride the Lightning",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "metal 9"
+  },
+  "desc": [
+    "<p>Et pots transformar en llamp com a acció estàndard i viatjar a l'instant en línia recta fins a una distància de 120 peus, i rematerialitzar-te al nou lloc com a acció gratuïta. Aquest moviment no provoca atacs d'oportunitat. Les criatures d'aquesta línia pateixen 10d6 punts de dany d'electricitat i queden trontollades durant 1 assalt (una tirada de salvació de Reflexos reeixida redueix el dany a la meitat i anul·la la condició de trontollat; s'aplica la resistència a conjurs). Els objectes del teu camí també són danyats: els objectes combustibles s'encenen i els metalls amb punts de fusió baixos es fonen. Si el teu camí és interromput per una barrera o desviat d'alguna altra manera, et materialitzes abans d'arribar a la destinació final, a l'espai obert més proper; els objectius de la línia fins a aquest punt pateixen el dany amb normalitat. Ets immune a l'electricitat mentre duri aquest conjur.</p>"
+  ]
+}

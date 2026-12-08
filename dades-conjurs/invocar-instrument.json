@@ -1,0 +1,29 @@
+{
+  "s": "invocar-instrument",
+  "n": "Invocar instrument",
+  "e": "Summon Instrument",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "un instrument musical de mà invocat"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur invoca un instrument musical de mà de la teva elecció. Aquest instrument apareix a les teves mans o als teus peus (a escollir). L'instrument és típic del seu tipus. Només apareix un instrument per llançament, i només sonarà per a tu. No pots invocar un instrument massa gran per sostenir-lo amb dues mans. L'instrument invocat desapareix al final d'aquest conjur.</p>"
+  ]
+}

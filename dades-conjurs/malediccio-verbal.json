@@ -1,0 +1,39 @@
+{
+  "s": "malediccio-verbal",
+  "n": "Maledicció verbal",
+  "e": "Malediction",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció",
+    "malvat"
+  ],
+  "f": "apg",
+  "v": {
+    "antipaladin": 4,
+    "shaman": 4,
+    "spiritualist": 4,
+    "witch": 4,
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "1 criatura tocada"
+    ],
+    "durada": "1 minut i instantània (vegeu el text)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canalitzant la blasfèmia dels dimonis cap a la teva mà, marques l'objectiu amb una corrupció breu però fonamental que fa que la seva ànima quedi irremeiablement condemnada si mor durant el minut següent. Si ets legal malvat, les ànimes són enviades a l'Infern. Si ets neutral malvat, les ànimes són enviades a Abaddon. Si ets caòtic malvat, les ànimes són enviades a l'Abisme.</p>",
+    "<p>Un objectiu mort mentre és sota l'efecte d'aquest conjur no pot ser ressuscitat per mitjans normals. Només un adorador d'una deïtat o semidéu del teu alineament pot retornar a la vida sense dificultat una ànima condemnada per <i>maledicció verbal</i>. Els altres llançadors de conjurs han de superar una prova de nivell de llançador (CD = 10 + el teu nivell de llançador) per retornar a la vida una criatura morta mentre era sota els efectes de <i>maledicció verbal</i>. <i>Miracle</i> o <i>desig</i> poden retornar a la vida la víctima de <i>maledicció verbal</i> sense necessitat d'una prova de nivell de llançador.</p>",
+    "<p>Una ànima també pot ser alliberada pels esforços d'algú que vagi físicament al pla adequat, localitzi l'ànima afectada i la guiï fora del pla, cosa que li permet anar al seu destí previst a l'altra vida i ser ressuscitada amb normalitat. Pots posar fi als efectes de la teva pròpia <i>maledicció verbal</i> llançant el conjur de nou i concentrant-te en un objectiu anterior. Fer-ho només allibera l'objectiu anterior perquè vagi al seu lloc legítim en la mort; no el retorna a la vida.</p>",
+    "<p>Conjurs com <i>trencar encanteri</i>, <i>dissipar màgia</i> i <i>eliminar maledicció</i> anul·len aquest conjur si es llancen amb èxit abans que l'objectiu mori.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "trencar",
+  "n": "Trencar",
+  "e": "Break",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bloodrager": 1,
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una branqueta)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte Mitjà o més petit"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots intentar trencar o almenys danyar qualsevol objecte Mitjà o més petit dins de l'abast. Si l'objectiu falla la seva tirada de salvació de Fortalesa, obté la condició de trencat. Si es llança sobre un objecte trencat, aquest objecte queda destruït si falla la salvació.</p>"
+  ]
+}

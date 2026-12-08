@@ -1,0 +1,31 @@
+{
+  "s": "ulls-indiscrets-major",
+  "n": "Ulls indiscrets major",
+  "e": "Prying Eyes, Greater",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "ulls-indiscrets",
+  "bn": "Ulls indiscrets",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ulls indiscrets</i>, excepte que els ulls poden veure totes les coses tal com són realment, com si tinguessin <i>visió veritable</i> amb un abast de 120 peus. Per tant, poden desplaçar-se per zones fosques a velocitat normal. A més, el modificador màxim de Percepció d'un <i>ull indiscret major</i> és +25 en lloc de +15.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "bandes-amortidores",
+  "n": "Bandes amortidores",
+  "e": "Cushioning Bands",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "força"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Unes bandes de força invisibles envolten les zones vitals de l'objectiu. Les bandes resisteixen les forces d'aixafament i els impactes sense interferir amb el moviment. L'objectiu obté RD 2/perforant o tallant i pateix la meitat del dany per constricció, caigudes i enterrament, així com per altres efectes d'aixafament semblants, com <i>mà aixafadora</i>. Les proves de presa per a atacs que no siguin de constricció (com immobilitzar o engolir sencer) no queden afectades. Quan el conjur ha bloquejat 12 punts de dany per nivell de llançador (fins a un màxim de 120 punts al nivell 10), es descarrega. Les bandes no tenen cap efecte sobre atacs incorporis tret que causin dany per constricció o aixafament, o tret que els atacs estiguin subjectes a reducció de dany.</p>"
+  ]
+}

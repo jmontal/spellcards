@@ -1,0 +1,41 @@
+{
+  "s": "tranquillitat-euforica",
+  "n": "Tranquil·litat eufòrica",
+  "e": "Euphoric Tranquility",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 8,
+    "druid": 8,
+    "sorcerer/wizard": 8,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una flor de rosella)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap i Voluntat parcial (vegeu més avall)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "love 8",
+    "Elemental School": "wood 8"
+  },
+  "desc": [
+    "<p>Una criatura sota l'efecte d'aquest encantament entra en un estat d'eufòria. L'objectiu tracta totes les criatures com a amics estimats i detesta la violència, però pot reaccionar per protegir-se si algú exerceix violència contra ell. Fins al final de la durada del conjur, la velocitat de la criatura es redueix a la meitat i no pot fer atacs ni llançar conjurs. Si la criatura és atacada, pot fer una tirada de salvació de Voluntat. Si la supera, la criatura pot actuar amb normalitat durant 1 assalt. Si la falla, la criatura s'allunya de l'atacant la meitat de la seva velocitat com a acció següent.</p>",
+    "<p>A més, si s'interactua amb la criatura o se la interroga mentre està sota els efectes d'aquest conjur, es considera que té una actitud de Servicial (vegeu la <b>Taula: actituds inicials i CD de Persuadir per modificar-les</b> més avall o els detalls complets de l'habilitat Persuadir per a més informació), tot i que els consells o les respostes que doni poden ser inconnexos o un corrent de consciència a causa del seu estat eufòric.</p>",
+    "<h4>Taula: actituds inicials i CD de Persuadir per modificar-les</h4>",
+    "<table><thead><tr><th>Actitud inicial</th><th>CD de Persuadir</th></tr></thead><tbody><tr><td>Hostil</td><td>25 + modificador de Carisma de la criatura</td></tr><tr><td>Poc amistós</td><td>20 + modificador de Carisma de la criatura</td></tr><tr><td>Indiferent</td><td>15 + modificador de Carisma de la criatura</td></tr><tr><td>Amistós</td><td>10 + modificador de Carisma de la criatura</td></tr><tr><td>Servicial</td><td>0 + modificador de Carisma de la criatura</td></tr></tbody></table>"
+  ]
+}

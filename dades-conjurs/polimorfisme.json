@@ -1,0 +1,31 @@
+{
+  "s": "polimorfisme",
+  "n": "Polimorfisme",
+  "e": "Polymorph",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual escullis)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur transforma una criatura voluntària en un animal, un humanoide o un elemental de la teva elecció; el conjur no té cap efecte sobre criatures que no vulguin, ni la criatura objectiu del conjur pot influir en la nova forma que adopta (tret de comunicar-te verbalment els seus desitjos, si en té).</p>",
+    "<p>Si fas servir aquest conjur perquè l'objectiu adopti la forma d'un animal, el conjur funciona com <i>forma de bèstia II</i>. Si la forma és la d'un elemental, el conjur funciona com <i>cos elemental I</i>. Si la forma és la d'un humanoide, el conjur funciona com <i>alterar l'aparença</i>. El subjecte pot decidir recuperar la seva forma normal com a acció d'assalt complet; fer-ho posa fi al conjur per a aquest subjecte.</p>"
+  ]
+}

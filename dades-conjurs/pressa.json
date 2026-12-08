@@ -1,0 +1,39 @@
+{
+  "s": "pressa",
+  "n": "Pressa",
+  "e": "Haste",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 2,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una estella d'arrel de regalèssia)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parell de les quals pot estar a més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Les criatures transmutades es mouen i actuen més de pressa del normal. Aquesta velocitat addicional té diversos efectes.</p>",
+    "<p>Quan fa una acció d'atac complet, una criatura accelerada pot fer un atac addicional amb una arma natural o manufacturada. L'atac es fa amb el bonificador base d'atac complet de la criatura, més qualsevol modificador adequat a la situació. (Aquest efecte no és acumulatiu amb efectes semblants, com el que dona una arma de <i>velocitat</i>, ni concedeix realment una acció addicional, de manera que no el pots fer servir per llançar un segon conjur ni per fer cap altra acció addicional durant l'assalt.)</p>",
+    "<p>Una criatura accelerada obté un bonificador de +1 a les tirades d'atac i un bonificador d'esquiva de +1 a la CA i a les tirades de salvació de Reflexos. Qualsevol condició que et faci perdre el bonificador de Destresa a la Classe d'Armadura (si en tens) també et fa perdre els bonificadors d'esquiva.</p>",
+    "<p>Tots els modes de moviment de la criatura accelerada (inclosos el moviment per terra, excavar, escalar, volar i nedar) augmenten 30 peus, fins a un màxim del doble de la velocitat normal del subjecte amb aquella forma de moviment. Aquest augment compta com a bonificador de millora i afecta la distància de salt de la criatura com és habitual amb una velocitat augmentada. Els efectes múltiples de <i>pressa</i> no s'acumulen. <i>Pressa</i> dissipa i contrarresta <i>alentir</i>.</p>"
+  ]
+}

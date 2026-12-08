@@ -1,0 +1,30 @@
+{
+  "s": "fulla-de-la-victoria-radiant",
+  "n": "Fulla de la victòria radiant",
+  "e": "Blade of Bright Victory",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "um",
+  "v": {
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "la teva arma lligada de paladí"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Reforces el vincle entre la teva arma de vincle diví i el seu esperit celestial. L'arma obté la propietat de toc fantasmal. Pots canviar el tipus de dany de la teva arma (contundent, perforant, tallant) com a acció ràpida. Obtens un bonificador sagrat al teu DMC contra els atacs de desarmar i trencar dirigits a la teva arma lligada; aquest bonificador és igual a la meitat del teu nivell de llançador.</p>"
+  ]
+}

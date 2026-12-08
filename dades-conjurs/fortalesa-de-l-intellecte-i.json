@@ -1,0 +1,26 @@
+{
+  "s": "fortalesa-de-l-intellecte-i",
+  "n": "Fortalesa de l'intel·lecte I",
+  "e": "Intellect Fortress I",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "20 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 20 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb el poder de la lògica pura, interfereixes en els atacs mentals. <i>Fortalesa de l'intel·lecte I</i> suprimeix tots els efectes amb els descriptors d'emoció i de por mentre duri.</p>"
+  ]
+}

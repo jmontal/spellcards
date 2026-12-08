@@ -1,0 +1,43 @@
+{
+  "s": "ordre",
+  "n": "Ordre",
+  "e": "Command",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "witch": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "devil (evil, law) 1, toil 1, tyranny 1"
+  },
+  "desc": [
+    "<p>Dones al subjecte una sola ordre, que obeeix el millor que pot en la primera ocasió que tingui. Pots triar entre les opcions següents.</p>",
+    "<p><i>Acostar-se</i>: en el seu torn, el subjecte es mou cap a tu tan ràpid i directament com pot durant 1 assalt. La criatura no pot fer res més que moure's durant el seu torn, i provoca atacs d'oportunitat per aquest moviment com és habitual.</p>",
+    "<p><i>Deixar caure</i>: en el seu torn, el subjecte deixa caure tot el que sosté. No pot recollir cap objecte que hagi deixat caure fins al seu torn següent.</p>",
+    "<p><i>Caure</i>: en el seu torn, el subjecte cau a terra i hi queda estirat durant 1 assalt. Pot actuar amb normalitat mentre és a terra, però pateix els penalitzadors corresponents.</p>",
+    "<p><i>Fugir</i>: en el seu torn, el subjecte s'allunya de tu tan ràpid com pot durant 1 assalt. No pot fer res més que moure's durant el seu torn, i provoca atacs d'oportunitat per aquest moviment com és habitual.</p>",
+    "<p><i>Aturar-se</i>: el subjecte es queda quiet durant 1 assalt. No pot fer cap acció, però no es considera indefens.</p>",
+    "<p>Si el subjecte no pot executar la teva ordre en el seu torn següent, el conjur falla automàticament.</p>"
+  ]
+}

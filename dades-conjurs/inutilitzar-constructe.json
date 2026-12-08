@@ -1,0 +1,31 @@
+{
+  "s": "inutilitzar-constructe",
+  "n": "Inutilitzar constructe",
+  "e": "Disable Construct",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "constructe tocat"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots fer un atac de contacte cos a cos per enviar un pols a l'objectiu, que interfereix amb la màgia que li dóna vida. Si el constructe falla la tirada de salvació, queda indefens, però cada assalt, al final del seu torn, fa una nova salvació per sacsejar-se l'efecte. Si el constructe és normalment immune a la màgia, el pols és menys eficaç i el constructe rep un bonificador de +4 a la tirada de salvació.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "pell-d-eixam",
+  "n": "Pell d'eixam",
+  "e": "Swarm Skin",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 6,
+    "witch": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un rusc d'insectes esclafat)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Converteixes tots els teus teixits tous en eixams d'insectes o d'altres criatures i els envies a complir les teves ordres, i només deixes enrere els teus ossos i el teu equip. Aquests eixams tenen totes les seves qualitats i habilitats normals, però també porten una part minúscula de la teva consciència que et permet percebre el que fan i controlar-ne les accions. Mentre ets en aquesta forma, no pots fer servir cap de les teves habilitats ni fer cap acció que no sigui controlar els eixams.</p>",
+    "<p>Cada cop que llances aquest conjur obtens una dotació total de nivells igual al teu nivell de llançador, i qualsevol eixam que triïs crear costa un o més d'aquests nivells. Pots «gastar» la teva dotació de nivells per crear qualsevol combinació d'eixams, sempre que el total no superi el teu nivell de llançador.</p>",
+    "<table><thead><tr><th>Nombre de nivells</th><th>Tipus d'eixam</th></tr></thead><tbody><tr><td>2 nivells de llançador</td><td>Eixam d'aranyes</td></tr><tr><td>4 nivells de llançador</td><td>Eixam de rates</td></tr><tr><td>6 nivells de llançador</td><td>Eixam de crancs, eixam de vespes</td></tr><tr><td>8 nivells de llançador</td><td>Eixam de centpeus, eixam de sangoneres</td></tr><tr><td>10 nivells de llançador</td><td>Eixam de formigues legionàries</td></tr></tbody></table>",
+    "<p>Un cop has creat aquests eixams, romanen en existència fins que són destruïts o fins que els ordenes que tornin al teu cos. Quan tots els eixams han tornat al teu cos o han estat destruïts, la teva carn s'enrotlla de nou al voltant dels teus ossos i recuperes la capacitat d'actuar amb normalitat. Si els teus ossos no són on els vas deixar, primer els has de localitzar per recuperar l'accés al teu cos. Sempre saps si els teus ossos han estat destruïts, i la teva consciència continua controlant els eixams fins que també són destruïts (i mors). Si pots fer servir els eixams per aconseguir ajuda i fer que algú repari els teus ossos (amb qualsevol mitjà que normalment et retornaria a la vida), llavors pots fer tornar els eixams al teu cos.</p>"
+  ]
+}

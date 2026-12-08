@@ -1,0 +1,32 @@
+{
+  "s": "reaccio-negativa",
+  "n": "Reacció negativa",
+  "e": "Negative Reaction",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Les accions i les paraules de l'objectiu no aconsegueixen impressionar. L'objectiu d'aquest conjur pateix un penalitzador de -10 a totes les proves d'Enganyar, Persuadir i Intimidar, així com a qualsevol prova de combat d'interpretació que intenti.</p>"
+  ]
+}

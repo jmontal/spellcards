@@ -1,0 +1,35 @@
+{
+  "s": "creacio-menor",
+  "n": "Creació menor",
+  "e": "Minor Creation",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "summoner": 3,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un tros diminut de matèria del mateix tipus que l'objecte que penses crear amb creació menor)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "objecte no màgic que ningú no porta, de matèria vegetal no viva, de fins a 1 peu cúbic/nivell"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 4",
+    "Bloodline": "djinni 4",
+    "Elemental School": "void 4, wood 4",
+    "Mystery": "wood 3"
+  },
+  "desc": [
+    "<p>Crees un objecte no màgic que ningú no porta, de matèria vegetal no viva. El volum de l'objecte creat no pot superar 1 peu cúbic per nivell de llançador. Has de superar una prova de l'habilitat d'Artesania adequada per fer un objecte complex.</p>",
+    "<p>Intentar fer servir qualsevol objecte creat com a component material fa que el conjur falli.</p>"
+  ]
+}

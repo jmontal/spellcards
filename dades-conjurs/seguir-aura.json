@@ -1,0 +1,34 @@
+{
+  "s": "seguir-aura",
+  "n": "Seguir aura",
+  "e": "Follow Aura",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "caòtic",
+    "malvat",
+    "bo",
+    "or lawful"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Tria un tipus d'alineament: caòtic, malvat, bo o legal. Obtens la capacitat de seguir el rastre d'una aura forta o aclaparadora d'aquell alineament (vegeu <i>detectar mal</i>). Això es tracta com seguir un rastre amb la qualitat especial d'olfacte, excepte que segueixes els vestigis de la seva aura sobre el terra en lloc de la seva olor, i no reps cap bonificador a les proves de Percepció. Al nivell 10, també pots seguir el rastre de criatures amb una aura d'alineament moderada.</p>",
+    "<p>Quan fas servir aquest conjur per seguir un alineament concret, el conjur obté el descriptor de l'alineament oposat. Per exemple, quan <i>seguir aura</i> es fa servir per seguir el mal, obté el descriptor bo.</p>"
+  ]
+}

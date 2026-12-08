@@ -1,0 +1,29 @@
+{
+  "s": "estabilitzar-polvora",
+  "n": "Estabilitzar pólvora",
+  "e": "Stabilize Powder",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (unes gotes de licor)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc carregada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>La munició carregada actualment a l'arma de foc objectiu té menys tendència a encasquetar-se. Redueix l'interval d'encasquetament en 1 + 1 per cada cinc nivells de llançador (màxim +5, encasquetament mínim 0) per a la munició carregada actualment a aquella arma de foc.</p>"
+  ]
+}

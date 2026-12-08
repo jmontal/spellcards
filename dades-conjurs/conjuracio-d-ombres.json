@@ -1,0 +1,38 @@
+{
+  "s": "conjuracio-d-ombres",
+  "n": "Conjuració d'ombres",
+  "e": "Shadow Conjuration",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat descreure (si s'hi interactua); varia; vegeu el text",
+    "resistencia": "sí; vegeu el text"
+  },
+  "x": {
+    "Domain": "darkness 4",
+    "Bloodline": "harrow 4"
+  },
+  "desc": [
+    "<p>Fas servir material del Pla de l'Ombra per donar forma a il·lusions quasi reals d'una o més criatures, objectes o forces. La <i>conjuració d'ombres</i> pot imitar qualsevol conjur de conjuració (convocació) o de conjuració (creació) de fetiller o mag de nivell 3 o inferior. Les <i>conjuracions d'ombres</i> només tenen una cinquena part (20%) de la força de les coses reals, tot i que les criatures que creuen que les <i>conjuracions d'ombres</i> són reals en resulten afectades amb tota la força. Qualsevol criatura que interactuï amb el conjur pot fer una tirada de salvació de Voluntat per reconèixer-ne la veritable naturalesa.</p>",
+    "<p>Els conjurs que causen dany tenen efectes normals tret que la criatura afectada superi una tirada de salvació de Voluntat. Cada criatura que no s'ho creu només rep una cinquena part (20%) del dany de l'atac. Si l'atac no cregut té un efecte especial diferent del dany, aquest efecte només té un 20% de probabilitat de produir-se. Sigui quin sigui el resultat de la tirada per no creure-s'ho, una criatura afectada també pot fer qualsevol tirada de salvació que permeti el conjur simulat, però la CD de la tirada es fixa segons el nivell de la <i>conjuració d'ombres</i> (4t) en lloc del nivell normal del conjur. A més, qualsevol efecte creat per <i>conjuració d'ombres</i> permet resistència a conjurs, encara que el conjur que simula no ho permeti. Els objectes o substàncies d'ombra tenen efectes normals excepte contra els qui no s'ho creuen. Contra els qui no s'ho creuen, tenen un 20% de probabilitat de funcionar.</p>",
+    "<p>Una criatura d'ombra té una cinquena part dels punts de vida d'una criatura normal de la seva mena (tant si es reconeix com a ombrívola com si no). Causa dany normal i té totes les habilitats i debilitats normals. Contra una criatura que la reconeix com a criatura d'ombra, però, el dany de la criatura d'ombra és una cinquena part (20%) del normal, i totes les habilitats especials que no causen dany letal només tenen un 20% de probabilitat de funcionar. (Tira per a cada ús i per a cada personatge afectat per separat.) A més, els bonificadors a la CA de la criatura d'ombra són només una cinquena part del que serien. Una criatura que supera la tirada veu les <i>conjuracions d'ombres</i> com a imatges transparents superposades a formes vagues i ombrívoles. Els objectes superen automàticament les tirades de salvació de Voluntat contra aquest conjur.</p>"
+  ]
+}

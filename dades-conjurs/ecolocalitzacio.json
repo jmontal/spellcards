@@ -1,0 +1,36 @@
+{
+  "s": "ecolocalitzacio",
+  "n": "Ecolocalització",
+  "e": "Echolocation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "bard": 4,
+    "druid": 4,
+    "sorcerer/wizard": 5,
+    "hunter": 4,
+    "investigator": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots percebre el món produint sorolls molt aguts i escoltant-ne els ecos. Això et dóna vista cega amb un abast de 40 peus. Els sorolls que produeixen l'eco són massa aguts perquè la majoria de criatures els sentin, i només els poden detectar els dracs, altres criatures amb aquesta habilitat (com els ratpenats) i criatures amb sentit cec o vista cega basats en l'oïda. No pots fer servir aquesta habilitat si ets sord, i no pots detectar res en una àrea de silenci.</p>"
+  ]
+}

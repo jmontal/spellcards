@@ -1,0 +1,28 @@
+{
+  "s": "carregar-objecte",
+  "n": "Carregar objecte",
+  "e": "Charge Object",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 1
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "permanent",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Carregues un objecte amb una energia psíquica menor. L'objecte es pot detectar amb el conjur <i>detectar significat psíquic</i>. Si vols, pots imprimir a l'objecte el teu historial de propietat. Conjurs com <i>lectura d'objectes</i> i usos del desbloqueig d'habilitat oculta de psicometria poden revelar qualsevol informació sobre tu que hagis transmès a l'objecte, com el teu nom, alineament, professió i un resum de les teves experiències amb l'objecte. No pots transmetre informació falsa a l'objecte, però pots ometre els detalls que prefereixis no revelar. Si l'objecte objectiu ja està carregat psíquicament, hi pots afegir més informació, però no pots fer servir <i>carregar objecte</i> per esborrar la informació psíquica existent.</p>"
+  ]
+}

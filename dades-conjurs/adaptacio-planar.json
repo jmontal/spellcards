@@ -1,0 +1,37 @@
+{
+  "s": "adaptacio-planar",
+  "n": "Adaptació planar",
+  "e": "Planar Adaptation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 5,
+    "cleric/oracle": 4,
+    "sorcerer/wizard": 5,
+    "summoner": 5,
+    "spiritualist": 5,
+    "investigator": 5,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Elemental School": "air 5, earth 5, fire 5, water 5",
+    "Mystery": "solar 5"
+  },
+  "desc": [
+    "<p><i>Adaptació planar</i> et concedeix immunitat als efectes ambientals nocius d'un pla d'existència concret, incloent-hi perills com la toxicitat, les temperatures extremes i la manca d'aire. A més, guanyes resistència a l'energia 20 a un sol tipus d'energia predominant en aquell pla (tria'n un si hi ha més d'un tipus igualment predominant). <i>Adaptació planar</i> no té cap efecte si es llança al teu pla d'origen.</p>"
+  ]
+}

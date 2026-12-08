@@ -1,0 +1,31 @@
+{
+  "s": "beneir-arma",
+  "n": "Beneir arma",
+  "e": "Bless Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "glory 2"
+  },
+  "desc": [
+    "<p>Aquesta transmutació fa que una arma colpegi de manera certera contra enemics malvats. L'arma es tracta com si tingués un bonificador de millora de +1 als efectes de superar la RD de les criatures malvades o de colpejar criatures incorpòries malvades (tot i que el conjur no atorga un bonificador de millora real). L'arma també passa a ser d'alineament bo, cosa que vol dir que pot superar la RD de certes criatures. (Aquest efecte anul·la i suprimeix qualsevol altre alineament que l'arma pogués tenir.) Es poden transmutar fletxes o virots individuals, però les armes de projectils afectades (com els arcs) no confereixen el benefici als projectils que disparen.</p>",
+    "<p>A més, totes les tirades de cop crític contra enemics malvats tenen èxit automàticament, de manera que cada amenaça és un cop crític. Aquest últim efecte no s'aplica a cap arma que ja tingui un efecte màgic relacionat amb els cops crítics, com una arma <i>afilada</i> o una <i>espasa vorpal</i>.</p>"
+  ]
+}

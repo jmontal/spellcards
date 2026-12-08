@@ -1,0 +1,37 @@
+{
+  "s": "eixam-de-meteors",
+  "n": "Eixam de meteors",
+  "e": "Meteor Swarm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "quatre expansions de 40 peus de radi, vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap o Reflexos la meitat, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "stars 9",
+    "Bloodline": "boreal 9",
+    "Elemental School": "fire 9, metal 9",
+    "Mystery": "apocalypse 9"
+  },
+  "desc": [
+    "<p><i>Eixam de meteors</i> és un conjur molt poderós i espectacular, semblant en molts aspectes a <i>bola de foc</i>. Quan el llances, quatre esferes de 2 peus de diàmetre surten de la teva mà estesa i travessen en línia recta fins als punts que triïs. Les esferes meteòriques deixen una estela ardent de guspires.</p>",
+    "<p>Si apuntes una esfera a una criatura concreta, pots fer un atac de contacte a distància per colpejar l'objectiu amb el meteor. Qualsevol criatura colpejada per una esfera pateix 2d6 punts de dany contundent (sense salvació) i pateix un penalitzador de -4 a la tirada de salvació contra el dany de foc de l'esfera (vegeu a continuació). Si una esfera dirigida a un objectiu falla, simplement explota a la cantonada més propera de l'espai de l'objectiu. Pots apuntar més d'una esfera al mateix objectiu.</p>",
+    "<p>Quan una esfera arriba a la seva destinació, explota en una expansió de 40 peus de radi, causant 6d6 punts de dany de foc a cada criatura de l'àrea. Si una criatura és dins de l'àrea de més d'una esfera, ha de fer una salvació per separat contra cadascuna. Tot i provenir d'esferes diferents, tot el dany de foc se suma després de fer les salvacions, i la resistència al foc només s'aplica un cop.</p>"
+  ]
+}

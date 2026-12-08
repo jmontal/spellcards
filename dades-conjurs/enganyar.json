@@ -1,0 +1,39 @@
+{
+  "s": "enganyar",
+  "n": "Enganyar",
+  "e": "Mislead",
+  "esc": "il·lusió",
+  "sub": "aparença, miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "bard": 5,
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "investigator": 6,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu/efecte",
+      "tu/un doble il·lusori"
+    ],
+    "durada": "1 assalt/nivell (D) i concentració + 3 assalts; vegeu el text",
+    "tirada": "cap o Voluntat descreure (si s'hi interactua); vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "luck 6, trickery 6",
+    "Bloodline": "destined 6",
+    "Mystery": "whimsy 6"
+  },
+  "desc": [
+    "<p>Et tornes invisible (com <i>invisibilitat major</i>, un glamer) i, alhora, apareix un doble il·lusori teu (com <i>imatge major</i>, un figment). Aleshores ets lliure d'anar a un altre lloc mentre el teu doble s'allunya. El doble apareix dins de l'abast però després es mou com tu l'indiques (cosa que requereix concentració començant el primer assalt després del llançament). Pots fer que el figment aparegui perfectament superposat al teu propi cos de manera que els observadors no notin que apareix una imatge i que tu et tornes invisible. Aleshores tu i el figment us podeu moure en direccions diferents. El doble es mou a la teva velocitat i pot parlar i gesticular com si fos real, però no pot atacar ni llançar conjurs, tot i que pot fingir que ho fa.</p>",
+    "<p>El doble il·lusori dura mentre et concentres en ell, més 3 assalts addicionals. Quan deixes de concentrar-te, el doble il·lusori continua fent la mateixa activitat fins que s'acaba la durada. La <i>invisibilitat major</i> dura 1 assalt per nivell, independentment de la concentració.</p>"
+  ]
+}

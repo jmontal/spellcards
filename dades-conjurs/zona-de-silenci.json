@@ -1,0 +1,29 @@
+{
+  "s": "zona-de-silenci",
+  "n": "Zona de silenci",
+  "e": "Zone of Silence",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Àrea",
+      "emanació de 5 peus de radi centrada en tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>En llançar <i>zona de silenci</i>, manipules les ones sonores del teu entorn immediat de manera que tu i els qui són dins de l'àrea del conjur pugueu conversar amb normalitat, però ningú de fora pot sentir les vostres veus ni cap altre soroll de dins, inclosos els efectes de conjur que depenen de l'idioma o sònics. Aquest efecte està centrat en tu i es mou amb tu. Qualsevol que entri a la zona queda immediatament subjecte als seus efectes, però els qui en surten ja no queden afectats. Tingues en compte, però, que una prova de Lingüística reeixida de CD 20 per llegir els llavis encara pot revelar què es diu dins d'una <i>zona de silenci.</i></p>"
+  ]
+}

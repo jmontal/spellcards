@@ -1,0 +1,38 @@
+{
+  "s": "segell-de-la-serp-sepia",
+  "n": "Segell de la serp sèpia",
+  "e": "Sepia Snake Sigil",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (ambre en pols valorat en 500 mo i una escata de serp)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un llibre o obra escrita tocat"
+    ],
+    "durada": "permanent o fins que es descarregui; fins que s'alliberi o 1d4 dies + 1 dia/nivell; vegeu el text",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas aparèixer un petit símbol al text d'una obra escrita. El text que conté el símbol ha de tenir almenys 25 paraules. Quan algú llegeix el text que conté el símbol, el <i>segell de la serp sèpia</i> pren vida i es transforma en una gran serp sèpia que ataca el lector, sempre que hi hagi línia d'efecte entre el símbol i el lector.</p>",
+    "<p>Simplement veure el text encantat no és suficient per activar el conjur; el subjecte l'ha de llegir deliberadament. L'objectiu té dret a una tirada de salvació per esquivar l'atac de la serp. Si la supera, la <i>serp sèpia</i> es dissipa en un llampec de llum marró acompanyat d'una bafarada de fum de color terrós i un soroll fort. Si l'objectiu falla la tirada, queda engolit per un camp de força d'ambre resplendent i immobilitzat fins que sigui alliberat, ja sigui per ordre teva o quan hagin passat 1d4 dies + 1 dia per nivell de llançador.</p>",
+    "<p>Mentre és atrapat al camp de força d'ambre, el subjecte no envelleix, no respira, no té gana, no dorm ni recupera conjurs. Queda preservat en un estat d'animació suspesa, sense ser conscient del seu entorn. Les forces exteriors li poden fer mal (i potser fins i tot matar-lo), ja que el camp no ofereix cap protecció contra les ferides físiques. Tanmateix, un subjecte moribund no perd punts de vida ni s'estabilitza fins que el conjur acaba.</p>",
+    "<p>El segell amagat no es pot detectar per observació normal, i <i>detectar màgia</i> només revela que tot el text és màgic.</p>",
+    "<p>Un <i>dissipar màgia</i> pot eliminar el segell. Un conjur d'<i>esborrar</i> destrueix tota la pàgina de text.</p>",
+    "<p><i>Segell de la serp sèpia</i> es pot llançar combinat amb altres conjurs que amaguen o embrollen el text, com <i>pàgina secreta</i>.</p>"
+  ]
+}

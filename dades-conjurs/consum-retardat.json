@@ -1,0 +1,30 @@
+{
+  "s": "consum-retardat",
+  "n": "Consum retardat",
+  "e": "Delayed Consumption",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 dia/nivell (D) o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan consumeixes aquest extracte, en consumeixes ràpidament un altre a la teva elecció; els efectes d'aquest segon extracte no entren en vigor fins més endavant. Has de consumir aquest segon extracte, l'extracte acompanyant, l'assalt següent a <i>consum retardat</i> o malbaratar-lo. L'extracte acompanyant no pot ser de nivell superior al 4t, i has de pagar qualsevol cost associat a l'extracte acompanyant quan el consumeixis.</p>",
+    "<p>En qualsevol moment durant la durada d'aquest extracte, pots fer que l'extracte acompanyant faci efecte com a acció immediata. Només pots tenir un <i>consum retardat</i> en vigor alhora. Si se'n consumeix un segon, el primer es dissipa sense cap efecte.</p>"
+  ]
+}

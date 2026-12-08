@@ -1,0 +1,34 @@
+{
+  "s": "projeccio-d-ombra",
+  "n": "Projecció d'ombra",
+  "e": "Shadow Projection",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquest conjur, infons la teva força vital i la teva psique a la teva ombra, i li dones vida i moviment independents com si fos una ombra morta viva. El teu cos físic queda en estat comatós mentre projectes la teva ombra, i el teu cos no té ombra ni reflex mentre el conjur és en efecte.</p>",
+    "<p>Mentre projectes la teva ombra, guanyes la visió en la foscor, les habilitats defensives, la velocitat de vol, el modificador racial de Sigil i l'atac que causa dany de Força d'una ombra. No guanyes l'habilitat <i>crear engendres</i> de la criatura, ni els seus rangs d'habilitat ni els seus Daus de Cop.</p>",
+    "<p>La teva ombra té Daus de Cop i punts de vida iguals als teus.</p>",
+    "<p>La teva <i>projecció d'ombra</i> té el tipus mort viu i pot ser expulsada o afectada com un mort viu.</p>",
+    "<p>Si la teva <i>projecció d'ombra</i> és destruïda, tornes al teu cos físic i quedes immediatament reduït a -1 punts de vida. La teva condició passa a moribund, i has de començar a fer proves de Constitució per estabilitzar-te.</p>"
+  ]
+}

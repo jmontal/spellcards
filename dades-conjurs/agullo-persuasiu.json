@@ -1,0 +1,30 @@
+{
+  "s": "agullo-persuasiu",
+  "n": "Agulló persuasiu",
+  "e": "Persuasive Goad",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "inquisitor": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània i 1 minut",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus ulls espurnegen i l'objectiu pateix 1d6 punts de dany no letal. Durant el minut següent, obtens un bonificador de circumstància de +4 a les proves d'Intimidar contra l'objectiu.</p>"
+  ]
+}

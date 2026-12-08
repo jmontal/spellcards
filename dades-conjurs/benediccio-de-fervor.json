@@ -1,0 +1,31 @@
+{
+  "s": "benediccio-de-fervor",
+  "n": "Benedicció de fervor",
+  "e": "Blessing of Fervor",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquesta benedicció, crides els teus aliats a avançar i els dones poder per conquerir i resultar victoriosos. Cada assalt durant la durada d'aquest conjur, cadascun dels teus aliats pot triar un dels bonificadors següents per a aquell assalt al començament del seu torn (a elecció seva).</p>",
+    "<ul><li>Augmentar la seva velocitat en 30 peus.</li><li>Aixecar-se com a acció ràpida sense provocar un atac d'oportunitat.</li><li>Fer un atac addicional com a part d'una acció d'atac complet, fent servir el seu bonificador base d'atac més alt.</li><li>Obtenir un bonificador de +2 a les tirades d'atac i un bonificador d'esquiva de +2 a la CA i a les tirades de salvació de Reflexos.</li><li>Llançar un sol conjur de nivell 2 o inferior com si fos un conjur ampliat, allargat, silenciós o immòbil.</li></ul>",
+    "<p>Aquests efectes no s'acumulen amb efectes similars, com els proporcionats per <i>pressa</i> o per una arma de <i>velocitat</i>, ni concedeixen realment una acció addicional, de manera que no els pots fer servir per llançar un segon conjur ni per fer cap altra acció addicional en l'assalt. <i>Benedicció de fervor</i> no s'acumula amb <i>pressa</i>.</p>"
+  ]
+}

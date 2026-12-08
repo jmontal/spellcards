@@ -1,0 +1,33 @@
+{
+  "s": "crit-major",
+  "n": "Crit major",
+  "e": "Shout, Greater",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "V, S, F (una banya de metall o d'ivori)",
+    "abast": "60 peus",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "Fortalesa parcial o Reflexos anul·la (objecte); vegeu el text",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "crit",
+  "bn": "Crit",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crit</i>, excepte que el con causa 10d6 punts de dany sònic (o 1d6 punts de dany sònic per nivell de llançador, màxim 20d6, contra objectes fràgils o cristal·lins exposats o criatures cristal·lines). També fa que les criatures quedin atordides durant 1 assalt i ensordides durant 4d6 assalts. Una criatura a l'àrea del con pot anul·lar l'atordiment i reduir a la meitat tant el dany com la durada de la sordesa amb una tirada de salvació de Fortalesa superada. Una criatura que subjecta objectes vulnerables pot intentar una tirada de salvació de Reflexos per anul·lar el dany a aquests objectes.</p>"
+  ]
+}

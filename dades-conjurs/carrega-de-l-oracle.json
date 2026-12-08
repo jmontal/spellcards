@@ -1,0 +1,31 @@
+{
+  "s": "carrega-de-l-oracle",
+  "n": "Càrrega de l'oracle",
+  "e": "Oracle’s Burden",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Demanes a les forces del destí que concedeixin la maledicció del teu oracle a una altra criatura. La criatura objectiu pateix tots els inconvenients i cap dels beneficis de l'habilitat de classe maledicció de l'oracle. Tu continues patint tots els efectes de la maledicció del teu oracle.</p>",
+    "<p>Si no tens l'habilitat de classe maledicció de l'oracle, aquest conjur no té cap efecte.</p>"
+  ]
+}

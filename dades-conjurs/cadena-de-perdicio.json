@@ -1,0 +1,38 @@
+{
+  "s": "cadena-de-perdicio",
+  "n": "Cadena de perdició",
+  "e": "Chain of Perdition",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una baula de cadena)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "cadena de 10 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "psychopomp (death, repose) 3"
+  },
+  "desc": [
+    "<p>Una cadena flotant de força amb ganxos a cada extrem apareix en un espai desocupat de la teva elecció dins de l'abast. Aquesta cadena és un objecte Mitjà amb un abast de 10 peus. Els atacs físics no poden colpejar ni fer mal a la <i>cadena de perdició</i>, però <i>dissipar màgia</i>, <i>desintegrar</i>, una <i>esfera d'aniquilació</i> o una <i>vara de cancel·lació</i> l'afecten amb normalitat. La CA de la cadena contra atacs de contacte és 10 + el teu modificador de Carisma (fetiller), el teu modificador d'Intel·ligència (mag) o el teu modificador de Saviesa (clergue).</p>",
+    "<p>La cadena pot dur a terme les maniobres de combat de truc brut (encegar o enredar), arrossegar, reposicionar i ensopegar, fent servir el teu nivell de llançador en lloc del teu BMC, i el teu modificador de Carisma (fetiller), d'Intel·ligència (mag) o de Saviesa (clergue) en lloc del teu modificador de Força o de Destresa. La cadena no provoca atacs d'oportunitat per fer maniobres de combat. No pateix cap penalitzador ni probabilitat de fallar a causa de la foscor, la invisibilitat o altres formes de dissimulació.</p>",
+    "<p>Com a acció de moviment, pots moure la cadena fins a 30 peus. Si la cadena se surt de l'abast del conjur o de la teva vista, torna cap a tu.</p>",
+    "<p>Si una criatura que la cadena ataca té resistència a conjurs, has de fer una prova de nivell de llançador (1d20 + nivell de llançador) contra aquesta resistència a conjurs la primera vegada que la cadena executa amb èxit una maniobra contra aquesta criatura. Si la criatura resisteix la cadena amb èxit, el conjur és dissipat. Si no, l'arma té el seu efecte complet normal sobre aquesta criatura mentre duri el conjur.</p>"
+  ]
+}

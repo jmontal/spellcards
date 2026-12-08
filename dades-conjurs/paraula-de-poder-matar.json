@@ -1,0 +1,34 @@
+{
+  "s": "paraula-de-poder-matar",
+  "n": "Paraula de poder: matar",
+  "e": "Power Word Kill",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "mort",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva amb 100 punts de vida o menys"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "war 9"
+  },
+  "desc": [
+    "<p>Pronuncies una sola paraula de poder que mata a l'instant una criatura de la teva elecció, tant si la criatura pot sentir la paraula com si no. Qualsevol criatura que tingui actualment 101 o més punts de vida no és afectada per <i>paraula de poder: matar</i>.</p>"
+  ]
+}

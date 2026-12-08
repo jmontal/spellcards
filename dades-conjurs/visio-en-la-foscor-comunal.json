@@ -1,0 +1,33 @@
+{
+  "s": "visio-en-la-foscor-comunal",
+  "n": "Visió en la foscor comunal",
+  "e": "Darkvision, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "antipaladin": 3,
+    "ranger": 4,
+    "sorcerer/wizard": 3,
+    "hunter": 4,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un pessic de pastanaga seca o una àgata)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>visió en la foscor</i>, excepte que pots repartir la durada en intervals d'1 hora entre les criatures tocades.</p>"
+  ]
+}

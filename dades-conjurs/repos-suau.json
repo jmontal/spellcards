@@ -1,0 +1,37 @@
+{
+  "s": "repos-suau",
+  "n": "Repòs suau",
+  "e": "Gentle Repose",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 3,
+    "witch": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (sal i una peça de coure per a cada ull del cadàver)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "cadàver tocat"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Domain": "repose 2",
+    "Mystery": "time 2"
+  },
+  "desc": [
+    "<p>Conserves les restes d'una criatura morta perquè no es descomponguin. Això allarga de fet el límit de temps per ressuscitar aquesta criatura (vegeu <i>ressuscitar els morts</i>). Els dies passats sota la influència d'aquest conjur no compten dins el límit de temps. A més, aquest conjur fa menys desagradable transportar un company mort (i per tant en descomposició).</p>",
+    "<p>El conjur també funciona sobre parts del cos seccionades i coses semblants.</p>"
+  ]
+}

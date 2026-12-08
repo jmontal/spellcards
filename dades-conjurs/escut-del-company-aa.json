@@ -1,0 +1,36 @@
+{
+  "s": "escut-del-company-aa",
+  "n": "Escut del company (AA)",
+  "e": "Shield Companion (AA)",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "antipaladin": 1,
+    "druid": 1,
+    "paladin": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un parell d'anells de platí d'un valor de 50 mo que portareu tant tu com l'objectiu)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "el teu company animal, familiar o servent dimoníac"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>escudar un altre</i>, però només afecta el company animal o el familiar del llançador. Els llançadors de conjurs de classes que normalment no obtenen un company animal, un familiar o un servent dimoníac, però que n'obtenen un mitjançant una aptitud de classe alternativa, un arquetip o una classe de prestigi, poden preparar i llançar aquest conjur com a conjur de nivell 1 si són capaços de llançar conjurs.</p>"
+  ]
+}

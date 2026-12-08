@@ -1,0 +1,40 @@
+{
+  "s": "glif-de-proteccio",
+  "n": "Glif de protecció",
+  "e": "Glyph of Warding",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "witch": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols de diamant per valor de 200 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu o àrea",
+      "objecte tocat o fins a 5 peus quadrats/nivell"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no (objecte) i sí; vegeu el text"
+  },
+  "x": {
+    "Domain": "rune 3",
+    "Subdomain": "home 3",
+    "Mystery": "streets 3"
+  },
+  "desc": [
+    "<p>Aquesta poderosa inscripció fa mal als qui entren, passen o obren l'àrea o l'objecte protegit. Un <i>glif de protecció</i> pot custodiar un pont o un passatge, protegir un portal, parar una trampa en un cofre o una caixa, etc.</p>",
+    "<p>Estableixes totes les condicions de la protecció. Normalment, qualsevol criatura que entri a l'àrea protegida o obri l'objecte protegit sense pronunciar una contrasenya (que estableixes en llançar el conjur) queda subjecta a la màgia que emmagatzema. Alternativament o a més d'un activador per contrasenya, els glifs es poden ajustar segons característiques físiques (com l'alçada o el pes) o segons el tipus, el subtipus o la classe de criatura. Els glifs també es poden ajustar pel que fa al bé, el mal, la llei o el caos, o per deixar passar els qui són de la teva religió. No es poden ajustar segons la classe, els Daus de Cop o el nivell. Els glifs responen amb normalitat a les criatures invisibles però no els activen els qui passen per sobre seu de manera eteria. No es poden llançar diversos glifs sobre la mateixa àrea. Tanmateix, si un armari té tres calaixos diferents, cadascun es pot protegir per separat.</p>",
+    "<p>En llançar el conjur, teixeixes una filigrana de línies feblement lluminoses al voltant del símbol protector. Un glif es pot col·locar perquè s'adapti a qualsevol forma dins dels límits del total de peus quadrats. Quan el conjur s'acaba, el glif i la filigrana esdevenen gairebé invisibles.</p>",
+    "<p>Els glifs no es poden afectar ni esquivar amb mitjans com l'exploració física o màgica, tot i que es poden dissipar. <i>Enganyar</i>, <i>polimorfisme</i> i <i>no detecció</i> (i efectes màgics semblants) poden enganyar un glif, tot i que les disfresses no màgiques i similars no. <i>Llegir màgia</i> et permet identificar un <i>glif de protecció</i> amb una prova de Saber (Màgia) de CD 13. Identificar el glif no el descarrega i et permet conèixer la naturalesa bàsica del glif (versió, tipus de dany causat, quin conjur hi ha emmagatzemat).</p>",
+    "<p>Segons la versió triada, un glif o bé colpeja l'intrús amb una explosió o bé activa un conjur.</p>",
+    "<ul><li><i>Glif d'explosió</i>: Un <i>glif d'explosió</i> causa 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) a l'intrús i a tots els que són a 5 peus o menys d'ell o d'ella. Aquest dany és d'àcid, fred, foc, electricitat o sònic (a elecció del llançador, feta en el moment del llançament). Cada criatura afectada pot intentar una tirada de salvació de Reflexos per rebre la meitat del dany. La resistència a conjurs s'aplica contra aquest efecte.</li><li><i>Glif de conjur</i>: Pots emmagatzemar qualsevol conjur nociu de 3r nivell o inferior que coneguis. Totes les característiques del conjur que depenen del nivell es basen en el teu nivell de llançador en el moment de llançar el glif. Si el conjur té un objectiu, tria com a objectiu l'intrús. Si el conjur té una àrea o un efecte amorf, l'àrea o l'efecte se centra en l'intrús. Si el conjur convoca criatures, apareixen tan a prop com sigui possible de l'intrús i l'ataquen. Les tirades de salvació i la resistència a conjurs funcionen amb normalitat, excepte que la CD es basa en el nivell del conjur emmagatzemat al glif.</li></ul>"
+  ]
+}

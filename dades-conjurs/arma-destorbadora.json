@@ -1,0 +1,31 @@
+{
+  "s": "arma-destorbadora",
+  "n": "Arma destorbadora",
+  "e": "Disrupting Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "spiritualist": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una arma cos a cos"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte); vegeu el text",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que una arma cos a cos sigui mortífera per als morts vivents. Qualsevol mort viu amb DC iguals o inferiors al teu nivell de llançador ha de superar una tirada de salvació de Voluntat o queda completament destruït si és colpejat en combat amb aquesta arma. La resistència a conjurs no s'aplica contra l'efecte de destrucció.</p>"
+  ]
+}

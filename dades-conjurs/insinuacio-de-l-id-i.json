@@ -1,0 +1,28 @@
+{
+  "s": "insinuacio-de-l-id-i",
+  "n": "Insinuació de l'id I",
+  "e": "Id Insinuation I",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {},
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "concentració + 1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En envair la ment d'una criatura amb la teva presència psíquica, pots aïllar parts de la seva ment i impedir que l'objectiu funcioni de manera coherent. L'objectiu queda confús mentre et concentris en ell, més 1 assalt addicional. Una tirada de salvació de Voluntat superada anul·la aquest efecte.</p>"
+  ]
+}

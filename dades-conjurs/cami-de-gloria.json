@@ -1,0 +1,31 @@
+{
+  "s": "cami-de-gloria",
+  "n": "Camí de glòria",
+  "e": "Path of Glory",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte (vegeu el text)",
+    "objectiu": [
+      "Àrea",
+      "quatre quadrats de 5 peus/nivell (vegeu el text)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que quatre quadrats de 5 peus (un dels quals ha de ser el teu espai) brillin amb una il·luminació tènue. A partir del teu torn següent, com a acció ràpida pots ampliar l'àrea lluminosa amb quatre quadrats més de 5 peus; cada quadrat nou ha de ser adjacent a un quadrat que ja brillés. Els aliats que acabin el seu torn en un quadrat lluminós (incloent-hi els que cauen inconscients dins el quadrat) es curen d'1 punt de dany.</p>"
+  ]
+}

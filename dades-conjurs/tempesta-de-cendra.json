@@ -1,0 +1,33 @@
+{
+  "s": "tempesta-de-cendra",
+  "n": "Tempesta de cendra",
+  "e": "Ash Storm",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "foc"
+  ],
+  "f": "um",
+  "v": {
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pessic de cendra)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (radi de 40 peus, 20 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>La cendra impulsada pel vent bloqueja tota la visió (fins i tot la visió en la foscor) dins de l'àrea d'efecte del conjur, i les brases que cauen fan que el terreny de l'àrea esdevingui terreny difícil.</p>"
+  ]
+}

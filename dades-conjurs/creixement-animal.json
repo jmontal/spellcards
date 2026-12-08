@@ -1,0 +1,38 @@
+{
+  "s": "creixement-animal",
+  "n": "Creixement animal",
+  "e": "Animal Growth",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "ranger": 4,
+    "shaman": 5,
+    "sorcerer/wizard": 5,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un animal (de mida Gegantina o inferior)"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "scalykind 5"
+  },
+  "desc": [
+    "<p>L'animal objectiu creix fins al doble de la seva mida normal i vuit vegades el seu pes normal. Aquesta alteració canvia la categoria de mida de l'animal a la immediatament superior, li atorga un bonificador de mida de +8 a la Força i de +4 a la Constitució (i, per tant, 2 punts de vida addicionals per Dau de Cop), i li imposa un penalitzador de mida de -2 a la Destresa. El bonificador d'armadura natural que ja tingui la criatura augmenta en 2. El canvi de mida també afecta el modificador de l'animal a la CA i a les tirades d'atac, i el seu dany base. L'espai i l'abast de l'animal canvien segons correspongui a la nova mida, però la seva velocitat no canvia. Si no hi ha prou espai per al creixement desitjat, la criatura assoleix la mida màxima possible i pot fer una prova de Força (amb la Força augmentada) per trencar qualsevol tancament en el procés. Si falla, els materials que l'envolten la reten sense fer-li mal (el conjur no es pot fer servir per aixafar una criatura augmentant-ne la mida).</p>",
+    "<p>Tot l'equip que l'animal porta posat o a sobre també augmenta de mida amb el conjur, tot i que aquest canvi no afecta les propietats màgiques d'aquest equip.</p>",
+    "<p>Qualsevol objecte engrandit que surti de la possessió de la criatura engrandida torna a la seva mida normal a l'instant.</p>",
+    "<p>El conjur no ofereix cap mitjà per donar ordres a un animal engrandit.</p>",
+    "<p>Els efectes màgics múltiples que augmenten la mida no s'acumulen.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "contacte-de-gul",
+  "n": "Contacte de gul",
+  "e": "Ghoul Touch",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "poison (stench aspect only)"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (roba d'un gul o terra de la guarida d'un gul)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "humanoide viu tocat"
+    ],
+    "durada": "1d6+2 assalts",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "undead 2"
+  },
+  "desc": [
+    "<p>Imbuint-te d'energia negativa, aquest conjur et permet paralitzar un sol humanoide viu durant la durada del conjur amb un atac de contacte cos a cos reeixit.</p>",
+    "<p>Un subjecte paralitzat desprèn una pudor de carronya que fa que totes les criatures vives (excepte tu) en una dispersió de 10 peus de radi quedin indisposades (Fortalesa anul·la). Un conjur de <i>neutralitzar verí</i> elimina l'efecte d'una criatura indisposada, i les criatures immunes al verí no es veuen afectades per la pudor. Això és un efecte de verí.</p>"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "s": "pell-d-escorca",
+  "n": "Pell d'escorça",
+  "e": "Barkskin",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "druid": 2,
+    "ranger": 2,
+    "shaman": 2,
+    "summoner": 2,
+    "hunter": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "plant 2",
+    "Subdomain": "defense 2",
+    "Mystery": "nature 2"
+  },
+  "desc": [
+    "<p><i>Pell d'escorça</i> endureix la pell d'una criatura. L'efecte atorga un bonificador de millora de +2 al bonificador d'armadura natural que ja tingui la criatura. Aquest bonificador de millora augmenta en 1 per cada tres nivells de llançador per sobre del 3r, fins a un màxim de +5 al nivell 12.</p>",
+    "<p>El bonificador de millora que proporciona <i>pell d'escorça</i> s'acumula amb el bonificador d'armadura natural de l'objectiu, però no amb altres bonificadors de millora a l'armadura natural. Una criatura sense armadura natural té un bonificador d'armadura natural efectiu de +0.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "prohibicio",
+  "n": "Prohibició",
+  "e": "Forbiddance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "6 assalts",
+    "components": "V, S, M (aigua beneïda i encens per valor de 1.500 mo, més 1.500 mo per cada cub de 60 peus), FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cub de 60 peus/nivell (S)"
+    ],
+    "durada": "permanent",
+    "tirada": "vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Prohibició</i> segella una àrea contra tot viatge planar cap a dins seu o dins d'ella. Això inclou tots els conjurs de teleportació (com <i>porta dimensional</i> i <i>teleportació</i>), el <i>canvi de pla</i>, el viatge astral, el viatge eteri i tots els conjurs d'invocació. Aquests efectes simplement fallen automàticament.</p>",
+    "<p>A més, causa dany a les criatures que hi entren amb un alineament diferent del teu. L'efecte sobre els qui intenten entrar a l'àrea protegida depèn del seu alineament en relació amb el teu (vegeu més avall). Una criatura que és dins l'àrea quan es llança el conjur no pateix dany tret que surti de l'àrea i intenti tornar-hi a entrar, moment en què és afectada amb normalitat.</p>",
+    "<p><i>Alineaments idèntics</i>: Cap efecte. La criatura pot entrar a l'àrea lliurement (tot i que no per viatge planar).</p>",
+    "<p><i>Alineaments diferents pel que fa a la llei/caos o al bé/mal</i>: La criatura pateix 6d6 punts de dany. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat, i s'aplica la resistència a conjurs.</p>",
+    "<p><i>Alineaments diferents pel que fa tant a la llei/caos com al bé/mal</i>: La criatura pateix 12d6 punts de dany. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat, i s'aplica la resistència a conjurs.</p>",
+    "<p>Si vols, l'abjuració pot incloure una contrasenya, en cas que les criatures amb alineaments diferents del teu puguin evitar el dany pronunciant la contrasenya en entrar a l'àrea. Has de triar aquesta opció (i la contrasenya) en el moment del llançament. Afegir una contrasenya requereix cremar encensos rars addicionals per valor d'almenys 1.000 mo, més 1.000 mo per cada cub de 60 peus.</p>",
+    "<p><i>Dissipar màgia</i> no dissipa un efecte de <i>prohibició</i> tret que el nivell del dissipador sigui almenys tan alt com el teu nivell de llançador.</p>",
+    "<p>No pots tenir diversos efectes de <i>prohibició</i> superposats. En aquest cas, l'efecte més recent s'atura al límit de l'efecte anterior.</p>"
+  ]
+}

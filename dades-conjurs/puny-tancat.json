@@ -1,0 +1,34 @@
+{
+  "s": "puny-tancat",
+  "n": "Puny tancat",
+  "e": "Clenched Fist",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (un guant de cuir)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mà de 10 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "strength 8"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>mà interposada</i>, excepte que la mà també pot empènyer o colpejar un oponent que triïs. La mà flotant es pot moure fins a 60 peus i pot atacar en el mateix assalt. Com que aquesta mà és dirigida per tu, la seva capacitat de percebre o atacar criatures invisibles o amb dissimulació no és millor que la teva.</p>",
+    "<p>La mà ataca un cop per assalt, i el seu bonificador d'atac és igual al teu nivell de llançador + el teu modificador d'Intel·ligència, Saviesa o Carisma (per a un mag, un clergue o un fetiller, respectivament) + 11 per la Força de la mà (33), -1 per ser Gran. La mà causa 1d8+11 punts de dany en cada atac, i qualsevol criatura colpejada ha de fer una tirada de Fortalesa (contra la CD de salvació d'aquest conjur) o quedar atordida durant 1 assalt. Dirigir el conjur cap a un nou objectiu és una acció de moviment.</p>",
+    "<p>El <i>puny tancat</i> també es pot interposar com ho fa <i>mà interposada</i>, o pot fer una empenta a un oponent com ho fa <i>mà contundent</i>. El seu BMC per a les proves d'empenta fa servir el teu nivell de llançador en lloc del seu bonificador base d'atac, amb un bonificador de +11 per la seva Força i un bonificador de +1 per ser Gran.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "eixamplar-auras",
+  "n": "Eixamplar auras",
+  "e": "Widen Auras",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "antipaladin": 2,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>L'abast de les teves aures d'antipaladí o de paladí es duplica. Per exemple, si ets un paladí, la teva aura de coratge afecta els aliats a 20 peus o menys en lloc de 10 peus o menys.</p>"
+  ]
+}

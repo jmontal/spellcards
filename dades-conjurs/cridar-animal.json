@@ -1,0 +1,36 @@
+{
+  "s": "cridar-animal",
+  "n": "Cridar animal",
+  "e": "Call Animal",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "vegeu la descripció",
+    "objectiu": [
+      "Efecte",
+      "un animal el VD del qual sigui igual o inferior al teu nivell de llançador"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crida l'animal salvatge més proper d'un tipus concret que designis (sempre que el seu VD sigui igual o inferior al teu nivell de llançador) perquè et vingui a buscar. L'animal avança cap a tu pels seus propis mitjans, de manera que el temps que triga a arribar depèn de com a prop sigui un animal del tipus desitjat quan llances el conjur. Si no hi ha cap animal d'aquest tipus capaç d'arribar fins a tu dins de la durada del conjur, ho saps, però el conjur es malgasta. El coneixement de la fauna local fa que aquest conjur sigui més eficaç, i el màster pot permetre una prova d'habilitat de Saber (Natura) (CD 15) per saber quins animals es poden trobar en una zona.</p>",
+    "<p>Quan l'animal cridat arriba, s'acosta fins a 5 peus de tu i es queda a prop mentre duri el conjur.</p>",
+    "<p>La seva actitud inicial és indiferent, modificada per les circumstàncies i la interacció. Més enllà de l'actitud inicial, aquest conjur no et dona cap influència especial ni capacitat de comunicar-te amb l'animal cridat, tot i que pots fer servir altres conjurs o aptituds per fer-ho.</p>",
+    "<p>Quan expira la durada del conjur, l'animal actua d'acord amb la seva actitud. La majoria d'animals probablement se n'aniran, però un animal depredador hostil pot atacar, sobretot si té fam o és provocat.</p>",
+    "<p>Els animals domesticats o ensinistrats per algú altre, incloent-hi criatures com els familiars i els companys animals, no es veuen afectats per <i>cridar animal</i>.</p>"
+  ]
+}

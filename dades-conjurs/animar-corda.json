@@ -1,0 +1,37 @@
+{
+  "s": "animar-corda",
+  "n": "Animar corda",
+  "e": "Animate Rope",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte semblant a una corda, de longitud fins a 50 peus + 5 peus/nivell; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 1",
+    "Elemental School": "wood 1"
+  },
+  "desc": [
+    "<p>Pots animar un objecte no viu semblant a una corda. La longitud màxima suposa una corda d'1 polzada de diàmetre. Redueix la longitud màxima un 50% per cada polzada addicional de gruix, i augmenta-la un 50% per cada reducció del diàmetre de la corda a la meitat.</p>",
+    "<p>Les ordres possibles són «enrotlla» (forma una pila ordenada i enrotllada), «enrotlla i anuda», «fes un llaç», «fes un llaç i anuda», «lliga i anuda», i els contraris de totes les anteriors («desenrotlla», etc.). Pots donar una ordre cada assalt com a acció de moviment, com si dirigissis un conjur actiu.</p>",
+    "<p>La corda només pot embolcallar una criatura o un objecte que sigui a menys d'1 peu (no serpenteja cap enfora), de manera que s'ha de llançar a prop de l'objectiu previst. Fer-ho requereix una tirada d'atac de contacte a distància reeixida (increment d'abast de 10 peus). Una corda de cànem típica d'1 polzada de diàmetre té 2 punts de vida, CA 10 i cal una prova de Força CD 23 per trencar-la. La corda no causa dany, però es pot fer servir com a cordill per fer ensopegar o per fer que un únic oponent que falli una tirada de salvació de Reflexos quedi enredat. Una criatura capaç de llançar conjurs que estigui lligada per aquest conjur ha de fer una prova de concentració amb una CD de 15 + el nivell del conjur per llançar un conjur. Una criatura enredada pot alliberar-se amb una prova d'Escapisme CD 20.</p>",
+    "<p>La corda en si i els nusos que s'hi facin no són màgics.</p>",
+    "<p>El conjur no pot afectar objectes que una criatura porti a sobre o dugui posats.</p>"
+  ]
+}

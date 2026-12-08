@@ -1,0 +1,37 @@
+{
+  "s": "repos-etern",
+  "n": "Repòs etern",
+  "e": "Rest Eternal",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 5,
+    "shaman": 5,
+    "witch": 5,
+    "hunter": 5,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M/FD (cendres i un vial d'aigua beneita o profana)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura morta tocada"
+    ],
+    "durada": "permanent",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "ancestors 4"
+  },
+  "desc": [
+    "<p>Poses una maledicció sobre una criatura morta que impedeix que el seu esperit torni. Qualsevol que llanci un conjur que serviria per comunicar-se amb la criatura morta, tornar-la a la vida o convertir-la en un mort viu ha de superar una prova de nivell de llançador amb una CD d'11 + el teu nivell de llançador. <i>Repòs etern</i> no es pot dissipar, però es pot anul·lar amb <i>eliminar maledicció</i> o <i>trencar encanteri</i>.</p>"
+  ]
+}

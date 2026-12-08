@@ -1,0 +1,30 @@
+{
+  "s": "amagar-se-dels-morts-vivents",
+  "n": "Amagar-se dels morts vivents",
+  "e": "Hide from Undead",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una criatura tocada/nivell"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu); vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els morts vivents no poden veure, sentir ni olorar les criatures protegides per aquest conjur. Ni tan sols les capacitats sensorials extraordinàries o sobrenaturals, com la percepció cega, la visió cega, l'olfacte i la percepció de vibracions, poden detectar o localitzar les criatures protegides. Les criatures mortes vivents no intel·ligents (com els esquelets o els zombis) queden afectades automàticament i actuen com si les criatures protegides no hi fossin. Una criatura morta viva intel·ligent té dret a una sola tirada de salvació de Voluntat. Si la falla, el subjecte no pot veure cap de les criatures protegides. Tanmateix, si té motius per creure que hi ha oponents no vistos, pot intentar trobar-los o colpejar-los. Si una criatura protegida intenta canalitzar energia positiva, foragitar o comandar morts vivents, toca una criatura morta viva o ataca qualsevol criatura (fins i tot amb un conjur), el conjur s'acaba per a tots els receptors.</p>"
+  ]
+}

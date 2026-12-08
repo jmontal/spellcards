@@ -1,0 +1,35 @@
+{
+  "s": "escalar-com-una-aranya",
+  "n": "Escalar com una aranya",
+  "e": "Spider Climb",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "hunter": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una aranya viva)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>El subjecte pot escalar i desplaçar-se per superfícies verticals, o fins i tot recórrer sostres, tan bé com una aranya. La criatura afectada ha de tenir les mans lliures per escalar d'aquesta manera. El subjecte obté una velocitat d'escalada de 20 peus i un bonificador racial de +8 a les proves de l'habilitat Escalar; a més, no ha de fer proves d'Escalar per recórrer una superfície vertical o horitzontal (fins i tot cap per avall). Una criatura amb <i>escalar com una aranya</i> conserva el seu bonificador de Destresa a la CA (si en té) mentre escala, i els oponents no obtenen cap bonificador especial als seus atacs contra ella. Tanmateix, no pot fer servir l'acció de córrer mentre escala.</p>"
+  ]
+}

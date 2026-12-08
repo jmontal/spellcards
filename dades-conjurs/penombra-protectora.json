@@ -1,0 +1,34 @@
+{
+  "s": "penombra-protectora",
+  "n": "Penombra protectora",
+  "e": "Protective Penumbra",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foscor"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "witch": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur manté l'objectiu lleugerament a l'ombra. Un objectiu amb ceguesa a la llum, sensibilitat a la llum o vulnerabilitat a la llum del sol (com els vampirs i els wraiths) pot ignorar els penalitzadors d'aquestes qualitats. El conjur dóna a l'objectiu un bonificador de +2 a les tirades de salvació contra perills no màgics relacionats amb la llum intensa, com l'enlluernament o les cremades de sol.</p>"
+  ]
+}

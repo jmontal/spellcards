@@ -1,0 +1,35 @@
+{
+  "s": "cercle-de-mort",
+  "n": "Cercle de mort",
+  "e": "Circle of Death",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "core",
+  "v": {
+    "inquisitor": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una perla negra triturada que val 500 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "diverses criatures vives dins d'una explosió de 40 peus de radi"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "daemon 6",
+    "Mystery": "apocalypse 6"
+  },
+  "desc": [
+    "<p>El <i>cercle de mort</i> apaga la força vital de les criatures vives i les mata a l'instant. El conjur extermina 1d4 DC de criatures vives per nivell de llançador (màxim 20d4). Les criatures amb menys DC són les primeres a ser afectades; entre criatures amb els mateixos DC, les més properes al punt d'origen de l'explosió són les primeres afectades. No es pot afectar cap criatura de 9 o més DC, i els DC que no bastin per afectar una criatura es malbaraten.</p>"
+  ]
+}

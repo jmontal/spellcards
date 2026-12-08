@@ -1,0 +1,36 @@
+{
+  "s": "paraula-ressonant",
+  "n": "Paraula ressonant",
+  "e": "Resonating Word",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 7,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "3 assalts",
+    "tirada": "Fortalesa parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pronuncies una paraula de poder terrible, que provoca vibracions potencialment letals en l'objectiu escollit. L'objectiu ha de fer una tirada de salvació cada assalt en el teu torn, i els efectes es fan més forts per cada tirada de salvació que la criatura falli.</p>",
+    "<p><i>El primer assalt</i>, l'objectiu pateix 5d6 punts de dany sònic i queda trontollat durant 1 assalt. Una tirada de salvació reeixida redueix el dany a la meitat i anul·la l'efecte de trontollat.</p>",
+    "<p><i>El segon assalt</i>, l'objectiu pateix 5d6 punts de dany i queda atordit durant 1 assalt. Una tirada de salvació reeixida redueix el dany a la meitat i anul·la l'efecte d'atordiment.</p>",
+    "<p><i>El tercer assalt</i>, l'objectiu pateix 10d6 punts de dany i queda atordit durant 1d4+1 assalts. Una tirada de salvació reeixida redueix el dany a la meitat i anul·la l'efecte d'atordiment.</p>",
+    "<p>La <i>paraula ressonant</i> no té cap poder després del tercer assalt, fins i tot si la durada del conjur augmenta.</p>"
+  ]
+}

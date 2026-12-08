@@ -1,0 +1,41 @@
+{
+  "s": "confusio",
+  "n": "Confusió",
+  "e": "Confusion",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (tres closques de nou)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "totes les criatures dins d'una explosió de 15 peus de radi"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "madness 4",
+    "Subdomain": "entropy 5, lust 4, whimsy 4",
+    "Mystery": "outer rifts 4"
+  },
+  "desc": [
+    "<p>Aquest conjur causa confusió en els objectius, que no poden determinar les seves accions. Tira a la taula següent a l'inici del torn de cada subjecte cada assalt per veure què fa en aquell assalt.</p>",
+    "<table><caption>Taula: efectes de confusió</caption><thead><tr><th>d%</th><th>Comportament</th></tr></thead><tbody><tr><td>01-25</td><td>Actua amb normalitat</td></tr><tr><td>26-50</td><td>No fa res més que barbotejar de manera incoherent</td></tr><tr><td>51-75</td><td>Es causa 1d8 punts de dany + modificador de For amb un objecte que té a la mà</td></tr><tr><td>76-100</td><td>Ataca la criatura més propera (a aquest efecte, un familiar compta com a part del mateix subjecte)</td></tr></tbody></table>",
+    "<p>Un personatge confós que no pot dur a terme l'acció indicada no fa res més que barbotejar de manera incoherent. Els atacants no tenen cap avantatge especial en atacar un personatge confós. Qualsevol personatge confós que sigui atacat ataca automàticament els seus atacants en el seu torn següent, sempre que encara estigui confós quan li arribi el torn. Tingues en compte que un personatge confós no farà atacs d'oportunitat contra cap criatura que no estigui ja dedicat a atacar (ja sigui per la seva acció més recent o perquè acaba de ser atacat).</p>"
+  ]
+}

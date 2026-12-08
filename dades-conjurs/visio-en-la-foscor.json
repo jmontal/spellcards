@@ -1,0 +1,36 @@
+{
+  "s": "visio-en-la-foscor",
+  "n": "Visió en la foscor",
+  "e": "Darkvision",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "ranger": 3,
+    "sorcerer/wizard": 2,
+    "hunter": 3,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessic de pastanaga seca o una àgata)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Bloodline": "deep earth 2"
+  },
+  "desc": [
+    "<p>El subjecte obté la capacitat de veure a 60 peus fins i tot en la foscor total. La visió en la foscor és només en blanc i negre, però per la resta és com la vista normal.</p>",
+    "<p><i>Visió en la foscor</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "ulls-indiscrets",
+  "n": "Ulls indiscrets",
+  "e": "Prying Eyes",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "witch": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un grapat de bales de cristall)",
+    "abast": "1 milla",
+    "objectiu": [
+      "Efecte",
+      "10 o més ulls levitants"
+    ],
+    "durada": "1 hora/nivell; vegeu el text (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un nombre d'esferes màgiques semitangibles i visibles (anomenades «ulls») igual a 1d4 + el teu nivell de llançador. Aquests ulls surten, exploren els voltants i tornen tal com els has dirigit en llançar el conjur. Cada ull pot veure 120 peus (només visió normal) en totes direccions.</p>",
+    "<p>Tot i que els ulls són força fràgils, són petits i difícils de detectar. Cada ull és un constructe Minúscul, de la mida d'una poma petita, que té 1 punt de vida, CA 18 (+8 de bonificador per la mida), vola a una velocitat de 30 peus amb un bonificador +20 a les proves de Volar i un bonificador +16 a les proves de Sigil. Té un modificador de Percepció igual al teu nivell de llançador (màxim +15) i és vulnerable a les il·lusions, la foscor, la boira i qualsevol altre factor que afecti la teva capacitat de rebre informació visual dels teus voltants. Un ull que viatja a la foscor ha de trobar el camí a palpentes.</p>",
+    "<p>Quan crees els ulls, especifiques les instruccions que vols que segueixin en una ordre de no més de 25 paraules. Qualsevol coneixement que tinguis també el coneixen els ulls.</p>",
+    "<p>Per informar de les seves troballes, els ulls han de tornar a la teva mà. Cadascun reprodueix a la teva ment tot el que ha vist durant la seva existència. A un ull li cal 1 assalt per reproduir 1 hora d'imatges gravades. Després de transmetre les seves troballes, l'ull desapareix. </p>",
+    "<p>Si un ull s'allunya mai a més d'1 milla de tu, deixa d'existir a l'instant. Tanmateix, el vincle que tens amb l'ull és tal que no sabràs si l'ull ha estat destruït perquè s'ha allunyat fora de l'abast o per algun altre succés.</p>",
+    "<p>Els ulls existeixen fins a 1 hora per nivell de llançador o fins que tornen a tu. <i>Dissipar màgia</i> pot destruir ulls. Tira per separat per a cada ull atrapat en un dissipar d'àrea. És clar que, si un ull s'envia a la foscor, podria topar amb una paret o un obstacle semblant i destruir-se ell mateix.</p>"
+  ]
+}

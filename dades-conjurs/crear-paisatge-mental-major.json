@@ -1,0 +1,31 @@
+{
+  "s": "crear-paisatge-mental-major",
+  "n": "Crear paisatge mental major",
+  "e": "Create Mindscape, Greater",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat (descreure); vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crear paisatge mental</i>, excepte que pot afectar més criatures, el paisatge mental dura més i pots triar el tret de màgia del paisatge mental. A més, pots dirigir alhora un nombre de criatures creïbles igual al teu nivell de llançador.</p>",
+    "<p><i>Crear paisatge mental major</i> es pot fer permanent amb el conjur <i>permanència</i> per part d'un llançador de nivell 15 o superior amb un cost de 17.500 mo. Tu i les altres criatures que coneguin un paisatge mental permanent podeu entrar-hi i sortir-ne amb el conjur <i>porta de paisatge mental</i>.</p>"
+  ]
+}

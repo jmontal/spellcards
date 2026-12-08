@@ -1,0 +1,34 @@
+{
+  "s": "detectar-paisatge-mental",
+  "n": "Detectar paisatge mental",
+  "e": "Detect Mindscape",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació en forma de con"
+    ],
+    "durada": "concentració, fins a 1 minut/nivell (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona de manera semblant a <i>detectar pensaments</i> i et permet percebre quan la consciència d'una o més criatures és dins d'un paisatge mental. La quantitat d'informació revelada depèn del temps que estudiïs un subjecte concret.</p>",
+    "<p><b>Primer assalt</b>: Perceps la presència o l'absència d'un paisatge mental. Almenys una de les criatures dins del paisatge mental ha de ser dins de l'àrea en forma de con perquè detectis el paisatge mental.</p>",
+    "<p><b>Segon assalt</b>: Perceps el nombre de consciències dins del paisatge mental. No cal que totes les criatures del paisatge mental siguin dins de l'àrea en forma de con del conjur perquè les comptis; només en cal una per obtenir aquesta lectura. Tanmateix, no pots determinar la ubicació de les criatures si no pots veure les criatures mateixes. Només en perceps la presència d'una manera abstracta.</p>",
+    "<p><b>Tercer assalt</b>: Perceps una imatge del que passa dins del paisatge mental. La criatura que controla el paisatge mental pot notar els teus esforços i, si no vol que el vegis, ho pot impedir amb una tirada de salvació de Voluntat superada. Altrament, perceps les imatges a distància, com si miressis per una finestra. Si una criatura s'ha disfressat, només veus la màscara mental de la criatura (no la seva forma real).</p>",
+    "<p>Cada assalt, pots girar-te per detectar paisatges mentals en una àrea nova.</p>",
+    "<p>El conjur pot penetrar moltes barreres, però 1 peu de pedra, 1 polzada de metall comú, una làmina fina de plom o 3 peus de fusta o terra el bloquegen.</p>",
+    "<p>Si ets dins d'un paisatge mental quan llances aquest conjur, t'adones que ets dins d'un paisatge mental. El segon assalt encara pots detectar quantes consciències hi ha a dins, però el tercer assalt no obtens la imatge del paisatge mental.</p>"
+  ]
+}

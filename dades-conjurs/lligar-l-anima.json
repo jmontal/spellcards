@@ -1,0 +1,34 @@
+{
+  "s": "lligar-l-anima",
+  "n": "Lligar l'ànima",
+  "e": "Soul Bind",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "shaman": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (vegeu el text)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "cadàver"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "daemon 9"
+  },
+  "desc": [
+    "<p>Extreus l'ànima d'un cos mort fa poc i l'empresones en una gemma de safir negre. El subjecte ha d'haver mort fa no més d'1 assalt per nivell de llançador. Una vegada atrapada a la gemma, l'ànima no es pot retornar amb <i>clonar</i>, <i>ressuscitar els morts</i>, <i>reencarnar</i>, <i>resurrecció</i>, <i>resurrecció veritable</i>, ni tan sols amb un <i>miracle</i> o un <i>desig</i>. Només es pot alliberar l'ànima (que llavors continua morta) destruint la gemma o dissipant el conjur que hi ha a la gemma.</p>",
+    "<p>El focus d'aquest conjur és un safir negre d'almenys 1.000 mo de valor per cada Dau de Cop de la criatura l'ànima de la qual s'ha de lligar. Si la gemma no val prou, es trenca quan s'intenta el lligam. (Encara que les criatures no tenen cap concepte de nivell ni de Daus de Cop com a tals, es pot investigar el valor de la gemma necessària per atrapar-ne una en concret.)</p>"
+  ]
+}

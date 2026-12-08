@@ -1,0 +1,31 @@
+{
+  "s": "passar-sense-deixar-rastre",
+  "n": "Passar sense deixar rastre",
+  "e": "Pass without Trace",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "shaman": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>El subjecte o subjectes d'aquest conjur no deixen empremtes ni rastre d'olor mentre es mouen. Seguir-los és impossible per mitjans no màgics.</p>"
+  ]
+}

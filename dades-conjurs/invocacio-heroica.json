@@ -1,0 +1,31 @@
+{
+  "s": "invocacio-heroica",
+  "n": "Invocació heroica",
+  "e": "Heroic Invocation",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "mind affecting"
+  ],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una o més criatures, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fent servir paraules de poder antic, atorgues poders heroics a totes les criatures subjectes a aquest conjur. Guanyen un bonificador de moral de +4 a les tirades d'atac i de dany, guanyen 2d8+4 punts de vida temporals i esdevenen immunes tant als efectes de por com als d'encís mentre duri el conjur. Al final de la durada del conjur, els subjectes queden fatigats.</p>"
+  ]
+}

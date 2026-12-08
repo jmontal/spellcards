@@ -1,0 +1,32 @@
+{
+  "s": "lletania-de-fugida",
+  "n": "Lletania de fugida",
+  "e": "Litany of Escape",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 3,
+    "inquisitor": 4,
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària que està agafada"
+    ],
+    "durada": "instantània",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb una pregària poderosa, invoques els servents del teu déu perquè treguin un amic d'una presa. L'objectiu perd les condicions d'agafat i immobilitzat i és teleportat 10 peus. Si no hi ha cap espai disponible on l'objectiu es pugui teleportar, el conjur falla.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "forma-de-planta-i",
+  "n": "Forma de planta I",
+  "e": "Plant Shape",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur pots adoptar la forma de qualsevol criatura de tipus planta de mida Petita o Mitjana. Si la forma que adoptes té alguna de les habilitats següents, obtens l'habilitat indicada: visió en la foscor 60 peus, visió amb poca llum, <b>c</b>onstrenyiment, presa i verí. Si la forma que adoptes no té la capacitat de moure's, la teva velocitat es redueix a 5 peus i perds totes les altres formes de moviment. Si la criatura és vulnerable a un element, obtens aquesta vulnerabilitat.</p>",
+    "<p><b>Planta Petita</b>: Si la forma que adoptes és la d'una planta Petita, obtens un bonificador de mida +2 a la Constitució i un bonificador d'armadura natural +2.</p>",
+    "<p><b>Planta Mitjana</b>: Si la forma que adoptes és la d'una planta Mitjana, obtens un bonificador de mida +2 a la Força, un bonificador de millora +2 a la Constitució i un bonificador d'armadura natural +2.</p>"
+  ]
+}

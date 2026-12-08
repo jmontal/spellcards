@@ -1,0 +1,36 @@
+{
+  "s": "tempesta-volcanica",
+  "n": "Tempesta volcànica",
+  "e": "Volcanic Storm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 4,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (obsidiana i cendra)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (20 peus de radi, 40 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "volcano 4"
+  },
+  "desc": [
+    "<p>En llançar aquest conjur cauen amb força trossos de roca volcànica calenta i bocins de cendra, que causen 3d6 punts de dany contundent i 2d6 punts de dany de foc a cada criatura de l'àrea. Aquest dany només es produeix una vegada, quan es llança el conjur. Durant la resta de la durada del conjur, plou cendra espessa a l'àrea. Les criatures dins d'aquesta àrea pateixen un penalitzador de -4 a les proves de l'habilitat Percepció i tota l'àrea es considera terreny difícil. Quan s'acaba la durada, la roca i la cendra desapareixen sense deixar cap efecte posterior (a part del dany causat).</p>"
+  ]
+}

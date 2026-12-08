@@ -1,0 +1,35 @@
+{
+  "s": "escapada",
+  "n": "Escapada",
+  "e": "Getaway",
+  "esc": "conjuració",
+  "sub": "",
+  "d": [
+    "teleportation"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (un pom de porta de llautó)",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectius",
+      "tu i una criatura voluntària per cada 2 nivells, totes les quals han de ser a 30 peus o menys de tu"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "streets 6"
+  },
+  "desc": [
+    "<p><i>Escapada</i> teleporta tu i els aliats que designis en el moment de llançar-lo a un lloc predeterminat. Has de llançar inicialment el conjur en aquell lloc: totes les criatures afectades pel conjur hi han de ser presents en aquell moment i a 30 peus o menys de tu. En qualsevol moment abans que s'acabi la durada del conjur, el pots activar com a acció ràpida. Llavors, totes les criatures afectades (o les seves restes i equip) que siguin a 30 peus o menys de tu es teleporten al lloc on vas llançar el conjur per primera vegada. Les criatures que siguin a més de 30 peus de tu es queden enrere. Les criatures seleccionades a 30 peus o menys de tu que no vulguin viatjar amb tu en aquell moment poden simplement triar no anar-hi. Pots ser transportat a qualsevol distància dins d'un pla, però no pots viatjar entre plans.</p>"
+  ]
+}

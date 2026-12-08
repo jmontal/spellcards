@@ -1,0 +1,32 @@
+{
+  "s": "vincle-mental-amb-el-company",
+  "n": "Vincle mental amb el company",
+  "e": "Companion Mind Link",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "el teu company animal"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>El vincle entre tu i el teu company animal es reforça. Sempre que siguis dins de la línia de visió del teu company animal, pots comunicar-te amb ell telepàticament com si compartíssiu un idioma. A més, sempre que siguis dins de la línia de visió del company animal, pots empènyer el teu company animal com a acció ràpida en lloc d'acció de moviment, i no cal que superis proves d'Animals per manejar el teu company animal. Aquestes proves tenen èxit automàticament.</p>"
+  ]
+}

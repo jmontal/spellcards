@@ -1,0 +1,33 @@
+{
+  "s": "ordre-major",
+  "n": "Ordre major",
+  "e": "Command, Greater",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ordre</i>, excepte que pot afectar fins a una criatura per nivell, i les activitats continuen més enllà d'1 assalt. Al començament de cada acció de cada criatura que obeeix l'ordre, després de la primera, aquesta fa una altra tirada de salvació de Voluntat per intentar alliberar-se del conjur. Totes les criatures han de rebre la mateixa ordre.</p>"
+  ]
+}

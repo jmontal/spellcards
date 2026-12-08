@@ -1,0 +1,33 @@
+{
+  "s": "accio-contingent",
+  "n": "Acció contingent",
+  "e": "Contingent Action",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària"
+    ],
+    "durada": "1 min./nivell (D) o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu guanya una acció addicional que esdevé disponible quan es compleix una condició que tu dictes. En el moment del llançament, tu dictes la condició i l'objectiu especifica una acció preparada que es produeix quan aquesta condició la dispara.</p>",
+    "<p>La condició necessària per activar l'acció preparada ha de ser clara, tot i que pot ser general. Si es prescriu una condició complicada o enrevessada, tot el conjunt pot fallar quan s'activi. Per exemple, suposem que el desencadenant i l'acció s'enuncien així: «Si l'objectiu és atacat mentre no sosté cap arma, desembeina una arma». Si l'objectiu no té cap arma per desembeinar quan es produeix el desencadenant, l'acció falla. Si el desencadenant i l'acció són «Si un aliat a 20 peus o menys cau inconscient, l'objectiu es mou a un espai adjacent a aquest aliat», però l'objectiu és encadenat a una paret quan es produeix el desencadenant i no pot arribar a l'aliat inconscient, l'acció falla.</p>",
+    "<p>L'acció preparada ha de ser una acció estàndard, de moviment o ràpida (no es pot fer servir per llançar un conjur ni per utilitzar una habilitat sobrenatural). Aquesta acció compta com una acció preparada i no compta per al nombre d'accions que la criatura pot fer en un assalt. Quan es produeix la condició, l'objectiu pot decidir no fer servir l'acció preparada. Un cop s'activa la condició, el conjur es descarrega, tant si l'objectiu fa servir l'acció preparada com si no, i tant si l'acció té èxit com si no.</p>",
+    "<p>Aquest conjur compta com un conjur de <i>contingència</i> a efectes de tenir diversos efectes contingents sobre una criatura alhora.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "simbol-de-vulnerabilitat",
+  "n": "Símbol de vulnerabilitat",
+  "e": "Symbol of Vulnerability",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 15.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que afebleix les defenses de totes les criatures a 60 peus o menys. Les criatures afectades reben un penalitzador de -4 a la resistència a conjurs i un penalitzador de -4 a les tirades de salvació, i les resistències a l'energia i la reducció de dany (si en tenen) es redueixen en 10 cadascuna (fins a un mínim de 0). Un cop activat, el símbol continua actiu durant 10 minuts per nivell. Els efectes duren mentre la criatura es mantingui a 60 peus o menys del símbol, i 1 assalt per nivell de llançador després.</p>",
+    "<p>El <i>símbol de vulnerabilitat</i> es pot fer permanent amb el conjur <i>permanència</i> si el llançador és de nivell 18 o superior, pel cost de 25.000 mo.</p>"
+  ]
+}

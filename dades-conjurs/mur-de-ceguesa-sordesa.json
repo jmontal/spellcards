@@ -1,0 +1,34 @@
+{
+  "s": "mur-de-ceguesa-sordesa",
+  "n": "Mur de ceguesa/sordesa",
+  "e": "Wall of Blindness/Deafness",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "cleric/oracle": 5,
+    "skald": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "paret translúcida de 20 peus de llargada/nivell o un anell translúcid amb un radi de fins a 5 peus/dos nivells; en tots dos casos, de 20 peus d'alçada"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una paret d'energia translúcida, dins la qual es poden veure imatges borroses de cares amb els ulls o les orelles cosits. Quan crees la paret, decideixes si deixa cec o sord. Qualsevol criatura que travessi la paret ha de superar una tirada de salvació o quedar cega o sorda de manera permanent (com <i>ceguesa/sordesa</i>).</p>",
+    "<p>La paret ha de ser vertical i rectangular o en forma d'anell. No cal que toqui el terra. La paret ha de ser contínua i sense interrupcions quan es forma. Si la seva superfície es veu trencada per qualsevol objecte o criatura quan es llança, el conjur falla.</p>"
+  ]
+}

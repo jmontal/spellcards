@@ -1,0 +1,33 @@
+{
+  "s": "ferida-al-front",
+  "n": "Ferida al front",
+  "e": "Brow Gasher",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "bloodrager": 2,
+    "inquisitor": 2,
+    "magus": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "una arma cos a cos tallant tocada"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes una arma cos a cos tallant amb la capacitat de causar una ferida esgarrifosa al cap. Quan l'arma objectiu colpeja una criatura viva, a més dels efectes normals d'aquell cop, el seu portador pot descarregar aquest conjur com a acció gratuïta per obrir un tall al front de l'objectiu que causa dany per hemorràgia igual a la meitat del teu nivell de llançador. Al començament de cada torn de l'objectiu, quan rep dany per hemorràgia, també pateix un penalitzador acumulatiu de -1 a totes les tirades d'atac. Quan aquest penalitzador arriba a -3, l'objectiu també considera que tots els objectius tenen dissimulació (20% de probabilitat de fallar). Quan el penalitzador arriba a -5, l'objectiu queda cec. Aturar el dany per hemorràgia posa fi als efectes que aquest conjur imposa a la criatura que sagna. Un objectiu immune al dany per hemorràgia també és immune a tots els efectes d'aquest conjur.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "rafega-d-adrenalina",
+  "n": "Ràfega d'adrenalina",
+  "e": "Burst of Adrenaline",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "spiritualist": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aprofites les reserves internes de força del teu cos i quedes sense alè. Quan estàs a punt de fer una tirada de d20 basada en la Força, la Destresa o la Constitució, pots llançar aquest conjur per obtenir un bonificador de millora de +8 a la Força, la Destresa o la Constitució per a aquesta tirada, però després quedes fatigat durant 1 assalt.</p>"
+  ]
+}

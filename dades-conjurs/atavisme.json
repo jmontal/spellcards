@@ -1,0 +1,29 @@
+{
+  "s": "atavisme",
+  "n": "Atavisme",
+  "e": "Atavism",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fent aflorar l'ascendència primigènia de l'animal objectiu, despertes una màquina de destrucció salvatge. L'animal obté immediatament la plantilla simple de criatura avançada. Obté un bonificador de +2 a totes les tirades, incloent-hi les tirades de dany i les CD de les habilitats especials, un bonificador de +4 a la CA i al DMC, i +2 punts de vida per DC. Els instints primitius de l'animal s'apoderen d'ell durant la durada d'aquest conjur (si l'animal coneix trucs concedits per l'habilitat Animals, perd l'accés a tots aquests trucs tret d'«atacar»). Aquest conjur no té cap efecte sobre animals que ja tinguin la plantilla de criatura avançada.</p>"
+  ]
+}

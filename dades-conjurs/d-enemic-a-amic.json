@@ -1,0 +1,31 @@
+{
+  "s": "d-enemic-a-amic",
+  "n": "D'enemic a amic",
+  "e": "Foe to Friend",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llança aquest conjur quan un enemic estigui a punt de fer un atac contra un aliat. La criatura fa l'atac contra un objectiu vàlid de la teva elecció o bé l'atac queda anul·lat. A més, l'objectiu es considera un aliat per determinar el flanqueig durant 1 assalt.</p>"
+  ]
+}

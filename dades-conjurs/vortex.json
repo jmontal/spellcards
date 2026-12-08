@@ -1,0 +1,36 @@
+{
+  "s": "vortex",
+  "n": "Vòrtex",
+  "e": "Vortex",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 7,
+    "shaman": 7,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una cullera de remenar)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "remolí de 50 peus de fondària, 30 peus d'ample a la part superior i 5 peus d'ample a la base"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos anul·la, vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "water 7",
+    "Mystery": "waves 7"
+  },
+  "desc": [
+    "<p>Crees un remolí potent i immòbil en qualsevol massa de líquid prou gran per contenir l'efecte del conjur. Qualsevol criatura Gran o més petita que entri en contacte amb l'efecte del conjur ha de superar una tirada de salvació de Reflexos o rebre 3d6 punts de dany contundent. Una criatura Mitjana o més petita que falli la primera tirada de salvació ha de superar-ne una segona o ser arrossegada dins del remolí i mantinguda en suspensió dins dels seus forts corrents, i rep 1d8 punts de dany cada assalt, en el teu torn, sense tirada de salvació.</p>",
+    "<p>Pots ordenar al remolí que expulsi les criatures que porti quan vulguis. Un vaixell d'eslora igual o inferior a l'amplada del vòrtex que travessi el vòrtex rep 6d6 punts de dany i és atrapat pel corrent. Si el capità del vaixell supera una prova de Professió (mariner) CD 25 (o si el vaixell és més llarg que l'amplada del vòrtex), el vaixell només rep la meitat del dany i no és atrapat pel vòrtex.</p>"
+  ]
+}

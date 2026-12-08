@@ -1,0 +1,35 @@
+{
+  "s": "atordir-en-massa",
+  "n": "Atordir en massa",
+  "e": "Daze, Mass",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "summoner": 4,
+    "witch": 4,
+    "sorcerer/wizard": 4,
+    "inquisitor": 4,
+    "bard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures humanoides, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>atordir</i>, excepte tal com s'indica més amunt.</p>"
+  ]
+}

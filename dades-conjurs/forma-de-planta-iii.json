@@ -1,0 +1,30 @@
+{
+  "s": "forma-de-planta-iii",
+  "n": "Forma de planta III",
+  "e": "Plant Shape III",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "forma-de-planta-i",
+  "bn": "Forma de planta I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de planta II</i>, excepte que també et permet adoptar la forma d'una criatura de tipus planta de mida Enorme. Si la forma que adoptes té alguna de les habilitats següents, obtens l'habilitat indicada: reducció de dany, regeneració 5 i trepitjar.</p>"
+  ]
+}

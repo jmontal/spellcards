@@ -1,0 +1,31 @@
+{
+  "s": "eixam-de-vomit",
+  "n": "Eixam de vòmit",
+  "e": "Vomit Swarm",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Efecte",
+      "un eixam d'aranyes"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Vomites un eixam d'aranyes que ataca totes les altres criatures dins de la seva àrea. L'eixam comença adjacent a tu, però si no hi ha cap criatura viva dins de la seva àrea, es mou en una direcció que tries a la seva velocitat normal.</p>",
+    "<p>Pots moure l'eixam o canviar-ne la direcció gastant una acció estàndard per concentrar-te en l'eixam; si no, continua movent-se en la direcció actual. Si el teu nivell de llançador és com a mínim 7, pots vomitar un eixam de vespes. Finalment, si el teu nivell de llançador és com a mínim 13, pots vomitar un eixam de formigues legionàries.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "lletania-de-debilitat",
+  "n": "Lletania de debilitat",
+  "e": "Litany of Weakness",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "depèn de l'idioma"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 1,
+    "inquisitor": 1
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva lletania proclama feble el teu objectiu i li buida la força. L'objectiu queda fatigat durant 1 assalt. Mentre està subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "s": "veri",
+  "n": "Verí",
+  "e": "Poison",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 4,
+    "cleric/oracle": 4,
+    "druid": 3,
+    "shaman": 4,
+    "witch": 4,
+    "hunter": 3,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "Fortalesa anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "scalykind 4",
+    "Subdomain": "decay 4",
+    "Bloodline": "fey 4"
+  },
+  "desc": [
+    "<p>Invocant els poders verinosos dels depredadors naturals, infectes el subjecte amb un verí horrible en encertar un atac de contacte cos a cos. Aquest verí causa 1d3 punts de dany de Constitució per assalt durant 6 assalts. Les criatures enverinades poden fer una tirada de salvació de Fortalesa cada assalt per anul·lar el dany i posar fi a l'afecció.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "bloqueig-emotiu",
+  "n": "Bloqueig emotiu",
+  "e": "Emotive Block",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "spiritualist": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un bloqueig emocional a la ment de l'objectiu, que afegeix un component d'emoció a cada conjur o aptitud sortílega que faci servir. Aquest component és addicional a qualsevol altre component que el conjur ja requereixi, i no substitueix el component somàtic. Les aptituds sortílegues de l'objectiu requereixen aquest component d'emoció, tot i que normalment no necessiten components de conjur.</p>",
+    "<p>Com sempre amb els components d'emoció, l'objectiu no pot llançar conjurs (ni usar aptituds sortílegues, en aquest cas) mentre estigui afectat per una emoció no inofensiva o un efecte de por.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "reduir-animal",
+  "n": "Reduir animal",
+  "e": "Reduce Animal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "ranger": 3,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un animal voluntari de mida Petita, Mitjana, Gran o Enorme"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>reduir persona</i>, excepte que afecta un sol animal voluntari. Redueix el dany causat pels atacs naturals de l'animal segons correspongui a la seva nova mida (vegeu <b>Taula: dany d'arma Menut i Gran</b> per ajustar el dany segons la mida).</p>",
+    "<table><caption>Taula: conversió del dany d'arma segons la mida</caption><thead><tr><th>Dany d'arma Menut</th><th>Dany d'arma Petit</th><th>Dany d'arma Mitjà</th><th>Dany d'arma Gran</th><th>Dany d'arma Enorme</th></tr></thead><tbody><tr><td>—</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td></tr><tr><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td></tr><tr><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td></tr><tr><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td></tr><tr><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>3d6</td></tr><tr><td>1d6</td><td>1d8</td><td>1d10</td><td>2d8</td><td>3d8</td></tr><tr><td>1d8</td><td>1d10</td><td>1d12</td><td>3d6</td><td>4d6</td></tr><tr><td>1d4</td><td>1d6</td><td>2d4</td><td>2d6</td><td>3d6</td></tr><tr><td>1d8</td><td>1d10</td><td>2d6</td><td>3d6</td><td>4d6</td></tr><tr><td>1d10</td><td>2d6</td><td>2d8</td><td>3d8</td><td>4d8</td></tr><tr><td>2d6</td><td>2d8</td><td>2d10</td><td>4d8</td><td>6d8</td></tr></tbody></table>"
+  ]
+}

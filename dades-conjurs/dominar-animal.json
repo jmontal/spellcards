@@ -1,0 +1,35 @@
+{
+  "s": "dominar-animal",
+  "n": "Dominar animal",
+  "e": "Dominate Animal",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "shaman": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un animal"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "animal 3"
+  },
+  "desc": [
+    "<p>Aquest conjur et permet encantar l'animal objectiu i dirigir-lo amb ordres simples com «Ataca», «Corre» i «Porta». Les ordres suïcides o autodestructives (incloent-hi una ordre d'atacar una criatura dues o més categories de mida més gran que l'animal dominat) simplement s'ignoren.</p>",
+    "<p><i>Dominar animal</i> estableix un vincle mental entre tu i la criatura subjecte. L'animal pot ser dirigit amb una ordre mental silenciosa mentre es mantingui dins de l'abast. No cal que vegis la criatura per controlar-la. No reps una entrada sensorial directa de la criatura, però saps què experimenta. Com que dirigeixes l'animal amb la teva pròpia intel·ligència, pot ser capaç d'emprendre accions que normalment són més enllà de la seva comprensió. No cal que et concentris exclusivament en controlar la criatura tret que intentis dirigir-la a fer alguna cosa que normalment no podria. Canviar les teves instruccions o donar una nova ordre a una criatura dominada equival a redirigir un conjur, de manera que és una acció de moviment.</p>"
+  ]
+}

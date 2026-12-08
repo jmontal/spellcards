@@ -1,0 +1,37 @@
+{
+  "s": "armadura-magica",
+  "n": "Armadura màgica",
+  "e": "Mage Armor",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1,
+    "spiritualist": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un tros de cuir adobat)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Bloodline": "draconic 1"
+  },
+  "desc": [
+    "<p>Un camp de força invisible però tangible envolta el subjecte d'un conjur d'<i>armadura màgica</i> i li dona un bonificador d'armadura de +4 a la CA.</p>",
+    "<p>A diferència de l'armadura corrent, l'<i>armadura màgica</i> no comporta penalitzador per armadura, probabilitat de fallada de conjur arcà ni reducció de velocitat. Com que és feta de força, les criatures incorpòries no la poden esquivar com fan amb l'armadura normal.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "parany-de-foc",
+  "n": "Parany de foc",
+  "e": "Fire Trap",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "sorcerer/wizard": 4,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols d'or per valor de 25 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "objecte tocat"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 4"
+  },
+  "desc": [
+    "<p>El <i>parany de foc</i> crea una explosió de foc quan un intrús obre l'objecte que protegeix el parany. Un conjur de <i>parany de foc</i> pot protegir qualsevol objecte que es pugui obrir i tancar.</p>",
+    "<p>En llançar el <i>parany de foc,</i> tries un punt de l'objecte com a centre del conjur. Quan algú que no siguis tu obre l'objecte, una explosió de foc omple l'àrea en un radi de 5 peus al voltant del centre del conjur. Les flames causen 1d4 punts de dany de foc + 1 punt per nivell de llançador (màxim +20). L'objecte protegit pel parany no pateix cap mal amb aquesta explosió.</p>",
+    "<p>Un objecte amb parany de foc no pot rebre un segon conjur de tancament o de protecció. Un conjur d'<i>obrir</i> no esquiva un <i>parany de foc</i>. Un conjur de <i>dissipar màgia</i> fallit no fa detonar el conjur. Sota l'aigua, aquesta protecció causa la meitat del dany i crea un gran núvol de vapor.</p>",
+    "<p>Pots fer servir l'objecte amb parany de foc sense descarregar-lo, igual que qualsevol individu amb qui l'objecte estigués específicament sintonitzat en el moment del llançament. Sintonitzar un objecte amb parany de foc amb un individu sol implicar establir una contrasenya que pots compartir amb amics.</p>"
+  ]
+}

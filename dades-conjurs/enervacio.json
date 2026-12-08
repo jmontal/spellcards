@@ -1,0 +1,35 @@
+{
+  "s": "enervacio",
+  "n": "Enervació",
+  "e": "Enervation",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "raig d'energia negativa"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "loss 5, undead 4"
+  },
+  "desc": [
+    "<p>Assenyales amb el dit i dispares un raig negre d'energia negativa que suprimeix la força vital de qualsevol criatura viva que colpegi. Has d'encertar un atac de contacte a distància. Si encertes, el subjecte obté 1d4 nivells negatius temporals (vegeu Habilitats especials). Els nivells negatius s'acumulen.</p>",
+    "<p>Suposant que el subjecte sobrevisqui, recupera els nivells perduts al cap d'un nombre d'hores igual al teu nivell de llançador (màxim 15 hores). Normalment, els nivells negatius tenen una probabilitat de ser permanents, però els nivells negatius d'<i>enervació</i> no duren prou per fer-ho.</p>",
+    "<p>Un mort viu colpejat pel raig obté 1d4 x 5 punts de vida temporals durant 1 hora.</p>"
+  ]
+}

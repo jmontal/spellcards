@@ -1,0 +1,35 @@
+{
+  "s": "bombolla-de-vida",
+  "n": "Bombolla de vida",
+  "e": "Life Bubble",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 5,
+    "druid": 4,
+    "ranger": 3,
+    "sorcerer/wizard": 5,
+    "hunter": 3,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros de closca d'ou)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades, fins a una/nivell"
+    ],
+    "durada": "2 hores/nivell; vegeu el text",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Envoltes les criatures tocades amb una closca constant i mòbil d'1 polzada de condicions de vida tolerables. Aquesta closca permet als subjectes respirar lliurement, fins i tot sota l'aigua o al buit, i els fa immunes als gasos i vapors nocius, incloent-hi les malalties i els verins inhalats i conjurs com <i>núvol mortal</i> i <i>núvol pudent</i>. A més, la closca protegeix els subjectes dels extrems de temperatura (segons <i>suportar els elements</i>) i també dels extrems de pressió.</p>",
+    "<p>La <i>bombolla de vida</i> no ofereix protecció contra l'energia negativa o positiva (com la que hi ha als plans d'Energia Negativa i d'Energia Positiva), ni la capacitat de veure en condicions de mala visibilitat (com ara entre fum o boira), ni la capacitat de moure's o actuar amb normalitat en condicions que dificultin el moviment (com ara sota l'aigua).</p>",
+    "<p>Quan llances aquest conjur té una durada total de 2 hores per nivell de llançador. Pots dividir aquesta durada de la manera que vulguis, no necessàriament a parts iguals, entre fins a 1 criatura per nivell de llançador.</p>"
+  ]
+}

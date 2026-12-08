@@ -1,0 +1,41 @@
+{
+  "s": "ale-de-drac",
+  "n": "Alè de drac",
+  "e": "Dragon’s Breath",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "fred",
+    "electricitat",
+    "or fire"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata de drac)",
+    "abast": "30 peus o 60 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con o línia"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "dragon 4",
+    "Elemental School": "air 4, earth 4, fire 4, water 4"
+  },
+  "desc": [
+    "<p>Exhales una ràfega d'energia. Les criatures de l'àrea afectada reben 1d6 punts de dany d'energia per nivell de llançador (màxim 12d6). Una tirada de salvació de Reflexos reeixida redueix el dany a la meitat. L'efecte del conjur i el tipus d'energia depenen del tipus d'escata de drac que facis servir:</p>",
+    "<ul><li><i>Drac negre</i>: línia d'àcid de 60 peus.</li><li><i>Drac blau o de bronze</i>: línia d'electricitat de 60 peus.</li><li><i>Drac verd</i>: con d'àcid de 30 peus.</li><li><i>Drac d'or o vermell</i>: con de foc de 30 peus.</li><li><i>Drac de plata o blanc</i>: con de fred de 30 peus.</li><li><i>Drac de llautó</i>: línia de foc de 60 peus.</li><li><i>Drac de coure</i>: línia d'àcid de 60 peus.</li></ul>"
+  ]
+}

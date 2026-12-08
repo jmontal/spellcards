@@ -1,0 +1,38 @@
+{
+  "s": "forca-justa",
+  "n": "Força justa",
+  "e": "Righteous Might",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Domain": "glory 5, strength 5",
+    "Subdomain": "growth 5",
+    "Mystery": "battle 5"
+  },
+  "desc": [
+    "<p>La teva alçada es duplica a l'instant, i el teu pes s'incrementa en un factor de vuit. Aquest augment canvia la teva categoria de mida a la immediatament superior. Obtens un bonificador de mida de +4 a la Força i a la Constitució i pateixes un penalitzador de -2 a la Destresa. Obtens un bonificador de millora de +2 a la teva armadura natural. Obtens RD 5/mal (si normalment canalitzes energia positiva (<i><b>Nota de l'editor</b>: si ets un oracle, vegeu les preguntes freqüents</i>) o reducció de dany 5/bé (si normalment canalitzes energia negativa. Al nivell 15, aquesta reducció de dany passa a ser 10/mal o 10/bé (el màxim). El teu modificador de mida a la CA i als atacs canvia segons correspongui a la teva nova categoria de mida (vegeu <b>Taula: Modificadors de mida</b>). Aquest conjur no canvia la teva velocitat. Determina l'espai i l'abast segons correspongui a la nova categoria de mida.</p>",
+    "<p>Si no hi ha prou espai disponible per al creixement desitjat, assoleixes la mida màxima possible i pots fer una prova de Força (amb la Força augmentada) per trencar qualsevol tancament en el procés (vegeu Destruir un objecte). Si falles, els materials que et tanquen et constrenyen sense fer-te mal; el conjur no et pot aixafar en augmentar la teva mida.</p>",
+    "<p>Tot l'equip que portes posat o a sobre queda ampliat de la mateixa manera pel conjur. Les armes cos a cos causen més dany (vegeu <b>Taula: Dany d'armes menudes i grans</b>). Les altres propietats màgiques no es veuen afectades per aquest conjur. Qualsevol objecte ampliat que surti de la teva possessió (incloent-hi un projectil o una arma llancívola) torna a l'instant a la seva mida normal. Això vol dir que les armes llancívoles i de projectils causen el seu dany normal. Els efectes màgics que augmenten la mida no s'acumulen.</p>",
+    "<table><caption>Taula: Conversió del dany d'arma segons la mida</caption><thead><tr><th>Dany d'arma menuda</th><th>Dany d'arma petita</th><th>Dany d'arma mitjana</th><th>Dany d'arma gran</th><th>Dany d'arma enorme</th></tr></thead><tbody><tr><td>—</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td></tr><tr><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td></tr><tr><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td></tr><tr><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td></tr><tr><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>3d6</td></tr><tr><td>1d6</td><td>1d8</td><td>1d10</td><td>2d8</td><td>3d8</td></tr><tr><td>1d8</td><td>1d10</td><td>1d12</td><td>3d6</td><td>4d6</td></tr><tr><td>1d4</td><td>1d6</td><td>2d4</td><td>2d6</td><td>3d6</td></tr><tr><td>1d8</td><td>1d10</td><td>2d6</td><td>3d6</td><td>4d6</td></tr><tr><td>1d10</td><td>2d6</td><td>2d8</td><td>3d8</td><td>4d8</td></tr><tr><td>2d6</td><td>2d8</td><td>2d10</td><td>4d8</td><td>6d8</td></tr></tbody></table>",
+    "<table><caption>Taula: Modificadors de mida</caption><thead><tr><th>Mida</th><th>Modificador de mida</th></tr></thead><tbody><tr><td>Colossal</td><td>–8</td></tr><tr><td>Gegantina</td><td>–4</td></tr><tr><td>Enorme</td><td>–2</td></tr><tr><td>Gran</td><td>–1</td></tr><tr><td>Mitjana</td><td>+0</td></tr><tr><td>Petita</td><td>+1</td></tr><tr><td>Menuda</td><td>+2</td></tr><tr><td>Diminuta</td><td>+4</td></tr><tr><td>Minúscula</td><td>+8</td></tr></tbody></table>"
+  ]
+}

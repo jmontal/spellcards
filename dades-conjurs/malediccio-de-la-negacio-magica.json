@@ -1,0 +1,34 @@
+{
+  "s": "malediccio-de-la-negacio-magica",
+  "n": "Maledicció de la negació màgica",
+  "e": "Curse of Magic Negation",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "inquisitor": 4,
+    "witch": 4,
+    "sorcerer/wizard": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (plom i platí en pols valorats en 250 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Trastoques la capacitat de la criatura objectiu d'aprofitar les energies màgiques. Mentre duri el conjur, obté la plaga de conjurs negada (<i>negated spellblight</i>). Les proves de dissipació per eliminar la plaga pateixen un penalitzador de -5 a causa de la interferència d'aquest conjur amb les energies màgiques.</p>"
+  ]
+}

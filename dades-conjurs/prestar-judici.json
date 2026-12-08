@@ -1,0 +1,28 @@
+{
+  "s": "prestar-judici",
+  "n": "Prestar judici",
+  "e": "Lend Judgment",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "inquisitor": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un aliat"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un conducte de coneixement diví i indignació entre tu i un aliat. Aquest aliat guanya el benefici d'un dels teus judicis actius (igual que tu). Si no pots fer servir un judici (per exemple, si no ets en combat, estàs espantat o inconscient, etc.) o canvies de judici, l'aliat perd el benefici del judici. Si tens diversos judicis actius, l'aliat només en guanya un, escollit en el moment de llançar aquest conjur.</p>"
+  ]
+}

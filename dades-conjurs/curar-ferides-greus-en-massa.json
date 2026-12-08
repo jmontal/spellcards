@@ -1,0 +1,31 @@
+{
+  "s": "curar-ferides-greus-en-massa",
+  "n": "Curar ferides greus en massa",
+  "e": "Cure Serious Wounds, Mass",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "witch": 8,
+    "druid": 8,
+    "cleric/oracle": 7,
+    "shaman": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu) o Voluntat la meitat; vegeu el text",
+    "resistencia": "sí (inofensiu) o sí; vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>curar ferides lleus en massa</i>, excepte que cura 3d8 punts de dany, més 1 punt per nivell de llançador (màxim +35).</p>"
+  ]
+}

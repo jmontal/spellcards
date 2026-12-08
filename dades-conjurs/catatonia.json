@@ -1,0 +1,39 @@
+{
+  "s": "catatonia",
+  "n": "Catatonia",
+  "e": "Catatonia",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "spiritualist": 2,
+    "witch": 3,
+    "cleric/oracle": 3,
+    "investigator": 2,
+    "skald": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura voluntària tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Toques l'objectiu i el poses en un estat semblant a la mort que dura mentre duri el conjur. L'objectiu sembla mort, i qualsevol criatura que interactuï amb ell ha de superar una prova de Primers Auxilis de CD 20 per adonar-se que en realitat és viu.</p>",
+    "<p>Fins que el conjur s'acabi, l'objectiu compta com si fos mort a l'hora de resoldre qualsevol efecte que només tingui com a objectiu criatures vives o només les afecti, però no compta com a mort viu. El subjecte és indefens i es pot matar amb normalitat.</p>",
+    "<p>Qualsevol efecte que faria tornar la criatura a la vida o l'animaria com a mort viu falla, però posa fi a la catatonia.</p>",
+    "<p>L'objectiu pot ser afectat per conjurs que només afecten objectes, com <i>animar objectes</i> (si la criatura és Petita) i <i>teleportar objecte</i>. Tanmateix, qualsevol cosa que faria canviar de forma el cos (com <i>reduir objecte</i>) falla i posa fi a la catatonia. Això no impedeix els efectes de conjurs que simplement causen dany o destrueixen objectes d'una altra manera.</p>"
+  ]
+}

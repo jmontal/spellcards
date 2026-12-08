@@ -1,0 +1,44 @@
+{
+  "s": "contactar-amb-un-altre-pla",
+  "n": "Contactar amb un altre pla",
+  "e": "Contact Other Plane",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "spiritualist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "concentració",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "harrow 5",
+    "Mystery": "ascetic 5"
+  },
+  "desc": [
+    "<p>Envies la teva ment a un altre pla d'existència (un Pla Elemental o algun pla més llunyà) per rebre consell i informació dels poders que hi ha. Consulta la taula adjunta per veure les possibles conseqüències i resultats de l'intent. Els poders responen en un idioma que entens, però es ressenten d'aquest contacte i només donen respostes breus a les teves preguntes. Totes les preguntes es responen amb «sí», «no», «potser», «mai», «irrellevant» o alguna altra resposta d'una sola paraula.</p>",
+    "<p>Has de concentrar-te per mantenir el conjur (una acció estàndard) i poder fer preguntes a un ritme d'una per assalt. El poder respon la pregunta durant el mateix assalt. Pots fer una pregunta per cada dos nivells de llançador.</p>",
+    "<p>El contacte amb ments molt allunyades del teu pla d'origen augmenta la probabilitat que pateixis una disminució d'Intel·ligència i Carisma perquè el teu cervell queda aclaparat, però també augmenta la possibilitat que el poder conegui la resposta i la doni correctament. Un cop s'arriba als Plans Exteriors, el poder de la deïtat contactada determina els efectes. (Els resultats aleatoris obtinguts de la taula estan subjectes a la personalitat de cada deïtat.) En ocasions rares, aquesta endevinació pot quedar bloquejada per l'acte de certes deïtats o forces.</p>",
+    "<table><thead><tr><th>Pla contactat</th><th>Evitar disminució d'Int/Car</th><th>Resposta certa</th><th>No ho sap</th><th>Mentida</th><th>Resposta aleatòria</th></tr></thead><tbody><tr><td>Pla Elemental</td><td>CD 7/1 setmana</td><td>01-34</td><td>35-62</td><td>63-83</td><td>84-100</td></tr><tr><td>Pla d'Energia Positiva/Negativa</td><td>CD 8/1 setmana</td><td>01-39</td><td>40-65</td><td>66-86</td><td>87-100</td></tr><tr><td>Pla Astral</td><td>CD 9/1 setmana</td><td>01-44</td><td>45-67</td><td>68-88</td><td>89-100</td></tr><tr><td>Pla Exterior, semidéu</td><td>CD 10/2 setmanes</td><td>01-49</td><td>50-70</td><td>71-91</td><td>92-100</td></tr><tr><td>Pla Exterior, deïtat menor</td><td>CD 12/3 setmanes</td><td>01-60</td><td>61-75</td><td>76-95</td><td>96-100</td></tr><tr><td>Pla Exterior, deïtat intermèdia</td><td>CD 14/4 setmanes</td><td>01-73</td><td>74-81</td><td>82-98</td><td>99-100</td></tr><tr><td>Pla Exterior, deïtat major</td><td>CD 16/5 setmanes</td><td>01-88</td><td>89-90</td><td>91-99</td><td>100</td></tr></tbody></table>",
+    "<p><i>Evitar disminució d'Int/Car</i>: has de superar una prova d'Intel·ligència contra aquesta CD per evitar una disminució d'Intel·ligència i Carisma. No pots fer 10 en aquesta prova. Si falles la prova, les teves puntuacions d'Intel·ligència i Carisma cauen a 8 durant la durada indicada, i et quedes sense poder llançar conjurs arcans. Si perds Intel·ligència i Carisma, l'efecte et colpeja tan bon punt es fa la primera pregunta, i no es rep cap resposta. Si s'aconsegueix un contacte reeixit, tira d% per determinar el tipus de resposta que obtens.</p>",
+    "<p><i>Resposta certa</i>: obtens una resposta certa d'una sola paraula. Les preguntes que no es poden respondre d'aquesta manera es responen a l'atzar.</p>",
+    "<p><i>No ho sap</i>: l'entitat et diu que no ho sap.</p>",
+    "<p><i>Mentida</i>: l'entitat et menteix intencionadament.</p>",
+    "<p><i>Resposta aleatòria</i>: l'entitat intenta mentir però no sap la resposta, així que se n'inventa una.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "ombres",
+  "n": "Ombres",
+  "e": "Shades",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat (descreure) (si s'hi interactua); varia; vegeu el text",
+    "resistencia": "sí; vegeu el text"
+  },
+  "x": {
+    "Domain": "darkness 9",
+    "Mystery": "shadow 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>conjuració d'ombres</i>, excepte que imita conjurs de conjuració de nivell 8 o inferior. Les conjuracions il·lusòries creades causen quatre cinquens (80%) del dany als qui no s'ho creuen, i els efectes que no causen dany tenen un 80% de probabilitat de funcionar contra els qui no s'ho creuen.</p>"
+  ]
+}

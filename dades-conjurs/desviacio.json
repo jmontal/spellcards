@@ -1,0 +1,33 @@
+{
+  "s": "desviacio",
+  "n": "Desviació",
+  "e": "Deflection",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de goma submergit en cola)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "defense 7"
+  },
+  "desc": [
+    "<p>T'envoltes d'una barrera de força giratòria que fa tornar cap al seu origen qualsevol atac que et falli.</p>",
+    "<p>Això s'aplica a qualsevol atac cos a cos o a distància dirigit contra tu sempre que faci servir una tirada d'atac per determinar si et colpeja. Si un atac et falla, l'atacant ha de fer una segona tirada d'atac contra la seva pròpia CA, fent servir tots els modificadors aplicables de l'atac original, i si encerta, l'atacant rep el dany de l'atac i pateix totes les altres conseqüències de ser colpejat per aquest atac. No pots desviar atacs que et fallin per qualsevol motiu que no sigui una tirada d'atac fallida (com la dissimulació). De la mateixa manera, no pots desviar atacs que sí que et colpegen però simplement no et fan cap mal.</p>"
+  ]
+}

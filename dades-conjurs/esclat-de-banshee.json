@@ -1,0 +1,35 @@
+{
+  "s": "esclat-de-banshee",
+  "n": "Esclat de banshee",
+  "e": "Banshee Blast",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort",
+    "por",
+    "afecta la ment",
+    "sònic"
+  ],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "instantània i 1 assalt/nivell (vegeu el text)",
+    "tirada": "Reflexos la meitat i Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un con d'energia espectral que sembla fantasmes elfs cridant, que causa 1d4 punts de dany per nivell de llançador (màxim 15d4); una tirada de salvació de Reflexos reeixida redueix aquest dany a la meitat. Qualsevol criatura que falli la tirada de Reflexos ha de superar una tirada de salvació de Voluntat o quedarà aterrida durant 1 assalt/nivell.</p>"
+  ]
+}

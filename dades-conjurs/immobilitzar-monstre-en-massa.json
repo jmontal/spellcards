@@ -1,0 +1,33 @@
+{
+  "s": "immobilitzar-monstre-en-massa",
+  "n": "Immobilitzar monstre en massa",
+  "e": "Hold Monster, Mass",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 9,
+    "witch": 9
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una o diverses criatures, cap parell de les quals pot estar a més de 30 peus"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "immobilitzar-monstre",
+  "bn": "Immobilitzar monstre",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immobilitzar persona</i>, excepte que afecta diverses criatures i immobilitza qualsevol criatura viva que falli la seva salvació de Voluntat.</p>"
+  ]
+}

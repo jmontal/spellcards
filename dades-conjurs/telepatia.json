@@ -1,0 +1,31 @@
+{
+  "s": "telepatia",
+  "n": "Telepatia",
+  "e": "Telepathy",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots comunicar-te mentalment amb qualsevol altra criatura que tingui llenguatge a 100 peus o menys. És possible adreçar-te telepàticament a diverses criatures alhora, tot i que mantenir una conversa telepàtica amb més d'una criatura a la vegada és tan difícil com parlar i escoltar diverses persones simultàniament.</p>"
+  ]
+}

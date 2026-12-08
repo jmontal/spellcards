@@ -1,0 +1,39 @@
+{
+  "s": "benediccio-de-baphomet",
+  "n": "Benedicció de Baphomet",
+  "e": "Baphomet’s Blessing",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 4,
+    "witch": 4,
+    "bloodrager": 4,
+    "hunter": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (banya de toro en pols)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Canvies el cap de l'objectiu pel d'un toro.</p>",
+    "<p>La Intel·ligència de la criatura passa a ser 2, i obté un atac cos a cos de cornada que pot fer servir com a atac primari o secundari. L'atac de cornada fa servir el bonificador base d'atac de la criatura, i la criatura obté un bonificador de +2 a les tirades d'atac i de dany amb l'atac de cornada.</p>",
+    "<p>L'atac de cornada causa un nombre de punts de dany igual a 1d6 + el modificador de Força si l'objectiu és Petit, 1d8 + el modificador de Força si és Mitjà, i 2d6 + el modificador de Força si és Gran o més gran.</p>",
+    "<p>La criatura afectada conserva el seu tipus, la seva classe, els seus nivells i els seus Daus de Cop. El bonificador base d'atac, els bonificadors base de salvació i els punts de vida de la criatura no es modifiquen. Conserva totes les seves aptituds de classe i encara pot llançar conjurs, tot i que ho ha de fer fent servir la seva puntuació d'Intel·ligència recentment modificada. Qualsevol objecte equipat a la ranura del cap de la criatura es fon amb el seu cos. Els objectes afectats que atorguen bonificadors passius continuen atorgant-los, però els objectes que requereixen activació deixen de funcionar mentre duri el conjur.</p>",
+    "<p>Si l'objectiu no resisteix aquest conjur, també esdevé immune als conjurs de polimorfia (tret d'aquest) mentre duri l'efecte del conjur. Els morts vivents i les criatures incorporals o gasoses són immunes a aquest conjur.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "etereitat",
+  "n": "Etereïtat",
+  "e": "Etherealness",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 9,
+    "shaman": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte; vegeu el text",
+    "objectiu": [
+      "Objectius",
+      "tu i una altra criatura tocada per cada tres nivells"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "ectoplasm 9"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>excursió etèria</i>, excepte que tu i altres criatures voluntàries unides per les mans (juntament amb el seu equipament) esdeveniu etèris. A més de tu mateix, pots portar una criatura per cada tres nivells de llançador al Pla Etèri. Un cop etèris, els subjectes no han de romandre units.</p>",
+    "<p>Quan el conjur expira, totes les criatures afectades al Pla Etèri tornen a l'existència material.</p>"
+  ]
+}

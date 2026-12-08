@@ -1,0 +1,33 @@
+{
+  "s": "porta-de-paisatge-mental",
+  "n": "Porta de paisatge mental",
+  "e": "Mindscape Door",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un portal il·lusori"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tu o altres criatures entreu a un paisatge mental (vegeu la pàgina 234) o en sortiu per una porta imaginària. Aquesta porta pot tenir la forma que triïs, però no pot ser més gran que un cub de 5 peus. El conjur té efectes diferents segons si ets dins d'un paisatge mental quan el llances.</p>",
+    "<p>Quan llances el conjur fora d'un paisatge mental, la porta connecta amb un paisatge mental habitat per una criatura de la teva elecció dins de l'abast curt (25 peus + 5 peus per 2 nivells) de la porta. Aquesta criatura es converteix en el conducte de la porta, però pot fer una tirada de salvació de Voluntat per negar l'accés al paisatge mental. Has de ser conscient del paisatge mental per connectar-hi una <i>porta de paisatge mental</i>. Si hi connectes, designes un nombre qualsevol de criatures que podran veure i travessar la porta com si fos una porta normal. Pots anomenar criatures concretes o categories de criatures, o deixar passar totes. Les criatures que no hagis designat no poden percebre ni fer servir la porta, ni tampoc les criatures sense ment o immunes als efectes que afecten la ment. Quan algú entra al paisatge mental per la porta, a dins del paisatge mental apareix un duplicat de la porta al costat de la criatura que has fet servir de conducte. Qualsevol que sigui dins d'un paisatge mental pot percebre i fer servir una <i>porta de paisatge mental</i> d'aquell paisatge. Qui hi entra queda subjecte a totes les regles del paisatge mental, però sap que és en un paisatge mental si li has dit on porta el portal.</p>",
+    "<p>Quan llances el conjur dins d'un paisatge mental, apareix un duplicat de la porta al costat del teu cos al món real. El creador del paisatge mental pot fer una tirada de salvació de Voluntat per impedir que creïs la porta, si és dins del paisatge mental. Les dues portes funcionen com si haguessis llançat el conjur fora d'un paisatge mental. Continues designant qui pot fer servir la porta des del món real per entrar al paisatge mental, però no pots impedir que les criatures de dins del paisatge mental surtin cap al món real.</p>",
+    "<p>Normalment, una <i>porta de paisatge mental</i> funciona en tots dos sentits, però pots crear-la com una porta d'un sol sentit si ho prefereixes. A diferència d'altres conjurs, pots llançar aquest conjur com a acció d'assalt complet mentre participes en un duel psíquic. Aquest conjur es pot fer servir per sortir d'un paisatge mental binari, però no per entrar-hi. Si llances amb èxit <i>porta de paisatge mental</i> dins d'un paisatge mental velat, descobreixes que ets en un paisatge mental, però les altres criatures que observen la porta no se n'adonen automàticament.</p>"
+  ]
+}

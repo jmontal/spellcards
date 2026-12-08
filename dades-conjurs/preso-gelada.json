@@ -1,0 +1,32 @@
+{
+  "s": "preso-gelada",
+  "n": "Presó gelada",
+  "e": "Icy Prison",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell; vegeu el text",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "winter 5"
+  },
+  "desc": [
+    "<p>Atrapes l'objectiu en gel sòlid d'1 polzada de gruix per nivell de llançador. Si la criatura falla la salvació, queda indefensa, però continua podent respirar (el gel bloqueja la línia d'efecte fins a l'objectiu). Si l'objectiu supera la salvació, queda enredat però pot actuar amb normalitat per a la resta. Tant si supera la salvació com si no, pateix 1 punt de dany de fred per nivell de llançador cada assalt que estigui indefens o enredat dins del gel. El gel té duresa 0 i 3 punts de vida per polzada de gruix; si es trenca, la criatura queda lliure. Una criatura pot trencar el gel com a acció d'assalt complet amb una prova de Força reeixida (CD 15 + el teu nivell de llançador).</p>"
+  ]
+}

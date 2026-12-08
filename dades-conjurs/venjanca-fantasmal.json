@@ -1,0 +1,34 @@
+{
+  "s": "venjanca-fantasmal",
+  "n": "Venjança fantasmal",
+  "e": "Phantasmal Revenge",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte i il·limitat; vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "cadàver tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat descreença i després Fortalesa parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur inquietant sobre una criatura morta de fa poc, fas que se n'aixequi del cadàver una imatge espectral i esfereïdora que crida venjança abans de desaparèixer en una explosió de llum sobrenatural. Aquest fantasma busca sense errar la criatura que el va matar, sempre que sigui al mateix pla, i intenta matar al seu torn el seu assassí.</p>",
+    "<p>Només l'assassí del cadàver pot veure la imatge fantasmal creada per aquest conjur. Tu i qualsevol altre que presenciï el llançament del conjur o els seus efectes finals només veieu una forma vaga. L'objectiu primer té dret a una tirada de salvació de Voluntat per descreure la il·lusió. Si falla aquesta tirada, l'objectiu ha de superar una tirada de salvació de Fortalesa o rebre 10 punts de dany per nivell de llançador de la imatge fantasmal. Fins i tot si la tirada de salvació de Fortalesa té èxit, l'objectiu rep 5d6 punts de dany + 1 punt de dany per nivell de llançador. Saps immediatament si el conjur ha aconseguit o no matar el seu objectiu, però no obtens cap altra informació, inclosa la identitat de l'objectiu del conjur.</p>",
+    "<p>La criatura que proporciona el cadàver ha d'haver mort com a màxim 1 dia per nivell de llançador abans de llançar aquest conjur. Si la criatura que proporciona el cadàver no va ser, de fet, morta per una altra, o si l'assassí és mort o ja no és al mateix pla, el conjur falla. <i>Venjança fantasmal</i> no fa cap judici moral: persegueix els vencedors d'un combat net tan fàcilment com els assassins. Un mateix cadàver només pot ser objectiu d'un conjur de <i>venjança fantasmal</i> una vegada.</p>"
+  ]
+}

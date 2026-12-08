@@ -1,0 +1,41 @@
+{
+  "s": "eliminar-malaltia",
+  "n": "Eliminar malaltia",
+  "e": "Remove Disease",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "druid": 3,
+    "ranger": 3,
+    "shaman": 3,
+    "witch": 3,
+    "spiritualist": 3,
+    "hunter": 3,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Subdomain": "restoration 2"
+  },
+  "desc": [
+    "<p><i>Eliminar malaltia</i> pot curar totes les malalties de les quals pateix el subjecte. Has de fer una prova de nivell de llançador (1d20 + nivell de llançador) contra la CD de cada malaltia que afecti l'objectiu. L'èxit vol dir que la malaltia es cura. El conjur també mata alguns perills i paràsits, com el llim verd i d'altres.</p>",
+    "<p>Com que la durada del conjur és instantània, no evita la reinfecció després d'una nova exposició a la mateixa malaltia en una data posterior.</p>"
+  ]
+}

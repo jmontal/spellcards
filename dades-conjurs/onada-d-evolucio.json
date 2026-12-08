@@ -1,0 +1,28 @@
+{
+  "s": "onada-d-evolucio",
+  "n": "Onada d'evolució",
+  "e": "Evolution Surge",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata de camaleó)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "el teu eidolon"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>onada d'evolució menor</i> (vegeu més avall), excepte que pots concedir qualsevol evolució el cost total de la qual no superi 4 punts d'evolució.</p>"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "s": "escalfar-metall",
+  "n": "Escalfar metall",
+  "e": "Heat Metal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "l'equipament de metall d'una criatura per cada dos nivells, cap parell de les quals pot estar a més de 30 peus; o 25 lliures de metall/nivell, tot dins d'un cercle de 30 peus"
+    ],
+    "durada": "7 assalts",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Domain": "sun 2",
+    "Subdomain": "metal 2",
+    "Elemental School": "metal 3",
+    "Mystery": "metal 2, volcano 2"
+  },
+  "desc": [
+    "<table><thead><tr><th>Assalt</th><th>Temperatura del metall</th><th>Dany</th></tr></thead><tbody><tr><td>1</td><td>Tèbia</td><td>Cap</td></tr><tr><td>2</td><td>Calenta</td><td>1d4 punts</td></tr><tr><td>3-5</td><td>Roent</td><td>2d4 punts</td></tr><tr><td>6</td><td>Calenta</td><td>1d4 punts</td></tr><tr><td>7</td><td>Tèbia</td><td>Cap</td></tr></tbody></table>",
+    "<p><i>Escalfar metall</i> fa que els objectes de metall es posin al roig viu. El metall no màgic que ningú no vigila no té dret a tirada de salvació. El metall màgic sí que en pot fer una contra el conjur. Un objecte que està en possessió d'una criatura fa servir el bonificador de salvació de la criatura, tret que el propi sigui superior.</p>",
+    "<p>Una criatura pateix dany de foc si el seu equipament s'escalfa. Pateix el dany complet si la seva armadura, el seu escut o la seva arma queda afectat. La criatura pateix el dany mínim (1 punt o 2 punts; vegeu la taula) si no porta ni empunya cap objecte així.</p>",
+    "<p>El primer assalt del conjur, el metall es torna tebi i incòmode de tocar, però no causa dany. El mateix efecte es produeix també l'últim assalt de la durada del conjur. Durant el segon assalt (i també el penúltim), la calor intensa causa dolor i dany. El tercer, el quart i el cinquè assalt, el metall és roent i causa més dany, tal com mostra la taula.</p>",
+    "<p>Qualsevol fred prou intens per fer mal a la criatura anul·la el dany de foc del conjur (i viceversa) punt per punt. Si es llança sota l'aigua, <i>escalfar metall</i> causa la meitat del dany i fa bullir l'aigua de l'entorn.</p>",
+    "<p><i>Escalfar metall</i> contrarresta i dissipa <i>gelar metall</i>.</p>"
+  ]
+}

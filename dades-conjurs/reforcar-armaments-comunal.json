@@ -1,0 +1,32 @@
+{
+  "s": "reforcar-armaments-comunal",
+  "n": "Reforçar armaments comunal",
+  "e": "Reinforce Armaments, Communal",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "witch": 2,
+    "sorcerer/wizard": 2,
+    "cleric/oracle": 2,
+    "magus": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una agulla de metall)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "armadures o armes tocades"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>reforçar armaments</i>, excepte que reparteixes la durada en intervals de 10 minuts entre els objectes tocats.</p>"
+  ]
+}

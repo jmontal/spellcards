@@ -1,0 +1,29 @@
+{
+  "s": "nota-solida",
+  "n": "Nota sòlida",
+  "e": "Solid Note",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "una nota musical solidificada"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dones forma física temporal a una sola nota musical i la pots penjar, suspesa, allà on vulguis dins de l'abast, de manera que et serveixi de ganxo, corriola, bloqueig de porta o qualsevol altra cosa que la teva imaginació desitgi. L'aspecte exacte de la <i>nota sòlida</i> depèn de la teva melodia. Pots fer que sigui punxeguda o llisa, senzilla o enrevessada, i amb qualsevol patró de colors que vulguis, però sempre té una mida aproximadament igual a la de la teva mà estesa. Un cop creada, la <i>nota sòlida</i> resisteix tots els intents de moure-la però desapareix a l'instant si se li aplica prou força o pes. La nota té una Força efectiva igual a 10 + el teu nivell de llançador. No pot aguantar més pes que l'equivalent a una càrrega pesant segons la seva Força sense desaparèixer. Qualsevol criatura que guanyi una prova oposada de Força contra la nota (empenyent una porta que la nota manté tancada, per exemple) també fa que desaparegui. La nota mai no pot causar dany real a una criatura i desapareix si l'ataquen amb èxit (CA 10 + el teu modificador de Carisma) o la superen amb una maniobra de combat com l'empenta (DMC 2 + el teu bonificador d'atac base + el teu modificador de Carisma). Qualsevol criatura obstaculitzada per la <i>nota sòlida</i> simplement no aconsegueix moure-la i perd aquella acció per a l'assalt.</p>"
+  ]
+}

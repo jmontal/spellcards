@@ -1,0 +1,32 @@
+{
+  "s": "cor-esgarrifos",
+  "n": "Cor esgarrifós",
+  "e": "Haunting Choir",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "afecta la ment",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi"
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un cor espectral i en dirigeixes els laments fantasmals i turmentats, enganyant els oients perquè creguin que pateixen els turments dels morts. Els cantants transparents ocupen un cub de 10 peus, però són intangibles i no interfereixen amb les criatures de cap manera física, ni es poden atacar. Les criatures a 30 peus o menys del cor senten un dolor esquinçador que els causa un penalitzador de -2 a les tirades d'atac, a les proves d'habilitat i a les proves de característica. Els qui surten de l'àrea d'efecte pateixen aquests penalitzadors durant 2 assalts addicionals abans que l'engany es dissipi.</p>"
+  ]
+}

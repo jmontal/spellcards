@@ -1,0 +1,38 @@
+{
+  "s": "forma-gasosa",
+  "n": "Forma gasosa",
+  "e": "Gaseous Form",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bard": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "investigator": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M/FD (una mica de gasa i un floc de fum)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura corpòria voluntària tocada"
+    ],
+    "durada": "2 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "air 3",
+    "Elemental School": "air 3"
+  },
+  "desc": [
+    "<p>El subjecte i tot el seu equip es tornen immaterials, boirosos i translúcids. La seva armadura material (inclosa l'armadura natural) esdevé inútil, tot i que la seva mida, la Destresa, els bonificadors de desviació i els bonificadors d'armadura d'efectes de força continuen aplicant-se. El subjecte guanya RD 10/màgia i esdevé immune al verí, als atacs furtius i als cops crítics. No pot atacar ni llançar conjurs amb components verbals, somàtics, materials o de focus mentre és en forma gasosa. Això no exclou l'ús de certs conjurs que el subjecte hagi preparat amb els dots Conjur silenciós, Conjur immòbil i Prescindir de materials. El subjecte també perd les habilitats sobrenaturals mentre és en forma gasosa. Si té un conjur de contacte llest per fer servir, aquest conjur es descarrega inofensivament quan la <i>forma gasosa </i>fa efecte.</p>",
+    "<p>Una criatura gasosa no pot córrer, però pot volar a una velocitat de 10 peus i supera automàticament totes les proves d'habilitat de Volar. Pot passar per forats petits o obertures estretes, fins i tot simples escletxes, amb tot el que portava posat o a les mans, mentre el conjur persisteixi. La criatura és subjecta als efectes del vent, i no pot entrar a l'aigua ni a altres líquids. Tampoc pot manipular objectes ni activar articles, ni tan sols els que porta amb ella en forma gasosa. Els articles d'activació contínua continuen actius, tot i que en alguns casos els seus efectes poden ser inútils.</p>"
+  ]
+}

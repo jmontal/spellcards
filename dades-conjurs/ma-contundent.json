@@ -1,0 +1,35 @@
+{
+  "s": "ma-contundent",
+  "n": "Mà contundent",
+  "e": "Forceful Hand",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un guant suau)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mà de 10 peus"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "godclaw 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>mà interposada</i>, excepte que també pot perseguir i empènyer un oponent que triïs.</p>",
+    "<p>La <i>mà contundent</i> fa un atac d'empenta per assalt. Aquest atac no provoca un atac d'oportunitat. El seu bonificador de maniobra de combat (BMC) per a les proves d'empenta fa servir el teu nivell de llançador en lloc del seu bonificador base d'atac, amb un bonificador de +8 per la seva puntuació de Força (27) i un bonificador de +1 per ser Gran. La mà sempre es mou amb l'oponent per empènyer-lo tan enrere com sigui possible. No té cap límit de moviment amb aquesta finalitat. Dirigir el conjur cap a un nou objectiu és una acció de moviment.</p>",
+    "<p>La <i>mà contundent</i> impedeix que l'oponent s'acosti a tu sense superar primer un atac d'empenta, que mou tant la <i>mà contundent</i> com l'objectiu més a prop teu. En canvi, la <i>mà contundent</i> es pot dirigir perquè s'interposi, com fa la <i>mà interposada</i>.</p>"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "s": "estremiment-temporal",
+  "n": "Estremiment temporal",
+  "e": "Time Shudder",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un rellotge de sorra diminut)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi centrada en tu"
+    ],
+    "durada": "1 assalt",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Provoques una ona en el temps que afecta totes les criatures de l'àrea. A l'inici del torn de cada criatura, hi ha un 50% de probabilitat que la criatura quedi accelerada (com amb <i>pressa</i>); en cas contrari, queda alentida (com amb <i>alentir</i>).</p>"
+  ]
+}

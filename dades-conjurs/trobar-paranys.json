@@ -1,0 +1,31 @@
+{
+  "s": "trobar-paranys",
+  "n": "Trobar paranys",
+  "e": "Find Traps",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "witch": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Guanyes una intuïció sobre el funcionament dels paranys. Guanyes un bonificador de perspicàcia igual a 1/2 del teu nivell de llançador (màxim +10) a les proves de Percepció fetes per trobar paranys mentre el conjur fa efecte. Reps una prova per notar paranys a 10 peus o menys de tu, encara que no els busquis activament. Tingues en compte que <i>trobar paranys</i> no atorga cap capacitat per desactivar els paranys que puguis trobar.</p>"
+  ]
+}

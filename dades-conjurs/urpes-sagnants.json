@@ -1,0 +1,30 @@
+{
+  "s": "urpes-sagnants",
+  "n": "Urpes sagnants",
+  "e": "Bloody Claws",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Dones a una criatura la capacitat de causar dany per sagnat quan fa atacs naturals, sempre que l'atac causi dany tallant o perforant. Aquest dany per sagnat de cada atac és igual a la meitat del teu nivell de llançador (limitat al dany màxim de la criatura amb aquell atac), tot i que el dany per sagnat no s'acumula. Quan dos o més atacs causen dany per sagnat, pren-ne l'efecte pitjor.</p>"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "s": "foc-sobtat",
+  "n": "Foc sobtat",
+  "e": "Flash Fire",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una engruna de pirita en pols)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte); vegeu el text",
+    "resistencia": "sí (objecte); vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'arma de foc dispara amb un llampec encegador, encara que l'arma de foc no estigui carregada en aquell moment. Cada criatura a 15 peus o menys de la criatura que porta l'arma ha de superar una tirada de salvació de Fortalesa o quedar cega durant 1d4 assalts. La criatura que porta l'arma de foc pateix un penalitzador de -4 a aquesta tirada de salvació. Si l'arma de foc està carregada, la munició es malbarata.</p>"
+  ]
+}

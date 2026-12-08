@@ -1,0 +1,36 @@
+{
+  "s": "llamp",
+  "n": "Llamp",
+  "e": "Lightning Bolt",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pèl i una vareta de vidre)",
+    "abast": "120 peus",
+    "objectiu": [
+      "Àrea",
+      "línia de 120 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "air 3, metal 3"
+  },
+  "desc": [
+    "<p>Allibères un poderós raig d'energia elèctrica que causa 1d6 punts de dany d'electricitat per nivell de llançador (màxim 10d6) a cada criatura dins de la seva àrea. El llamp comença a la punta dels teus dits.</p>",
+    "<p>El <i>llamp</i> encén els combustibles i danya els objectes del seu camí. Pot fondre metalls de punt de fusió baix, com el plom, l'or, el coure, la plata o el bronze. Si el dany causat a una barrera que s'interposa la trenca o la travessa, el llamp pot continuar més enllà de la barrera si l'abast del conjur ho permet; si no, s'atura a la barrera, igual que qualsevol altre efecte de conjur.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "alzina-viva",
+  "n": "Alzina viva",
+  "e": "Liveoak",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "shaman": 7,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arbre tocat"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 7"
+  },
+  "desc": [
+    "<p>Aquest conjur converteix un roure en un protector o guardià. El conjur només es pot llançar sobre un únic arbre alhora; mentre <i>alzina viva</i> fa efecte, no el pots tornar a llançar sobre un altre arbre. <i>Alzina viva</i> s'ha de llançar sobre un roure sa i Enorme. Es col·loca sobre el roure objectiu una frase activadora d'una paraula com a màxim per nivell de llançador. El conjur <i>alzina viva</i> fa que l'arbre s'animi com un ent.</p>",
+    "<p>Si <i>alzina viva</i> es dissipa, l'arbre arrela immediatament allà on es trobi. Si tu l'alliberes, l'arbre intenta tornar a la seva ubicació original abans d'arrelar.</p>"
+  ]
+}

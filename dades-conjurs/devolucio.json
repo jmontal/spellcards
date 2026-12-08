@@ -1,0 +1,29 @@
+{
+  "s": "devolucio",
+  "n": "Devolució",
+  "e": "Devolution",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 3,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una escata de camaleó)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un eidolon"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que un eidolon perdi una evolució més una evolució addicional per cada cinc nivells de llançador. Les evolucions amb el cost total més alt es perden primer. Si hi ha un empat, determina a l'atzar quina es perd. Si aquest conjur fa que un eidolon deixi de complir els requisits previs d'altres evolucions o habilitats, aquestes evolucions o habilitats es perden mentre aquest conjur persisteixi.</p>"
+  ]
+}

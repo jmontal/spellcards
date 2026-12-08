@@ -1,0 +1,29 @@
+{
+  "s": "assot-de-fulla",
+  "n": "Assot de fulla",
+  "e": "Blade Lash",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bloodrager": 1,
+    "magus": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "la teva arma cos a cos"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva arma s'allarga i esdevé semblant a un fuet. Com a part del llançament d'aquest conjur, pots fer servir aquesta arma per intentar una maniobra de combat d'ensopegada contra una criatura a 20 peus o menys, i guanyes un bonificador de +10 a la tirada, després de la qual cosa l'arma torna a la seva forma anterior.</p>"
+  ]
+}

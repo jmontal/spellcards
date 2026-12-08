@@ -1,0 +1,31 @@
+{
+  "s": "falange-de-fusta",
+  "n": "Falange de fusta",
+  "e": "Wooden Phalanx",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 9,
+    "sorcerer/wizard": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "tres o més gòlems de fusta, de manera que no n'hi hagi dos a més de 30 peus l'un de l'altre (vegeu el text)"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "wood 9"
+  },
+  "desc": [
+    "<p>Crees 1d4+2 gòlems de fusta amb la plantilla avançada. Els gòlems t'ajuden de bon grat en combat o en batalla, duen a terme una missió concreta o fan de guardaespatlles. Només pots tenir un conjur de <i>falange de fusta</i> en vigor alhora. Si llances aquest conjur mentre un altre llançament encara és en vigor, el llançament anterior es dissipa.</p>"
+  ]
+}

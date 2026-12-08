@@ -1,0 +1,37 @@
+{
+  "s": "antipatia",
+  "n": "Antipatia",
+  "e": "Antipathy",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 9,
+    "sorcerer/wizard": 8,
+    "summoner": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 hora",
+    "components": "V, S, M/FD (un tros d'alum remullat en vinagre)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una ubicació (fins a un cub de 10 peus/nivell) o un objecte"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que un objecte o una ubicació emanin vibracions màgiques que repel·leixen un tipus concret de criatura intel·ligent o criatures d'un alineament determinat, tal com ho defineixis tu. El tipus de criatura que serà afectat s'ha de nomenar de manera específica. Un subtipus de criatura no és prou específic. De la mateixa manera, s'ha de nomenar l'alineament concret que serà repel·lit.</p>",
+    "<p>Les criatures del tipus o l'alineament designat senten l'impuls d'abandonar l'àrea o d'evitar l'objecte afectat.</p>",
+    "<p>Una compulsió les obliga a abandonar l'àrea o l'objecte, rebutjant-lo i sense tornar-hi mai de bon grat mentre el conjur sigui en vigor. Una criatura que superi una tirada de salvació pot quedar-se a l'àrea o tocar l'objecte, però s'hi sent incòmoda. Aquesta incomoditat que distreu redueix la puntuació de Destresa de la criatura en 4 punts.</p>",
+    "<p><i>Antipatia</i> contraresta i dissipa <i>simpatia</i>.</p>"
+  ]
+}

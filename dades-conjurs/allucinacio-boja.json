@@ -1,0 +1,31 @@
+{
+  "s": "allucinacio-boja",
+  "n": "Al·lucinació boja",
+  "e": "Mad Hallucination",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (20 peus)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura humanoide"
+    ],
+    "durada": "5 min./nivell (màxim 1 hora)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur indueix una realitat al·lucinògena a la ment de l'objectiu. Les superfícies semblen ondular i el moviment distreu constantment la vista. L'objectiu pateix un penalitzador de -2 a les tirades de salvació de Voluntat, a les proves de nivell de llançador, a les proves d'habilitat basades en la Intel·ligència i a les proves d'habilitat basades en la Saviesa.</p>"
+  ]
+}

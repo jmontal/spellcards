@@ -1,0 +1,37 @@
+{
+  "s": "aspecte-triple",
+  "n": "Aspecte triple",
+  "e": "Threefold Aspect",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 5,
+    "witch": 4,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, F (una mitja lluna de plata valorada en 5 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "24 hores (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "imperious 4",
+    "Mystery": "time 4"
+  },
+  "desc": [
+    "<p>L'<i>aspecte triple</i> et permet canviar el teu aspecte entre la teva edat natural i tres categories d'edat idealitzades: adult jove (jove/donzella), edat adulta (pare/mare) o vellesa (ancià/vella). En cada cas, el teu aspecte és el teu propi a l'edat corresponent, i no el d'un individu nou.</p>",
+    "<p>Pots canviar entre aquests tres aspectes o la teva edat real com a acció estàndard. Com a adult jove, guanyes un bonificador de millora de +2 a la Destresa i la Constitució, però pateixes un penalitzador de -2 a la Saviesa. En l'aspecte adult, guanyes un bonificador de millora de +2 a la Saviesa i la Intel·ligència, però tens un penalitzador de -2 a la Destresa. En l'aspecte de vellesa, guanyes un bonificador de millora de +4 a la Saviesa i la Intel·ligència, però tens un penalitzador de -2 a la Força i la Destresa. Com que són bonificadors de millora, s'acumulen amb qualsevol bonificador o penalitzador que puguis tenir per la teva edat real (que són bonificadors sense tipus). Els bonificadors que concedeix aquest conjur representen la teva forma idealitzada en aquest aspecte triple, en lloc de limitar-se a duplicar les teves puntuacions de característica a una edat concreta.</p>",
+    "<p><i>Visió veritable</i> revela el teu aspecte natural superposat al del teu aspecte actual, i reconeix tots dos com a part del teu veritable jo.</p>",
+    "<p>Les persones que t'estudiïn de prop i hagin interactuat amb tu amb una altra edat aparent reconeixen una semblança (com si fossis de la família) amb una prova de Percepció CD 20 reeixida.</p>",
+    "<p>L'<i>aspecte triple</i> no altera la teva roba ni el teu equip, i no cura cap deformitat o lesió no relacionada amb l'edat.</p>"
+  ]
+}

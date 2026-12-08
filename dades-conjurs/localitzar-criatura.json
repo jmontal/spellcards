@@ -1,0 +1,37 @@
+{
+  "s": "localitzar-criatura",
+  "n": "Localitzar criatura",
+  "e": "Locate Creature",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "summoner": 3,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pèl d'un gos de sang)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cercle centrat en tu, amb un radi de 400 peus + 40 peus/nivell"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "exploration 4"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>localitzar objecte</i>, excepte que localitza una criatura coneguda. Gires lentament i notes quan estàs encarat cap a la direcció de la criatura que cal localitzar, sempre que sigui dins de l'abast. També saps en quina direcció es mou la criatura, si es mou.</p>",
+    "<p>El conjur pot localitzar una criatura d'una mena concreta o una criatura específica que coneguis. No pot trobar una criatura d'un cert tipus. Per trobar una mena de criatura, n'has d'haver vist una de prop (a 30 peus o menys) almenys un cop.</p>",
+    "<p>L'aigua corrent bloqueja el conjur. No pot detectar objectes. Poden enganyar-lo <i>enganyar</i>, <i>no detecció</i> i els conjurs de polimorfisme.</p>"
+  ]
+}

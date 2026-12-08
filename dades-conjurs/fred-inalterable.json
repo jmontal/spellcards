@@ -1,0 +1,35 @@
+{
+  "s": "fred-inalterable",
+  "n": "Fred inalterable",
+  "e": "Unshakable Chill",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "10 min./nivell; vegeu el text",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu s'omple d'un fred inalterable mentre dura el conjur, i pateix els efectes del fred sever.</p>",
+    "<p><b>Efectes del fred sever</b>: si la tirada de salvació inicial falla, l'objectiu pateix 1d6 punts de dany de fred no letal i ha de fer una tirada de salvació cada 10 minuts (amb la CD del fred sever en lloc de la CD d'aquest conjur) o patir dany addicional.</p>"
+  ]
+}

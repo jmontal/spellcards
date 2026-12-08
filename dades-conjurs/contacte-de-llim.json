@@ -1,0 +1,36 @@
+{
+  "s": "contacte-de-llim",
+  "n": "Contacte de llim",
+  "e": "Touch of Slime",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "malaltia"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "druid": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota d'àcid i una esfera de vidre negre)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una capa de llim a la mà. Quan fas un atac de contacte cos a cos reeixit amb el llim, aquest se separa de tu i s'enganxa a l'objectiu, moment en què actua com el llim verd (Llibre bàsic 416) i causa 1d3 punts de dany a la Constitució per assalt. Tot allò que destrueix el llim verd (rascar-lo, congelar-lo, cremar-lo, tallar-lo, la llum del sol o <i>eliminar malaltia</i>) destrueix aquest llim. Si el llim mata una criatura, en consumeix el cos i després mor. No es pot transferir a cap altra criatura que no sigui l'objectiu original, i mor si se separa de l'objectiu original.</p>"
+  ]
+}

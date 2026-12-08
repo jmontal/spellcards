@@ -1,0 +1,33 @@
+{
+  "s": "enginy-de-setge-magic-major",
+  "n": "Enginy de setge màgic major",
+  "e": "Magic Siege Engine, Greater",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "antipaladin": 4,
+    "inquisitor": 4,
+    "paladin": 4,
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pólvora negra)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un enginy de setge tocat"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {},
+  "b": "enginy-de-setge-magic",
+  "bn": "Enginy de setge màgic",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>enginy de setge màgic</i>, excepte que dona a una arma de setge de tir indirecte un bonificador de millora a les tirades de punteria i de dany de +1 per cada quatre nivells de llançador (màxim +5). Si s'utilitza sobre una arma de setge de tir directe, aquest conjur funciona com <i>arma màgica major</i>.</p>"
+  ]
+}

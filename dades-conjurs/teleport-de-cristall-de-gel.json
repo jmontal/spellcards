@@ -1,0 +1,32 @@
+{
+  "s": "teleport-de-cristall-de-gel",
+  "n": "Teleport de cristall de gel",
+  "e": "Ice Crystal Teleport",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [
+    "fred"
+  ],
+  "f": "um",
+  "v": {
+    "summoner": 5,
+    "witch": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1d4 assalts i instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>teleportació</i>, excepte que el fas servir per teleportar-te a tu mateix o una altra criatura a un lloc segur que especifiquis (l'objectiu pot portar objectes sempre que el seu pes no superi la càrrega pesada de l'objectiu). Només pots enviar l'objectiu a un lloc que coneguis molt bé. L'objectiu queda primer atrapat en gel (duresa 0, 3 punts de vida per polzada de gruix, 1 polzada de gruix per nivell de llançador) durant 1d4 assalts, durant els quals queda paralitzat, conscient però incapaç de dur a terme cap acció física, i comença a esvair-se a mesura que l'aspecte de teleportació fa efecte. Al final dels 1d4 assalts, l'objectiu es teleporta al lloc especificat, els punts de vida del gel cauen a 0 i aquest es fon ràpidament. Si el gel es destrueix abans que l'objectiu es teleporti, el conjur s'acaba i la teleportació no es produeix.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "castigar-en-massa",
+  "n": "Castigar en massa",
+  "e": "Castigate, Mass",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "por",
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell o 1 assalt; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>castigar</i>, excepte que afecta moltes criatures.</p>"
+  ]
+}

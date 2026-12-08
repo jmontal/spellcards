@@ -1,0 +1,31 @@
+{
+  "s": "regal-toxic",
+  "n": "Regal tòxic",
+  "e": "Toxic Gift",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "um",
+  "v": {
+    "antipaladin": 2,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània; vegeu el text",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Només pots llançar aquest conjur si estàs enverinat en aquest moment. Aprofites el verí del teu cos i en dupliques els efectes en l'objectiu, que queda afectat pel mateix verí que tu, excepte que fa servir la CD d'aquest conjur en lloc de la CD normal del verí. Si estàs afectat per més d'un verí, n'has de triar un per infligir a l'objectiu.</p>"
+  ]
+}

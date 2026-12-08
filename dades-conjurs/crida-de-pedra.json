@@ -1,0 +1,39 @@
+{
+  "s": "crida-de-pedra",
+  "n": "Crida de pedra",
+  "e": "Stone Call",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "terra"
+  ],
+  "f": "apg",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (radi de 40 peus, 20 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 2",
+    "Mystery": "stone 2"
+  },
+  "desc": [
+    "<p>Una pluja de terra, grava i còdols petits omple l'àrea i causa 2d6 punts de dany contundent a cada criatura de l'àrea. Aquest dany només es produeix un cop, quan es llança el conjur.</p>",
+    "<p>Durant la resta de la durada del conjur, aquestes deixalles cobreixen el terra i converteixen tota l'àrea en terreny difícil. Quan acaba la durada, les pedres desapareixen sense deixar cap efecte posterior (tret del dany causat).</p>"
+  ]
+}

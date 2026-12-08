@@ -1,0 +1,29 @@
+{
+  "s": "rastreig-residual",
+  "n": "Rastreig residual",
+  "e": "Residual Tracking",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "ranger": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (una mica de guix)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "petjada tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Tocant una petjada, reps una imatge mental clara de la persona o criatura que la va fer. La imatge té exactament el mateix aspecte que la criatura que va fer la petjada en el moment d'imprimir-la, incloent-hi qualsevol tret revelador o expressió, qualsevol equip o equipament, o qualsevol altra cosa que la criatura portés en aquell moment. Per exemple, la petjada d'un cavall revelaria tant el cavall com qualsevol criatura que el muntés quan va fer la petjada.</p>"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s": "ceguesa-sordesa",
+  "n": "Ceguesa/sordesa",
+  "e": "Blindness-Deafness",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "permanent (D)",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "darkness 2"
+  },
+  "desc": [
+    "<p>Invoques els poders de la no-vida per deixar el subjecte cec o sord, a elecció teva.</p>",
+    "<p>Organitza't!</p>",
+    "<p>La informació següent <b>no</b> és oficial pel que fa a l'ús general de la campanya. Està copiada de la secció de preguntes freqüents del Joc Organitzat de la Pathfinder Society perquè vam pensar que podria ser útil per a un jugador o màster a l'hora de resoldre problemes o preguntes habituals. L'ús depèn del màster de la teva partida.</p>",
+    "<p>Què ha de fer un PJ sord (o una altra criatura) per llegir els llavis?</p>",
+    "<p>Qualsevol PJ pot aprendre a llegir els llavis amb un rang a Lingüística, com si hagués après un idioma nou. Quan llegeix els llavis d'una criatura que parla a menys de 10 peus en condicions normals d'il·luminació, el lector no ha de fer cap prova d'habilitat. En situacions de poca llum, de distàncies extremes, o per llegir els llavis d'algú que intenta amagar les seves paraules al lector, el lector ha de fer proves de Percepció (CD determinada pel màster segons la situació). Un lector de llavis només pot entendre paraules parlades en un idioma que coneix.</p>"
+  ]
+}

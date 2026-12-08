@@ -1,0 +1,43 @@
+{
+  "s": "llibertat-de-moviment",
+  "n": "Llibertat de moviment",
+  "e": "Freedom of Movement",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "bard": 4,
+    "cleric/oracle": 4,
+    "druid": 4,
+    "inquisitor": 4,
+    "ranger": 4,
+    "spiritualist": 4,
+    "hunter": 4,
+    "investigator": 4,
+    "skald": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una tira de cuir lligada a l'objectiu), FD",
+    "abast": "personal o contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu o la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "liberation 4, luck 4",
+    "Subdomain": "flowing 4",
+    "Bloodline": "destined 4"
+  },
+  "desc": [
+    "<p>Aquest conjur permet que tu o una criatura que toquis us moveu i ataqueu amb normalitat mentre duri el conjur, fins i tot sota la influència de màgia que normalment impedeix el moviment, com la paràlisi, <i>boira sòlida</i>, <i>alentir</i> i <i>teranyina</i>. Totes les proves de maniobra de combat fetes per agafar l'objectiu fallen automàticament. El subjecte supera automàticament qualsevol prova de maniobra de combat i qualsevol prova d'Escapisme feta per escapar d'una presa o d'una immobilització.</p>",
+    "<p>El conjur també permet que el subjecte es mogui i ataqui amb normalitat sota l'aigua, fins i tot amb armes tallants com destrals i espases o amb armes contundents com mangals, martells i maces, sempre que l'arma s'empunyi amb la mà en lloc de llançar-se. El conjur de <i>llibertat de moviment</i>, tanmateix, no atorga respiració aquàtica.</p>"
+  ]
+}

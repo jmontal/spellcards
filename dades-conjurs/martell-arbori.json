@@ -1,0 +1,29 @@
+{
+  "s": "martell-arbori",
+  "n": "Martell arbori",
+  "e": "Arboreal Hammer",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "druid": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un arbre Enorme o més gran"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur anima una branca d'un arbre i la dirigeix contra els teus enemics. Amb nivell de llançador 10 o inferior, pots escollir com a objectiu un arbre Enorme. Amb nivell de llançador 11 a 15, pots escollir un arbre Gegantí, i amb nivell de llançador 16 o superior pots escollir un arbre Colossal. La branca animada fa atacs de cop amb una puntuació de Força igual a 10 + el teu nivell de llançador. La branca colpeja una vegada per assalt amb un bonificador d'atac igual al teu nivell de llançador + el modificador de Força de la branca, ajustat pel modificador de mida corresponent (+2 per a Enorme, +4 per a Gegantí, +8 per a Colossal). El cop d'un arbre Enorme causa 2d6 punts de dany, el d'un arbre Gegantí causa 3d6 punts de dany i el d'un arbre Colossal causa 4d6 punts de dany; l'arbre afegeix 1-1/2 vegades el seu modificador de Força a aquest dany. Un arbre Enorme té un abast de 15 peus, un de Gegantí en té un de 20 peus i un de Colossal en té un de 30 peus. L'arbre ataca la criatura que designes quan llances el conjur i no es pot moure. Pots dirigir l'arbre contra un objectiu nou com a acció de moviment. L'arbre no obté cap bonificador per flanquejar, ni pot ajudar un altre combatent a flanquejar. No pot atacar un enemic que tu no puguis veure.</p>"
+  ]
+}

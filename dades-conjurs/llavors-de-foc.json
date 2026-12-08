@@ -1,0 +1,38 @@
+{
+  "s": "llavors-de-foc",
+  "n": "Llavors de foc",
+  "e": "Fire Seeds",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "shaman": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (aglans o baies de grèvol)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "fins a quatre aglans o fins a vuit baies de grèvol"
+    ],
+    "durada": "10 min./nivell o fins que s'usin",
+    "tirada": "cap o Reflexos la meitat; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "fire 6, sun 6",
+    "Mystery": "flame 6"
+  },
+  "desc": [
+    "<p>Segons la versió de <i>llavors de foc</i> que triïs, converteixes aglans en armes d'esquitx que tu o un altre personatge podeu llançar, o converteixes baies de grèvol en bombes que pots detonar a voluntat.</p>",
+    "<p><i>Grenades d'aglà</i>: Fins a quatre aglans es converteixen en armes d'esquitx especials de llançament. Una grenada d'aglà té un increment d'abast de 20 peus. Cal una tirada d'atac de contacte a distància per colpejar l'objectiu desitjat. Conjuntament, els aglans poden causar 1d4 punts de dany de foc per nivell de llançador (màxim 20d4), repartits entre els aglans com vulguis. Cap aglà no pot causar més de 10d4 punts de dany.</p>",
+    "<p>Cada grenada d'aglà explota en colpejar qualsevol superfície dura. A més del seu dany de foc normal, totes les criatures adjacents a l'explosió pateixen 1 punt de dany de foc per dau de l'explosió. Aquesta explosió de foc encén qualsevol material combustible adjacent a l'objectiu.</p>",
+    "<p><i>Bombes de baia de grèvol</i>: Converteixes fins a vuit baies de grèvol en bombes especials. Les baies de grèvol normalment es col·loquen a mà, ja que són massa lleugeres per ser armes de llançament eficaces (només es poden llançar a 5 peus). Si ets a 200 peus o menys i dius una paraula d'ordre, cada baia esclata a l'instant en flames, i causa 1d8 punts de dany de foc + 1 punt per nivell de llançador a totes les criatures d'una explosió de 5 peus de radi i encén qualsevol material combustible a 5 peus o menys. Una criatura de l'àrea que superi una tirada de salvació de Reflexos només pateix la meitat del dany.</p>"
+  ]
+}

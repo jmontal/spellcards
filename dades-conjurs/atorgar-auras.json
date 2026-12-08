@@ -1,0 +1,30 @@
+{
+  "s": "atorgar-auras",
+  "n": "Atorgar auras",
+  "e": "Bestow Auras",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "antipaladin": 3,
+    "paladin": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transfereixes una o més de les teves auras de paladí o antipaladí (com l'aura de valor i l'aura de resolució) a una altra criatura. Mantens l'efecte personal d'aquella aura, però l'objectiu passa a ser el centre de l'efecte de l'aura en lloc de tu. Per exemple, si transfereixes la teva aura de valor, continues immune a la por, però l'objectiu passa a ser el centre de l'aura que atorga un bonificador de moral de +4 a les tirades de salvació contra efectes de por. Si una aura només funciona quan estàs conscient, l'aura transferida només funciona quan l'objectiu està conscient. Si una aura només funciona quan gastes usos d'una altra habilitat (com l'aura de justícia o l'aura de venjança), l'aura transferida només funciona si l'objectiu té aquella altra habilitat i en gasta usos per activar l'aura.</p>",
+    "<p>No pots transferir una aura que només t'afecta a tu (com l'aura de bé).</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "barrera-atordidora-major",
+  "n": "Barrera atordidora major",
+  "e": "Stunning Barrier, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "paladin": 3,
+    "sorcerer/wizard": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "cap i Voluntat anul·la (vegeu el text)",
+    "resistencia": "no i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>barrera atordidora</i>, excepte com s'indica més amunt, i dona un bonificador de +2 a la CA i a les tirades de salvació. No es descarrega fins que ha atordit un nombre de criatures igual al teu nivell de llançador.</p>"
+  ]
+}

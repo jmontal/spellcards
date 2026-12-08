@@ -1,0 +1,30 @@
+{
+  "s": "conjuracio-d-ombres-major",
+  "n": "Conjuració d'ombres major",
+  "e": "Shadow Conjuration, Greater",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "conjuracio-d-ombres",
+  "bn": "Conjuració d'ombres",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>conjuració d'ombres</i>, excepte que duplica qualsevol conjur de conjuració (convocació) o de conjuració (creació) de fetiller o mag de nivell 6 o inferior. Les conjuracions il·lusòries creades causen tres cinquens (60%) del dany als qui no s'ho creuen, i els efectes que no causen dany tenen un 60% de probabilitat de funcionar contra els qui no s'ho creuen.</p>"
+  ]
+}

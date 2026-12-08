@@ -1,0 +1,36 @@
+{
+  "s": "immunitat-als-conjurs",
+  "n": "Immunitat als conjurs",
+  "e": "Spell Immunity",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 4,
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "spiritualist": 4,
+    "investigator": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "protection 4, strength 4"
+  },
+  "desc": [
+    "<p>La criatura protegida és immune als efectes d'un conjur especificat per cada quatre nivells que tinguis. Els conjurs han de ser de 4t nivell o inferior. La criatura protegida té, de fet, una resistència a conjurs insuperable pel que fa al conjur o conjurs especificats. Naturalment, aquesta immunitat no protegeix una criatura de conjurs als quals no s'aplica la resistència a conjurs. <i>Immunitat als conjurs</i> protegeix contra conjurs, efectes semblants a conjurs d'objectes màgics i aptituds sortílegues innates de criatures. No protegeix contra aptituds sobrenaturals o extraordinàries, com ara les armes d'alè o els atacs de mirada.</p>",
+    "<p>Només es pot protegir contra un conjur concret, no contra un domini o una escola de conjurs ni contra un grup de conjurs amb efectes semblants. Una criatura només pot tenir actiu un conjur d'<i>immunitat als conjurs</i> o d'<i>immunitat als conjurs major</i> a la vegada.</p>"
+  ]
+}

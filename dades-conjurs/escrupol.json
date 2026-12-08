@@ -1,0 +1,36 @@
+{
+  "s": "escrupol",
+  "n": "Escrúpol",
+  "e": "Qualm",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 minut/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "redemption 2"
+  },
+  "desc": [
+    "<p>L'objectiu és assetjat de sobte per dubtes inexplicables sobre l'eficàcia de les seves accions i la rectitud de la seva causa. La criatura pateix un penalitzador de -10 a les seves proves de característica, proves d'habilitat i proves de concentració, fins que s'acabi la durada o fins que passi tot el seu torn sense fer absolutament res (gasta una acció d'assalt complet per centrar-se). Passar un torn sencer sense fer res descarrega el conjur.</p>"
+  ]
+}

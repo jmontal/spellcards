@@ -1,0 +1,33 @@
+{
+  "s": "transport-per-les-plantes",
+  "n": "Transport per les plantes",
+  "e": "Transport via Plants",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 6,
+    "shaman": 7,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "tu i els objectes tocats o altres criatures voluntàries tocades"
+    ],
+    "durada": "1 assalt",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots entrar en qualsevol planta normal (de la teva mida o més gran) i passar a una planta de la mateixa mena en un sol assalt, sigui quina sigui la distància que separi les dues. Les plantes han d'estar vives. No cal que coneguis la planta de destinació. Si no n'estàs segur de la ubicació d'un tipus concret de planta de destinació, només has d'indicar la direcció i la distància i el conjur <i>transport per les plantes</i> et trasllada tan a prop com sigui possible del lloc desitjat. Si es desitja una planta de destinació concreta però aquesta no és viva, el conjur falla i ets expulsat de la planta d'entrada.</p>",
+    "<p>Pots endur-te objectes sempre que el seu pes no superi la teva càrrega màxima. També pots endur-te una criatura voluntària addicional de mida Mitjana o més petita (que porti equip o objectes fins a la seva càrrega màxima), o l'equivalent, per cada tres nivells de llançador. Fes servir els equivalents següents per determinar el nombre màxim de criatures més grans que pots endur-te: una criatura Gran compta com dues criatures Mitjanes, una criatura Enorme compta com quatre criatures Mitjanes, i així successivament. Totes les criatures que el conjur ha de transportar han d'estar en contacte físic entre elles, i almenys una d'aquestes criatures ha d'estar en contacte amb tu.</p>",
+    "<p>No pots fer servir aquest conjur per viatjar a través de criatures planta.</p>",
+    "<p>La destrucció d'una planta ocupada et mata a tu i a totes les criatures que t'hagis endut, i n'expulsa els cossos i tots els objectes transportats.</p>"
+  ]
+}

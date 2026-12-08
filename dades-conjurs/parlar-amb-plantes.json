@@ -1,0 +1,34 @@
+{
+  "s": "parlar-amb-plantes",
+  "n": "Parlar amb plantes",
+  "e": "Speak with Plants",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "druid": 3,
+    "ranger": 2,
+    "hunter": 2,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Mystery": "nature 3"
+  },
+  "desc": [
+    "<p>Pots comunicar-te amb plantes normals i criatures vegetals, i pots fer-los preguntes i rebre'n respostes. La percepció que una planta normal té del seu entorn és limitada, de manera que no podrà donar (ni reconèixer) descripcions detallades de criatures ni respondre preguntes sobre fets fora de les seves immediacions. El conjur no fa que les criatures vegetals siguin més amistoses o cooperatives del que són normalment. A més, les criatures vegetals desconfiades i astutes probablement seran breus i evasives, mentre que les més estúpides poden fer comentaris insignificants. Si una criatura vegetal és amistosa, pot fer-te algun favor o servei.</p>"
+  ]
+}

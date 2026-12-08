@@ -1,0 +1,35 @@
+{
+  "s": "curar-ferides-moderades-en-massa",
+  "n": "Curar ferides moderades en massa",
+  "e": "Cure Moderate Wounds, Mass",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "witch": 7,
+    "druid": 7,
+    "cleric/oracle": 6,
+    "inquisitor": 6,
+    "bard": 6,
+    "shaman": 6,
+    "skald": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura/nivell, dues de les quals no poden estar a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat la meitat (inofensiu) o Voluntat la meitat; vegeu el text",
+    "resistencia": "sí (inofensiu) o sí; vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>curar ferides lleus en massa</i>, excepte que cura 2d8 punts de dany, més 1 punt per nivell de llançador (màxim +30).</p>"
+  ]
+}

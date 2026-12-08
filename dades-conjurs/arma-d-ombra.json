@@ -1,0 +1,35 @@
+{
+  "s": "arma-d-ombra",
+  "n": "Arma d'ombra",
+  "e": "Shadow Weapon",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "um",
+  "v": {
+    "bloodrager": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "una arma d'ombra"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat descreure (si s'hi interactua)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aprofitant el Pla de l'Ombra, dones forma a una arma de cos a cos d'obra mestra quasireal d'un tipus amb què tinguis competència. Pots fer servir aquesta arma per fer atacs com si fos una arma real, i causes el dany normal per a una arma del seu tipus. La primera vegada que colpeges una criatura amb l'arma, aquesta pot fer una tirada de salvació de Voluntat per descreure; si falla, l'arma causa dany amb normalitat, i si té èxit, la criatura només pateix 1 punt de dany dels atacs de l'arma. L'arma només causa 1 punt de dany als objectes.</p>",
+    "<p>Si una criatura atacada té resistència a conjurs, fas una prova de nivell de llançador (1d20 + nivell de llançador) contra aquesta resistència a conjurs la primera vegada que l'arma d'ombra la colpeja. Si l'arma és resistida amb èxit, el conjur es dissipa. Si no, l'objectiu pot fer la tirada de salvació per descreure amb normalitat.</p>",
+    "<p>Al nivell 5, l'arma obté un bonificador de millora de +1. Al nivell 10, pots augmentar el bonificador de millora a +2 o afegir la propietat d'arma gèlida o afilada. Les propietats gèlida i afilada no tenen cap efecte si l'objectiu supera la seva tirada de salvació per descreure.</p>",
+    "<p>El conjur s'acaba si l'arma surt de la teva possessió.</p>"
+  ]
+}

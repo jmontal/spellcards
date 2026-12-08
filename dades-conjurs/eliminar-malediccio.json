@@ -1,0 +1,43 @@
+{
+  "s": "eliminar-malediccio",
+  "n": "Eliminar maledicció",
+  "e": "Remove Curse",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 4,
+    "witch": 3,
+    "alchemist": 3,
+    "spiritualist": 4,
+    "investigator": 3,
+    "skald": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "liberation 3",
+    "Bloodline": "celestial 4"
+  },
+  "desc": [
+    "<p><i>Eliminar maledicció</i> pot eliminar totes les maledicions d'un objecte o d'una criatura. Si l'objectiu és una criatura, has de fer una prova de nivell de llançador (1d20 + nivell de llançador) contra la CD de cada maledicció que afecti l'objectiu. L'èxit vol dir que la maledicció s'elimina. <i>Eliminar maledicció</i> no elimina la maledicció d'un escut, una arma o una armadura maleïts, tot i que una prova de nivell de llançador reeixida permet que la criatura afectada per qualsevol d'aquests objectes maleïts se'ls tregui i se'n desfaci.</p>",
+    "<p><i>Eliminar maledicció</i> contraresta i dissipa <i>atorgar maledicció</i>.</p>"
+  ]
+}

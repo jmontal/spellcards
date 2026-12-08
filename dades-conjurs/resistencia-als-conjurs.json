@@ -1,0 +1,37 @@
+{
+  "s": "resistencia-als-conjurs",
+  "n": "Resistència als conjurs",
+  "e": "Spell Resistance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "spiritualist": 5,
+    "investigator": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "magic 5, protection 5",
+    "Bloodline": "draconic 5",
+    "Mystery": "dragon 5"
+  },
+  "desc": [
+    "<p>L'objectiu obté resistència a conjurs igual a 12 + el teu nivell de llançador.</p>"
+  ]
+}

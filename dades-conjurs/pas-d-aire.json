@@ -1,0 +1,41 @@
+{
+  "s": "pas-d-aire",
+  "n": "Pas d'aire",
+  "e": "Air Step",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "druid": 2,
+    "ranger": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "cleric/oracle": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una ploma d'oca)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>caminar per l'aire</i>, excepte que no pots enlairar-te més d'1 peu del terra, no pots passar per sobre d'un líquid i l'aire pel qual camines és menys estable que el terra sòlid. Quan camines per l'aire, ignores el terreny difícil de menys d'1 peu d'alçada, no actives efectes basats en el pes (com una placa de pressió), i qualsevol criatura que et vulgui seguir el rastre per les zones que has creuat amb aquest conjur pateix un penalitzador de -10 a la seva prova de Percepció o de Supervivència. Tanmateix, a causa de la inestabilitat de l'aire pel qual camines, la teva velocitat es redueix en 10 peus (fins a un mínim de 5 peus) i pateixes un penalitzador de -4 a les proves d'Acrobàcies, Escalar i Muntar.</p>",
+    "<p>Si tens 1 rang de Volar, la teva velocitat no es redueix quan fas servir aquest conjur, i pots creuar líquids a mitja velocitat. Si tens 5 rangs de Volar, pots creuar líquids a velocitat completa i no pateixes els penalitzadors a les teves proves d'habilitat.</p>"
+  ]
+}

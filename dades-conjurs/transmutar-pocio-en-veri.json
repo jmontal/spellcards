@@ -1,0 +1,40 @@
+{
+  "s": "transmutar-pocio-en-veri",
+  "n": "Transmutar poció en verí",
+  "e": "Transmute Potion to Poison",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "verí"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt i després 1 min./nivell; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest extracte fa que prenguis un aspecte pàl·lid i malaltís durant 1 assalt. Durant aquest temps, si consumeixes una poció, no té cap efecte. En lloc d'això, la boca se't omple d'un verí repugnant que pots escopir sobre una arma com a acció gratuïta. Si no escups el verí en 1 assalt, t'afecta a tu. L'efecte del verí depèn del nivell del conjur que contenia la poció consumida (vegeu el requadre). Si el verí no s'utilitza en 1 minut per nivell de llançador, esdevé inert. Només pots crear una dosi de verí d'aquesta manera per cada llançament d'aquest conjur.</p>",
+    "<h4>Verins transmutats</h4>",
+    "<h4>Verí de poció de nivell 0</h4>",
+    "<p><i>Tipus</i> verí, per ferida; <i>Salvació</i> Fortalesa CD 10; <i>Freqüència</i> 1/assalt durant 2 assalts; <i>Efecte</i> 1 punt de dany a la Destresa; <i>Cura</i> 1 salvació</p>",
+    "<h4>Verí de poció de 1r nivell</h4>",
+    "<p><i>Tipus</i> verí, per ferida; <i>Salvació</i> Fortalesa CD 11; <i>Freqüència</i> 1/assalt durant 4 assalts; <i>Efecte</i> 1d2 de dany a la Destresa; <i>Cura</i> 1 salvació</p>",
+    "<h4>Verí de poció de 2n nivell</h4>",
+    "<p><i>Tipus</i> verí, per ferida; <i>Salvació</i> Fortalesa CD 13; <i>Freqüència</i> 1/assalt durant 6 assalts; <i>Efecte</i> 1d4 de dany a la Força; <i>Cura</i> 1 salvació</p>",
+    "<h4>Verí de poció de 3r nivell</h4>",
+    "<p><i>Tipus</i> verí, per ferida; <i>Salvació</i> Fortalesa CD 14; <i>Freqüència</i> 1/assalt durant 6 assalts; <i>Efecte</i> 1d4 de dany a la Constitució; <i>Cura</i> 2 salvacions consecutives</p>"
+  ]
+}

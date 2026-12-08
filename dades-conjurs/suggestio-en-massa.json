@@ -1,0 +1,35 @@
+{
+  "s": "suggestio-en-massa",
+  "n": "Suggestió en massa",
+  "e": "Suggestion, Mass",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, cap de les quals pot estar a més de 30 peus de les altres"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "suggestio",
+  "bn": "Suggestió",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>suggestió</i>, tret que pot afectar més criatures. La mateixa <i>suggestió</i> s'aplica a totes aquestes criatures.</p>"
+  ]
+}

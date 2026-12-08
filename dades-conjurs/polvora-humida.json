@@ -1,0 +1,31 @@
+{
+  "s": "polvora-humida",
+  "n": "Pólvora humida",
+  "e": "Damp Powder",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros de cotó humit)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc carregada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que la munició ja carregada a l'arma de foc objectiu quedi feta malbé per la humitat. Qualsevol intent de disparar aquesta munició falla, sense cap probabilitat d'encesa fallida, i l'usuari ha de dedicar llavors una acció d'assalt complet a netejar l'arma abans de tornar-la a carregar i disparar. Si l'usuari de l'arma de foc coneix l'efecte d'aquest conjur abans de disparar la munició alterada (una prova de Saber (Màgia) CD 16 per identificar el conjur que s'està llançant o un efecte similar), pot gastar una acció estàndard per treure de l'arma de foc la munició alterada. Fer-ho destrueix aquesta munició.</p>"
+  ]
+}

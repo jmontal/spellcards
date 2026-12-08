@@ -1,0 +1,34 @@
+{
+  "s": "aportar-objecte",
+  "n": "Aportar objecte",
+  "e": "Apport Object",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte tocat d'1 lliura i 1 peu cúbic com a màxim"
+    ],
+    "durada": "instantània o 1 hora/nivell",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet transportar a l'instant un petit objecte inanimat d'un lloc a un altre. Hi ha dues maneres d'usar el conjur: enviar, que permet enviar immediatament un objecte que tens a les mans cap a un lloc proper, i rebre, que permet llançar el conjur amb antelació sobre un objecte i fer-lo venir cap a tu més endavant.</p>",
+    "<p><b>Enviar</b>: Si decideixes enviar l'objecte a un altre lloc, el conjur funciona com <i>teleportar objecte</i>, excepte que la mida de l'objecte és limitada i la distància que pot recórrer és només de 25 peus + 5 peus per cada 2 nivells. No pots transportar un objecte al Pla Etèric. Pots enviar l'objecte que tens a les mans a qualsevol casella dins l'abast, i no necessites línia de visió fins al lloc de destinació. Pots deixar l'objecte a l'aire lliure o dins d'un contenidor, una butxaca o fins i tot la mà d'algú. Si no hi ha prou espai a la casella triada (perquè és massa petita o perquè hi ha ja alguna altra cosa), o si la persona no vol o no s'espera l'objecte a les mans, l'objecte apareix a terra dins de la casella de l'objectiu. Pots transportar l'objecte a una alçada sobre el terra sempre que la destinació sigui dins del límit de distància total del conjur.</p>",
+    "<p><b>Rebre</b>: Pots preparar un objecte amb antelació per fer-lo venir cap a tu llançant-hi el conjur i assignant-li un activador mental que completi el conjur. No necessites línia de visió fins a l'objecte per fer-lo venir, però l'objecte ha de ser a 25 peus + 5 peus per cada 2 nivells o menys de distància. Completar el conjur és una acció ràpida amb les mateixes restriccions que un component de conjur de pensament. Pots fer venir un objecte d'aquesta manera encara que qui el porta no vulgui deixar-te'l prendre. Un cop has fet venir l'objecte, el conjur s'acaba.</p>",
+    "<p>No pots enviar ni rebre un objecte cap a un espai protegit per un <i>camp antimàgic</i>, un <i>globus d'invulnerabilitat</i> o un efecte semblant que impedeixi l'entrada d'efectes màgics; si ho intentes, el conjur es perd.</p>"
+  ]
+}

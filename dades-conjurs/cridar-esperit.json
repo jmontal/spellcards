@@ -1,0 +1,39 @@
+{
+  "s": "cridar-esperit",
+  "n": "Cridar esperit",
+  "e": "Call Spirit",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "shaman": 5,
+    "spiritualist": 5,
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "10 peus",
+    "objectiu": [
+      "Efecte",
+      "crida l'esperit d'una única criatura humanoide difunta"
+    ],
+    "durada": "concentració",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Intentes fer que l'esperit d'un individu concret es manifesti des del seu darrer lloc de repòs. Has de demanar la presència de l'esperit pronunciant-ne el nom.</p>",
+    "<p>Els esperits que no volen venir poden resistir la convocatòria superant una tirada de salvació de Voluntat. Si l'esperit escollit resisteix la teva crida, gairebé sempre un altre esperit amb intencions malèvoles en pren el lloc amb la intenció d'enganyar-te. La dificultat de la tirada depèn de com bé coneguis el subjecte i de quina mena de connexió física tinguis (si n'hi ha) amb la criatura l'esperit de la qual vols cridar.</p>",
+    "<table>\n<thead>\n<tr>\n<th>Coneixement</th>\n<th>Modificador de la tirada de Voluntat</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Només el nom†</td>\n<td>+15</td>\n</tr>\n<tr>\n<td>De segona mà (n'has sentit parlar)</td>\n<td>+10</td>\n</tr>\n<tr>\n<td>De primera mà (vas conèixer el subjecte en vida)</td>\n<td>+5</td>\n</tr>\n<tr>\n<td>Familiar (coneixies bé el subjecte)</td>\n<td>+0</td>\n</tr>\n</tbody>\n</table>",
+    "<p>† Has de tenir com a mínim un nom pel qual la criatura era coneguda en vida.</p>",
+    "<table>\n<thead>\n<tr>\n<th>Connexió</th>\n<th>Modificador de la tirada de Voluntat</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Retrat o imatge</td>\n<td>-2</td>\n</tr>\n<tr>\n<td>Pertinença o peça de roba</td>\n<td>-4</td>\n</tr>\n<tr>\n<td>Part del cos, un floc de cabells, un retall d'ungla, etc.</td>\n<td>-10</td>\n</tr>\n<tr>\n<td>Alineament diferent</td>\n<td>+4</td>\n</tr>\n</tbody>\n</table>",
+    "<p>Un esperit cridat amb èxit es manifesta com una forma etèria i vaporosa que s'assembla vagament a la forma que tenia la criatura difunta en vida. L'esperit té els atributs físics d'un servent invisible i és capaç de fer manipulacions físiques menors, amb capacitat de parlar amb xiuxiueigs fantasmals i baixets en tots els idiomes que la criatura coneixia en vida. L'esperit no és una criatura morta viva i no deu obediència a qui l'ha cridat.</p>",
+    "<p>Tant si has convocat l'esperit escollit com un substitut enganyós, l'esperit pot negar-se a respondre les teves preguntes o intentar enganyar-te amb Enganyar, tot i que, en qualsevol dels dos casos, aquests esperits només poden parlar del que sabien en vida i no tenen coneixement dels esdeveniments ocorreguts després de la seva mort.</p>",
+    "<p>Els esperits malèvols poden aprofitar les seves capacitats físiques limitades per causar espectacles esfereïdors pensats per espantar el llançador.</p>",
+    "<p>Has de concentrar-te per mantenir el conjur (com a acció estàndard) per poder fer preguntes a un ritme d'una per assalt. Pots fer un total d'una pregunta per nivell de llançador; l'esperit respon cada una durant el mateix assalt. Quan el conjur s'acaba, la forma ectoplasmàtica de l'esperit s'esvaeix i l'ànima torna al seu repòs. Aquest conjur no pot cridar els esperits de criatures que actualment són mortes vivents.</p>"
+  ]
+}

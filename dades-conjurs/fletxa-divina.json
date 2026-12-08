@@ -1,0 +1,30 @@
+{
+  "s": "fletxa-divina",
+  "n": "Fletxa divina",
+  "e": "Divine Arrow",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "uc",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un projectil"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes un projectil, com ara una fletxa o un shuriken, d'energia sagrada perquè causi als morts vivents dany addicional igual al que causa la teva aptitud d'imposició de mans. Aquest dany addicional no es multiplica en un cop crític. Encara que aquest conjur no gasta cap ús diari de la teva aptitud de classe d'imposició de mans, has de tenir com a mínim un ús diari disponible per llançar aquest conjur. Si el projectil impacta en un objectiu o és destruït abans que s'acabi la durada, el conjur es descarrega.</p>"
+  ]
+}

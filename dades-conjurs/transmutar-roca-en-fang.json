@@ -1,0 +1,38 @@
+{
+  "s": "transmutar-roca-en-fang",
+  "n": "Transmutar roca en fang",
+  "e": "Transmute Rock to Mud",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "sorcerer/wizard": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (argila i aigua)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "fins a dos cubs de 10 peus/nivell (S)"
+    ],
+    "durada": "permanent; vegeu el text",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "earth 5"
+  },
+  "desc": [
+    "<p>Aquest conjur converteix roca natural, sense tallar o sense treballar, de qualsevol mena, en un volum igual de fang. La pedra màgica no queda afectada pel conjur. La profunditat del fang creat no pot superar els 10 peus. Una criatura que no pugui levitar, volar ni alliberar-se d'una altra manera del fang s'enfonsa fins a la cintura o al pit, cosa que redueix la seva velocitat a 5 peus i li causa un penalitzador de -2 a les tirades d'atac i a la CA. Les mates o un material semblant llançats damunt del fang poden aguantar criatures capaces de pujar-hi. Les criatures prou grans per caminar pel fons poden travessar l'àrea a una velocitat de 5 peus.</p>",
+    "<p>Si es llança <i>transmutar roca en fang</i> sobre el sostre d'una cova o d'un túnel, el fang cau al terra i s'escampa formant un toll de 5 peus de profunditat. El fang que cau i l'esfondrament posterior causen 8d6 punts de dany contundent a qualsevol que quedi just a sota de l'àrea afectada, o la meitat del dany a qui superi una tirada de salvació de Reflexos.</p>",
+    "<p>Els castells i els edificis grans de pedra solen ser immunes a l'efecte del conjur, ja que <i>transmutar roca en fang</i> no pot afectar la pedra treballada i no arriba prou endins per soscavar els fonaments d'aquests edificis. Tanmateix, els edificis o estructures petits sovint reposen sobre uns fonaments prou poc profunds perquè aquest conjur els pugui danyar o fins i tot ensorrar parcialment.</p>",
+    "<p>El fang perdura fins que un <i>dissipar màgia</i> reeixit o el conjur <i>transmutar fang en roca</i> restableix la seva substància, però no necessàriament la seva forma. L'evaporació converteix el fang en terra normal al llarg d'uns dies. El temps exacte depèn de l'exposició al sol, al vent i del drenatge normal.</p>",
+    "<p><i>Transmutar roca en fang</i> contraresta i dissipa <i>transmutar fang en roca</i>.</p>"
+  ]
+}

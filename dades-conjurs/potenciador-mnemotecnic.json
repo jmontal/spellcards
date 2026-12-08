@@ -1,0 +1,31 @@
+{
+  "s": "potenciador-mnemotecnic",
+  "n": "Potenciador mnemotècnic",
+  "e": "Mnemonic Enhancer",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un tros de cordill i tinta feta de secreció de calamar barrejada amb sang de drac negre), F (una placa d'ivori de 50 mo de valor)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Llançar aquest conjur et permet preparar conjurs addicionals o retenir conjurs llançats recentment. Tria una d'aquestes dues versions en llançar el conjur.</p>",
+    "<p><b>Preparar</b>: prepares fins a tres nivells addicionals de conjurs. Un truc compta com a 1/2 nivell a aquest efecte. Prepares i llances aquests conjurs amb normalitat.</p>",
+    "<p><b>Retenir</b>: reténs qualsevol conjur de 3r nivell o inferior que haguessis llançat fins a 1 assalt abans de començar a llançar el <i>potenciador mnemotècnic</i>. Això restaura el conjur llançat prèviament a la teva ment.</p>",
+    "<p>En qualsevol cas, el conjur o els conjurs preparats o retinguts s'esvaeixen al cap de 24 hores (si no es llancen).</p>"
+  ]
+}

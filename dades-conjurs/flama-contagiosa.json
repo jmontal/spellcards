@@ -1,0 +1,36 @@
+{
+  "s": "flama-contagiosa",
+  "n": "Flama contagiosa",
+  "e": "Contagious Flame",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "tres raigs o més"
+    ],
+    "durada": "3 assalts",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "fire 6",
+    "Mystery": "volcano 6"
+  },
+  "desc": [
+    "<p>Llances raigs de foc contra diversos enemics. Pots disparar tres raigs, més un raig addicional per cada quatre nivells per sobre de l'11è (fins a un màxim de cinc raigs al nivell 19). Cada raig requereix un atac de contacte a distància per colpejar i causa 4d6 punts de dany de foc.</p>",
+    "<p>Els raigs es poden disparar contra el mateix objectiu o contra objectius diferents, però tots s'han d'apuntar a objectius que siguin a 30 peus o menys els uns dels altres i s'han de disparar simultàniament.</p>",
+    "<p>Cada assalt, en el teu torn, surt un nou raig de foc de cada criatura que hagi patit dany del conjur l'assalt anterior (aquests nous raigs ataquen com si els haguessis disparat tu, però el seu punt d'origen és la criatura que ha patit el dany anteriorment). Pots triar els nous objectius com a acció gratuïta, i tots han de ser dins de l'abast curt (25 peus + 5 peus/2 nivells) del seu nou punt d'origen. Aquest contagi de flames continua durant un total de tres assalts: una criatura pot ser colpejada més d'un cop per aquest conjur al llarg d'aquests tres assalts, tot i que mai per un raig de foc que surti d'ella mateixa.</p>"
+  ]
+}

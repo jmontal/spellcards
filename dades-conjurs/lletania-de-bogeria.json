@@ -1,0 +1,35 @@
+{
+  "s": "lletania-de-bogeria",
+  "n": "Lletania de bogeria",
+  "e": "Litany of Madness",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 4,
+    "inquisitor": 6
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 o més assalts (vegeu a continuació)",
+    "tirada": "no, vegeu a continuació",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "lunar 6"
+  },
+  "desc": [
+    "<p>Aquesta lletania és un sermó de bogeria. L'objectiu queda confús. Al començament de cada torn seu, pot fer una tirada de salvació de Voluntat contra l'efecte de confusió (CD del conjur). Si l'objectiu falla la tirada de salvació, continua confús. Si la supera, l'efecte s'acaba.</p>",
+    "<p>Mentre estigui subjecte a aquest conjur, l'objectiu no pot ser objectiu d'un altre conjur que tingui la paraula «lletania» al títol.</p>"
+  ]
+}

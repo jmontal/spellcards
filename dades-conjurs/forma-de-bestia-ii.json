@@ -1,0 +1,34 @@
+{
+  "s": "forma-de-bestia-ii",
+  "n": "Forma de bèstia II",
+  "e": "Beast Shape II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "magus": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de bèstia I</i>, excepte que també et permet adoptar la forma d'una criatura Menuda o Gran del tipus animal. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 60 peus, volar 60 peus (bona maniobrabilitat), nedar 60 peus, visió en la foscor 60 peus, visió amb poca llum, olfacte, presa (grab), abalançar-se (pounce) i ensopegada.</p>",
+    "<p><i>Animal Menut</i>: si la forma que prens és la d'un animal Menut, guanyes un bonificador de mida de +4 a la Destresa, un penalitzador de -2 a la Força i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Animal Gran</i>: si la forma que prens és la d'un animal Gran, guanyes un bonificador de mida de +4 a la Força, un penalitzador de -2 a la Destresa i un bonificador d'armadura natural de +4.</p>"
+  ]
+}

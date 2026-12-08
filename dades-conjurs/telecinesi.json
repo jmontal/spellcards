@@ -1,0 +1,39 @@
+{
+  "s": "telecinesi",
+  "n": "Telecinesi",
+  "e": "Telekinesis",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu o objectius",
+      "vegeu el text"
+    ],
+    "durada": "concentració (fins a 1 assalt/nivell) o instantània; vegeu el text",
+    "tirada": "Voluntat anul·la (objecte) o cap; vegeu el text",
+    "resistencia": "sí (objecte); vegeu el text"
+  },
+  "x": {
+    "Mystery": "ancestor 5"
+  },
+  "desc": [
+    "<p>Mous objectes o criatures concentrant-t'hi. Segons la versió triada, el conjur pot proporcionar una força suau i sostinguda, executar diverses maniobres de combat o exercir un únic impuls curt i violent.</p>",
+    "<p><b>Força sostinguda</b>: Una força sostinguda mou un objecte que no pesi més de 25 lliures per nivell de llançador (màxim 375 lliures al nivell 15) fins a 20 peus per assalt. Una criatura pot anul·lar l'efecte sobre un objecte que posseeix amb una tirada de salvació de Voluntat superada o amb resistència a conjurs. Aquesta versió del conjur pot durar 1 assalt per nivell de llançador, però s'acaba si deixes de concentrar-te. El pes es pot moure verticalment, horitzontalment o en ambdues direccions. Un objecte no es pot moure més enllà del teu abast. El conjur s'acaba si l'objecte és forçat més enllà de l'abast. Si deixes de concentrar-te per qualsevol motiu, l'objecte cau o s'atura.</p>",
+    "<p>Un objecte es pot manipular telecinèticament com si fos amb una mà. Per exemple, es pot estirar una palanca o una corda, girar una clau, fer rotar un objecte, etc., si la força necessària és dins del límit de pes. Potser fins i tot pots desfer nusos simples, tot i que activitats delicades com aquestes requereixen proves d'Intel·ligència de CD 15.</p>",
+    "<p><b>Maniobra de combat</b>: Alternativament, un cop per assalt, pots fer servir <i>telecinesi</i> per executar una empenta, un desarmament, una presa (incloent-hi immobilitzar) o una ensopegada. Resol aquests intents amb normalitat, tret que no provoquen atacs d'oportunitat, fas servir el teu nivell de llançador en comptes del teu BMC (bonificador de maniobra de combat), i afegeixes el teu modificador d'Intel·ligència (si ets mag) o de Carisma (si ets fetiller) en comptes del teu modificador de Força o de Destresa. No es permet cap tirada de salvació contra aquests intents, però la resistència a conjurs s'aplica amb normalitat. Aquesta versió del conjur pot durar 1 assalt per nivell de llançador, però s'acaba si deixes de concentrar-te.</p>",
+    "<p><b>Impuls violent</b>: Alternativament, l'energia del conjur es pot gastar en un sol assalt. Pots llançar una criatura o objecte per nivell de llançador (màxim 15) que siguin dins de l'abast i tots a 10 peus o menys els uns dels altres contra qualsevol objectiu a 10 peus o menys per nivell de tots els objectes. Pots llançar fins a un pes total de 25 lliures per nivell de llançador (màxim 375 lliures al nivell 15).</p>",
+    "<p>Has de superar tirades d'atac (una per criatura o objecte llançat) per colpejar l'objectiu amb els elements, fent servir el teu bonificador base d'atac + el teu modificador d'Intel·ligència (si ets mag) o de Carisma (si ets fetiller). Les armes causen el dany estàndard (sense bonificador de Força; tingues en compte que les fletxes o els virots causen dany com punyals de la seva mida quan es fan servir d'aquesta manera). Altres objectes causen un dany que va d'1 punt per cada 25 lliures (per a objectes menys perillosos) a 1d6 punts de dany per cada 25 lliures (per a objectes durs i densos). Els objectes i criatures que fallen l'objectiu aterren en una casella adjacent a l'objectiu.</p>",
+    "<p>Les criatures que cauen dins de la capacitat de pes del conjur es poden llançar, però tenen dret a tirades de salvació de Voluntat (i resistència a conjurs) per anul·lar l'efecte, igual que aquelles a les quals els objectes que sostenen són l'objectiu del conjur.</p>",
+    "<p>Si una criatura sotmesa a telecinesi és llançada contra una superfície sòlida, rep dany com si hagués caigut 10 peus (1d6 punts).</p>"
+  ]
+}

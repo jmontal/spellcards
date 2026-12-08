@@ -1,0 +1,41 @@
+{
+  "s": "tempesta-de-neu-fosa",
+  "n": "Tempesta de neu fosa",
+  "e": "Sleet Storm",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pols i aigua)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (40 peus de radi, 20 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "weather 4",
+    "Elemental School": "water 3",
+    "Mystery": "winter 3"
+  },
+  "desc": [
+    "<p>La neu fosa que cau amb força bloqueja tota la visió (fins i tot la visió en la foscor) dins de l'àrea i fa que el terra de l'àrea sigui gelat. Una criatura pot caminar dins de l'àrea de neu fosa o travessar-la a la meitat de la velocitat normal amb una prova d'Acrobàcies de CD 10. Si falla, no es pot moure aquell assalt, i si falla per 5 o més, cau (vegeu l'habilitat Acrobàcies per als detalls).</p>",
+    "<p>La neu fosa apaga torxes i focs petits.</p>"
+  ]
+}

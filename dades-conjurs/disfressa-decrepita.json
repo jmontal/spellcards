@@ -1,0 +1,31 @@
+{
+  "s": "disfressa-decrepita",
+  "n": "Disfressa decrèpita",
+  "e": "Decrepit Disguise",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 1,
+    "bard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte de 10 peus cúbics/nivell com a màxim"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "cap (objecte) o Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que un objecte sembli una versió sense valor de si mateix. Una espasa d'obra mestra o màgica podria semblar una fulla inútil, rovellada i abandonada, i un tron luxós podria semblar una cadira de fusta decrèpita. Si s'usa contra un objecte que algú porta, qui el sosté pot fer immediatament una tirada de salvació de Voluntat per descreure l'efecte. <i>Disfressa decrèpita</i> contraresta i dissipa <i>quintaessència</i>.</p>",
+    "<p><i>Disfressa decrèpita</i> es pot fer permanent amb el conjur <i>permanència</i> per part d'un llançador de nivell 9 o superior pel cost de 500 mo.</p>"
+  ]
+}

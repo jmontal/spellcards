@@ -1,0 +1,34 @@
+{
+  "s": "sagnar",
+  "n": "Sagnar",
+  "e": "Bleed",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 0,
+    "inquisitor": 0,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que una criatura viva que està per sota de 0 punts de vida però estabilitzada torni a estar moribunda. En llançar aquest conjur, tries com a objectiu una criatura viva que té -1 o menys punts de vida. Aquesta criatura comença a morir, i rep 1 punt de dany per assalt. La criatura es pot estabilitzar més endavant amb normalitat. Aquest conjur fa que una criatura que ja està morint rebi 1 punt de dany.</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "s": "donar-forma-a-la-fusta",
+  "n": "Donar forma a la fusta",
+  "e": "Wood Shape",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "shaman": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una peça de fusta tocada no més gran de 10 peus cúbics + 1 peu cúbic/nivell"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Domain": "artifice 2"
+  },
+  "desc": [
+    "<p><i>Donar forma a la fusta</i> et permet modelar una peça de fusta existent amb qualsevol forma que convingui al teu propòsit. Tot i que es poden fer baguls, portes i similars toscos, no és possible el detall fi. Hi ha un 30% de probabilitat que qualsevol forma que inclogui parts mòbils simplement no funcioni.</p>"
+  ]
+}

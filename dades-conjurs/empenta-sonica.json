@@ -1,0 +1,35 @@
+{
+  "s": "empenta-sonica",
+  "n": "Empenta sònica",
+  "e": "Sonic Thrust",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 5,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte) o cap (vegeu el text)",
+    "resistencia": "sí (objecte) (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Produeixes una ràfega de so que escombra la zona i pot llançar criatures o objectes lluny de tu, com la versió d'empenta violenta de <i>telecinesi</i>. Pots llançar un objecte o una criatura per nivell de llançador (màxim 15) que sigui dins de l'abast; vola en línia recta allunyant-se de tu. Qualssevol objectes o criatures llançats han d'estar a 10 peus o menys els uns dels altres. Pots llançar un pes total de fins a 25 lliures per nivell de llançador (màxim 375 lliures al nivell 15).</p>",
+    "<p>Pots fer servir aquest conjur per llançar un objecte o una criatura cap a un objectiu concret. Has de superar tirades d'atac (una per cada criatura o objecte llançat) per colpejar l'objectiu amb els elements, fent servir el teu bonificador d'atac base + el teu modificador d'Intel·ligència (si ets mag) o de Carisma (si ets bard o fetiller). Les armes llançades causen el dany estàndard (sense bonificador de Força; tingues en compte que les fletxes o els virots causen dany com les dagues de la seva mida quan es fan servir d'aquesta manera). Els altres objectes causen un dany que va d'1 punt per 25 lliures (per als objectes menys perillosos) a 1d6 punts de dany per 25 lliures (per als objectes durs i densos). Els objectes i les criatures que fallen l'objectiu cauen en un quadrat adjacent a l'objectiu.</p>",
+    "<p>Es poden llançar les criatures que no superin la capacitat de pes del conjur, però tenen dret a una tirada de salvació de Voluntat (i a la resistència a conjurs) per anul·lar l'efecte, igual que les criatures que sostenen objectes sobre els quals s'adreça el conjur.</p>",
+    "<p>Si una criatura llançada es llança contra una superfície sòlida, pateix dany com si hagués caigut 10 peus (1d6 punts).</p>"
+  ]
+}

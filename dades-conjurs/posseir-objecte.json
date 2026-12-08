@@ -1,0 +1,29 @@
+{
+  "s": "posseir-objecte",
+  "n": "Posseir objecte",
+  "e": "Possess Object",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "sorcerer/wizard": 5,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectiu",
+      "un objecte; vegeu el text"
+    ],
+    "durada": "1 hora/nivell o fins que tornis al teu cos",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>pot màgic</i>, excepte que transfereixes la teva ment a un sol objecte i l'animes com si fessis servir <i>animar objectes</i>, però la teva ment controla l'objecte com si fos el teu propi cos. No pots parlar ni llançar conjurs mentre posseeixes l'objecte. Com que el teu cos original està efectivament mort mentre dura aquest conjur, això suspèn temporalment les malalties, els verins i altres afliccions que t'afectin.</p>"
+  ]
+}

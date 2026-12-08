@@ -1,0 +1,32 @@
+{
+  "s": "possessio-d-objecte-menor",
+  "n": "Possessió d'objecte menor",
+  "e": "Object Possession, Lesser",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 4,
+    "spiritualist": 3,
+    "witch": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un objecte Menut o Petit que ningú no porta"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>possessió</i>, excepte que posseeixes un objecte en lloc d'una criatura.</p>",
+    "<p>Un objecte posseït esdevé capaç d'animar-se, i guanya les estadístiques d'un objecte animat de la seva mida (incloent-hi habilitats per valor d'1 punt de construcció). No pots fer servir cap conjur ni altres habilitats mentre posseeixes un objecte.</p>",
+    "<p>Un vincle espiritual connecta el teu cos amb l'objecte posseït, d'una manera semblant a un cordó de plata. Si en algun moment l'objecte posseït i el teu cos queden més lluny l'un de l'altre que l'abast curt (25 peus + 5 peus/2 nivells), aquest vincle es trenca, i la teva consciència torna al teu cos.</p>"
+  ]
+}

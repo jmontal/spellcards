@@ -1,0 +1,34 @@
+{
+  "s": "vida-falsa-major",
+  "n": "Vida falsa major",
+  "e": "False Life, Greater",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "witch": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "spiritualist": 4,
+    "shaman": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de sang)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>vida falsa</i>, excepte que obtens punts de vida temporals iguals a 2d10 + 1 punt per nivell de llançador (màxim +20). Els efectes d'aquest conjur no s'acumulen amb els de <i>vida falsa</i>.</p>"
+  ]
+}

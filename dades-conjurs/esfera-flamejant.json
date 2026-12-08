@@ -1,0 +1,39 @@
+{
+  "s": "esfera-flamejant",
+  "n": "Esfera flamejant",
+  "e": "Flaming Sphere",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "acg",
+  "v": {
+    "bloodrager": 2,
+    "druid": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (sèu, sofre i ferro en pols)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "esfera de 5 peus de diàmetre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "arson 2",
+    "Elemental School": "fire 2",
+    "Mystery": "solar 2"
+  },
+  "desc": [
+    "<p>Un globus de foc ardent roda en la direcció que assenyalis i crema els qui colpeja. Es mou 30 peus per assalt. Com a part d'aquest moviment, pot ascendir o saltar fins a 30 peus per colpejar un objectiu. Si entra en un espai amb una criatura, deixa de moure's durant l'assalt i causa 3d6 punts de dany de foc a aquella criatura, tot i que una tirada de salvació de Reflexos reeixida anul·la aquest dany. Una <i>esfera flamejant</i> rodola per sobre de barreres de menys de 4 peus d'alçada. Encén les substàncies inflamables que toca i il·lumina la mateixa àrea que una torxa.</p>",
+    "<p>L'esfera es mou mentre la dirigeixis activament (una acció de moviment per a tu); altrament, es queda quieta i crema. Es pot apagar per qualsevol mitjà que apagaria un foc normal de la seva mida. La superfície de l'esfera té una consistència esponjosa i cedent, de manera que no causa dany excepte per la seva flama. No pot apartar criatures que no vulguin ni abatre grans obstacles. Una <i>esfera flamejant</i> s'esvaeix si supera l'abast del conjur.</p>"
+  ]
+}

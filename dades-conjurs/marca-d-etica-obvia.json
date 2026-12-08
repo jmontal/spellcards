@@ -1,0 +1,31 @@
+{
+  "s": "marca-d-etica-obvia",
+  "n": "Marca d'ètica òbvia",
+  "e": "Mark of Obvious Ethics",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "acg",
+  "v": {
+    "cleric/oracle": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Marques una criatura amb un sigil lluminós. L'alineament de l'objectiu ha de ser oposat al teu en almenys un eix d'alineament (si ets neutral sense cap altre component d'alineament, l'objectiu ha de tenir un alineament sense component neutral). Qualsevol criatura que vegi l'objectiu pot fer una prova de Saber (Déus i plans) CD 15 per discernir-ne l'alineament, fins i tot si la marca està tapada. Coneixes la direcció i la distància a l'objectiu mentre es mantingui a 100 milles o menys de tu i en el mateix pla.</p>"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "s": "persecucio-divina",
+  "n": "Persecució divina",
+  "e": "Divine Pursuit",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "inquisitor": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell; vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Selecciona una criatura a 60 peus o menys a la qual hagis causat dany. Si aquesta criatura té velocitat d'excavar, d'escalar, de volar o de nedar, guanyes aquesta forma de moviment mentre duri el conjur, amb la mateixa velocitat i maniobrabilitat que la criatura seleccionada. Si això et dóna la velocitat d'excavar o de nedar, pots respirar mentre excaves o neges. Si la criatura s'allunya de tu 1.000 peus o més, el conjur s'acaba. Si la criatura té més d'un d'aquests tipus de moviment, tries un dels tipus que té la criatura.</p>"
+  ]
+}

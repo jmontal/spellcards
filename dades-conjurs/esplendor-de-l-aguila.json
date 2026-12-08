@@ -1,0 +1,41 @@
+{
+  "s": "esplendor-de-l-aguila",
+  "n": "Esplendor de l'àguila",
+  "e": "Eagle’s Splendor",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "antipaladin": 2,
+    "bard": 2,
+    "bloodrager": 2,
+    "cleric/oracle": 2,
+    "paladin": 2,
+    "shaman": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "investigator": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (plomes o excrements d'una àguila)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "imperious 2"
+  },
+  "desc": [
+    "<p>La criatura transmutada esdevé més serena, eloqüent i personalment contundent. El conjur atorga un bonificador de millora de +4 al Carisma, afegint els beneficis habituals a les proves d'habilitats basades en el Carisma i a altres usos del modificador de Carisma. Els bards, paladins i fetillers (i altres llançadors de conjurs que depenen del Carisma) afectats per aquest conjur no obtenen cap conjur addicional per l'increment de Carisma, però les CD de salvació dels conjurs que llancin sota l'efecte d'aquest conjur sí que augmenten.</p>"
+  ]
+}

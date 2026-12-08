@@ -1,0 +1,36 @@
+{
+  "s": "absorbir-toxicitat",
+  "n": "Absorbir toxicitat",
+  "e": "Absorb Toxicity",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "druid": 4,
+    "sorcerer/wizard": 5,
+    "witch": 4,
+    "hunter": 4,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una espina d'una planta verinosa)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell o fins que es descarregui",
+    "tirada": "vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Absorbeixes la toxicitat del que t'envolta i et tornes tòxic com a resultat.</p>",
+    "<p>Mentre estàs sota l'efecte d'aquest conjur, ets immune a les malalties i els verins amb què entres en contacte. Quan t'exposes a una malaltia o a un verí, pots triar absorbir-lo. Fer-ho posa fi a la immunitat que dona aquest conjur a qualsevol malaltia i verí que no sigui el que has absorbit. Continues sent immune a la nova afecció fins que s'acabi el conjur. Llançar <i>absorbir toxicitat</i> sobre tu mateix una segona vegada no et permet absorbir una segona toxina, sinó que restableix la durada de l'efecte als 10 minuts/nivell complets.</p>",
+    "<p>Mentre tinguis absorbida una malaltia o un verí, pots fer servir un atac de contacte cos a cos per transferir aquesta afecció a una altra criatura. Un atac que falla no descarrega el conjur, i pots tornar a intentar transferir l'afecció en els assalts següents. Si encertes, el conjur es descarrega, i el teu objectiu ha de fer una tirada de salvació contra l'afecció transferida (CD igual a la CD de la tirada de salvació d'aquest conjur o a la CD de la tirada de salvació de l'afecció, la que sigui més alta) o patir-ne l'efecte, o l'efecte inicial, immediatament. Després l'objectiu continua patint els efectes normals de l'afecció.</p>",
+    "<p>Si la durada del conjur s'acaba abans que hagis transferit l'afecció, quedes exposat a qualsevol verí o malaltia absorbits com si te'ls haguessis transferit a tu mateix, però guanyes un bonificador de +2 a les tirades de salvació contra aquesta instància concreta del verí o la malaltia.</p>"
+  ]
+}

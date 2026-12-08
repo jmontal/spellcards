@@ -1,0 +1,29 @@
+{
+  "s": "cano-arca",
+  "n": "Canó arcà",
+  "e": "Arcane Cannon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, F (un canó en miniatura ornamentat, forjat amb una gota de la teva sang, que costa 5.000 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un canó animat màgicament"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu focus es converteix en un canó arcà Mitjà que apareix en una casella desocupada dins de l'abast del conjur. Si no hi ha cap casella desocupada dins de l'abast, el conjur falla. El canó sorgeix carregat. Cada assalt a partir d'aleshores, el canó pot disparar o carregar-se. Un canó ha d'estar carregat per poder disparar. No cal que proporcionis munició al canó. En el teu torn, pots gastar una acció de moviment per ordenar al canó que es desplaci rodant fins a un lloc nou, movent-lo fins a 20 peus. Si el canó arcà surt alguna vegada de la teva línia de visió, s'esvaeix i la durada del conjur s'acaba. El canó té un increment d'abast de 50 peus. Ataca de contacte en el primer increment d'abast, i no té cap probabilitat d'encesa fallida. El canó actua com una arma amb la capacitat especial d'arma conductora, que pots fer servir per canalitzar les teves aptituds sortílegues o sobrenaturals sempre que et trobis dins de l'abast del <i>canó arcà</i>. El bonificador d'atac del canó és igual al teu nivell de llançador + el teu bonificador d'Intel·ligència o el teu bonificador de Carisma (per a mags o fetillers, respectivament) amb un +1 addicional per cada quatre nivells de llançador (màxim +5 al nivell 20). Si encerta, el canó causa 4d10 punts de dany. Els atacs del canó arcà tenen un modificador de crític de ×4.</p>",
+    "<p>El canó té CA 10, duresa 10 i 80 punts de vida. Si el canó és objecte d'un conjur o efecte que requereix una tirada de salvació, fa servir els teus modificadors de tirada de salvació. El canó no provoca mai atacs d'oportunitat. Si el canó és destruït, el teu focus també ho és.</p>"
+  ]
+}

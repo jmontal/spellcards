@@ -1,0 +1,33 @@
+{
+  "s": "cosit-de-tresors",
+  "n": "Cosit de tresors",
+  "e": "Treasure Stitching",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5,
+    "skald": 4,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una peça de tela brodada de no més de 10 peus de costat, valorada en 100 mo)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "tots els objectes sobre la tela"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "Fortalesa anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Pots transformar tots els objectes col·locats sobre una tela en una representació brodada i bidimensional, de manera que els pots emmagatzemar i transportar fàcilment. Pots apilar sobre la tela qualsevol quantitat o pes d'objectes sempre que la pila quedi dins de les dimensions de la tela (fins a un cub de 10 peus).</p>",
+    "<p>Quan llances el conjur, tota la pila desapareix dins de la tela i és substituïda per una imatge cosida molt fidel de la pila des de l'angle que vulguis. La tela conserva el seu pes i les seves dimensions normals. Pots restaurar la pila d'objectes en qualsevol moment com a acció d'assalt complet desplegant la tela i ordenant al conjur que s'acabi, cosa que consumeix la tela. Qualsevol altra persona que vulgui restaurar els objectes ha de dissipar amb èxit el teu conjur. Si la tela és destruïda o danyada de manera important, tots els objectes que conté es perden. Aquest conjur no pot afectar artefactes ni altres objectes igualment únics.</p>"
+  ]
+}

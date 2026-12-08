@@ -1,0 +1,31 @@
+{
+  "s": "projeccio-astral-menor",
+  "n": "Projecció astral menor",
+  "e": "Astral Projection, Lesser",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "projeccio-astral",
+  "bn": "Projecció astral",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>projecció astral</i>, excepte que no pots abandonar el Pla Astral ni explorar altres plans (tot i que sí que pots tornar al pla on eres quan vas llançar aquest conjur).</p>"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s": "lligam",
+  "n": "Lligam",
+  "e": "Binding",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (òpals valorats en 500 mo per Dau de Cop de la criatura objectiu, més altres components segons s'especifica més avall)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "vegeu el text (D)",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un conjur de <i>lligam</i> crea una subjecció màgica per retenir una criatura. L'objectiu només té una tirada de salvació inicial si els seus Daus de Cop són almenys la meitat del teu nivell de llançador.</p>",
+    "<p>Pots fer que t'ajudin fins a sis ajudants amb el conjur. Per cada ajudant que llanci <i>suggestió</i>, el teu nivell de llançador per a aquest llançament de <i>lligam</i> augmenta en 1. Per cada ajudant que llanci <i>dominar animal</i>, <i>dominar persona</i> o <i>dominar monstre</i>, el teu nivell de llançador per a aquest llançament de <i>lligam</i> augmenta en un nombre igual a un terç del nivell d'aquell ajudant, sempre que l'objectiu del conjur sigui adequat per a un conjur de <i>lligam</i>. Com que els conjurs dels ajudants es llancen simplement per millorar el teu nivell de llançador als efectes del conjur de <i>lligam</i>, les tirades de salvació i la resistència a conjurs contra els conjurs dels ajudants són irrellevants. El teu nivell de llançador determina si l'objectiu té una tirada de salvació de Voluntat inicial i quant dura el <i>lligam</i>. Tots els conjurs de <i>lligam</i> es poden descartar.</p>",
+    "<p>Sigui quina sigui la versió de <i>lligam</i> que llancis, pots especificar condicions desencadenants que posen fi al conjur i alliberen la criatura sempre que es produeixin. Aquestes condicions poden ser tan senzilles o elaborades com vulguis, però la condició ha de ser raonable i tenir probabilitat de produir-se. Les condicions es poden basar en el nom, la identitat o l'alineament d'una criatura, però en cas contrari s'han de basar en accions o qualitats observables. Els intangibles com el nivell, la classe, els Daus de Cop o els punts de vida no valen. Un cop llançat el conjur, les seves condicions desencadenants no es poden canviar. Fixar una condició d'alliberament augmenta la CD de la salvació (suposant que es permet una tirada de salvació) en 2.</p>",
+    "<p>Si llances qualsevol de les tres primeres versions de <i>lligam</i> (les de durada limitada), pots llançar conjurs de <i>lligam</i> addicionals per allargar l'efecte, superposant-ne les durades. Si ho fas, l'objectiu fa una tirada de salvació al final de la durada del primer conjur, fins i tot si el teu nivell de llançador era prou alt per no permetre una tirada de salvació inicial. Si la salvació de la criatura té èxit, tots els conjurs de <i>lligam</i> que ha rebut es trenquen.</p>",
+    "<p>El conjur de <i>lligam</i> té sis versions. Tria una de les versions següents quan llancis el conjur.</p>",
+    "<p><i>Encadenament</i>: el subjecte queda confinat per unes subjeccions que generen un conjur d'<i>antipatia</i> que afecta totes les criatures que s'acosten al subjecte, excepte tu. La durada és d'1 any per nivell de llançador. El subjecte d'aquesta forma de <i>lligam</i> queda confinat al lloc que ocupava quan va rebre el conjur. Llançar aquesta versió requereix una cadena prou llarga per envoltar la criatura tres vegades.</p>",
+    "<p><i>Son</i>: aquesta versió fa que el subjecte quedi en estat comatós durant un màxim d'1 any per nivell de llançador. El subjecte no necessita menjar ni beure mentre dorm, ni envelleix. Aquesta forma de <i>lligam</i> és una mica més fàcil de resistir. Redueix la CD de la salvació del conjur en 1. Llançar aquesta versió requereix un pot de sorra o de pètals de rosa. És un efecte de son.</p>",
+    "<p><i>Son lligat</i>: aquesta combinació d'encadenament i son dura fins a 1 mes per nivell de llançador. Redueix la CD de la salvació en 2. Llançar aquesta versió requereix tant una cadena llarga com un pot de sorra o de pètals de rosa. És un efecte de son.</p>",
+    "<p><i>Presó closa</i>: el subjecte és transportat a una àrea confinada, o hi és portat d'una altra manera, de la qual no pot sortir per cap mitjà. Aquest efecte és permanent. Redueix la CD de la salvació en 3. Llançar aquesta versió requereix una gàbia d'or minúscula valorada en 100 mo que es consumeix quan es llança el conjur.</p>",
+    "<p><i>Metamorfosi</i>: el subjecte adopta forma gasosa, excepte el cap o la cara. Queda retingut sense risc en un pot o un altre recipient, que pot ser transparent si així ho tries. La criatura continua sent conscient del seu entorn i pot parlar, però no pot sortir del recipient, atacar ni fer servir cap dels seus poders o habilitats. El <i>lligam</i> és permanent. El subjecte no necessita respirar, menjar ni beure mentre és metamorfosat, ni envelleix. Redueix la CD de la salvació en 4.</p>",
+    "<p><i>Contenció minimal</i>: el subjecte és reduït a una alçada d'1 polzada o menys i retingut dins d'una gemma, un pot o un objecte semblant. El <i>lligam</i> és permanent. El subjecte no necessita respirar, menjar ni beure mentre és contingut, ni envelleix. Redueix la CD de la salvació en 4.</p>",
+    "<p>No pots dissipar un conjur de <i>lligam</i> amb <i>dissipar màgia</i> ni amb un efecte semblant, tot i que un <i>camp antimàgic</i> o una <i>disjunció del mag</i> l'afecten amb normalitat. Una criatura extraplanar lligada no pot ser retornada al seu pla d'origen per <i>acomiadament</i>, <i>bandejament</i> ni cap efecte semblant.</p>"
+  ]
+}

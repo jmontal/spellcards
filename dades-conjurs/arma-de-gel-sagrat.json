@@ -1,0 +1,35 @@
+{
+  "s": "arma-de-gel-sagrat",
+  "n": "Arma de gel sagrat",
+  "e": "Holy Ice Weapon",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred",
+    "bo",
+    "aigua"
+  ],
+  "f": "acg",
+  "v": {
+    "inquisitor": 2,
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un flascó d'aigua beneïda, o 5 lliures de plata en pols valorades en 25 mo)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "una arma de gel"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees una arma d'obra mestra que té les qualitats del gel i de l'aigua beneïda. Aquesta arma ha de ser una arma simple o l'arma predilecta de la teva deïtat. L'arma causa el dany normal d'una arma d'aquell tipus, més 1 punt de dany de fred per nivell de llançador (màxim 10). A més, qualsevol criatura colpejada per l'arma també és colpejada per aigua beneïda, cosa que causa 1d4 punts de dany si la criatura és susceptible a l'aigua beneïda. Si l'arma surt de les teves mans durant més d'1 assalt, es fon i el conjur s'acaba.</p>",
+    "<p>Amb nivell de llançador 6, l'arma guanya la propietat especial d'arma retornant quan es llança, i es fon després d'un atac i es torna a formar a la teva mà just abans del teu torn següent.</p>"
+  ]
+}

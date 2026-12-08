@@ -1,0 +1,49 @@
+{
+  "s": "proteccio-contra-l-energia",
+  "n": "Protecció contra l'energia",
+  "e": "Protection from Energy",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "cleric/oracle": 3,
+    "druid": 3,
+    "inquisitor": 3,
+    "ranger": 2,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "summoner": 3,
+    "hunter": 2,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "luck 3, protection 3",
+    "Bloodline": "destined 3, elemental 3",
+    "Elemental School": "air 3, earth 3, fire 3, water 3",
+    "Mystery": "volcano 3"
+  },
+  "desc": [
+    "<p>La <i>protecció contra l'energia</i> concedeix immunitat temporal al tipus d'energia que especifiquis en llançar-la (àcid, fred, electricitat, foc o sònic). Quan el conjur absorbeix 12 punts per nivell de llançador de dany d'energia (fins a un màxim de 120 punts al 10è nivell), es descarrega.</p>",
+    "<p>La <i>protecció contra l'energia</i> se solapa amb <i>resistir energia</i> (i no s'hi acumula). Si un personatge és protegit per <i>protecció contra l'energia</i> i <i>resistir energia</i>, el conjur de <i>protecció</i> absorbeix el dany fins que s'esgota el seu poder.</p>",
+    "<h4>Protecció contra l'energia, comunal</h4>",
+    "<p><b>Nivell</b> clergue/oracle 4, druida 4, inquisidor 4, <span>psíquic 4,</span> explorador 3, fetiller/mag 4, convocador/convocador desencadenat 4<br/><b>Objectiu</b> criatures tocades</p>",
+    "<p>Aquest conjur funciona com <i>protecció contra l'energia</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades. Quan el conjur ha absorbit 12 punts de dany d'energia per nivell de llançador (màxim 120 punts) per a un subjecte, els efectes del conjur s'acaben per a aquest subjecte.</p>"
+  ]
+}

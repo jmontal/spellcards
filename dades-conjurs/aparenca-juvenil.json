@@ -1,0 +1,33 @@
+{
+  "s": "aparenca-juvenil",
+  "n": "Aparença juvenil",
+  "e": "Youthful Appearance",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que l'objectiu sembli una versió més jove d'ell mateix. Tries com de més jove sembla (per exemple, «10 anys» o «com un jove adult»). No pots canviar d'altra manera detalls de l'aspecte de l'objectiu que no estiguin directament associats amb l'envelliment (per exemple, els cabells grisos tornen al seu color original). L'objectiu no pot semblar tan més jove que canviï de mida. Aquest conjur no afecta cap modificació de puntuacions d'habilitat basada en l'edat ni cap altre efecte relacionat amb l'edat.</p>"
+  ]
+}

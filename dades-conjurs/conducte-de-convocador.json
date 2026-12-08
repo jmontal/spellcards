@@ -1,0 +1,32 @@
+{
+  "s": "conducte-de-convocador",
+  "n": "Conducte de convocador",
+  "e": "Summoner Conduit",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (dues mosques)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura invocada o eidolon"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aprofites la connexió mística invisible entre la criatura objectiu i el seu convocador per fer mal a aquest convocador. Cada vegada que la criatura invocada de l'objectiu sigui objectiu d'un conjur que causi dany, el convocador de l'objectiu també es considera objectiu d'aquell conjur. Aquest convocador gaudeix de les seves defenses normals contra el conjur, com ara una tirada de salvació i la resistència a conjurs, i no pot ser afectat si és en un altre pla d'existència.</p>"
+  ]
+}

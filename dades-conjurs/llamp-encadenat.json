@@ -1,0 +1,39 @@
+{
+  "s": "llamp-encadenat",
+  "n": "Llamp encadenat",
+  "e": "Chain Lightning",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una mica de pèl; un tros d'ambre, de vidre o una vareta de cristall; més una agulla de plata per nivell de llançador)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "un objectiu principal, més un objectiu secundari per nivell (cadascun dels quals ha de ser a un màxim de 30 peus de l'objectiu principal)"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "air 6",
+    "Bloodline": "djinni 6",
+    "Elemental School": "air 6, metal 6",
+    "Mystery": "heavens 6"
+  },
+  "desc": [
+    "<p>Aquest conjur crea una descàrrega elèctrica que comença com un sol raig que surt de la punta dels teus dits. A diferència de <i>llamp</i>, el <i>llamp encadenat</i> colpeja inicialment un sol objecte o criatura i després salta cap a altres objectius.</p>",
+    "<p>El raig causa 1d6 punts de dany d'electricitat per nivell de llançador (màxim 20d6) a l'objectiu principal. Després de colpejar-lo, el llamp pot saltar cap a un nombre d'objectius secundaris igual al teu nivell de llançador (màxim 20). Cada raig secundari colpeja un objectiu i causa tant de dany com el raig principal.</p>",
+    "<p>Cada objectiu pot intentar una tirada de salvació de Reflexos per reduir el dany a la meitat. La CD de Reflexos per reduir a la meitat el dany dels raigs secundaris és 2 inferior a la CD per reduir a la meitat el dany del raig principal. Tu tries els objectius secundaris com vulguis, però han de ser tots a un màxim de 30 peus de l'objectiu principal, i cap objectiu no pot ser colpejat més d'una vegada. Pots optar per afectar menys objectius secundaris que el màxim.</p>"
+  ]
+}

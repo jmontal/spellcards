@@ -1,0 +1,33 @@
+{
+  "s": "escut-de-fortificacio",
+  "n": "Escut de fortificació",
+  "e": "Shield of Fortification",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "inquisitor": 1,
+    "paladin": 1,
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Mystery": "succor 2"
+  },
+  "desc": [
+    "<p>Crees una barrera màgica que protegeix les zones vitals d'un objectiu. Quan l'objectiu rep un cop crític o un atac furtiu, hi ha un 25% de probabilitat que el cop crític o l'atac furtiu quedi anul·lat i que el dany es tiri normalment. Aquest benefici no s'acumula amb altres efectes que puguin convertir els cops crítics o els atacs furtius en atacs normals, com la propietat especial d'armadura de fortificació.</p>"
+  ]
+}

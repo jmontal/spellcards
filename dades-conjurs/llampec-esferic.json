@@ -1,0 +1,38 @@
+{
+  "s": "llampec-esferic",
+  "n": "Llampec esfèric",
+  "e": "Ball Lightning",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire",
+    "electricitat"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "magus": 4,
+    "shaman": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un anell de ferro petit)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "dues o més esferes de 5 peus de diàmetre"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees dos globus de llamps que volen en la direcció que indiquis. Per cada 4 nivells de llançador per sobre del 7è, crees un globus de llamps addicional (3 globus al nivell 11, 4 globus al 15, fins al màxim de 5 globus al nivell 19). Aquests globus volen a una velocitat de 20 peus per assalt i tenen una maniobrabilitat perfecta. El vent no afecta el rumb d'una esfera voladora.</p>",
+    "<p>Si un globus entra en l'espai d'una criatura, deixa de moure's durant l'assalt i causa 3d6 punts de dany d'electricitat a aquella criatura, tot i que una tirada de salvació de Reflexos reeixida anul·la el dany. Les criatures que porten armadura de metall pateixen un penalitzador de -4 a aquesta tirada de salvació.</p>",
+    "<p>Cada globus es mou mentre el dirigeixis activament (dirigir totes les esferes creades amb un sol llançament d'aquest conjur és una acció de moviment per a tu); en cas contrari, es queden quietes. Aquests globus no tenen massa i no poden apartar criatures que no vulguin moure's ni desplaçar objectes sòlids. Un globus de <i>llampec esfèric</i> s'apaga si surt de l'abast del conjur.</p>"
+  ]
+}

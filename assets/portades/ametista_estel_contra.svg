@@ -1,16 +1,36 @@
-<svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 630 880" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fonsMoratC" x1="0%" y1="0%" x2="100%" y2="100%">
+    
+    <linearGradient id="gradFons" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#26133a" />
+      <stop offset="55%" stop-color="#190b29" />
       <stop offset="100%" stop-color="#11071c" />
     </linearGradient>
-    <linearGradient id="orMoratC" x1="0%" y1="0%" x2="100%" y2="100%">
+
+    <linearGradient id="gradLinia" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f7dca1" />
+      <stop offset="50%" stop-color="#d4a24c" />
       <stop offset="100%" stop-color="#b88435" />
     </linearGradient>
+
+    <radialGradient id="gradAccent" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e0aaff" />
+      <stop offset="55%" stop-color="#9d4edd" />
+      <stop offset="100%" stop-color="#3c096c" />
+    </radialGradient>
   </defs>
-  <rect x="6" y="6" width="228" height="328" rx="14" fill="url(#fonsMoratC)" stroke="#090310" stroke-width="3" />
-  <rect x="14" y="14" width="212" height="312" rx="10" fill="none" stroke="url(#orMoratC)" stroke-width="1.5" />
-  <circle cx="120" cy="170" r="28" fill="none" stroke="url(#orMoratC)" stroke-width="1.4" />
-  <polygon points="120,148 125,165 142,170 125,175 120,192 115,175 98,170 115,165" fill="url(#orMoratC)" />
+
+  
+  <rect x="0" y="0" width="630" height="880" fill="url(#gradFons)" />
+
+  
+  <rect x="28" y="28" width="574" height="824" rx="18" fill="none" stroke="url(#gradLinia)" stroke-width="3.7" />
+
+  
+  <circle cx="315" cy="440" r="118" fill="none" stroke="url(#gradLinia)" stroke-width="2.2" stroke-dasharray="10 7" opacity="0.75" />
+  <polygon points="315,302 334,421 453,440 334,459 315,578 296,459 177,440 296,421" fill="none" stroke="url(#gradLinia)" stroke-width="3.2" stroke-linejoin="round" />
+
+  
+  <ellipse cx="315" cy="440" rx="34" ry="42" fill="url(#gradAccent)" stroke="url(#gradLinia)" stroke-width="4.2" />
+  <polygon points="315,408 334,440 315,472 296,440" fill="none" stroke="#f3d5ff" stroke-width="1.6" opacity="0.7" />
 </svg>

@@ -1,0 +1,32 @@
+{
+  "s": "torxa-ardent",
+  "n": "Torxa ardent",
+  "e": "Firebrand",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura per cada 4 nivells, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu), però vegeu més avall",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Elemental School": "fire 7"
+  },
+  "desc": [
+    "<p>Marques diversos aliats amb una runa flamejant. Aquesta runa no causa dany i emet llum com si fos una torxa. Mentre crema la <i>torxa ardent</i>, qualsevol criatura que marqui és immune al dany de qualsevol conjur de foc que llancis. Totes les armes de l'objectiu (tant naturals com manufacturades) infligeixen +1d6 punts de dany de foc en colpejar (aquest dany de foc addicional s'acumula amb qualsevol quantitat de dany de foc que les armes de la criatura ja puguin infligir). En qualsevol moment durant la durada del conjur, una criatura que porti una <i>torxa ardent</i> pot llançar un raig de foc contra qualsevol objectiu a 30 peus o menys com a acció ràpida. Aquest raig requereix un atac de contacte a distància per colpejar i causa 6d6 punts de dany de foc. Un cop una criatura ha fet servir la seva <i>torxa ardent</i> per disparar un raig d'aquesta manera, els efectes del conjur s'acaben per a aquesta criatura.</p>"
+  ]
+}

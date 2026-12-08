@@ -1,0 +1,34 @@
+{
+  "s": "fisonomia-monstruosa-ii",
+  "n": "Fisonomia monstruosa II",
+  "e": "Monstrous Physique II",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "magus": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>fisonomia monstruosa I</i>, excepte que també et permet adoptar la forma d'una criatura Menuda o Gran del tipus humanoide monstruós. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: escalar 60 peus, volar 60 peus (bona maniobrabilitat), nedar 60 peus, visió en la foscor 60 peus, visió amb poca llum, olfacte, immobilitat, arpar, atac de salt, mimetisme, abalançar-se, imitació de sons, parlar amb taurons i ensopegada. Si la criatura té la qualitat especial d'armes de mida reduïda, guanyes aquesta qualitat.</p>",
+    "<p><i>Humanoide monstruós Menut</i>: si la forma que prens és la d'un humanoide monstruós Menut, guanyes un bonificador de mida de +4 a la Destresa, un penalitzador de -2 a la Força i un bonificador d'armadura natural de +1.</p>",
+    "<p><i>Humanoide monstruós Gran</i>: si la forma que prens és la d'un humanoide monstruós Gran, guanyes un bonificador de mida de +4 a la Força, un penalitzador de -2 a la Destresa i un bonificador d'armadura natural de +4.</p>"
+  ]
+}

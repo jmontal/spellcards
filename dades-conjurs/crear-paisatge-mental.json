@@ -1,0 +1,40 @@
+{
+  "s": "crear-paisatge-mental",
+  "n": "Crear paisatge mental",
+  "e": "Create Mindscape",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat (descreure); vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un paisatge mental immersiu al qual entren alhora la teva ment i la d'una altra criatura.</p>",
+    "<p>Tries si el paisatge mental és manifest o velat, i si és inofensiu o nociu. Pots triar qualsevol tret de forma i mida, així com qualsevol tret de gravetat (tot i que no pots fer que la gravetat sigui tan forta que faci mal a les criatures de dins).</p>",
+    "<p>El paisatge mental té temps normal, cap tret d'alineament i màgia normal.</p>",
+    "<p>Designes on apareixeu tu i el teu subjecte.</p>",
+    "<p>No necessites línia de visió per atreure la criatura subjecte cap al paisatge mental, però has de ser conscient de la seva presència dins de l'abast. Si tries com a objectiu una àrea amb més d'una criatura conscient i no has vist mai cap de les criatures (per exemple, si saps que un grup de soldats és dins d'una caserna però no els pots veure a través de la porta), el subjecte d'aquest conjur es tria a l'atzar. Si has vist de primera mà la criatura que vols triar com a objectiu (continuant amb l'exemple, si has vist el sergent entrar a la sala uns moments abans), la pots triar sense errar d'entre totes les criatures.</p>",
+    "<p>Has d'aparèixer en algun lloc del teu paisatge mental, tot i que és relativament fàcil protegir-te de la vista de qualsevol altra criatura de dins si no s'adonen que són en un paisatge mental.</p>",
+    "<p>També has de crear una manera de sortir del paisatge mental quan llances aquest conjur, i aquesta manera ha de ser possible d'aconseguir segons els trets del paisatge mental, encara que sigui obscura o difícil. El màster decideix si una manera d'escapar és raonable. Qualsevol cosa que fos una manera raonable de despertar d'un somni durant el son profund podria permetre sortir d'un paisatge mental.</p>",
+    "<p>Més criatures a més de les dues inicials poden entrar en un paisatge mental existent, normalment amb el conjur <i>porta de paisatge mental</i>. Pots crear criatures il·lusòries dins del paisatge mental, però només en pots dirigir una alhora o concentrar-te en una.</p>",
+    "<p>Només aquesta criatura és creïble; les altres en gran part es queden callades o diuen frases genèriques i repetitives.</p>",
+    "<p>Com és normal amb els paisatges mentals, tu i qualsevol altra criatura dins del paisatge mental no podeu fer accions al món real, i els vostres cossos perden el bonificador de Destresa a la CA.</p>",
+    "<p>Si tries crear un paisatge mental velat, la primera vegada que una altra criatura interactua amb l'entorn pot fer una tirada de salvació de Voluntat per descreure l'efecte. Descreure un paisatge mental revela a aquesta criatura que és dins d'un paisatge mental i li dona el coneixement necessari per sortir-ne, però no l'allibera del paisatge mental. Per exemple, si crees un paisatge mental amb la forma d'un saló dins d'una mansió senyorial, i la teva criatura objectiu supera la tirada de salvació de Voluntat, entén que sortint per la porta principal de la mansió pot tornar al seu cos físic, però ha de moure's realment pel paisatge mental de la mansió per arribar a la porta principal i sortir per fugir del paisatge mental. Si el paisatge mental és manifest, la criatura sap automàticament com sortir-ne si així ho vol.</p>",
+    "<p>Aquest conjur s'acaba en qualsevol moment que triïs abandonar el paisatge mental, i això també allibera l'objectiu. Qualsevol criatura que baixi de 0 punts de vida dins del paisatge mental torna al seu cos. Si això et passa a tu, el conjur també s'acaba i allibera qualsevol criatura que hi sigui encara.</p>",
+    "<p><i>Crear paisatge mental</i> es pot fer permanent amb el conjur <i>permanència</i> per part d'un llançador de nivell 12 o superior amb un cost de 10.000 mo. Tu i les altres criatures que coneguin un paisatge mental permanent podeu entrar-hi i sortir-ne amb el conjur <i>porta de paisatge mental</i>.</p>"
+  ]
+}

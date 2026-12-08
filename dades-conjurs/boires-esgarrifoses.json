@@ -1,0 +1,36 @@
+{
+  "s": "boires-esgarrifoses",
+  "n": "Boires esgarrifoses",
+  "e": "Haunting Mists",
+  "esc": "il·lusió",
+  "sub": "aparença",
+  "d": [
+    "por",
+    "ombra"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "20 peus",
+    "objectiu": [
+      "Efecte",
+      "núvol que s'escampa en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "void 2"
+  },
+  "desc": [
+    "<p>Al teu voltant sorgeix una il·lusió de vapor boirós habitat per formes ombrívoles. És estacionària. La boira il·lusòria enfosqueix tota la vista, inclosa la visió en la foscor, més enllà de 5 peus. Una criatura a 5 peus de distància té dissimulació (els atacs tenen un 20% de probabilitat de fallar). Les criatures més allunyades tenen dissimulació total (50% de probabilitat de fallar, i l'atacant no pot fer servir la vista per localitzar l'objectiu). Totes les criatures dins de la boira han de superar una salvació o patir 1d2 punts de dany de Saviesa i quedar esporuguides. L'estat d'esporuguit dura mentre la criatura es mantingui dins de la boira.</p>"
+  ]
+}

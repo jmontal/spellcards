@@ -1,0 +1,32 @@
+{
+  "s": "simbol-de-guariment",
+  "n": "Símbol de guariment",
+  "e": "Symbol of Healing",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "paladin": 4,
+    "witch": 4,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 500 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat la meitat (inofensiu) (vegeu el text)",
+    "resistencia": "sí (inofensiu) (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, excepte que totes les criatures a 60 peus o menys del <i>símbol de guariment</i> queden banyades d'energia positiva i curen 2d8 punts de dany + 1 punt per nivell de llançador (màxim +15). Els morts vivents i altres criatures que pateixen dany per l'energia positiva reben en canvi 2d8 punts de dany + 1 punt per nivell de llançador (màxim +15); una tirada de salvació de Voluntat redueix aquest dany a la meitat. Una criatura només pot ser curada o ferida pel símbol una vegada en un període de 24 hores. Un cop activat, el símbol continua actiu durant 10 minuts per nivell de llançador.</p>",
+    "<p>El <i>símbol de guariment</i> es pot fer permanent amb el conjur <i>permanència</i> si el llançador és de nivell 10 o superior, pel cost de 10.000 mo.</p>"
+  ]
+}

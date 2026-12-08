@@ -1,0 +1,32 @@
+{
+  "s": "fossa-amb-punxes",
+  "n": "Fossa amb punxes",
+  "e": "Spiked Pit",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 3,
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una pala en miniatura valorada en 10 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "forat de 10 peus per 10 peus, de 10 peus de fondària per cada 2 nivells"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "caves 3",
+    "Elemental School": "earth 3"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crear fossa</i>, excepte que la fossa està folrada de punxes terriblement esmolades al fons i a les parets, i té una fondària màxima de 50 peus. Les criatures que cauen dins de la fossa reben el dany de caiguda normal, més 2d6 punts de dany perforant de les punxes. Qualsevol criatura o objecte que entri en contacte amb les punxes de les parets, com ara una criatura que intenta sortir-ne escalant, o una corda o altres ajudes típiques per a l'escalada, rep 1d6 punts de dany perforant cada assalt que és en contacte amb les parets. Per a qui estigui disposat a acceptar el dany que es rep mentre escala, les parets de la fossa tenen una CD d'Escalar de 20.</p>"
+  ]
+}

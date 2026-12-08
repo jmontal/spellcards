@@ -1,0 +1,28 @@
+{
+  "s": "robatori-d-arcans",
+  "n": "Robatori d'arcans",
+  "e": "Arcana Theft",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "magus": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com un conjur de <i>dissipar màgia</i> dirigit, excepte que només afecta criatures i requereix un atac de contacte cos a cos. Si l'atac de contacte cos a cos té èxit i el conjur dissipa amb èxit un conjur que afecti l'objectiu, aquell conjur se't transfereix a tu, com si fossis l'objectiu original. No obtens una nova tirada de salvació ni una nova prova de resistència a conjurs contra aquest conjur, i n'has d'acceptar els efectes encara que no siguin beneficiosos. Això no altera la durada del conjur; per exemple, si al conjur només li queden 4 assalts de durada quan és robat, només t'afecta durant 4 assalts. Si el conjur o efecte té una durada permanent, la seva durada continua durant 1 hora per nivell de llançador del llançador original, passada la qual s'acaba. El conjur robat no torna a l'objectiu original.</p>"
+  ]
+}

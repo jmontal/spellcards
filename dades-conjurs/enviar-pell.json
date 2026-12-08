@@ -1,0 +1,36 @@
+{
+  "s": "enviar-pell",
+  "n": "Enviar pell",
+  "e": "Skinsend",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que la teva pròpia pell se't desprengui del cos i s'animi com una criatura màgica que controles. Pots projectar la teva consciència a la pell animada o fer-la tornar al teu cos real com a acció estàndard. Quan la teva consciència és al teu cos, estàs indefens (llevat de transferir la teva voluntat a la pell o de descartar el conjur).</p>",
+    "<p>La teva pell posseïda és idèntica a tu en tots els aspectes, excepte els següents: només té la meitat dels punts de vida que tenies en el moment de llançar el conjur, i no pot ser curada per sobre d'aquest màxim; tipus, trets i immunitats de constructe; For 3, Con —; RD 10/perforant o tallant; i compressió (com l'habilitat universal de monstre). La teva pell pot fer qualsevol acció que podries fer normalment en el teu propi cos (com lluitar o llançar conjurs).</p>",
+    "<p>Quan la teva pell surt del teu cos, els punts de vida del teu cos cauen a 0. El teu cos no pot curar el dany de manera natural mentre no tinguis pell, ni funcionen sobre el teu cos els conjurs que curen dany de punts de vida; només la regeneració (d'un conjur de <i>regenerar</i>, d'un <i>anell de regeneració</i>, de l'habilitat de monstre de regeneració o de qualsevol altre efecte que pugui fer créixer extremitats perdudes) o <i>guarir</i> poden fer créixer la teva pell i permetre't curar per sobre de 0 punts de vida.</p>",
+    "<p>Si el teu cos és regenerat abans que la teva pell hi torni, la pell mor i la teva consciència torna automàticament al teu cos. La teva pell es pot conservar amb <i>repòs suau</i> i serveix per a qualsevol finalitat que requereixi una mica de la teva carn (com un conjur de <i>resurrecció</i>) o qualsevol màgia o ritual que requereixi la pell d'una criatura.</p>",
+    "<p>Quan la teva pell torna al teu cos, recuperes punts de vida iguals als punts de vida restants de la teva pell. Si el conjur s'acaba abans que et reunifiquis amb la teva pell o si la teva pell és morta mentre ets al teu cos, continues indefens i a 0 punts de vida fins que se't restitueixi el cos sencer (cosa que requereix màgia poderosa, com s'ha descrit més amunt). Si el teu cos mor mentre posseeixes la teva pell, mors quan s'acaba el conjur, independentment dels punts de vida que li quedin a la pell. Si el teu cos o la teva pell són morts amb la teva consciència a dins, el conjur s'acaba i ets mort a l'instant.</p>",
+    "<p>Aquest conjur et deixa cicatrius llargues a la pell allà on s'ha escindit, tot i que normalment s'esvaeixen amb l'ús de màgia curativa.</p>"
+  ]
+}

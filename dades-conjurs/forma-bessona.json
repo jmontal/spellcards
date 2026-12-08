@@ -1,0 +1,32 @@
+{
+  "s": "forma-bessona",
+  "n": "Forma bessona",
+  "e": "Twin Form",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una barreja de terra i sang del llançador)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest extracte separa del teu cos un doble perfecte de tu mateix, vestit i equipat exactament com tu. Pots transferir la teva consciència d'un cos a l'altre un cop per assalt com a acció gratuïta. Aquest canvi es produeix o bé immediatament abans del teu torn o bé immediatament després, però no durant l'assalt. Pots actuar amb normalitat en el cos que habites. L'altre jo és tractat com si estigués estabornit, tret que pot fer una sola acció de moviment cada assalt durant el teu torn. El teu bessó no pot parlar mentre ets a l'altre cos, i no pot flanquejar, fer atacs d'oportunitat ni amenaçar d'una altra manera els enemics.</p>",
+    "<p>Tant tu com el teu bessó teniu les mateixes estadístiques i comenceu amb el nombre de punts de vida que tenies quan vas ingerir l'extracte. Un cop us heu separat, aquests punts de vida es comptabilitzen per separat. Qualsevol conjur, extracte o efecte màgic (com els de les pocions) que fos actiu quan vas ingerir l'extracte és actiu tant per a tu com per al teu bessó. Si algun d'aquests efectes expira, és dissipat, és descartat o s'utilitza o s'acaba d'alguna altra manera, s'acaba per als dos. Els extractes o conjurs llançats després que us separeu us afecten a tu i al teu bessó com si fóssiu dos objectius diferents. El teu equip està vinculat entre els teus dos jos, i si un objecte d'un d'ells és consumit o destruït, el seu duplicat també es gasta o es destrueix.</p>",
+    "<p>El cos que no habites es desfà en pols quan la durada de l'extracte expira o és descartat. Si el cos que habites és destruït, passes immediatament al teu jo supervivent i l'extracte s'acaba a l'instant. El cos que has deixat enrere es desfà en pols, i quedes atordit fins al començament del teu torn següent. Si el cos que no habites és destruït, l'extracte també s'acaba immediatament, però no pateixes cap efecte advers.</p>",
+    "<p>No tens cap capacitat especial per percebre què experimenta el teu segon cos, tot i que saps immediatament si ha estat destruït. Pots canviar de cos a qualsevol distància dins del mateix pla. Si els teus cossos passen a plans diferents (també mitjançant l'ús de <i>teleportació</i> o <i>parpelleig</i>), el cos que habites sobreviu, mentre que l'altre cos és destruït.</p>"
+  ]
+}

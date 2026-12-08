@@ -1,0 +1,41 @@
+{
+  "s": "resistencia",
+  "n": "Resistència",
+  "e": "Resistance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 0,
+    "cleric/oracle": 0,
+    "druid": 0,
+    "inquisitor": 0,
+    "paladin": 1,
+    "shaman": 0,
+    "sorcerer/wizard": 0,
+    "summoner": 0,
+    "witch": 0,
+    "spiritualist": 0,
+    "hunter": 0,
+    "skald": 0,
+    "warpriest": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una capa en miniatura)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 minut",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Impregnes el subjecte d'energia màgica que el protegeix dels danys i li concedeix un bonificador de resistència de +1 a les tirades de salvació.</p>",
+    "<p><i>Resistència</i> es pot fer permanent amb un conjur de <i>permanència</i>.</p>"
+  ]
+}

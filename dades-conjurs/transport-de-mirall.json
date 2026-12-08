@@ -1,0 +1,30 @@
+{
+  "s": "transport-de-mirall",
+  "n": "Transport de mirall",
+  "e": "Mirror Transport",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una bola de vidre o de metall i un llaç retorçat de pergamí)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un mirall"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "sí (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>amagatall del mirall</i>, tret que qualsevol criatura que entri al mirall objectiu pot gastar una acció ràpida per sortir per un altre mirall que es trobi a 500 peus o menys, com si utilitzés <i>porta dimensional</i>; és un transport d'anada. La criatura només pot sortir per un mirall si cabria per una obertura de la mateixa mida que el mirall. Cada transport a través del mirall objectiu redueix la durada del conjur en 1 hora.</p>"
+  ]
+}

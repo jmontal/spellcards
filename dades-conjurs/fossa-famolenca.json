@@ -1,0 +1,32 @@
+{
+  "s": "fossa-famolenca",
+  "n": "Fossa famolenca",
+  "e": "Hungry Pit",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (una pala en miniatura valorada en 10 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "forat de 10 peus per 10 peus, de 10 peus de fondària per cada 2 nivells"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell",
+    "tirada": "Reflexos anul·la; Reflexos la meitat; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "caves 5",
+    "Elemental School": "earth 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>crear fossa</i>, excepte que la fossa té la capacitat d'estrènyer i aixafar qualsevol criatura atrapada dins seu i té una fondària màxima de 100 peus. Les criatures que cauen al forat pateixen dany per caiguda amb normalitat. A més, qualsevol que sigui dins la fossa, no només els qui són al fons, pateix 4d6 punts de dany contundent cada assalt mentre la fossa es contrau i després torna a la seva mida normal (una tirada de salvació de Reflexos superada redueix aquest dany a la meitat). Les parets sempre canviants de la fossa són força difícils d'escalar i tenen una CD d'Escalar de 35.</p>"
+  ]
+}

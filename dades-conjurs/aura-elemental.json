@@ -1,0 +1,43 @@
+{
+  "s": "aura-elemental",
+  "n": "Aura elemental",
+  "e": "Elemental Aura",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "fred",
+    "electricitat",
+    "or fire"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Bloodline": "boreal 3",
+    "Elemental School": "air 3, earth 3, fire 3, water 3",
+    "Mystery": "elemental 3"
+  },
+  "desc": [
+    "<p>Aquest conjur forma una aura d'energia al teu voltant que fa mal a tots els qui s'hi acosten. Tria un tipus d'energia: àcid, fred, electricitat o foc. Les criatures adjacents a tu quan es llança aquest conjur i a l'inici del teu torn reben 2d6 punts de dany d'energia del tipus escollit. Aquesta aura té un efecte addicional, segons el tipus d'energia escollit.</p>",
+    "<ul><li><b>Àcid</b>: les criatures afectades per la teva aura reben 1 punt de dany d'àcid continuat per assalt durant 1 assalt per cada tres nivells de llançador, i queden indisposades mentre duri el dany d'àcid continuat.</li><li><b>Fred</b>: les criatures afectades per la teva aura queden fatigades. Una criatura que ja estigui fatigada no pateix cap efecte addicional.</li><li><b>Electricitat</b>: les criatures afectades per la teva aura queden trontollades durant 1 assalt.</li><li><b>Foc</b>: les criatures afectades per la teva aura prenen foc.</li></ul>",
+    "<p>Les criatures adjacents a tu poden fer una tirada de salvació de Reflexos per reduir el dany a la meitat i anul·lar l'efecte addicional. Els efectes addicionals de l'aura no s'acumulen si una criatura rep dany de la teva aura diverses vegades. Només pots tenir una <i>aura elemental</i> en vigor alhora. Quan llances aquest conjur per causar dany d'àcid, fred, electricitat o foc, és un conjur d'aquest tipus.</p>"
+  ]
+}

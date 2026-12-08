@@ -1,0 +1,28 @@
+{
+  "s": "immunitat-als-conjurs-major-comunal",
+  "n": "Immunitat als conjurs major comunal",
+  "e": "Spell Immunity, Greater Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "cleric/oracle": 9
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immunitat als conjurs major</i>, excepte que reparteixes la durada entre les criatures en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "s": "atac-del-corb-de-sang",
+  "n": "Atac del corb de sang",
+  "e": "Blood Crow Strike",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "foc"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els teus cops sense armes alliberen descàrregues d'energia en forma de raigs de foc o de corbs vermells brillants, que volen a l'instant per colpejar el teu objectiu. Pots fer atacs de cop sense armes o de ràfega de cops contra l'objectiu com si fos dins de la teva àrea amenaçada; cada atac reeixit causa dany com si l'haguessis colpejat amb el teu cop sense armes, excepte que la meitat del dany és de foc i l'altra meitat és d'energia negativa (aquesta energia negativa no guareix els morts vivents). Per exemple, si ets un monjo de nivell 14, pots fer servir una ràfega de cops per atacar cinc vegades, de manera que crees un corb d'energia per cada atac reeixit contra l'objectiu i cada corb causa 2d6 punts de dany (més els modificadors de cop sense armes corresponents).</p>"
+  ]
+}

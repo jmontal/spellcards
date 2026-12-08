@@ -1,0 +1,30 @@
+{
+  "s": "amagar-campament",
+  "n": "Amagar campament",
+  "e": "Hide Campsite",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 3,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un brot de vesc i un vial de mercuri)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "un cub de 20 peus"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "Voluntat, incredulitat (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que l'àrea al voltant d'un campament sembli un bardissar de fullatge intacte i hostil, o alguna altra característica poc acollidora que concordi amb el terreny circumdant. Les criatures de fora de l'àrea no poden percebre cap activitat que hi passi: no poden olorar fogueres ni menjar que es cuina, no poden sentir converses, sorolls forts ni conjurs que es llancen, i ni tan sols poden notar la calor ni una ràfega de vent que vingui de l'àrea. Els qui són dins de l'àrea hi veuen cap a fora amb normalitat. Quan una criatura posa un peu a l'àrea del conjur, hi pot veure tot, dins i al voltant, amb normalitat.</p>"
+  ]
+}

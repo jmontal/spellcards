@@ -1,0 +1,36 @@
+{
+  "s": "tall-afilat",
+  "n": "Tall afilat",
+  "e": "Keen Edge",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bloodrager": 3,
+    "inquisitor": 3,
+    "magus": 3,
+    "sorcerer/wizard": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una arma o 50 projectils, tots els quals han d'estar junts en el moment del llançament"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte)",
+    "resistencia": "sí (inofensiu, objecte)"
+  },
+  "x": {
+    "Subdomain": "murder 3",
+    "Elemental School": "metal 3",
+    "Mystery": "metal 3"
+  },
+  "desc": [
+    "<p>Aquest conjur fa que una arma sigui màgicament <i>afilada</i>, millorant la seva capacitat de causar cops decisius. Aquesta transmutació duplica l'interval d'amenaça de l'arma. Un interval d'amenaça de 20 passa a ser 19-20, un interval d'amenaça de 19-20 passa a ser 17-20, i un interval d'amenaça de 18-20 passa a ser 15-20. El conjur només es pot llançar sobre armes perforants o tallants. Si es llança sobre fletxes o virots de ballesta, el <i>tall afilat</i> d'un projectil concret s'acaba després d'un ús, tant si el projectil colpeja l'objectiu previst com si no. Als efectes d'aquest conjur, tracta els shuriken com fletxes, no com armes llançadisses.</p>",
+    "<p>Els efectes múltiples que augmenten l'interval d'amenaça d'una arma (com la propietat especial d'arma <i>afilada</i> i el dot Crític millorat) no s'acumulen. No pots llançar aquest conjur sobre una arma natural, com una urpa.</p>"
+  ]
+}

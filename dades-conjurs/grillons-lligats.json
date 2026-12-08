@@ -1,0 +1,32 @@
+{
+  "s": "grillons-lligats",
+  "n": "Grillons lligats",
+  "e": "Leashed Shackles",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "um",
+  "v": {
+    "inquisitor": 4,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Reflexos anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees grillons de força que es fixen als membres de l'objectiu. Designes un objecte o un lloc a 30 peus o menys de l'objectiu perquè hi àncorin els grillons; ha de ser el terra, una paret o una estructura sòlida perquè es produeixi l'ancoratge. L'objectiu queda enredat i no es pot allunyar més de 30 peus del punt d'ancoratge del conjur. El grilló en si no es pot atacar (tot i que es pot dissipar), però si l'objecte o l'àrea a què està unit es trenca, l'objectiu és lliure d'allunyar-se (tot i que continua enredat).</p>"
+  ]
+}

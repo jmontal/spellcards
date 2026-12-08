@@ -1,0 +1,37 @@
+{
+  "s": "camp-antimagic",
+  "n": "Camp antimàgic",
+  "e": "Antimagic Field",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 8,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pessic de ferro en pols o de llimadures de ferro)",
+    "abast": "10 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi, centrada en tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "vegeu el text"
+  },
+  "x": {
+    "Domain": "magic 6, protection 6",
+    "Mystery": "dragon 6"
+  },
+  "desc": [
+    "<p>Una barrera invisible t'envolta i es mou amb tu. L'espai dins d'aquesta barrera és impermeable a la majoria d'efectes màgics, incloent-hi els conjurs, les habilitats semblants a conjurs i les habilitats sobrenaturals. De la mateixa manera, impedeix el funcionament de qualsevol objecte màgic o conjur que hi hagi dins els seus límits.</p>",
+    "<p>Un <i>camp antimàgic</i> suprimeix qualsevol conjur o efecte màgic utilitzat dins de l'àrea, introduït a l'àrea o llançat cap a l'àrea, però no el dissipa. El temps que passa dins d'un <i>camp antimàgic</i> compta per a la durada del conjur suprimit.</p>",
+    "<p>Les criatures invocades de qualsevol tipus desapareixen si entren en un <i>camp antimàgic</i>. Tornen a aparèixer al mateix lloc quan el camp s'acaba. El temps que passen desaparegudes compta amb normalitat per a la durada de la conjuració que manté la criatura. Si llances <i>camp antimàgic</i> en una àrea ocupada per una criatura invocada que tingui resistència a conjurs, has de fer una prova de nivell de llançador (1d20 + nivell de llançador) contra la resistència a conjurs de la criatura perquè desaparegui. (Els efectes de les conjuracions instantànies no queden afectats per un <i>camp antimàgic</i> perquè la conjuració en si ja no és en vigor, només el seu resultat.)</p>",
+    "<p>Una criatura normal pot entrar a l'àrea, igual que els projectils normals. A més, tot i que una espasa màgica no funciona màgicament dins de l'àrea, continua sent una espasa (i d'obra mestra, a més a més). El conjur no té cap efecte sobre els gòlems ni sobre altres constructes que són impregnats de màgia durant el seu procés de creació i després se sostenen per si mateixos (tret que hagin estat invocats, i en aquest cas es tracten com qualsevol altra criatura invocada). Els elementals, els morts vivents i els foraners tampoc no queden afectats tret que hagin estat invocats. El camp pot anul·lar temporalment les habilitats semblants a conjurs o sobrenaturals d'aquestes criatures. <i>Dissipar màgia</i> no elimina el camp.</p>",
+    "<p>Dos o més <i>camps antimàgics</i> que comparteixin qualsevol part del mateix espai no tenen cap efecte els uns sobre els altres. Certs conjurs, com <i>mur de força</i>, <i>esfera prismàtica</i> i <i>mur prismàtic</i>, no queden afectats pel <i>camp antimàgic</i>. Els artefactes i les deïtats no queden afectats per una màgia mortal com aquesta.</p>",
+    "<p>Si una criatura és més gran que l'àrea tancada per la barrera, qualsevol part seva que quedi fora de la barrera no queda afectada pel camp.</p>"
+  ]
+}

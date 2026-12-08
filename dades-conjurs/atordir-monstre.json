@@ -1,0 +1,37 @@
+{
+  "s": "atordir-monstre",
+  "n": "Atordir monstre",
+  "e": "Daze Monster",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "bloodrager": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 1,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un polsim de llana o una substància semblant)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva de 6 DC o menys"
+    ],
+    "durada": "1 assalt",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "godclaw 2"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>atordir</i>, però pot afectar qualsevol criatura viva de qualsevol tipus. Les criatures de 7 o més DC no queden afectades.</p>"
+  ]
+}

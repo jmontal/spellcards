@@ -1,0 +1,29 @@
+{
+  "s": "tancar-portal",
+  "n": "Tancar portal",
+  "e": "Hold Portal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un portal, fins a 20 peus quadrats/nivell"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur manté màgicament tancada una porta, un portal, una finestra o una persiana de fusta, metall o pedra. La màgia afecta el portal com si estigués ben tancat i amb el pany posat de la manera habitual. Un conjur d'<i>obrir</i> o un conjur de <i>dissipar màgia</i> reeixit pot anul·lar un conjur de <i>tancar portal</i>.</p>",
+    "<p>Suma 5 a la CD normal per forçar un portal afectat per aquest conjur.</p>"
+  ]
+}

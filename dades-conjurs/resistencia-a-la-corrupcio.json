@@ -1,0 +1,36 @@
+{
+  "s": "resistencia-a-la-corrupcio",
+  "n": "Resistència a la corrupció",
+  "e": "Corruption Resistance",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "caòtic",
+    "malvat",
+    "bo",
+    "or lawful"
+  ],
+  "f": "apg",
+  "v": {
+    "antipaladin": 2,
+    "inquisitor": 2,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Atorgues a la criatura tocada una protecció limitada contra els efectes màgics que infligeixen dany segons l'alineament de la criatura objectiu, com <i>càstig sagrat</i>, <i>ira de l'ordre</i>, l'atac de càstig del mal d'un paladí o una arma <i>profana</i>. Tria un tipus d'alineament: caos, mal, bé o llei. El subjecte rep 5 punts de dany menys dels efectes que perjudiquen específicament les criatures d'aquest alineament. El valor de la protecció augmenta a 10 punts al nivell 7 i a 15 punts al nivell 11. El conjur també protegeix l'equip del receptor.</p>",
+    "<p><i>Resistència a la corrupció</i> protegeix contra conjurs, aptituds sortílegues i habilitats especials, no contra atacs físics. <i>Resistència a la corrupció</i> només protegeix contra el dany. El subjecte encara pot patir els efectes secundaris d'aquests atacs. Quan fas servir aquest conjur per protegir contra un alineament, guanya el descriptor d'aquest alineament.</p>"
+  ]
+}

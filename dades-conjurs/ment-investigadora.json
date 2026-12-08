@@ -1,0 +1,36 @@
+{
+  "s": "ment-investigadora",
+  "n": "Ment investigadora",
+  "e": "Investigative Mind",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "acg",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "investigator": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>La teva ment és capaç de correlacionar informació de manera eficaç. Quan intentes una prova de Taxació, de Saber, de Lingüística o de Saber (Màgia), pots tirar dues vegades i quedar-te amb el millor resultat. Si tens una habilitat que et permet tirar dues vegades, no pots fer servir aquesta habilitat i aquest benefici en la mateixa tirada.</p>",
+    "<p>El conjur es descarrega quan has fet servir el seu benefici un nombre de vegades igual al teu nivell de llançador.</p>"
+  ]
+}

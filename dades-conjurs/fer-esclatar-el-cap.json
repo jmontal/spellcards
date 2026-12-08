@@ -1,0 +1,31 @@
+{
+  "s": "fer-esclatar-el-cap",
+  "n": "Fer esclatar el cap",
+  "e": "Explode Head",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva corporal"
+    ],
+    "durada": "instantània",
+    "tirada": "especial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Provoques una pressió increïble al cap de l'objectiu; aquest conjur només funciona sobre una criatura que tingui cap i que moriria si el perdés. El conjur mata qualsevol objectiu d'aquesta mena que tingui 20 punts de vida o menys, i fa explotar el seu cap i escampa les restes en un radi de 10 peus.</p>",
+    "<p>Cada criatura a l'àrea ha de superar una tirada de salvació de Reflexos o rebre 2d6 punts de dany tallant de les restes que volen.</p>",
+    "<p>Un objectiu amb més de 20 punts de vida rep 1d6 punts de dany per nivell de llançador (màxim 20d6), però pot fer una tirada de salvació de Fortalesa per rebre només la meitat del dany. Si aquest dany fes que l'objectiu quedés incapacitat o moribund, l'objectiu mor i el seu cap explota tal com s'ha descrit abans.</p>"
+  ]
+}

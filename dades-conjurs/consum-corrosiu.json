@@ -1,0 +1,33 @@
+{
+  "s": "consum-corrosiu",
+  "n": "Consum corrosiu",
+  "e": "Corrosive Consumption",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "3 assalts",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "demodand (chaos, evil) 6"
+  },
+  "desc": [
+    "<p>Amb un toc, aquest conjur fa aparèixer sobre l'objectiu una petita taca d'àcid corrosiu de creixement ràpid. El primer assalt, l'àcid causa 1 punt de dany d'àcid per nivell de llançador (màxim 15). El segon assalt, la taca d'àcid creix i causa 1d4 punts de dany d'àcid per nivell de llançador (màxim 15d4). El tercer i últim assalt, la taca d'àcid cobreix tota la criatura i causa 1d6 punts de dany d'àcid per nivell de llançador (màxim 15d6). L'objectiu pot gastar una acció d'assalt complet per rascar-se l'àcid, o el pot rentar amb almenys 1 galó de líquid per reduir a la meitat el dany d'aquell assalt i anul·lar els assalts restants del conjur.</p>"
+  ]
+}

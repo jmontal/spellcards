@@ -1,0 +1,40 @@
+{
+  "s": "desintegrar",
+  "n": "Desintegrar",
+  "e": "Disintegrate",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una pedra imant i una mica de pols)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "raig"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial (objecte)",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "destruction 7",
+    "Subdomain": "ash 7",
+    "Bloodline": "div 6",
+    "Elemental School": "metal 6",
+    "Mystery": "time 7"
+  },
+  "desc": [
+    "<p>Un raig fi i verd surt del teu dit índex.</p>",
+    "<p>Has d'encertar un atac de contacte a distància per colpejar. Qualsevol criatura colpejada pel raig rep 2d6 punts de dany per nivell de llançador (fins a un màxim de 40d6). Qualsevol criatura reduïda a 0 o menys punts de vida per aquest conjur queda completament desintegrada, i només en queda un rastre de pols fina. L'equipament d'una criatura desintegrada no és afectat.</p>",
+    "<p>Quan s'usa contra un objecte, el raig simplement desintegra tanta matèria no viva com un cub de 10 peus. Així, el conjur només desintegra una part de qualsevol objecte o estructura molt grans que sigui l'objectiu. El raig afecta fins i tot els objectes construïts totalment de força, com <i>mà contundent</i> o un <i>mur de força</i>, però no els efectes màgics com un <i>globus d'invulnerabilitat</i> o un <i>camp antimàgic</i>.</p>",
+    "<p>Una criatura o objecte que superi una tirada de salvació de Fortalesa és afectat parcialment i només rep 5d6 punts de dany. Si aquest dany redueix la criatura o l'objecte a 0 o menys punts de vida, queda completament desintegrat.</p>",
+    "<p>Només es pot afectar la primera criatura o objecte colpejat; és a dir, el raig afecta només un objectiu per llançament.</p>"
+  ]
+}

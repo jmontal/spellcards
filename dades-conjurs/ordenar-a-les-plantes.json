@@ -1,0 +1,35 @@
+{
+  "s": "ordenar-a-les-plantes",
+  "n": "Ordenar a les plantes",
+  "e": "Command Plants",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 4,
+    "ranger": 3,
+    "shaman": 4,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a 2 DC/nivell de criatures vegetals, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "plant 4",
+    "Elemental School": "wood 5"
+  },
+  "desc": [
+    "<p>Aquest conjur et dona cert grau de control sobre una o més criatures vegetals. Les criatures vegetals afectades et poden entendre i perceben les teves paraules i accions de la manera més favorable (tracta la seva actitud com a amistosa). No t'atacaran mentre duri el conjur. Pots intentar donar ordres a un subjecte, però has de guanyar una prova oposada de Carisma per convèncer-lo de fer qualsevol cosa que normalment no faria. (No es permeten reintents.) Una planta controlada mai no obeeix ordres suïcides o clarament perjudicials, però es pot deixar convèncer que val la pena fer una cosa molt perillosa.</p>",
+    "<p>Pots afectar un nombre de criatures vegetals el nivell o els DC combinats de les quals no superin el doble del teu nivell.</p>"
+  ]
+}

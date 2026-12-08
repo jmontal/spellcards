@@ -1,0 +1,36 @@
+{
+  "s": "castig-sagrat",
+  "n": "Càstig sagrat",
+  "e": "Holy Smite",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "explosió de 20 peus de radi"
+    ],
+    "durada": "instantània (1 assalt); vegeu el text",
+    "tirada": "Voluntat parcial; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "glory 4, good 4"
+  },
+  "desc": [
+    "<p>Invoques poder sagrat per castigar els teus enemics. Només les criatures malvades i neutrals pateixen mal pel conjur; les criatures bones no queden afectades.</p>",
+    "<p>El conjur causa 1d8 punts de dany per cada dos nivells de llançador (màxim 5d8) a cada criatura malvada de l'àrea (o 1d6 punts de dany per nivell de llançador, màxim 10d6, a un foraner malvat) i fa que quedi encegada durant 1 assalt. Una tirada de salvació de Voluntat reeixida redueix el dany a la meitat i anul·la l'efecte d'encegament.</p>",
+    "<p>El conjur només causa la meitat del dany a les criatures que no són ni bones ni malvades, i aquestes no queden encegades. Una criatura així pot reduir aquest dany a la meitat (fins a una quarta part de la tirada) amb una tirada de salvació de Voluntat reeixida.</p>"
+  ]
+}

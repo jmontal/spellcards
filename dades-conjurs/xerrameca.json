@@ -1,0 +1,35 @@
+{
+  "s": "xerrameca",
+  "n": "Xerrameca",
+  "e": "Babble",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura; vegeu el text"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que l'objectiu esclati en un atac de xerrameca estranya i incontrolable. L'objectiu també queda nauseat. Si l'objectiu supera la tirada de salvació, els efectes s'acaben. Si no, la criatura continua xerrant i està nauseada durant tota la durada.</p>",
+    "<p>Les criatures a 30 peus o menys del subjecte que puguin sentir la xerrameca de l'objectiu han de superar una tirada de salvació de Voluntat o quedar fascinades mentre duri la xerrameca. Quan la fascinació d'una criatura s'acaba, no pot tornar a quedar fascinada pel mateix ús de <i>xerrameca</i>.</p>",
+    "<p>Les criatures amb una puntuació d'Intel·ligència de 2 o inferior no es veuen afectades per aquest conjur.</p>"
+  ]
+}

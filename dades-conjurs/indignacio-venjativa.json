@@ -1,0 +1,36 @@
+{
+  "s": "indignacio-venjativa",
+  "n": "Indignació venjativa",
+  "e": "Vengeful Outrage",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "language- dependent",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Imposes una ordre màgica a una criatura perquè busqui i destrueixi un únic enemic que ha infligit algun mal, percebut o real, a l'objectiu. Designes l'enemic en el moment de llançar el conjur, i l'objectiu l'ha de conèixer (com «l'assassí del teu germà») o bé ha de poder identificar-lo fàcilment a simple vista (com «el rei dels gegants de turó»). L'objectiu queda sota l'efecte de <i>geas/missió</i> per trobar i capturar o matar aquest enemic, i pateix les penalitzacions d'aquell conjur mentre no intenti activament arribar a l'enemic. Quan l'objectiu entra en combat amb l'enemic, guanya un bonificador de moral de +6 a la Força i a la Constitució, un bonificador de moral de +3 a les tirades de salvació de Voluntat, i és immune a les condicions d'esporuguit i d'espantat.</p>",
+    "<p>Si designes com a enemic un dels amics o éssers estimats de l'objectiu, l'objectiu guanya una altra tirada de salvació per superar el conjur tan bon punt entra en combat amb l'enemic.</p>"
+  ]
+}

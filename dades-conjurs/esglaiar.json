@@ -1,0 +1,40 @@
+{
+  "s": "esglaiar",
+  "n": "Esglaiar",
+  "e": "Scare",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 2,
+    "bard": 2,
+    "shaman": 2,
+    "spiritualist": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un os d'un mort viu)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "una criatura viva per cada tres nivells, sense que n'hi hagi dues separades per més de 30 peus"
+    ],
+    "durada": "1 assalt/nivell o 1 assalt; vegeu el text de causar por",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "fear 3"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>causar por</i>, excepte que fa que totes les criatures objectiu de menys de 6 DC quedin espantades.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "miratge-arca",
+  "n": "Miratge arcà",
+  "e": "Mirage Arcana",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "un cub de 20 peus/nivell (S)"
+    ],
+    "durada": "concentració + 1 hora/nivell (D)",
+    "tirada": "Voluntat (descreure) (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "solitude 5",
+    "Elemental School": "wood 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>terreny al·lucinatori</i>, excepte que et permet fer que qualsevol àrea sembli una altra cosa. La il·lusió inclou elements audibles, visuals, tàctils i olfactius. A diferència de <i>terreny al·lucinatori</i>, el conjur pot alterar l'aspecte d'estructures (o afegir-ne on no n'hi ha). Tot i així, no pot disfressar, amagar ni afegir criatures (tot i que les criatures dins de l'àrea es poden amagar dins de la il·lusió igual que es poden amagar en un lloc real).</p>"
+  ]
+}

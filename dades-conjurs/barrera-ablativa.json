@@ -1,0 +1,35 @@
+{
+  "s": "barrera-ablativa",
+  "n": "Barrera ablativa",
+  "e": "Ablative Barrier",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 2,
+    "bloodrager": 2,
+    "magus": 2,
+    "sorcerer/wizard": 3,
+    "summoner": 2,
+    "investigator": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de metall tallat d'un escut)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Unes capes invisibles de força sòlida envolten i protegeixen l'objectiu, i li atorguen un bonificador d'armadura de +2 a la CA. A més, els primers 5 punts de dany letal que l'objectiu rep de cada atac es converteixen en dany no letal. Contra els atacs que ja causen dany no letal, l'objectiu guanya RD 5/—. Quan el conjur ha convertit 5 punts de dany en dany no letal per nivell de llançador (màxim 50 punts), el conjur es descarrega.</p>"
+  ]
+}

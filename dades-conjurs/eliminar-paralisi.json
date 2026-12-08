@@ -1,0 +1,36 @@
+{
+  "s": "eliminar-paralisi",
+  "n": "Eliminar paràlisi",
+  "e": "Remove Paralysis",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "paladin": 2,
+    "shaman": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "fins a quatre criatures, sense que n'hi hagi dues separades per més de 30 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "liberation 2"
+  },
+  "desc": [
+    "<p>Pots alliberar una o més criatures dels efectes de la paràlisi temporal o de màgia relacionada, incloent-hi els conjurs i efectes que fan que una criatura adquireixi la condició de trontollat. Si el conjur es llança sobre una criatura, la paràlisi queda anul·lada. Si es llança sobre dues criatures, cadascuna rep una altra tirada de salvació de Voluntat amb un bonificador de resistència de +4 contra l'efecte que l'afecta. Si es llança sobre tres o quatre criatures, cadascuna rep una altra tirada de salvació de Voluntat amb un bonificador de resistència de +2.</p>",
+    "<p>El conjur no restaura les puntuacions de característica reduïdes per penalitzadors, dany o dren.</p>"
+  ]
+}

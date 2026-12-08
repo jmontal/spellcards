@@ -1,0 +1,36 @@
+{
+  "s": "estovar-terra-i-pedra",
+  "n": "Estovar terra i pedra",
+  "e": "Soften Earth and Stone",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "quadrat de 10 peus/nivell; vegeu el text"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "earth 2"
+  },
+  "desc": [
+    "<p>Quan es llança aquest conjur, tota la terra o pedra natural i sense treballar de l'àrea del conjur s'estova. La terra mullada es converteix en fang espès, la terra seca es converteix en sorra o terra solta, i la pedra es converteix en argila tova que es modela o es talla amb facilitat. Afectes una àrea quadrada de 10 peus fins a una profunditat d'1 a 4 peus, segons la duresa o la resistència del terreny en aquell punt. La pedra màgica, encantada, escairada o treballada no es pot afectar. Les criatures de terra o de pedra no resulten afectades.</p>",
+    "<p>Una criatura que es trobi en fang ha de superar una tirada de salvació de Reflexos o quedarà atrapada durant 1d2 assalts i no podrà moure's, atacar ni llançar conjurs. Una criatura que superi la tirada pot moure's pel fang a mitja velocitat, i no pot córrer ni carregar. La terra solta no és tan molesta com el fang, però totes les criatures de l'àrea només es poden moure a la meitat de la seva velocitat normal i no poden córrer ni carregar sobre la superfície. La pedra estovada en argila no entorpeix el moviment, però permet als personatges tallar, modelar o excavar zones que potser abans no haurien pogut afectar.</p>",
+    "<p>Tot i que aquest conjur no afecta la pedra escairada ni treballada, es poden afectar els sostres de les coves o les superfícies verticals, com els penya-segats. Normalment això provoca un enfonsament o un esllavissament moderat quan el material afluixat es desprèn de la paret o del sostre i cau (tracta-ho com un ensorrament sense zona d'enterrament, vegeu Entorn).</p>",
+    "<p>Es pot causar una quantitat moderada de danys estructurals a una construcció estovant el terra que hi ha a sota, fent que s'assenti. Tanmateix, la majoria d'estructures ben construïdes només quedaran danyades per aquest conjur, no destruïdes.</p>"
+  ]
+}

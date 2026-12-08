@@ -1,0 +1,31 @@
+{
+  "s": "ruixat-acid",
+  "n": "Ruixat àcid",
+  "e": "Acidic Spray",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "magus": 5,
+    "sorcerer/wizard": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un vial d'àcid valorat en 10 mo)",
+    "abast": "60 peus",
+    "objectiu": [
+      "Efecte",
+      "línia de 60 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Reflexos parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Un ruixat d'àcid surt de la teva mà estesa i causa 1d6 punts de dany d'àcid per nivell de llançador (màxim 15d6) a cada criatura dins de la seva àrea (Reflexos la meitat). Aquest àcid continua cremant durant 1 assalt i causa 1d6 punts de dany d'àcid per cada dos nivells de llançador (màxim 7d6) a qualsevol criatura que hagi fallat la tirada de salvació contra el conjur (una segona salvació de Reflexos en el torn de la criatura anul·la aquest dany addicional).</p>"
+  ]
+}

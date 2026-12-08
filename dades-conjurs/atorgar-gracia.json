@@ -1,0 +1,28 @@
+{
+  "s": "atorgar-gracia",
+  "n": "Atorgar gràcia",
+  "e": "Bestow Grace",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura bona tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb aquest conjur pots atorgar la teva gràcia divina a una altra criatura bona durant un breu període de temps, infonent-li una part de la teva virtut sagrada. Quan toques el subjecte, li atorgues un bonificador sagrat a totes les seves tirades de salvació igual al seu bonificador de Carisma (si en té).</p>"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "s": "geas-missio",
+  "n": "Geas/missió",
+  "e": "Geas/Quest",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "maledicció",
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 6,
+    "inquisitor": 5,
+    "sorcerer/wizard": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 6, nobility 6",
+    "Subdomain": "ancestors 6, honor 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona de manera semblant a <i>geas menor</i>, excepte que afecta una criatura de qualsevol nombre de Daus de Cop i no permet cap tirada de salvació.</p>",
+    "<p>Si s'impedeix al subjecte obeir la <i>geas/missió</i> durant 24 hores, pateix un penalitzador de -3 a cadascuna de les seves puntuacions de característica. Cada dia s'acumula un altre penalitzador de -3, fins a un total de -12. Cap puntuació de característica no es pot reduir a menys d'1 amb aquest efecte. Els penalitzadors a les puntuacions de característica s'eliminen 24 hores després que el subjecte torni a obeir la <i>geas/missió</i>.</p>",
+    "<p>Un conjur d'<i>eliminar maledicció</i> només acaba un conjur de geas/missió si el seu nivell de llançador és almenys dos superior al teu nivell de llançador. <i>Trencar encanteri</i> no acaba una geas/missió, però <i>desig limitat</i>, <i>miracle</i> i <i>desig</i> sí.</p>",
+    "<p>Els bards, els fetillers i els mags solen anomenar aquest conjur <i>geas</i>, mentre que els clergues anomenen el mateix conjur <i>missió</i>.</p>"
+  ]
+}

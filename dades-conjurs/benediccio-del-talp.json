@@ -1,0 +1,33 @@
+{
+  "s": "benediccio-del-talp",
+  "n": "Benedicció del talp",
+  "e": "Blessing of the Mole",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "ranger": 3,
+    "hunter": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "1 criatura/nivell"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Els objectius obtenen visió en la foscor 30 peus i un bonificador de competència de +2 a les proves de Sigil.</p>"
+  ]
+}

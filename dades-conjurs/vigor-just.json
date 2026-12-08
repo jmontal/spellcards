@@ -1,0 +1,31 @@
+{
+  "s": "vigor-just",
+  "n": "Vigor just",
+  "e": "Righteous Vigor",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3,
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Infonent a l'objectiu una onada d'energia divina furiosa, millores la capacitat d'una criatura per colpejar un oponent segons el nombre de vegades que ja l'ha colpejat amb un atac reeixit. Cada vegada que el subjecte colpeja un oponent amb un atac cos a cos reeixit, guanya un bonificador de moral acumulatiu de +1 a les tirades d'atac (bonificador màxim de +4) i guanya 1d8 punts de vida temporals (fins a un màxim de 20 punts de vida temporals). Si un atac falla, el bonificador d'atac torna a +0, però els punts de vida temporals acumulats es mantenen. Els punts de vida temporals desapareixen al final de la durada del conjur.</p>"
+  ]
+}

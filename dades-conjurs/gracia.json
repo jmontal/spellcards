@@ -1,0 +1,30 @@
+{
+  "s": "gracia",
+  "n": "Gràcia",
+  "e": "Grace",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 2,
+    "paladin": 1,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fins al final del teu torn, el teu moviment no provoca atacs d'oportunitat.</p>"
+  ]
+}

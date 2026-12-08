@@ -1,0 +1,32 @@
+{
+  "s": "llanca-de-llum",
+  "n": "Llança de llum",
+  "e": "Light Lance",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "bo",
+    "llum"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Efecte",
+      "una llança de llum"
+    ],
+    "durada": "1 assalt + 1 assalt/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un raig gloriós de resplendor brillant que actua com una llança <i>sagrada +1</i> adequada a la teva mida. Has de tenir una mà lliure quan llances el conjur i, un cop has fet aparèixer la llança, no la pots canviar a una altra mà ni deixar-la anar sense posar fi al conjur prematurament. Com a acció estàndard mentre portes una <i>llança de llum</i>, pots triar no fer un atac i en canvi aixecar la llança com un far de llum i de veritat, creant una àrea de llum brillant amb un radi de 90 peus. Si tries fer-ho durant un o més assalts addicionals, la llança també projecta cap al cel una llança de llum brillant que es fa cada cop més visible a mesura que continua pujant cap al firmament. A cobert de la nit o d'una altra foscor, si res no obstrueix el raig, es fa visible 2 milles més durant cada assalt en què continuïs apuntant la llança cap al cel (2 milles el segon assalt, 4 milles el tercer assalt, i així successivament).</p>",
+    "<p>Secció 15: avís de copyright (Advanced Player's Guide)</p>"
+  ]
+}

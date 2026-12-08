@@ -1,0 +1,29 @@
+{
+  "s": "foc-de-retroces",
+  "n": "Foc de retrocés",
+  "e": "Recoil Fire",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (encenalls de casc d'una mula)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'arma de foc objectiu dispara de sobte per voluntat pròpia, fins i tot si està descarregada, i genera un retrocés tan gran que qui l'empunya o la porta ha d'esforçar-se per no deixar-la anar i queda desprevingut fins a l'inici del seu proper torn. Si qui l'empunya ja està desprevingut, en canvi cau a terra. Si l'arma de foc era carregada, aquella munició es malbarata.</p>"
+  ]
+}

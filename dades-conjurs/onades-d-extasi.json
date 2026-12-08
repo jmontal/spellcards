@@ -1,0 +1,35 @@
+{
+  "s": "onades-d-extasi",
+  "n": "Onades d'èxtasi",
+  "e": "Waves of Ecstasy",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 6,
+    "cleric/oracle": 7,
+    "sorcerer/wizard": 7,
+    "witch": 7,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "1 assalt/nivell; vegeu el text",
+    "tirada": "Voluntat parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Emanes ones de plaer intens que fan vacil·lar tots els objectius dins de l'abast. Les criatures afectades queden atordides durant 1 assalt i trontollades la resta del conjur. Una criatura que superi la salvació queda trontollada el primer assalt i després pot actuar amb normalitat.</p>"
+  ]
+}

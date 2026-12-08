@@ -1,0 +1,32 @@
+{
+  "s": "dard-nauseabund",
+  "n": "Dard nauseabund",
+  "e": "Nauseating Dart",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "verí"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un agulló verinós"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Escups un agulló verinós de la mida d'una ploma a una criatura que sigui dins l'abast, com si haguessis disparat un dard amb una cerbatana. Has d'encertar un atac a distància per colpejar l'objectiu. L'agulló causa 1d2 punts de dany perforant i enverina l'objectiu, que queda nauseat durant 1 assalt tret que superi una tirada de salvació de Fortalesa.</p>"
+  ]
+}

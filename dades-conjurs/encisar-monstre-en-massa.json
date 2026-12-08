@@ -1,0 +1,35 @@
+{
+  "s": "encisar-monstre-en-massa",
+  "n": "Encisar monstre en massa",
+  "e": "Charm Monster, Mass",
+  "esc": "encantament",
+  "sub": "encís",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 6,
+    "sorcerer/wizard": 8,
+    "summoner": 6,
+    "witch": 8
+  },
+  "c": {
+    "temps": "",
+    "components": "V",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una o més criatures, cap parella de les quals pot estar separada per més de 30 peus"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "encisar-monstre",
+  "bn": "Encisar monstre",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>encisar monstre</i>, excepte que <i>encisar monstre en massa</i> afecta un nombre de criatures els DC combinats de les quals no superin el doble del teu nivell, o almenys una criatura sense tenir en compte els DC. Si hi ha més objectius possibles dels que pots afectar, els tries un per un fins que hagis de triar una criatura amb massa DC per poder-la afectar.</p>"
+  ]
+}

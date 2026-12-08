@@ -1,0 +1,35 @@
+{
+  "s": "repulsio",
+  "n": "Repulsió",
+  "e": "Repulsion",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 7,
+    "inquisitor": 6,
+    "sorcerer/wizard": 6,
+    "summoner": 5,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F/FD (un parell d'estatuetes de gos valorades en 50 mo)",
+    "abast": "fins a 10 peus/nivell",
+    "objectiu": [
+      "Àrea",
+      "emanació de fins a 10 peus de radi/nivell centrada en tu"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "nobility 7, protection 7",
+    "Bloodline": "imperious 6"
+  },
+  "desc": [
+    "<p>Un camp invisible i mòbil t'envolta i impedeix que les criatures s'hi acostin. Tu decideixes la mida del camp en el moment de llançar el conjur (fins al límit que permeti el teu nivell). Qualsevol criatura que sigui dins del camp o hi entri ha d'intentar una tirada de salvació. Si la falla, queda incapaç de moure's cap a tu mentre duri el conjur. Les accions de les criatures repel·lides no queden limitades en cap altra cosa. Poden lluitar contra altres criatures, llançar conjurs i atacar-te amb armes a distància. Si t'acostes a una criatura afectada, no passa res. La criatura no és empesa enrere. La criatura és lliure de fer atacs cos a cos contra tu si t'acostes al seu abast. Si una criatura repel·lida s'allunya de tu i després intenta tornar-se a girar cap a tu, no s'hi pot acostar més si encara és dins de l'àrea del conjur.</p>"
+  ]
+}

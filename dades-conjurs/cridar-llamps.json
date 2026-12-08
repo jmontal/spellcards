@@ -1,0 +1,38 @@
+{
+  "s": "cridar-llamps",
+  "n": "Cridar llamps",
+  "e": "Call Lightning",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 3,
+    "shaman": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "una o més línies verticals de llamp de 30 peus de llargada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "weather 3",
+    "Subdomain": "catastrophe 3"
+  },
+  "desc": [
+    "<p>Immediatament en completar el conjur, i un cop per assalt a partir d'aleshores, pots fer caure un llamp vertical de 5 peus d'ample i 30 peus de llarg que causa 3d6 punts de dany d'electricitat. El llamp cau en un traç vertical sobre el punt objectiu que triïs dins de l'abast del conjur (mesurat des de la teva posició en aquell moment). Qualsevol criatura a la casella objectiu o al camí del llamp queda afectada.</p>",
+    "<p>No cal que facis caure un llamp immediatament; abans pots fer altres accions, fins i tot llançar conjurs. Cada assalt després del primer pots fer servir una acció estàndard (concentrant-te en el conjur) per fer caure un llamp. Pots fer caure un total de llamps igual al teu nivell de llançador (màxim 10 llamps).</p>",
+    "<p>Si ets a l'aire lliure i en una zona de tempesta, com ara un ruixat, núvols i vent, condicions càlides i ennuvolades, o fins i tot un tornado (incloent-hi un remolí format per un djinn o un elemental d'aire de mida almenys Gran), cada llamp causa 3d10 punts de dany d'electricitat en lloc de 3d6.</p>",
+    "<p>Aquest conjur funciona a l'interior d'edificis o sota terra, però no sota l'aigua.</p>"
+  ]
+}

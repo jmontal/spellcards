@@ -1,0 +1,47 @@
+{
+  "s": "causar-por",
+  "n": "Causar por",
+  "e": "Cause Fear",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "antipaladin": 1,
+    "bard": 1,
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "spiritualist": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva de 5 DC o menys"
+    ],
+    "durada": "1d4 assalts o 1 assalt; vegeu el text",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "death 1",
+    "Subdomain": "daemon 1, fear 1",
+    "Bloodline": "abyssal 1",
+    "Mystery": "bones 1, dragon 1, godclaw 1"
+  },
+  "desc": [
+    "<p>La criatura afectada queda espantada. Si el subjecte supera una tirada de salvació de Voluntat, queda esporuguit durant 1 assalt. Les criatures amb 6 DC o més són immunes a aquest efecte. <i>Causar por</i> contraresta i dissipa <i>eliminar por</i>.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "bombolla-d-aire",
+  "n": "Bombolla d'aire",
+  "e": "Air Bubble",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 1,
+    "ranger": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "cleric/oracle": 1,
+    "hunter": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S, M/FD (una petita bufeta plena d'aire)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "una criatura o un objecte no més gran que una arma a dues mans Gran"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Bombolla d'aire</i> crea una petita bossa d'aire respirable que envolta el cap de la criatura tocada o l'objecte tocat. La bombolla d'aire permet que la criatura tocada respiri sota l'aigua o en entorns similars sense aire, o protegeix l'objecte tocat dels danys de l'aigua. Una arma de foc dins d'una bombolla d'aire es pot carregar (suposant que la pólvora negra provingui d'un corn de pólvora, un cartutx o algun altre dispositiu protector hermètic) i disparar. Quan es dispara una arma de foc així sota l'aigua, el tret continua tenint el penalitzador estàndard de -2 a les tirades d'atac per cada 5 peus d'aigua que travessa la bala, a més dels penalitzadors normals per l'abast. Si una arma de foc dins de la bombolla d'aire explota, l'explosió es produeix amb normalitat.</p>"
+  ]
+}

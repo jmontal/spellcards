@@ -1,0 +1,32 @@
+{
+  "s": "ira-de-no-viu",
+  "n": "Ira de no-viu",
+  "e": "Unliving Rage",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "cleric/oracle": 2,
+    "spiritualist": 3,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "un mort viu voluntari per cada 3 nivells, sense que n'hi hagi dos a més de 30 peus l'un de l'altre"
+    ],
+    "durada": "concentració + 1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>ira</i>, tret que només afecta els morts vius i els reforça amb energia nigromàntica en lloc d'emoció. Cada criatura afectada obté un bonificador profà de +2 a la Força i al Carisma, un bonificador profà de +1 a les tirades de salvació de Voluntat i un penalitzador de -2 a la CA. Per la resta, l'efecte és idèntic a la fúria d'un bàrbar.</p>"
+  ]
+}

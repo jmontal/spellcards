@@ -1,0 +1,35 @@
+{
+  "s": "moment-de-presciencia",
+  "n": "Moment de presciència",
+  "e": "Moment of Prescience",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell o fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "luck 8",
+    "Subdomain": "memory 8",
+    "Bloodline": "destined 8",
+    "Elemental School": "void 8",
+    "Mystery": "lore 8"
+  },
+  "desc": [
+    "<p>Aquest conjur et concedeix un sisè sentit. Un cop durant la durada del conjur, pots triar fer servir el seu efecte. Aquest conjur et concedeix un bonificador de perspicàcia igual al teu nivell de llançador (màxim +25) en una única tirada d'atac, prova de maniobra de combat, prova d'habilitat o de característica oposada, o tirada de salvació. Alternativament, pots aplicar el bonificador de perspicàcia a la teva CA contra un únic atac (fins i tot si estàs desprevingut). Activar l'efecte no requereix cap acció; fins i tot el pots activar en el torn d'un altre personatge. Has de triar fer servir el <i>moment de presciència</i> abans de fer la tirada que ha de modificar. Un cop fet servir, el conjur s'acaba. No pots tenir més d'un <i>moment de presciència</i> actiu sobre tu alhora.</p>"
+  ]
+}

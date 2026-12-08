@@ -1,0 +1,35 @@
+{
+  "s": "invocar-eixam",
+  "n": "Invocar eixam",
+  "e": "Summon Swarm",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "summoner": 2,
+    "witch": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "bard": 2,
+    "shaman": 2,
+    "hunter": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M/FD (un tros quadrat de tela vermella)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "un eixam de ratpenats, rates o aranyes"
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques un eixam de ratpenats, rates o aranyes (a tria teva), que ataca totes les altres criatures dins de la seva àrea. (Pots invocar l'eixam de manera que comparteixi l'àrea d'altres criatures.) Si no hi ha cap criatura viva dins de la seva àrea, l'eixam ataca o persegueix la criatura més propera tan bé com pot. El llançador no té cap control sobre el seu objectiu ni sobre la direcció de desplaçament.</p>"
+  ]
+}

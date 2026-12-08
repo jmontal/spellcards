@@ -1,0 +1,36 @@
+{
+  "s": "marciment-horrible",
+  "n": "Marciment horrible",
+  "e": "Horrid Wilting",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "shaman": 8,
+    "witch": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un tros d'esponja)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Objectius",
+      "criatures vives, cap parell de les quals pot estar a més de 60 peus"
+    ],
+    "durada": "instantània",
+    "tirada": "Fortalesa la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "water 8",
+    "Subdomain": "radiation 8",
+    "Elemental School": "water 8",
+    "Bloodline": "daemon 8",
+    "Mystery": "bones 8"
+  },
+  "desc": [
+    "<p>Aquest conjur evapora la humitat del cos de cada criatura viva afectada, fent que la carn s'assequi, s'esquerdi i es converteixi en pols. Això causa 1d6 punts de dany per nivell de llançador (màxim 20d6). Aquest conjur és especialment devastador per als elementals d'aigua i les criatures planta, que en canvi pateixen 1d8 punts de dany per nivell de llançador (màxim 20d8).</p>"
+  ]
+}

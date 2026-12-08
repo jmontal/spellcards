@@ -1,0 +1,36 @@
+{
+  "s": "patro-hipnotic",
+  "n": "Patró hipnòtic",
+  "e": "Hypnotic Pattern",
+  "esc": "il·lusió",
+  "sub": "patró",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V (només bard), S, M (una vareta d'encens o una vareta de cristall); vegeu el text",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "llums de colors en una expansió de 10 peus de radi"
+    ],
+    "durada": "concentració + 2 assalts",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "stars 2",
+    "Mystery": "heavens 2"
+  },
+  "desc": [
+    "<p>Un patró retorçat de colors subtils i canviants s'entreteixeix per l'aire, fascinant les criatures que hi ha dins. Tira 2d4 i suma el teu nivell de llançador (màxim 10) per determinar el nombre total de Daus de Cop (DC) de criatures afectades. Les criatures amb menys DC queden afectades primer; i, entre criatures amb els mateixos DC, les més properes al punt d'origen del conjur queden afectades primer. Els DC que no són suficients per afectar una criatura es perden. Les criatures afectades queden fascinades pel patró de colors. Les criatures sense vista no queden afectades.</p>",
+    "<p>Un mag o un fetiller no ha de pronunciar cap so per llançar aquest conjur, però un bard ha d'interpretar com a component verbal.</p>"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "s": "extasi-joios",
+  "n": "Èxtasi joiós",
+  "e": "Joyful Rapture",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [
+    "emoció"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 5,
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 7,
+    "skald": 5,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "60 peus",
+    "objectiu": [
+      "Àrea",
+      "tots els aliats i oponents dins d'una explosió de 60 peus de radi centrada en tu"
+    ],
+    "durada": "instantània",
+    "tirada": "no",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Les teves paraules inspirades aclaparen els altres amb una felicitat transcendental. Tots els aliats dins de l'àrea d'efecte queden alliberats de qualsevol efecte d'emoció perjudicial. El conjur també cura 1d4 punts de dany a la Intel·ligència, la Saviesa o el Carisma (a la teva elecció) de tots els aliats de l'àrea.</p>"
+  ]
+}

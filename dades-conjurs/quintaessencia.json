@@ -1,0 +1,32 @@
+{
+  "s": "quintaessencia",
+  "n": "Quintaessència",
+  "e": "Quintessence",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura o objecte tocat"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu) i Voluntat per descreure; vegeu el text",
+    "resistencia": "vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Extreus la imatge idealitzada de la criatura o l'objecte objectiu i n'amagues qualsevol defecte o dany. Una criatura ferida o malalta sembla sana, i un objecte danyat o amb la condició de trencat sembla intacte. Tanmateix, un cadàver emmascarat per <i>quintaessència</i> continua sent òbviament mort, i un objecte completament destruït no es pot fer semblar sencer.</p>",
+    "<p>Aquesta il·lusió té components visuals i tàctils. Un examen acurat o manipular l'objectiu concedeix una tirada de salvació per descreure-la, però l'observació casual no. Fer servir un objecte trencat per al seu propòsit previst revela automàticament l'engany. Les proves de Taxació per avaluar el valor d'un objecte afectat per <i>quintaessència</i> n'estimen el valor com el d'un objecte del seu tipus en perfecte estat, tret que qui el taxa no cregui la il·lusió.</p>",
+    "<p>Els objectius reticents poden anul·lar l'efecte del conjur sobre ells amb tirades de salvació de Voluntat reeixides o amb resistència a conjurs. Els qui interactuen amb l'objectiu poden fer tirades de salvació de Voluntat per veure a través del miratge, però no s'aplica la resistència a conjurs. <i>Quintaessència</i> contraresta i dissipa <i>disfressa decrèpita</i>.</p>"
+  ]
+}

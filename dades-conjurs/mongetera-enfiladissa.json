@@ -1,0 +1,31 @@
+{
+  "s": "mongetera-enfiladissa",
+  "n": "Mongetera enfiladissa",
+  "e": "Climbing Beanstalk",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "quadrat de 5 peus de mongeteres escalables"
+    ],
+    "durada": "instantània",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas brotar del terra una mongetera gruixuda i robusta que creix cap amunt fins a una alçada de 10 peus + 5 peus per cada 2 nivells de llançador. La tija en creixement s'ancora a objectes sòlids com parets o sostres, i creix al voltant d'objectes que no n'obstrueixen del tot el quadrat (com les branques d'un arbre), però l'aturen els obstacles sòlids. La mongetera ofereix nombrosos punts on agafar-se amb mans i peus; la CD per escalar-la és 5. La mongetera pot suportar fins a 200 lliures més 50 lliures per nivell de llançador, o el doble d'aquesta quantitat si està ancorada per l'extrem superior. Si s'ancora a un objecte mòbil sòlid (com un vaixell o un enginy de setge), per alliberar-lo cal una prova de Força CD 23 o tallar la mongetera (duresa 2, 40 punts de vida).</p>",
+    "<p>Si el terra pot sostenir vida vegetal, la mongetera continua vivint com una planta normal i produeix mongetes nutritives (tot i que poc apetitoses). Altrament, la planta mor al cap d'1d6 hores; la seva closca seca continua sent tan durable com un arbre petit.</p>"
+  ]
+}

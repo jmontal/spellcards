@@ -1,0 +1,31 @@
+{
+  "s": "garrot-magic",
+  "n": "Garrot màgic",
+  "e": "Shillelagh",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "un garrot o bastó de roure no màgic tocat"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {
+    "Mystery": "wood 1"
+  },
+  "desc": [
+    "<p>El teu propi garrot o bastó no màgic esdevé una arma amb un bonificador de millora de +1 a les tirades d'atac i de dany. Un bastó obté aquesta millora als dos extrems de l'arma. Causa dany com si fos dues categories de mida més gran (un garrot o bastó Petit així transmutat causa 1d8 punts de dany, un de Mitjà 2d6 i un de Gran 3d6), +1 pel seu bonificador de millora. Aquests efectes només es produeixen quan l'arma la fas servir tu. Si no la fas servir, l'arma es comporta com si no estigués afectada per aquest conjur.</p>"
+  ]
+}

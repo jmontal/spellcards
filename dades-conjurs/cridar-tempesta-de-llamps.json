@@ -1,0 +1,33 @@
+{
+  "s": "cridar-tempesta-de-llamps",
+  "n": "Cridar tempesta de llamps",
+  "e": "Call Lightning Storm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "electricitat"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "shaman": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Subdomain": "storms 5"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cridar llamps</i>, excepte que cada llamp causa 5d6 punts de dany d'electricitat (o 5d10 si es crea a l'aire lliure en una zona de tempesta), i pots fer caure un màxim de 15 llamps.</p>"
+  ]
+}

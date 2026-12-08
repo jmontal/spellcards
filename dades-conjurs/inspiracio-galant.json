@@ -1,0 +1,30 @@
+{
+  "s": "inspiracio-galant",
+  "n": "Inspiració galant",
+  "e": "Gallant Inspiration",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquesta paraula d'inspiració reforçada per la màgia arcana sovint assegura l'èxit d'una empresa crucial. Llança aquest conjur quan una criatura falli una tirada d'atac o una prova d'habilitat. La criatura obté de manera retroactiva un bonificador de competència de +2d4 a la tirada d'atac o a la prova d'habilitat.</p>",
+    "<p>Si el bonificador és suficient per convertir el fracàs en un èxit, la tirada té èxit.</p>"
+  ]
+}

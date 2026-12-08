@@ -1,0 +1,35 @@
+{
+  "s": "convocatoria-instantania",
+  "n": "Convocatòria instantània",
+  "e": "Instant Summons",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 7,
+    "witch": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (safir de 1.000 mo de valor)",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "un objecte que pesi 10 lliures o menys i la dimensió més llarga del qual sigui de 6 peus o menys"
+    ],
+    "durada": "permanent fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "artifice 8, rune 7"
+  },
+  "desc": [
+    "<p>Crides un objecte inanimat directament a la teva mà des de pràcticament qualsevol lloc.</p>",
+    "<p>Primer, has de posar la teva <i>marca arcana</i> a l'objecte. Després llances aquest conjur, que inscriu màgicament i de manera invisible el nom de l'objecte en un safir de 1.000 mo de valor com a mínim. A partir d'aleshores, pots convocar l'objecte pronunciant una paraula especial (que fixes en llançar el conjur) i esclafant la gemma. L'objecte apareix a l'instant a la teva mà. Només tu pots fer servir la gemma d'aquesta manera.</p>",
+    "<p>Si l'objecte és en possessió d'una altra criatura, el conjur no funciona, però saps qui el posseeix i aproximadament on és aquella criatura quan es produeix la convocatòria.</p>",
+    "<p>La inscripció de la gemma és invisible. També és il·legible per a tothom excepte tu, tret que es faci servir un conjur de <i>llegir màgia</i>.</p>",
+    "<p>L'objecte es pot convocar des d'un altre pla, però només si cap altra criatura no se n'ha reclamat la propietat.</p>"
+  ]
+}

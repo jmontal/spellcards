@@ -1,0 +1,40 @@
+{
+  "s": "tempesta-de-gel",
+  "n": "Tempesta de gel",
+  "e": "Ice Storm",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "fred"
+  ],
+  "f": "core",
+  "v": {
+    "bloodrager": 4,
+    "druid": 4,
+    "magus": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "hunter": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pols i aigua)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "cilindre (20 peus de radi, 40 peus d'alçada)"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "water 5, weather 5",
+    "Elemental School": "water 4",
+    "Mystery": "apocalypse 4"
+  },
+  "desc": [
+    "<p>Grans pedres de calamarsa màgiques cauen amb força en llançar aquest conjur, causant 3d6 punts de dany contundent i 2d6 punts de dany de fred a cada criatura de l'àrea. Aquest dany només es produeix una vegada, quan es llança el conjur. Durant la resta de la durada del conjur, cau una neu espessa i aiguaneu sobre l'àrea. Les criatures dins d'aquesta àrea pateixen un penalitzador de -4 a les proves de l'habilitat Percepció i tota l'àrea es considera terreny difícil. Al final de la durada, la neu i la calamarsa desapareixen, sense deixar cap efecte posterior (a part del dany causat).</p>"
+  ]
+}

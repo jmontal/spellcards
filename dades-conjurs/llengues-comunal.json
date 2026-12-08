@@ -1,0 +1,36 @@
+{
+  "s": "llengues-comunal",
+  "n": "Llengües comunal",
+  "e": "Tongues, Communal",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 4,
+    "summoner": 4,
+    "witch": 4,
+    "sorcerer/wizard": 4,
+    "cleric/oracle": 5,
+    "bard": 3,
+    "investigator": 4,
+    "skald": 3,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M/FD (un model d'argila d'un zigurat)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>llengües</i>, excepte que reparteixes la durada en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

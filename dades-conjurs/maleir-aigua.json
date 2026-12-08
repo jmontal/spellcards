@@ -1,0 +1,33 @@
+{
+  "s": "maleir-aigua",
+  "n": "Maleir aigua",
+  "e": "Curse Water",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S, M (5 lliures de plata en pols que valen 25 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "flascó d'aigua tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur imbueix un flascó (1 pinta) d'aigua amb energia negativa, convertint-la en aigua profana. L'aigua profana fa mal als foraners bons de la mateixa manera que l'aigua beneita fa mal als morts vivents i als foraners malvats.</p>"
+  ]
+}

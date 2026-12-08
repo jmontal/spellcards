@@ -1,0 +1,35 @@
+{
+  "s": "simbol-de-por",
+  "n": "Símbol de por",
+  "e": "Symbol of Fear",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "emoció",
+    "por",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor total de 1.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>símbol de mort</i>, tret que totes les criatures a 60 peus o menys del <i>símbol de por</i> queden aterrides durant 1 assalt per nivell de llançador.</p>"
+  ]
+}

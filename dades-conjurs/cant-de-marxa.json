@@ -1,0 +1,31 @@
+{
+  "s": "cant-de-marxa",
+  "n": "Cant de marxa",
+  "e": "Marching Chant",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell"
+    ],
+    "durada": "concentració",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Revigoritzes els teus aliats, que poden fer una marxa forçada mentre tu continuïs cantant o entonant (cosa que requereix la teva concentració). Aquest moviment compta com un desplaçament normal (no com una marxa forçada) a l'efecte d'acumular dany no letal i fatiga. Pots concentrar-te en aquest conjur i fer una marxa forçada alhora.</p>"
+  ]
+}

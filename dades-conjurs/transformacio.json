@@ -1,0 +1,37 @@
+{
+  "s": "transformacio",
+  "n": "Transformació",
+  "e": "Transformation",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "magus": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "spiritualist": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una poció de força del brau, que beus i els efectes de la qual queden absorbits pels efectes del conjur)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {
+    "Bloodline": "abyssal 6, boreal 6"
+  },
+  "desc": [
+    "<p>Et converteixes en una màquina de lluitar: més fort, més resistent, més ràpid i més hàbil en combat. La teva mentalitat canvia de manera que gaudeixes del combat i no pots llançar conjurs, ni tan sols des d'objectes màgics.</p>",
+    "<p>Obtens un bonificador de millora de +4 a Força, Destresa i Constitució, un bonificador d'armadura natural de +4 a la CA, un bonificador de competència de +5 a les tirades de salvació de Fortalesa i competència amb totes les armes simples i marcials. El teu bonificador base d'atac és igual al teu nivell de personatge (cosa que et pot donar diversos atacs).</p>",
+    "<p>Perds la teva capacitat de llançar conjurs, incloent-hi la capacitat d'utilitzar objectes màgics d'activació de conjur o de compleció de conjur, com si els conjurs ja no fossin a la llista de la teva classe.</p>"
+  ]
+}

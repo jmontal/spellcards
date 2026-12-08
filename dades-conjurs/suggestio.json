@@ -1,0 +1,39 @@
+{
+  "s": "suggestio",
+  "n": "Suggestió",
+  "e": "Suggestion",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "depèn de l'idioma",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M (una llengua de serp i una bresca de mel)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 hora/nivell o fins que es completi",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "charm 3",
+    "Subdomain": "corruption 2, devil (evil, law) 3, innuendo 3",
+    "Mystery": "intrigue 3"
+  },
+  "desc": [
+    "<p>Influeixes en les accions de la criatura objectiu suggerint-li una línia d'activitat (limitada a una frase o dues). La <i>suggestió</i> s'ha de formular de manera que l'activitat sembli raonable. Demanar a la criatura que faci algun acte obviament perjudicial anul·la automàticament l'efecte del conjur.</p>",
+    "<p>La línia d'activitat suggerida pot continuar durant tota la durada. Si l'activitat suggerida es pot completar en menys temps, el conjur s'acaba quan el subjecte acaba el que se li ha demanat. En comptes d'això, pots especificar condicions que activaran una activitat especial durant la durada. Si la condició no es compleix abans que s'acabi la durada del conjur, l'activitat no es fa.</p>",
+    "<p>Una <i>suggestió</i> molt raonable fa que la tirada de salvació es faci amb un penalitzador (com ara -1 o -2).</p>"
+  ]
+}

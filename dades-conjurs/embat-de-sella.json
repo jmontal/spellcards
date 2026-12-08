@@ -1,0 +1,28 @@
+{
+  "s": "embat-de-sella",
+  "n": "Embat de sella",
+  "e": "Saddle Surge",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "paladin": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectius",
+      "tu i la teva muntura"
+    ],
+    "durada": "1 assalt/nivell (D); vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Tu i la teva muntura formeu una sinergia perfecta que us dota a tots dos d'avantatges segons la distància que recorreu cada assalt. Per cada 5 peus que la teva muntura es mou en un assalt determinat, guanyes un bonificador de competència de +1 a les proves de Muntar, i tant tu com la teva muntura guanyeu un bonificador de moral de +1 a les tirades de dany fetes amb armes o atacs naturals durant 1 assalt. Per exemple, si la teva muntura ha recorregut 40 peus en un assalt, guanyaries un bonificador de +8 a les proves de Muntar, i tant tu com la teva muntura guanyaríeu un bonificador de +8 a les tirades de dany durant 1 assalt, fins a un bonificador màxim igual al teu nivell de llançador. Has d'anar muntat per gaudir dels beneficis d'aquest conjur. Si desmuntes, et fan caure o fas qualsevol altra acció que et separi de la teva muntura, el conjur s'acaba immediatament.</p>"
+  ]
+}

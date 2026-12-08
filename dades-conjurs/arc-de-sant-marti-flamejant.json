@@ -1,0 +1,33 @@
+{
+  "s": "arc-de-sant-marti-flamejant",
+  "n": "Arc de Sant Martí flamejant",
+  "e": "Blazing Rainbow",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "llum"
+  ],
+  "f": "acg",
+  "v": {
+    "druid": 6,
+    "hunter": 6
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S, M (una gota d'aigua de pluja)",
+    "abast": "0 peus o 10 peus/nivell",
+    "objectiu": [
+      "Efecte",
+      "arc o pont de llum"
+    ],
+    "durada": "1 min./nivell o fins que es descarregui (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un espectre de llum sòlida multicolor que es pot fer servir per a un de dos efectes.</p>",
+    "<p><b>Arc</b>: el conjur crea un arc llarg o un arc curt adequat a la teva mida, i en tens competència. Quan l'estiris, l'arc crea automàticament una fletxa +1 cercadora d'energia brillant; no pot disparar cap altra fletxa. Una criatura colpejada per una d'aquestes fletxes queda envoltada de <i>foc feèric</i> i enlluernada durant 1 minut. Aquesta versió del conjur s'acaba quan has disparat un nombre de fletxes igual al teu nivell de llançador.</p>",
+    "<p><b>Pont</b>: la llum forma un pont o una rampa de 5 peus d'amplada i fins a 10 peus de llarg per nivell de llançador. Les criatures que hi ha al pont queden enlluernades. Els aliats guanyen un bonificador igual al teu modificador de Saviesa (mínim 1) a les proves, a les tirades de salvació i a la seva DMC per resistir que els moguin del pont contra la seva voluntat. Els enemics pateixen un penalitzador igual al teu modificador de Saviesa (mínim 1) a les proves, a les tirades de salvació i a la seva DMC per resistir que els moguin del pont contra la seva voluntat.</p>"
+  ]
+}

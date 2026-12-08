@@ -1,0 +1,35 @@
+{
+  "s": "invocar-monstre-iii",
+  "n": "Invocar monstre III",
+  "e": "Summon Monster III",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "bard": 3,
+    "cleric/oracle": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "invocar-monstre-i",
+  "bn": "Invocar monstre I",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>invocar monstre I</i>, tret que pots invocar una criatura de la llista de 3r nivell, 1d3 criatures del mateix tipus de la llista de 2n nivell o 1d4+1 criatures del mateix tipus de la llista de 1r nivell.</p>"
+  ]
+}

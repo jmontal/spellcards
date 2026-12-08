@@ -1,0 +1,34 @@
+{
+  "s": "possessio-de-titella",
+  "n": "Possessió de titella",
+  "e": "Marionette Possession",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "sorcerer/wizard": 3,
+    "summoner": 3,
+    "witch": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, F (un tros de paper amb el nom de l'objectiu)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura voluntària"
+    ],
+    "durada": "10 min./nivell o fins que tornis al teu cos",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Projectes la teva ànima fora del teu cos i dins del cos d'una criatura voluntària. Aquesta possessió queda bloquejada per <i>protecció contra el mal</i> o una protecció semblant. L'ànima de l'objectiu comparteix el seu cos amb tu; està indefensa però continua podent fer servir els seus sentits. Tu i l'ànima de l'objectiu us podeu comunicar telepàticament com si féssiu servir un idioma comú.</p>",
+    "<p>Conserves la teva Intel·ligència, Saviesa, Carisma, nivell, classe, bonificador d'atac base, bonificadors base de salvació, alineament i habilitats mentals. El cos conserva la seva Força, Destresa, Constitució, punts de vida, habilitats naturals i atacs naturals (com una mossegada o un fibló). Un cos amb membres addicionals no et permet fer més atacs (ni atacs amb dues armes més avantatjosos) del normal. No pots triar activar les habilitats extraordinàries, les aptituds sortílegues ni les habilitats sobrenaturals del cos.</p>",
+    "<p>Com a acció estàndard, pots tornar al teu propi cos, i el conjur s'acaba. Mentre la teva ànima posseeix l'objectiu, el teu cos està indefens. Si el cos hoste és mort, tornes al teu propi cos si és dins de l'abast, i la força vital de l'hoste se'n va (és morta). Si el cos hoste és mort fora de l'abast del conjur, tant tu com l'hoste moriu. Qualsevol força vital que no tingui on anar es considera morta.</p>"
+  ]
+}

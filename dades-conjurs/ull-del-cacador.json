@@ -1,0 +1,31 @@
+{
+  "s": "ull-del-cacador",
+  "n": "Ull del caçador",
+  "e": "Hunter’s Eye",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3,
+    "ranger": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aguditzant les teves capacitats perceptives i sintonitzant-les contra els efectes d'ofuscació, l'<i>ull del caçador</i> millora enormement els teus sentits envers la criatura objectiu. Obtens la capacitat de percebre l'objectiu quan és invisible o etèric, com si fessis servir el conjur <i>veure l'invisible</i>, i reps un bonificador de competència de +20 a les proves de Percepció per localitzar l'objectiu.</p>",
+    "<p>Ignores la dissimulació que proporcionen la boira o la neblina, <i>difuminar</i>, <i>desplaçament</i>, <i>invisibilitat</i> i efectes semblants que afectin l'objectiu, però no la dissimulació que proporciona la foscor. Aquest conjur no proporciona cap benefici als teus aliats ni cap benefici contra criatures que no siguin l'objectiu.</p>"
+  ]
+}

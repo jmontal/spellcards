@@ -1,0 +1,31 @@
+{
+  "s": "fisonomia-monstruosa-iv",
+  "n": "Fisonomia monstruosa IV",
+  "e": "Monstrous Physique IV",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 6,
+    "magus": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>fisonomia monstruosa III</i>, excepte que et permet fer servir més habilitats. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: excavar 60 peus, escalar 90 peus, volar 120 peus (bona maniobrabilitat), nedar 120 peus, sentit cec 60 peus, visió en la foscor 90 peus, visió amb poca llum, olfacte, tremorsense 60 peus, frenesí de sang, arma de buf, vigor del fred, constrènyer, ferocitat, immobilitat, arpar, aparença horrorosa, propulsió, atac de salt, mimetisme, astúcia natural, aclaparador, verí, abalançar-se, esgarrapar, esquinçar, rugit, imitació de sons, parlar amb taurons, pues, trepitjar, ensopegada i teranyina. Si la criatura té immunitat o resistència a algun tipus d'energia, guanyes resistència 20 a aquests tipus d'energia. Si la criatura té vulnerabilitat a un tipus d'energia, guanyes aquesta vulnerabilitat. Si la criatura té immunitat al verí, guanyes un bonificador de +8 a les tirades de salvació contra verí.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "ma-lladregota",
+  "n": "Mà lladregota",
+  "e": "Pilfering Hand",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 2,
+    "magus": 2,
+    "sorcerer/wizard": 2,
+    "spiritualist": 2,
+    "cleric/oracle": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees i controles una força telecinètica invisible, que manipules amb una brusquedat sobtada o amb una delicadesa deliberada, i que et permet arrabassar un objecte a un oponent o manipular un objecte a distància. Pots fer servir aquesta força per a un de dos fins.</p>",
+    "<p><i>Maniobra brusca</i>: intentes a l'instant una maniobra de combat de desarmar o de robar contra un objectiu a l'abast. Fes servir el teu nivell de llançador com a BMC, afegint-hi el teu modificador de Carisma (bard, oracle, fetiller), d'Intel·ligència (magus, mag) o de Saviesa (clergue) en lloc del teu modificador de Força o de Destresa. Aquest intent de maniobra de combat no provoca un atac d'oportunitat de l'objectiu, però llançar aquest conjur potser sí. Si tens èxit, atraus l'objecte objectiu cap a tu, i si tens prou mans lliures, el pots agafar. Altrament, l'objecte cau a la teva casella com si l'haguessis deixat caure.</p>",
+    "<p><i>Maniobra acurada</i>: intentes una prova de Mecanismes o de Prestidigitació per furtar a un objectiu a l'abast. Aquest conjur dura tant com necessitis per acomplir la tasca, i requereix tota la teva concentració durant aquest temps. Un cop resols la prova d'habilitat, el conjur s'acaba. Si superes la prova de Prestidigitació, atraus l'objecte objectiu cap a tu com amb una maniobra brusca. L'objectiu guanya un bonificador de +2 a la seva prova de Percepció per adonar-se de l'intent reeixit.</p>"
+  ]
+}

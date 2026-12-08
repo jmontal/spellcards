@@ -1,0 +1,31 @@
+{
+  "s": "afeblir-polvora",
+  "n": "Afeblir pólvora",
+  "e": "Weaken Powder",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un cartutx de paper buit)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 arma de foc carregada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (objecte)",
+    "resistencia": "sí (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>La munició de l'arma de foc objectiu genera una càrrega explosiva menor en ser disparada. Amb aquesta munició, l'increment d'abast de l'arma de foc es redueix a la meitat i qui dispara pateix un penalitzador de -2 a les tirades de dany. Si l'usuari de l'arma de foc coneix l'efecte d'aquest conjur abans de disparar la munició alterada (una prova de Saber (Màgia) de CD 16 per identificar el conjur que s'està llançant, o un efecte semblant), pot gastar una acció estàndard per treure la munició alterada de l'arma. Fer-ho destrueix aquella munició.</p>"
+  ]
+}

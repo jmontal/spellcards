@@ -1,0 +1,31 @@
+{
+  "s": "supurar-en-massa",
+  "n": "Supurar en massa",
+  "e": "Fester, Mass",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 6,
+    "witch": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una criatura/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "supurar",
+  "bn": "Supurar",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>supurar</i>, excepte que afecta diversos enemics.</p>"
+  ]
+}

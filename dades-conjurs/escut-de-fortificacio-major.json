@@ -1,0 +1,31 @@
+{
+  "s": "escut-de-fortificacio-major",
+  "n": "Escut de fortificació major",
+  "e": "Shield of Fortification, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "inquisitor": 3,
+    "paladin": 3
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "escut-de-fortificacio",
+  "bn": "Escut de fortificació",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>escut de fortificació</i>, tret que hi ha un 50% de probabilitat, en lloc d'un 25%, que el cop crític o l'atac furtiu quedi anul·lat i que el dany es tiri normalment.</p>"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "s": "restauracio-menor",
+  "n": "Restauració menor",
+  "e": "Restoration, Lesser",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 2,
+    "druid": 2,
+    "paladin": 1,
+    "cleric/oracle": 2,
+    "spiritualist": 2,
+    "inquisitor": 2,
+    "shaman": 2,
+    "hunter": 2,
+    "investigator": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "3 assalts",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Restauració menor</i> dissipa qualsevol efecte màgic que redueixi una de les característiques de l'objectiu, o cura 1d4 punts de dany temporal a una de les característiques de l'objectiu. També elimina qualsevol fatiga que pateixi el personatge, i millora la condició d'exhaust a fatigat. No restaura el drenatge permanent de característiques.</p>"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "s": "vista-d-aura",
+  "n": "Vista d'aura",
+  "e": "Aura Sight",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "alchemist": 3,
+    "inquisitor": 4,
+    "shaman": 3,
+    "sorcerer/wizard": 3,
+    "spiritualist": 3,
+    "witch": 3,
+    "cleric/oracle": 3,
+    "investigator": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que els teus ulls resplendeixin i et permet veure auras d'alineament fins a 120 peus de tu. L'efecte és similar al d'un conjur de <i>detectar caos/mal/bé/llei</i>, però <i>vista d'aura</i> no requereix concentració i discerneix la ubicació i el poder d'una aura més de pressa.</p>",
+    "<p>Coneixes la ubicació i el poder de totes les auras caòtiques, malvades, bones i legals que tens a la vista. El poder d'una aura depèn dels Daus de Cop d'una criatura o del nivell de llançador d'un objecte, tal com s'indica a la descripció del conjur <i>detectar mal</i>. Si un objecte o una criatura que porta una aura és a la teva línia de visió, pots fer una prova de Saber (Déus i plans) per determinar-ne la força (una prova per aura; CD 15 + nivell del conjur, o 15 + 1/2 del nivell de llançador per a un efecte que no sigui un conjur).</p>",
+    "<p><i>Vista d'aura</i> es pot fer permanent amb un conjur de <i>permanència</i> llançat per un llançador de nivell 11 o superior, amb un cost de 7.500 mo.</p>"
+  ]
+}

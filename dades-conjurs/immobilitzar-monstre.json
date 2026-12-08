@@ -1,0 +1,37 @@
+{
+  "s": "immobilitzar-monstre",
+  "n": "Immobilitzar monstre",
+  "e": "Hold Monster",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "inquisitor": 4,
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5,
+    "skald": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una barra o vareta de metall dur, que pot ser tan petita com un clau de tres penics)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "1 assalt/nivell (D); vegeu el text",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "law 6"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>immobilitzar persona</i>, excepte que afecta qualsevol criatura viva que falli la seva salvació de Voluntat.</p>"
+  ]
+}

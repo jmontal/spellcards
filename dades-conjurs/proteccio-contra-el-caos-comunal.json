@@ -1,0 +1,35 @@
+{
+  "s": "proteccio-contra-el-caos-comunal",
+  "n": "Protecció contra el caos comunal",
+  "e": "Protection from Chaos, Communal",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "legal"
+  ],
+  "f": "uc",
+  "v": {
+    "summoner": 2,
+    "paladin": 2,
+    "sorcerer/wizard": 2,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures tocades"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>protecció contra el caos</i>, excepte que reparteixes la durada en intervals d'1 minut entre les criatures tocades.</p>"
+  ]
+}

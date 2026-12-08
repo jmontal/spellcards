@@ -1,0 +1,35 @@
+{
+  "s": "simbol-de-segellament",
+  "n": "Símbol de segellament",
+  "e": "Symbol of Sealing",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "força"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 6,
+    "sorcerer/wizard": 6,
+    "witch": 6,
+    "warpriest": 6
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (mercuri i fòsfor, a més de pols de diamant i d'òpal per valor d'un total de 5.000 mo)",
+    "abast": "0 peus; vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "un símbol"
+    ],
+    "durada": "permanent",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur et permet gravar una runa de poder potent sobre o damunt d'una porta o una altra obertura que no faci més de 20 peus quadrats/nivell de mida. Quan s'acaba el llançament, el símbol s'activa immediatament, brilla de manera visible i segella la porta o l'obertura amb una barrera de força invisible equivalent a un <i>mur de força</i>. Destruir el símbol posa fi a l'efecte, tot i que destruir-lo un cop activat requereix destruir primer el <i>mur de força</i>. Un cop activat, el mur continua present durant 10 minuts per nivell de llançador.</p>",
+    "<p>En gravar un <i>símbol de segellament</i>, pots especificar una contrasenya o frase que permeti que una criatura que la pronuncia eviti el segell i passi per l'obertura. També pots sintonitzar qualsevol nombre de criatures amb el <i>símbol de segellament</i>, però fer-ho allarga el temps de llançament tal com es descriu a <i>símbol de mort</i> (Llibre bàsic 355). Tanmateix, el mur de força creat pel símbol bloqueja els atacs i la línia d'efecte fins i tot per a les criatures que coneixen la contrasenya o estan sintonitzades; la contrasenya només els impedeix activar el símbol, no ignorar-ne els efectes un cop activat.</p>",
+    "<p>Un conjur de <i>desintegrar</i> o un efecte similar pot destruir el mur de força creat pel símbol si el llançador supera una prova de nivell de llançador contra una CD de 11 + el teu nivell de llançador. Un conjur d'<i>obrir</i> no té cap efecte sobre un <i>símbol de segellament</i> ni sobre el seu mur de força. Un <i>símbol de segellament</i> no es pot dissipar, però la <i>disjunció del mag</i> el destrueix automàticament.</p>"
+  ]
+}

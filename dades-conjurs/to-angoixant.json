@@ -1,0 +1,33 @@
+{
+  "s": "to-angoixant",
+  "n": "To angoixant",
+  "e": "Distressing Tone",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "sònic"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "inquisitor": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "1d4 criatures vives"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un to poderós que fa vibrar la carn viva.</p>",
+    "<p>Els objectius han de superar la salvació o queden indisposats. Les criatures immunes als cops crítics són immunes a aquest conjur.</p>"
+  ]
+}

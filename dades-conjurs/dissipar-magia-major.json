@@ -1,0 +1,47 @@
+{
+  "s": "dissipar-magia-major",
+  "n": "Dissipar màgia major",
+  "e": "Dispel Magic, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "cleric/oracle": 6,
+    "druid": 6,
+    "inquisitor": 6,
+    "magus": 6,
+    "shaman": 6,
+    "sorcerer/wizard": 6,
+    "spiritualist": 6,
+    "summoner": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectiu o àrea",
+      "un llançador de conjurs, una criatura o un objecte; o una explosió de 20 peus de radi"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "dissipar-magia",
+  "bn": "Dissipar màgia",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>dissipar màgia</i>, excepte que pot acabar més d'un conjur sobre un objectiu i es pot fer servir per apuntar a diverses criatures.</p>",
+    "<p>Tries fer servir <i>dissipar màgia major</i> d'una de tres maneres: una <i>dissipació dirigida</i>, una <i>dissipació d'àrea</i> o un <i>contraconjur</i>:</p>",
+    "<p><i>Dissipació dirigida</i>: funciona com una <i>dissipar màgia</i> dirigida, però pot dissipar un conjur per cada quatre nivells de llançador que tinguis, començant pels conjurs de nivell més alt i seguint amb els de nivell més baix.</p>",
+    "<p>A més, <i>dissipar màgia major</i> té una probabilitat de dissipar qualsevol efecte que <i>eliminar maledicció</i> pugui eliminar, encara que <i>dissipar màgia</i> no pugui dissipar aquest efecte. La CD d'aquesta prova és igual a la CD de la maledicció.</p>",
+    "<p><i>Dissipació d'àrea</i>: quan <i>dissipar màgia major</i> es fa servir d'aquesta manera, el conjur afecta tot el que hi ha dins d'una explosió de 20 peus de radi. Fas una prova de dissipació i l'apliques a cada criatura de l'àrea, com si fos l'objectiu de <i>dissipar màgia</i>. Per a cada objecte dins de l'àrea que sigui l'objectiu d'un o més conjurs, aplica la prova de dissipació igual que amb les criatures. Els objectes màgics no són afectats per una dissipació d'àrea.</p>",
+    "<p>Per a cada conjur d'àrea o d'efecte en curs el punt d'origen del qual sigui dins de l'àrea del conjur de <i>dissipar màgia major</i>, aplica la prova de dissipació per dissipar el conjur. Per a cada conjur en curs l'àrea del qual se superposi a la del conjur de <i>dissipar màgia major</i>, aplica la prova de dissipació per acabar l'efecte, però només dins de l'àrea de superposició.</p>",
+    "<p>Si un objecte o criatura que és l'efecte d'un conjur en curs (com un monstre invocat amb <i>invocar monstre</i>) és dins de l'àrea, aplica la prova de dissipació per acabar el conjur que va fer aparèixer aquest objecte o criatura (retornant-lo d'on va venir), a més d'intentar dissipar un conjur que tingui com a objectiu la criatura o l'objecte.</p>",
+    "<p>Pots triar tenir èxit automàticament en les proves de dissipació contra qualsevol conjur que hagis llançat.</p>",
+    "<p><i>Contraconjur</i>: funciona com <i>dissipar màgia</i>, però reps un bonificador de +4 a la teva prova de dissipació per contrarestar el conjur de l'altre llançador.</p>"
+  ]
+}

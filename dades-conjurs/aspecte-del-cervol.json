@@ -1,0 +1,31 @@
+{
+  "s": "aspecte-del-cervol",
+  "n": "Aspecte del cérvol",
+  "e": "Aspect of the Stag",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan llances aquest conjur, adoptes un aspecte de cérvol, incloent-hi algunes de les seves característiques físiques. Els teus trets s'allarguen i esdevenen nerviüts, i et creixen unes banyes que pots fer servir per defensar-te. Obtens un bonificador d'esquiva de +2 a la CA contra els atacs d'oportunitat, la teva velocitat base augmenta 20 peus, pots moure't per qualsevol matoll (incloent-hi matolls manipulats màgicament) a la teva velocitat normal, i fins i tot pots fer un pas de 5 peus en aquest terreny.</p>",
+    "<p>A més, quan et colpegen amb un atac d'oportunitat, pots fer un únic atac amb les banyes contra l'oponent que t'ha colpejat com a acció immediata. Aquest atac fa servir el teu bonificador base d'atac més alt més el teu bonificador de Força o de Destresa (a escollir) i causa 1d8 punts de dany perforant (si ets Mitjà; 1d6 punts de dany si ets Petit) més el teu modificador de Força si encerta. Les banyes tenen un multiplicador de crític de 19-20/×2.</p>"
+  ]
+}

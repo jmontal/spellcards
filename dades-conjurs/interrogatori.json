@@ -1,0 +1,33 @@
+{
+  "s": "interrogatori",
+  "n": "Interrogatori",
+  "e": "Interrogation",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat",
+    "dolor"
+  ],
+  "f": "um",
+  "v": {
+    "inquisitor": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Interrogues l'objectiu, recolzant-te en l'amenaça d'un dolor màgic. Pots fer una pregunta per cada dos nivells de llançador. L'objectiu pot respondre la pregunta o patir 1d4 punts de dany més el teu bonificador de Saviesa. L'objectiu no està obligat a respondre sincerament, però l'amenaça del dolor li causa un penalitzador de -4 a les proves d'Enganyar per convèncer-te quan menteix.</p>"
+  ]
+}

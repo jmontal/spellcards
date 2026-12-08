@@ -1,0 +1,33 @@
+{
+  "s": "malediccio-major",
+  "n": "Maledicció major",
+  "e": "Curse, Major",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "maledicció"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "shaman": 5,
+    "sorcerer/wizard": 6,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "permanent",
+    "tirada": "Voluntat anul·la",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>atorgar maledicció</i>, excepte que la CD per eliminar la maledicció és igual a la CD de la tirada de salvació +5.</p>"
+  ]
+}

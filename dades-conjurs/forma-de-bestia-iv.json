@@ -1,0 +1,33 @@
+{
+  "s": "forma-de-bestia-iv",
+  "n": "Forma de bèstia IV",
+  "e": "Beast Shape IV",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "sorcerer/wizard": 6,
+    "magus": 6,
+    "investigator": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de la criatura la forma de la qual penses adoptar)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>forma de bèstia III</i>, excepte que també et permet adoptar la forma d'una criatura Menuda o Gran del tipus bèstia màgica. Si la forma que adoptes té alguna de les habilitats següents, guanyes l'habilitat indicada: excavar 60 peus, escalar 90 peus, volar 120 peus (bona maniobrabilitat), nedar 120 peus, sentit cec 60 peus, visió en la foscor 90 peus, visió amb poca llum, olfacte, sentit sísmic 60 peus, alè, constricció, ferocitat, presa (grab), raig (jet), verí, abalançar-se (pounce), esgarrapar (rake), esquinçar (rend), bramul (roar), pues (spikes), trepitjar, ensopegada i teranyina. Si la criatura té immunitat o resistència a algun element, guanyes resistència 20 a aquests elements. Si la criatura té vulnerabilitat a un element, guanyes aquesta vulnerabilitat.</p>",
+    "<p><i>Bèstia màgica Menuda</i>: si la forma que prens és la d'una bèstia màgica Menuda, guanyes un penalitzador de -2 a la Força, un bonificador de mida de +8 a la Destresa i un bonificador d'armadura natural de +3.</p>",
+    "<p><i>Bèstia màgica Gran</i>: si la forma que prens és la d'una bèstia màgica Gran, guanyes un bonificador de mida de +6 a la Força, un penalitzador de -2 a la Destresa, un bonificador de mida de +2 a la Constitució i un bonificador d'armadura natural de +6.</p>"
+  ]
+}

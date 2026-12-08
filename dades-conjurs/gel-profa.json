@@ -1,0 +1,33 @@
+{
+  "s": "gel-profa",
+  "n": "Gel profà",
+  "e": "Unholy Ice",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "fred",
+    "malvat",
+    "aigua"
+  ],
+  "f": "um",
+  "v": {
+    "cleric/oracle": 5,
+    "warpriest": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un flascó d'aigua profana o 5 lliures de plata en pols valorades en 25 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "mur de gel o javelines de gel voladores (vegeu el text)"
+    ],
+    "durada": "1 min./nivell, instantània o fins que es gasti (vegeu el text)",
+    "tirada": "Reflexos anul·la o cap (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>gel sagrat</i>, excepte que està fet d'aigua profana gelada en lloc d'aigua sagrada.</p>"
+  ]
+}

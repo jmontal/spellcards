@@ -1,0 +1,36 @@
+{
+  "s": "aspecte-animal-major",
+  "n": "Aspecte animal major",
+  "e": "Animal Aspect, Greater",
+  "esc": "transmutació",
+  "sub": "polimorfisme",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "druid": 3,
+    "magus": 3,
+    "ranger": 3,
+    "sorcerer/wizard": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una part de l'animal)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "b": "aspecte-animal",
+  "bn": "Aspecte animal",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>aspecte animal</i>, però pots guanyar dos aspectes alhora o bé un aspecte que afegeix efectes als aspectes que atorga <i>aspecte animal</i>, tal com es descriu a continuació.</p>",
+    "<ul>\n<li><b>Granota</b>: guanyes una velocitat de nedar igual a la meitat de la teva velocitat normal, i tots els beneficis de tenir una velocitat de nedar.</li>\n<li><b>Goril·la</b>: guanyes un bonificador de competència de +2 a les proves de Percepció, i un bonificador de competència de +1 a les tirades de salvació de Fortalesa.</li>\n<li><b>Mico</b>: guanyes un bonificador de competència de +4 a les proves d'Acrobàcies.</li>\n<li><b>Llúdriga</b>: la teva velocitat de nedar augmenta fins a la teva velocitat normal completa, i no cal que facis proves de concentració per llançar conjurs sota l'aigua.</li>\n<li><b>Os rentador</b>: els teus bonificadors de competència a les proves de Mecanismes, Prestidigitació i Sigil augmenten a +4.</li>\n<li><b>Raptor</b>: el teu bonificador de millora a la velocitat augmenta a +30 peus, i guanyes el benefici del dot Córrer.</li>\n<li><b>Sargantana arborícola</b>: guanyes un bonificador de competència de +4 a les proves de Sigil.</li>\n</ul>"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "s": "aliat-compassiu",
+  "n": "Aliat compassiu",
+  "e": "Compassionate Ally",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "cleric/oracle": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>En veure un aliat ferit, l'objectiu abandona immediatament el que estava fent i s'afanya a ajudar-lo. Si l'objectiu té conjurs curatius o objectes màgics, els fa servir per ajudar l'aliat ferit. Si no, l'objectiu ajuda fent una prova de Primers Auxilis. L'objectiu es queda amb l'aliat ferit per assegurar-ne la seguretat i es nega a abandonar-lo fins que les seves ferides estiguin ben tractades o el conjur s'acabi, però per la resta es pot defensar i fer atacs.</p>"
+  ]
+}

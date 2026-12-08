@@ -1,0 +1,28 @@
+{
+  "s": "emmascarar-encanteri-comunal",
+  "n": "Emmascarar encanteri comunal",
+  "e": "Mask Dweomer, Communal",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un tros de gasa)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "criatures o objectes tocats"
+    ],
+    "durada": "1 dia/nivell (D)",
+    "tirada": "cap, vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>emmascarar encanteri</i>, excepte que reparteixes la durada en increments d'1 dia entre les criatures o els objectes tocats.</p>"
+  ]
+}

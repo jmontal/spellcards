@@ -1,0 +1,35 @@
+{
+  "s": "despertar",
+  "n": "Despertar",
+  "e": "Awaken",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "shaman": 6,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "24 hores",
+    "components": "V, S, M (herbes i olis valorats en 2.000 mo), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "animal o arbre tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Mystery": "nature 5"
+  },
+  "desc": [
+    "<p>Despertes un arbre o un animal a una sensibilitat semblant a la humana. Per tenir èxit, has de superar una tirada de salvació de Voluntat (CD 10 + els Daus de Cop actuals de l'animal, o els Daus de Cop que tindrà l'arbre un cop despertat). L'animal o l'arbre despertat és amistós envers tu. No tens cap empatia ni connexió especial amb una criatura que despertes, tot i que et serveix en tasques o empreses concretes si li comuniques els teus desitjos. Si tornes a llançar <i>despertar</i>, les criatures despertades anteriorment continuen sent amistoses amb tu, però ja no emprenen tasques per a tu llevat que sigui en el seu propi interès.</p>",
+    "<p>Un arbre despertat té característiques com si fos un objecte animat, excepte que guanya el tipus planta i les seves puntuacions d'Intel·ligència, Saviesa i Carisma són cadascuna de 3d6. Una planta despertada guanya la capacitat de moure els seus membres, arrels, lianes, tiges rastreres i similars, i té sentits semblants als d'un humà.</p>",
+    "<p>Un animal despertat obté 3d6 d'Intel·ligència, +1d3 de Carisma i +2 Daus de Cop. El seu tipus passa a ser bèstia màgica (animal augmentat). Un animal despertat no pot servir com a company animal, familiar ni muntura especial.</p>",
+    "<p>Un arbre o animal despertat pot parlar un idioma que coneguis, més un idioma addicional que coneguis per cada punt de bonificador d'Intel·ligència (si en té). Aquest conjur no funciona amb un animal o una planta amb una Intel·ligència superior a 2.</p>"
+  ]
+}

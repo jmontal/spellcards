@@ -1,0 +1,31 @@
+{
+  "s": "possessio-d-objecte-major",
+  "n": "Possessió d'objecte major",
+  "e": "Object Possession, Greater",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "witch": 7,
+    "sorcerer/wizard": 7,
+    "spiritualist": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "un objecte Gegantí o més petit (mínim Menut) que ningú no porta, o un constructe"
+    ],
+    "durada": "10 minuts/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>possessió d'objecte menor</i>, excepte com s'indica més amunt. L'objecte animat posseït té un nombre de punts de construcció adequat a la seva mida (fins a 5 punts de construcció per als objectes Gegantins). El teu cordó de plata s'estén fins a l'abast mitjà (100 peus + 10 peus/nivell).</p>",
+    "<p>Com a primera possessió amb aquest conjur, pots intentar posseir un constructe en lloc d'un objecte que ningú no porta. Si ho fas, aquest conjur actua com <i>controlar constructe</i><sup>UM</sup>, excepte com s'indica més amunt.</p>"
+  ]
+}

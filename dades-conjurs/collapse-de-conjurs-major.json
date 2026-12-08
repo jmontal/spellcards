@@ -1,0 +1,30 @@
+{
+  "s": "collapse-de-conjurs-major",
+  "n": "Col·lapse de conjurs major",
+  "e": "Spellcrash, Greater",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "witch": 8,
+    "sorcerer/wizard": 8,
+    "cleric/oracle": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>col·lapse de conjurs menor</i>, excepte que afecta els conjurs preparats o els espais de conjur de nivell 7 o inferior.</p>"
+  ]
+}

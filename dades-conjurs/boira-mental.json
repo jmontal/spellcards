@@ -1,0 +1,36 @@
+{
+  "s": "boira-mental",
+  "n": "Boira mental",
+  "e": "Mind Fog",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "witch": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "bard": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "boira que s'escampa en un radi de 20 peus, de 20 peus d'alçada"
+    ],
+    "durada": "30 minuts i 2d6 assalts; vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Boira mental</i> produeix un banc de boirina fina que afebleix la resistència mental dels qui hi queden atrapats. Les criatures dins de la <i>boira mental</i> pateixen un penalitzador de -10 a les proves de Saviesa i a les tirades de salvació de Voluntat. (Una criatura que superi la salvació contra la boira no és afectada i no cal que faci més salvacions encara que continuï dins de la boira.) Les criatures afectades pateixen el penalitzador mentre es quedin a la boira i durant 2d6 assalts després. La boira és estacionària i dura 30 minuts (o fins que la dispersi el vent).</p>",
+    "<p>Un vent moderat (11+ mph) dispersa la boira en 4 assalts; un vent fort (21+ mph) dispersa la boira en 1 assalt.</p>",
+    "<p>La boira és fina i no dificulta significativament la visió.</p>"
+  ]
+}

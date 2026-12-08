@@ -1,0 +1,33 @@
+{
+  "s": "pustules-eruptives",
+  "n": "Pústules eruptives",
+  "e": "Eruptive Postules",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "àcid"
+  ],
+  "f": "um",
+  "v": {
+    "alchemist": 3,
+    "bloodrager": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell (D)",
+    "tirada": "Fortalesa parcial (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>A la teva pell et surten bonys inflats i plens de pus que rebenten si et colpegen. Qualsevol criatura que et colpegi amb el seu cos o amb una arma de mà et causa dany normal, però alhora l'atacant pateix 1d6 punts de dany d'àcid i ha de superar una salvació o quedar indisposat durant 1 assalt. Si l'atac contra tu és un cop crític, l'atacant ha de superar una salvació o quedar nauseat en lloc d'indisposat. Aquest dany pot ferir un eixam.</p>"
+  ]
+}

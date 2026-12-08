@@ -1,0 +1,33 @@
+{
+  "s": "pergami-contingent",
+  "n": "Pergamí contingent",
+  "e": "Contingent Scroll",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (el pergamí que s'ha d'activar; vegeu el text), F (una ploma de platí valorada en 100 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D) o fins que es descarregui",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Transfereixes el poder d'un pergamí a l'objectiu perquè entri en vigor sota una condició que tu dictes. Llançar aquest conjur destrueix el pergamí, però permet que el conjur que conté s'activi d'una manera semblant al conjur <i>contingència</i>. El conjur del pergamí ha de ser un conjur de la teva llista de conjurs, ha d'afectar l'objectiu d'aquest conjur (l'objectiu d'aquest conjur es considera el llançador del pergamí) i el seu nivell no pot ser superior a una quarta part del teu nivell de llançador (màxim nivell 5).</p>",
+    "<p>L'escriptura del pergamí apareix a la pell de l'objectiu a la part que desitgis; aquesta escriptura no fa cap mal a l'objectiu ni l'interfereix de cap manera, i no cal que sigui sobre pell descoberta per funcionar. Per exemple, podries fer que l'escriptura aparegués sota la roba de l'objectiu. L'escriptura de la pell de l'objectiu es pot desxifrar i identificar com si fos el pergamí del qual es va copiar. Ferir l'objectiu no té cap efecte sobre el conjur emmagatzemat, però efectes com <i>esborrar</i> que tenen com a objectiu l'escriptura màgica el poden afectar.</p>",
+    "<p>La condició necessària per fer entrar en vigor el conjur ha de ser clara, tot i que pot ser general. En tots els casos, aquest conjur fa entrar en vigor immediatament el conjur del pergamí, que es llança efectivament de manera instantània quan es produeix el desencadenant. Si es prescriu una condició complicada o enrevessada, tota la combinació de conjurs (el pergamí contingent i el conjur del pergamí) pot fallar quan s'activi. El conjur del pergamí es produeix només segons les condicions enunciades, tant si ho vols com si no en aquell moment.</p>",
+    "<p>Aquest conjur compta com un conjur de <i>contingència</i> a efectes de tenir diversos efectes contingents sobre una criatura alhora.</p>"
+  ]
+}

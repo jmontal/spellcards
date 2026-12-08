@@ -1,0 +1,36 @@
+{
+  "s": "rafega-de-velocitat",
+  "n": "Ràfega de velocitat",
+  "e": "Burst of Speed",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 3,
+    "antipaladin": 3,
+    "bloodrager": 3,
+    "magus": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "ranger": 3,
+    "hunter": 3,
+    "investigator": 3
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Fins al final del teu torn, guanyes un bonificador de +20 peus a la velocitat (o de +10 peus si portes armadura Mitjana o Pesada), el teu moviment no provoca atacs d'oportunitat i pots travessar l'espai de criatures més grans que tu, però no pots acabar el teu moviment d'aquest assalt en un espai ocupat per una criatura.</p>"
+  ]
+}

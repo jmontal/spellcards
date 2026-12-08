@@ -1,0 +1,31 @@
+{
+  "s": "mandibula-forta",
+  "n": "Mandíbula forta",
+  "e": "Strong Jaw",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "druid": 4,
+    "ranger": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Fortalesa anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Posant una mà sobre la mandíbula, les urpes, els tentacles o altres armes naturals d'una criatura aliada, potencies el poder dels atacs naturals d'aquesta criatura. Cada atac natural que faci aquesta criatura causa dany com si la criatura fos dues mides més gran del que realment és. Si la criatura ja és de mida Gegantina o Colossal, duplica el dany causat per cadascun dels seus atacs naturals. Aquest conjur no canvia realment la mida de la criatura; totes les seves estadístiques, tret del dany causat pels atacs naturals, romanen sense canvis.</p>",
+    "<table><caption>Dany base segons la mida*</caption><thead><tr><th>Atac natural</th><th>Minúscula</th><th>Diminuta</th><th>Menuda</th><th>Petita</th><th>Mitjana</th><th>Gran</th><th>Enorme</th><th>Gegantina</th><th>Colossal</th></tr></thead><tbody><tr><td>Mossegada</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td><td>4d6</td></tr><tr><td>Urpa</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr><tr><td>Cornada</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td><td>4d6</td></tr><tr><td>Peülla, tentacle, ala</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr><tr><td>Pinces, cop de cua</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td><td>4d6</td></tr><tr><td>Cop</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr><tr><td>Fibló</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr><tr><td>Garres</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr><tr><td>Altres</td><td>–</td><td>1</td><td>1d2</td><td>1d3</td><td>1d4</td><td>1d6</td><td>1d8</td><td>2d6</td><td>2d8</td></tr></tbody></table>"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "s": "moment-de-grandesa",
+  "n": "Moment de grandesa",
+  "e": "Moment of Greatness",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "bard": 1,
+    "sorcerer/wizard": 1,
+    "cleric/oracle": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (pell de conill)",
+    "abast": "50 peus",
+    "objectiu": [
+      "Objectiu",
+      "el llançador i els aliats dins d'una explosió de 50 peus centrada en el llançador"
+    ],
+    "durada": "1 minut/nivell o fins que es descarregui",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Bloodline": "imperious 1"
+  },
+  "desc": [
+    "<p>Cada criatura afectada per aquest conjur rep el potencial d'un èxit i una glòria més grans. Si la criatura afectada gaudeix d'un bonificador de moral de qualsevol tipus, pot doblar aquest bonificador de moral en una tirada o prova, abans de fer la tirada. Quan una criatura afectada fa servir l'efecte d'aquest conjur, el conjur es descarrega per a aquell subjecte.</p>"
+  ]
+}

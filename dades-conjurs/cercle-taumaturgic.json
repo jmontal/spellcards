@@ -1,0 +1,32 @@
+{
+  "s": "cercle-taumaturgic",
+  "n": "Cercle taumatúrgic",
+  "e": "Thaumaturgic Circle",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "oa",
+  "v": {
+    "summoner": 4,
+    "sorcerer/wizard": 4,
+    "cleric/oracle": 4,
+    "inquisitor": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un cercle de pols de plata de 3 peus de diàmetre), FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi des de la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cercle màgic contra el caos</i>, <i>cercle màgic contra el mal</i>, <i>cercle màgic contra el bé</i> o <i>cercle màgic contra la llei</i>, però en lloc d'estipular un descriptor d'alineament, pots designar qualsevol subtipus de foraner que no sigui d'alineament, incloent-hi aire, terra, foc i aigua, així com races de foraners com els àngels i els dimonis.</p>"
+  ]
+}

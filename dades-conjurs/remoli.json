@@ -1,0 +1,36 @@
+{
+  "s": "remoli",
+  "n": "Remolí",
+  "e": "Whirlwind",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 8,
+    "shaman": 8
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "cicló de 10 peus d'ample a la base, 30 peus d'ample al capdamunt i 30 peus d'alt"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos anul·la; vegeu el text",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "air 8, weather 8",
+    "Elemental School": "void 8",
+    "Mystery": "wind 8"
+  },
+  "desc": [
+    "<p>Aquest conjur crea un poderós cicló de vent furiós que es mou per l'aire, pel terra o per sobre l'aigua a una velocitat de 60 peus per assalt. Pots concentrar-te a controlar cada moviment del cicló o especificar un programa senzill. Dirigir el moviment del cicló o canviar-ne el moviment programat és una acció estàndard per a tu. El cicló sempre es mou durant el teu torn. Si el cicló supera l'abast del conjur, es mou de manera aleatòria i incontrolada durant 1d3 assalts i després es dissipa. (No pots recuperar el control del cicló, ni tan sols si torna a estar dins de l'abast.)</p>",
+    "<p>Qualsevol criatura Gran o més petita que entri en contacte amb l'efecte del conjur ha de superar una tirada de salvació de Reflexos o patir 3d6 punts de dany. Una criatura Mitjana o més petita que falli la seva primera salvació ha de superar-ne una segona o serà alçada pel cicló i mantinguda en suspensió dins dels seus poderosos vents, patint 1d8 punts de dany cada assalt en el teu torn sense tirada de salvació permesa. Pots dirigir el cicló perquè expulsi qualsevol criatura transportada quan vulguis, deixant els desgraciats allà on sigui el cicló en el moment d'alliberar-los.</p>"
+  ]
+}

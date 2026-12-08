@@ -1,0 +1,38 @@
+{
+  "s": "eliminar-por",
+  "n": "Eliminar por",
+  "e": "Remove Fear",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 1,
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "shaman": 1,
+    "spiritualist": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura més una criatura addicional per cada quatre nivells, sense que n'hi hagi dues separades per més de 30 peus"
+    ],
+    "durada": "10 minuts; vegeu el text",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "liberation 1",
+    "Subdomain": "loyalty 1"
+  },
+  "desc": [
+    "<p>Infons coratge al subjecte i li concedeixes un bonificador de moral de +4 contra els efectes de por durant 10 minuts. Si el subjecte està sota la influència d'un efecte de por quan rep el conjur, aquest efecte queda suprimit mentre duri el conjur.</p>",
+    "<p><i>Eliminar por</i> contraresta i dissipa <i>causar por</i>.</p>"
+  ]
+}

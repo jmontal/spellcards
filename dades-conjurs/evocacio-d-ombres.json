@@ -1,0 +1,35 @@
+{
+  "s": "evocacio-d-ombres",
+  "n": "Evocació d'ombres",
+  "e": "Shadow Evocation",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "vegeu el text",
+    "objectiu": [
+      "Efecte",
+      "vegeu el text"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "Voluntat descreure (si s'hi interactua)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Extreus energia del Pla de l'Ombra per llançar una versió il·lusòria quasi real d'un conjur d'evocació de fetiller o mag de nivell 4 o inferior. Els conjurs que causen dany tenen efectes normals tret que una criatura afectada superi una tirada de salvació de Voluntat. Cada criatura que no s'ho creu només rep una cinquena part del dany de l'atac. Si l'atac no cregut té un efecte especial diferent del dany, aquest efecte té una cinquena part de la força (si escau) o només té un 20% de probabilitat de produir-se. Si es reconeix com una <i>evocació d'ombres</i>, un conjur que causa dany només causa una cinquena part (20%) del dany. Sigui quin sigui el resultat de la tirada per no creure-s'ho, una criatura afectada també pot fer qualsevol tirada de salvació (o resistència a conjurs) que permeti el conjur simulat, però la CD de la tirada es fixa segons el nivell de l'<i>evocació d'ombres</i> (5è) en lloc del nivell normal del conjur.</p>",
+    "<p>Els efectes que no causen dany tenen efectes normals excepte contra els qui no s'ho creuen. Contra els qui no s'ho creuen, no tenen cap efecte.</p>",
+    "<p>Els objectes superen automàticament les tirades de salvació de Voluntat contra aquest conjur.</p>"
+  ]
+}

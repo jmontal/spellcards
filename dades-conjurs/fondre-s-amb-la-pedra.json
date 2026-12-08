@@ -1,0 +1,39 @@
+{
+  "s": "fondre-s-amb-la-pedra",
+  "n": "Fondre's amb la pedra",
+  "e": "Meld into Stone",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "terra"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 3,
+    "druid": 3,
+    "hunter": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Mystery": "stone 3"
+  },
+  "desc": [
+    "<p><i>Fondre's amb la pedra</i> et permet fondre el teu cos i les teves possessions en un únic bloc de pedra. La pedra ha de ser prou gran per encabir el teu cos en les tres dimensions. Quan el llançament s'ha completat, tu i no més de 100 lliures d'equip no viu us fusioneu amb la pedra. Si es vulnera qualsevol de les dues condicions, el conjur falla i es malbarata.</p>",
+    "<p>Mentre ets dins de la pedra, continues en contacte, per tènue que sigui, amb la cara de la pedra per on t'has fos. Continues sent conscient del pas del temps i pots llançar conjurs sobre tu mentre t'amagues a la pedra. No es pot veure res del que passa fora de la pedra, però pots sentir el que passa al teu voltant. Un dany físic menor a la pedra no et perjudica, però la seva destrucció parcial (fins al punt que ja no hi cabis) t'expulsa i et causa 5d6 punts de dany. La destrucció completa de la pedra t'expulsa i et mata a l'instant tret que superis una salvació de Fortalesa CD 18. Encara que superis la salvació, pateixes igualment 5d6 punts de dany.</p>",
+    "<p>En qualsevol moment abans que s'acabi la durada, pots sortir de la pedra per la superfície per on has entrat. Si la durada del conjur s'acaba o l'efecte es dissipa abans que surtis voluntàriament de la pedra, ets expulsat violentament i pateixes 5d6 punts de dany.</p>",
+    "<p>Els conjurs següents et fan dany si es llancen sobre la pedra que ocupes.</p>",
+    "<ul>\n<li><i>Pedra a carn</i> t'expulsa i et causa 5d6 punts de dany.</li>\n<li><i>Donar forma a la pedra</i> causa 3d6 punts de dany però no t'expulsa.</li>\n<li><i>Transmutar roca en fang</i> t'expulsa i després et mata a l'instant tret que superis una salvació de Fortalesa CD 18, i en aquest cas només ets expulsat.</li>\n<li>Finalment, <i>travessar parets</i> t'expulsa sense dany.</li>\n</ul>"
+  ]
+}

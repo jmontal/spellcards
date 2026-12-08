@@ -1,0 +1,42 @@
+{
+  "s": "somni",
+  "n": "Somni",
+  "e": "Dream",
+  "esc": "il·lusió",
+  "sub": "fantasma",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "alchemist": 5,
+    "bard": 5,
+    "sorcerer/wizard": 5,
+    "spiritualist": 5,
+    "investigator": 5,
+    "skald": 5
+  },
+  "c": {
+    "temps": "1 minut",
+    "components": "V, S",
+    "abast": "il·limitat",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva tocada"
+    ],
+    "durada": "vegeu el text",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "imagination 5, moon 6",
+    "Bloodline": "dreamspun 5"
+  },
+  "desc": [
+    "<p>Tu, o un missatger que toquis, envies un missatge a altres persones en forma de somni. Al començament del conjur, has de nomenar el destinatari o identificar-lo amb algun títol que no deixi cap dubte sobre la identitat. El missatger entra aleshores en un trànsit, apareix al somni del destinatari previst i hi lliura el missatge. El missatge pot ser de qualsevol llargada, i el destinatari el recorda perfectament en despertar. La comunicació és unidireccional. El destinatari no pot fer preguntes ni oferir informació, ni el missatger pot obtenir cap informació observant els somnis del destinatari.</p>",
+    "<p>Un cop lliurat el missatge, la ment del missatger torna a l'instant al seu cos. La durada del conjur és el temps necessari perquè el missatger entri al somni del destinatari i lliuri el missatge.</p>",
+    "<p>Si el destinatari és despert quan comença el conjur, el missatger pot triar despertar (acabant el conjur) o romandre en el trànsit. El missatger pot romandre en el trànsit fins que el destinatari s'adormi, i aleshores entrar al somni del destinatari i lliurar el missatge amb normalitat. Un missatger que és pertorbat durant el trànsit es desperta, i el conjur s'acaba.</p>",
+    "<p>Les criatures que no dormen o que no somnien no poden ser contactades per aquest conjur.</p>",
+    "<p>El missatger no és conscient del seu entorn ni de les activitats que hi ha al voltant mentre és en el trànsit. Està indefens tant física com mentalment (fallant sempre qualsevol tirada de salvació) mentre és en el trànsit.</p>"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "s": "avorriment-opressiu",
+  "n": "Avorriment opressiu",
+  "e": "Oppressive Boredom",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell o fins que es trenqui (vegeu el text)",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Omples l'objectiu d'avorriment. L'objectiu perd tot l'interès en la seva tasca actual i ha de fer una tirada de salvació de Voluntat contra l'efecte del conjur per poder dur a terme la seva propera acció. Si falla, no fa cap acció aquell assalt. L'avorriment dura fins que s'acaba la durada o fins que l'objectiu trenca l'efecte del conjur amb una tirada de salvació de Voluntat reeixida.</p>"
+  ]
+}

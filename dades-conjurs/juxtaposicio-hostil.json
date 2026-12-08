@@ -1,0 +1,33 @@
+{
+  "s": "juxtaposicio-hostil",
+  "n": "Juxtaposició hostil",
+  "e": "Hostile Juxtaposition",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 4,
+    "witch": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una moneda)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura de la teva mida o més petita"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un vincle dimensional amb la criatura objectiu. Quan siguis atacat o l'objectiu d'un conjur que et causa dany, pots gastar una acció immediata per fer que tu i la criatura objectiu us teleporteu i intercanvieu els llocs. L'objectiu passa llavors a ser l'objectiu de l'atac o del conjur que ho ha desencadenat en lloc de tu. Si no aconsegueixes teleportar-te fora de l'àrea d'un efecte, aquest efecte encara et pot afectar. Si la criatura objectiu no pot cabre amb seguretat al nou espai sense estrènyer-se, o intentes teleportar l'objectiu a un espai ocupat o a un espai on normalment no podria estar dempeus, la juxtaposició falla. A més, si l'objectiu és inconscient o mort quan intentes intercanviar els llocs, la juxtaposició falla. Un cop l'has fet servir per teleportar-te una vegada, aquest conjur es descarrega.</p>",
+    "<h4>Juxtaposició hostil, major</h4>",
+    "<p><b>Nivell</b> fetiller/mag 7, convocador 6, bruixa 7<br/><b>Objectiu</b> una criatura/4 nivells</p>",
+    "<p>Aquest conjur funciona com <i>juxtaposició hostil</i>, però pots escollir com a objectiu una criatura per cada quatre nivells de llançador que tinguis o pots escollir com a objectiu una única criatura més gran que tu. Només pots intercanviar els llocs amb cada objectiu una vegada mentre duri l'efecte. Un cop l'has fet servir per teleportar-te i intercanviar els llocs amb cada objectiu afectat, el conjur es descarrega.</p>"
+  ]
+}

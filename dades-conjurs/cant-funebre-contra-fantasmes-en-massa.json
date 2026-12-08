@@ -1,0 +1,34 @@
+{
+  "s": "cant-funebre-contra-fantasmes-en-massa",
+  "n": "Cant fúnebre contra fantasmes en massa",
+  "e": "Ghostbane Dirge, Mass",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "bard": 4,
+    "cleric/oracle": 5,
+    "inquisitor": 5,
+    "paladin": 3,
+    "shaman": 5
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "Objectius",
+      "una criatura incorpòria/nivell, de les quals no n'hi ha dues a més de 30 peus l'una de l'altra"
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "b": "cant-funebre-contra-fantasmes",
+  "bn": "Cant fúnebre contra fantasmes",
+  "desc": [
+    "<p>Aquest conjur funciona com <i>cant fúnebre contra fantasmes</i>, excepte que afecta diversos objectius.</p>"
+  ]
+}

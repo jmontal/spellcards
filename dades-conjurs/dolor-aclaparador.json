@@ -1,0 +1,33 @@
+{
+  "s": "dolor-aclaparador",
+  "n": "Dolor aclaparador",
+  "e": "Overwhelming Grief",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "um",
+  "v": {
+    "bard": 3,
+    "sorcerer/wizard": 4,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que un sol oponent quedi profundament afligit per un dolor intens. No pot fer cap acció, pateix un penalitzador de -2 a la CA i perd el seu bonificador de Destresa (si en té). Pot intentar una nova tirada de salvació cada assalt per trencar l'efecte del conjur.</p>"
+  ]
+}

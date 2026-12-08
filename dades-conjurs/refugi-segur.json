@@ -1,0 +1,36 @@
+{
+  "s": "refugi-segur",
+  "n": "Refugi segur",
+  "e": "Secure Shelter",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "skald": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (un tros de pedra, sorra, una gota d'aigua i una estella de fusta)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Efecte",
+      "estructura quadrada de 20 peus"
+    ],
+    "durada": "2 hores/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Elemental School": "wood 4"
+  },
+  "desc": [
+    "<p>Convoques una cabana o refugi sòlid fet d'un material comú a la zona on es llança el conjur. El terra és pla, net i sec. L'allotjament s'assembla a una cabana normal, amb una porta robusta, dues finestres amb porticons i una llar de foc petita.</p>",
+    "<p>El refugi s'ha d'escalfar com un habitatge normal, i la calor extrema l'afecta negativament, a ell i als seus ocupants. L'habitatge, però, ofereix una seguretat considerable d'altres maneres: és tan resistent com un edifici normal de pedra, sigui quina sigui la composició del seu material. L'habitatge resisteix les flames i el foc com si fos de pedra. És impenetrable als projectils normals (però no als llançats per enginys de setge o per gegants).</p>",
+    "<p>La porta, els porticons i fins i tot la xemeneia són segurs contra les intrusions: els dos primers estan assegurats amb <i>pany arcà</i> i la xemeneia amb una reixa de ferro al capdamunt i un conducte estret. A més, aquestes tres zones estan protegides per un conjur d'<i>alarma</i>. Finalment, es convoca un <i>servent invisible</i> perquè et serveixi mentre duri el refugi.</p>",
+    "<p>El <i>refugi segur</i> conté mobiliari rústec: vuit lliteres, una taula de cavallets, vuit tamborets i un escriptori.</p>"
+  ]
+}

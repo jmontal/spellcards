@@ -1,0 +1,33 @@
+{
+  "s": "punt-de-reunio",
+  "n": "Punt de reunió",
+  "e": "Rally Point",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "bo",
+    "afecta la ment"
+  ],
+  "f": "apg",
+  "v": {
+    "paladin": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "5 peus",
+    "objectiu": [
+      "Àrea",
+      "un quadrat de 5 peus"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un indret amb el poder d'animar breument qualsevol criatura bona que hi entri en contacte. Una criatura bona que entri en aquest quadrat (fins i tot si només és com a part del seu moviment normal) guanya un bonificador de moral de +2 a les tirades d'atac i a les tirades de salvació, i 2 punts de vida temporals per nivell de llançador durant 1 assalt. Les criatures que no són bones no obtenen cap benefici d'aquest conjur.</p>",
+    "<p>Una criatura no es pot beneficiar més d'una vegada d'un mateix llançament d'aquest conjur.</p>"
+  ]
+}

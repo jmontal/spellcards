@@ -1,0 +1,30 @@
+{
+  "s": "juxtaposicio-hostil-major",
+  "n": "Juxtaposició hostil major",
+  "e": "Hostile Juxtaposition, Greater",
+  "esc": "conjuració",
+  "sub": "teleportació",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "summoner": 6,
+    "witch": 7,
+    "sorcerer/wizard": 7
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una moneda)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectius",
+      "una criatura/4 nivells"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>juxtaposició hostil</i>, excepte que pots escollir una criatura per cada quatre nivells de llançador que tinguis, o bé pots escollir una única criatura que sigui més gran que tu. Pots intercanviar el lloc amb cada objectiu només una vegada mentre duri l'efecte. Un cop l'has fet servir per teletransportar-te i intercanviar el lloc amb cada objectiu afectat, el conjur es descarrega.</p>"
+  ]
+}

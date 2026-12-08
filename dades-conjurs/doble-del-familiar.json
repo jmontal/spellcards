@@ -1,0 +1,33 @@
+{
+  "s": "doble-del-familiar",
+  "n": "Doble del familiar",
+  "e": "Familiar Double",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "acg",
+  "v": {
+    "witch": 7,
+    "sorcerer/wizard": 7,
+    "bard": 6,
+    "skald": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una rèplica petita de tu valorada en 5 mo)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "un duplicat d'ombra"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat descreença (si s'hi interactua)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>projectar imatge</i>, excepte que la imatge apareix al quadrat del teu familiar i es mou quan es mou el teu familiar.</p>"
+  ]
+}

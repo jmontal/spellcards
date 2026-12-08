@@ -1,0 +1,34 @@
+{
+  "s": "juggernaut-mortal",
+  "n": "Juggernaut mortal",
+  "e": "Deadly Juggernaut",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort"
+  ],
+  "f": "uc",
+  "v": {
+    "antipaladin": 3,
+    "inquisitor": 3,
+    "paladin": 3,
+    "cleric/oracle": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Amb cada vida enemiga que prens, et tornes cada cop més perillós i difícil d'aturar. Durant la durada del conjur, guanyes un bonificador de sort acumulatiu de +1 a les tirades d'atac cos a cos, a les tirades de dany d'arma cos a cos, a les proves de Força i a les proves d'habilitats basades en la Força, així com RD 2/—, cada vegada que redueixes un oponent que reuneix els requisits a 0 punts de vida o menys (màxim +5 de bonificador i RD 10/—) amb un atac cos a cos. Un oponent que reuneix els requisits té un nombre de Daus de Cop igual o superior als teus Daus de Cop -4.</p>"
+  ]
+}

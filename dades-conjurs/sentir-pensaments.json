@@ -1,0 +1,32 @@
+{
+  "s": "sentir-pensaments",
+  "n": "Sentir pensaments",
+  "e": "Thoughtsense",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "sorcerer/wizard": 5,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, M (un bocí de teixit cerebral assecat)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Detectes i localitzes automàticament les criatures conscients a 60 peus o menys, com si tinguessis l'habilitat de visió a cegues.</p>",
+    "<p><i>No detecció</i>, <i>ment en blanc</i> i efectes similars poden bloquejar aquest efecte. <i>Sentir pensaments</i> pot distingir entre criatures sensibles (Intel·ligència 3 o més) i no sensibles (Intel·ligència 1 o 2), però per la resta no proporciona cap informació sobre les criatures que detecta.</p>"
+  ]
+}

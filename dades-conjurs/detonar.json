@@ -1,0 +1,41 @@
+{
+  "s": "detonar",
+  "n": "Detonar",
+  "e": "Detonate",
+  "esc": "evocació",
+  "sub": "",
+  "d": [
+    "àcid",
+    "fred",
+    "electricitat",
+    "or fire"
+  ],
+  "f": "apg",
+  "v": {
+    "alchemist": 4,
+    "bloodrager": 4,
+    "magus": 4,
+    "sorcerer/wizard": 4,
+    "investigator": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (dos flascons, un que conté àcid i un altre que conté una solució alcalina, per un valor total de 50 mo)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "escampament de 30 peus de radi centrat en tu"
+    ],
+    "durada": "1 assalt, després instantània",
+    "tirada": "Reflexos la meitat",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "air 4, earth 4, fire 4, water 4"
+  },
+  "desc": [
+    "<p>T'inundes d'una potent onada d'energia elemental.</p>",
+    "<p>Un assalt després d'acabar de llançar el conjur, l'energia explota del teu cos.</p>",
+    "<p>Quan aquest conjur crea l'explosió d'energia, tria un dels quatre tipus d'energia següents: àcid, fred, electricitat o foc. L'explosió infligeix 1d8 punts de dany d'aquest tipus d'energia per nivell de llançador (màxim 10d8) a totes les criatures i objectes que ningú no porta a 15 peus o menys, i la meitat d'aquesta quantitat als objectius que són a més de 15 peus però a 30 peus o menys. Tu reps automàticament la meitat del dany de l'explosió, sense tirada de salvació, però qualsevol altra resistència a l'energia o immunitat a l'energia que tinguis pot evitar o reduir aquest dany de desbordament causat per l'explosió.</p>"
+  ]
+}

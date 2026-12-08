@@ -1,0 +1,29 @@
+{
+  "s": "protegir-els-fidels",
+  "n": "Protegir els fidels",
+  "e": "Ward the Faithful",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "inquisitor": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Àrea",
+      "emanació de 10 peus de radi des de la criatura tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Totes les criatures de l'àrea que adorin el mateix déu que tu guanyen un bonificador de desviació de +2 a la CA i un bonificador de resistència de +2 a totes les tirades de salvació. Al nivell 12, aquests bonificadors passen a +3. Al nivell 18, els bonificadors passen a +4.</p>",
+    "<p>Si no adores cap deïtat concreta, els bonificadors s'apliquen als qui comparteixen la teva fe. Si no tens cap fe ni religió concreta, el conjur només proporciona beneficis a tu mateix. Els enemics obtenen els beneficis d'aquest conjur si adoren el mateix déu o comparteixen la mateixa fe que tu, encara que els vegis com a heretges.</p>"
+  ]
+}

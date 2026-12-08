@@ -1,0 +1,32 @@
+{
+  "s": "disfressar-arma",
+  "n": "Disfressar arma",
+  "e": "Disguise Weapon",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma manufacturada tocada"
+    ],
+    "durada": "1 hora/nivell (D)",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Fas que una arma manufacturada sembli una altra arma manufacturada de la mateixa mida i de càrrega relativa semblant (lleugera, d'una mà o de dues mans). Per exemple, podries fer que una espasa de dues mans Petita semblés un bastó Petit, una porra Mitjana o un punyal Gran. Fins i tot és possible l'aparença d'una arma improvisada. L'abast del canvi aparent depèn de tu. Podries afegir o dissimular un detall menor o fer que l'objecte sembli compost de materials diferents (pedra, fusta, adamantina, etc.). El conjur no proporciona cap de les habilitats de la forma escollida, ni altera les propietats tàctils o sonores percebudes de l'objecte ni la manera de brandar-lo. Una criatura que interactuï amb la il·lusió pot intentar una tirada de salvació de Voluntat per reconèixer-la com una il·lusió.</p>"
+  ]
+}

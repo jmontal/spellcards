@@ -1,0 +1,31 @@
+{
+  "s": "desti-tallat",
+  "n": "Destí tallat",
+  "e": "Severed Fate",
+  "esc": "encantament",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "cleric/oracle": 3,
+    "witch": 2,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura viva"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p><b>Nota</b>: aquest conjur tracta els punts d'heroi. Consulta Punts d'heroi per a tots els detalls.</p>",
+    "<p>Maleeixes l'objectiu i li impedeixes recórrer als poders del destí. L'objectiu queda esporuguit i no pot fer servir punts d'heroi mentre dura el conjur. Aquest efecte es pot eliminar amb <i>dissipar màgia</i>, <i>eliminar maledicció</i> o altres efectes semblants.</p>"
+  ]
+}

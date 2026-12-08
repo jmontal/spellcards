@@ -1,0 +1,33 @@
+{
+  "s": "raig-de-malaltia",
+  "n": "Raig de malaltia",
+  "e": "Ray of Sickening",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "druid": 1,
+    "sorcerer/wizard": 1,
+    "summoner": 1,
+    "witch": 1
+  },
+  "c": {
+    "temps": "",
+    "components": "",
+    "abast": "",
+    "objectiu": [
+      "",
+      ""
+    ],
+    "durada": "",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>raig d'esgotament</i>, excepte que l'objectiu queda indisposat si falla la tirada de salvació i no queda afectat si la supera.</p>"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "s": "controlar-aigua",
+  "n": "Controlar aigua",
+  "e": "Control Water",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 4,
+    "druid": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 6,
+    "hunter": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (una mica de pols per abaixar l'aigua o una gota d'aigua per pujar-la)",
+    "abast": "llarg (400 peus + 40 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "aigua en un volum de 10 peus/nivell per 10 peus/nivell per 2 peus/nivell (moldejable)"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "cap; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "water 4",
+    "Bloodline": "aquatic 5"
+  },
+  "desc": [
+    "<p>Aquest conjur té dues aplicacions diferents, totes dues controlen l'aigua de maneres distintes. La primera versió del conjur fa que l'aigua de l'àrea s'evapori ràpidament o s'enfonsi al terra de sota, reduint-ne la profunditat. La segona versió fa que l'aigua s'aixequi i pugi, augmentant-ne la profunditat total i possiblement inundant àrees properes.</p>",
+    "<p><i>Abaixar l'aigua</i>: fa que l'aigua o un líquid semblant redueixi la seva profunditat fins a 2 peus per nivell de llançador (fins a una profunditat mínima d'1 polzada). L'aigua s'abaixa dins d'una depressió quadrada els costats de la qual fan fins a nivell de llançador x 10 peus de llarg. En masses d'aigua extremadament grans i profundes, com un oceà profund, el conjur crea un remolí que arrossega cap avall vaixells i embarcacions semblants, posant-los en perill i impedint-los sortir-ne amb moviment normal mentre duri el conjur. Quan es llança sobre elementals d'aigua i altres criatures basades en l'aigua, aquest conjur actua com un conjur d'<i>alentir</i> (Voluntat anul·la). El conjur no té cap efecte sobre altres criatures.</p>",
+    "<p><i>Pujar l'aigua</i>: fa que l'aigua o un líquid semblant augmenti d'alçada, igual que la versió d'<i>abaixar l'aigua</i> la fa baixar. Els vaixells aixecats d'aquesta manera llisquen pels costats de la gepa que crea el conjur. Si l'àrea afectada pel conjur inclou ribes de riu, una platja o una altra terra propera, l'aigua pot vessar-se sobre terra seca.</p>",
+    "<p>Amb qualsevol de les dues versions d'aquest conjur, pots reduir una dimensió horitzontal a la meitat i doblar l'altra dimensió horitzontal per canviar l'àrea d'efecte total.</p>"
+  ]
+}

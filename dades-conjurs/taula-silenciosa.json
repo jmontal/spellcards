@@ -1,0 +1,33 @@
+{
+  "s": "taula-silenciosa",
+  "n": "Taula silenciosa",
+  "e": "Silent Table",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "cleric/oracle": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 assalt",
+    "components": "V",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Àrea",
+      "emanació de 5 peus de diàmetre centrada en un objecte o en un punt de l'espai"
+    ],
+    "durada": "1 minut/nivell (D)",
+    "tirada": "cap (objecte)",
+    "resistencia": "no (objecte)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Protegeixes una àrea contra les escoltes casuals. Els sons i els efectes sònics que s'originen dins l'àrea queden esmorteïts per a qui sigui fora de l'àrea; les CD de Percepció per sentir o entendre els sons que surten de l'àrea augmenten en 20, i les CD de qualsevol tirada de salvació d'aquests efectes disminueixen en 2. El conjur no afecta els sons que entren a l'àrea ni les proves de Percepció de les criatures que hi ha a dins.</p>"
+  ]
+}

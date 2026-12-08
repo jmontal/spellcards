@@ -1,0 +1,43 @@
+{
+  "s": "visio-veritable",
+  "n": "Visió veritable",
+  "e": "True Seeing",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "alchemist": 6,
+    "cleric/oracle": 5,
+    "druid": 7,
+    "inquisitor": 5,
+    "magus": 6,
+    "shaman": 5,
+    "sorcerer/wizard": 6,
+    "summoner": 5,
+    "witch": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (un ungüent per als ulls que costa 250 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "knowledge 5",
+    "Subdomain": "revelation 5",
+    "Bloodline": "arcane 6",
+    "Elemental School": "void 6",
+    "Mystery": "dragon 7, intrigue 5"
+  },
+  "desc": [
+    "<p>Confereixes a l'objectiu la capacitat de veure totes les coses tal com són realment. L'objectiu veu a través de la foscor normal i màgica, nota les portes secretes amagades per màgia, veu les ubicacions exactes de criatures o objectes sota efectes de <i>difuminar</i> o de <i>desplaçament</i>, veu amb normalitat les criatures o objectes invisibles, veu a través de les il·lusions i veu la forma veritable de les coses polimorfades, canviades o transmutades. A més, l'objectiu pot concentrar la seva visió per veure el pla Etèric (però no dins d'espais extradimensionals). L'abast de la visió veritable conferida és de 120 peus.</p>",
+    "<p>Tanmateix, la visió veritable no penetra els objectes sòlids. No confereix de cap manera visió de raigs X ni cap equivalent. No anul·la la dissimulació, inclosa la causada per la boira i similars. La visió veritable no ajuda l'observador a veure a través de disfresses corrents, a detectar criatures que simplement s'amaguen ni a notar portes secretes amagades per mitjans corrents. A més, els efectes del conjur no es poden potenciar més amb màgia coneguda, de manera que no es pot fer servir la visió veritable a través d'una bola de cristall ni conjuntament amb <i>clariaudiència/clarividència</i>.</p>"
+  ]
+}

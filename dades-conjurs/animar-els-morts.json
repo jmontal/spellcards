@@ -1,0 +1,44 @@
+{
+  "s": "animar-els-morts",
+  "n": "Animar els morts",
+  "e": "Animate Dead",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 3,
+    "cleric/oracle": 3,
+    "shaman": 3,
+    "sorcerer/wizard": 4,
+    "spiritualist": 3,
+    "warpriest": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gemma d'ònix valorada en almenys 25 mo per cada Dau de Cop del mort viu)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectius",
+      "un o més cadàvers tocats"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "death 3",
+    "Subdomain": "souls 3",
+    "Mystery": "bones 3"
+  },
+  "desc": [
+    "<p>Aquest conjur converteix els cadàvers en esquelets o zombis morts vivents que obeeixen les teves ordres parlades.</p>",
+    "<p>Es pot fer que els morts vivents et segueixin, o que es quedin en una àrea i ataquin qualsevol criatura (o només un tipus concret de criatura) que hi entri. Es mantenen animats fins que són destruïts. Un esquelet o zombi destruït no es pot tornar a animar.</p>",
+    "<p>Sigui quin sigui el tipus de mort viu que creïs amb aquest conjur, no pots crear més Daus de Cop de morts vivents que el doble del teu nivell de llançador amb un sol llançament d'<i>animar els morts</i>. El conjur <i>profanar</i> duplica aquest límit.</p>",
+    "<p>Els morts vivents que crees romanen sota el teu control indefinidament. Tanmateix, per moltes vegades que facis servir aquest conjur, només pots controlar 4 Daus de Cop de criatures mortes vivents per nivell de llançador. Si superes aquest nombre, totes les criatures acabades de crear queden sota el teu control, i qualsevol mort viu sobrant dels llançaments anteriors passa a quedar fora de control. Tu tries quines criatures s'alliberen. Els morts vivents que controles mitjançant el dot Ordenar als morts vivents no compten per a aquest límit.</p>",
+    "<p><i>Esquelets</i>: un esquelet només es pot crear a partir d'un cadàver o esquelet gairebé intacte. El cadàver ha de tenir ossos. Si un esquelet es fa a partir d'un cadàver, la carn cau dels ossos.</p>",
+    "<p><i>Zombis</i>: un zombi només es pot crear a partir d'un cadàver gairebé intacte. El cadàver ha de ser el d'una criatura amb anatomia física. <b>Nota de l'editor</b>: la regla sobre el cost doble en Daus de Cop per crear les variants d'esquelet sangonós i d'esquelet en flames no es va incloure als detalls de les plantilles de les variants de zombi ràpid i zombi de la pesta. Queda a criteri del màster si aquesta regla s'aplicaria a la creació de zombis variants.</p>"
+  ]
+}

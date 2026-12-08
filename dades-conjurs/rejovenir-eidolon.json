@@ -1,0 +1,28 @@
+{
+  "s": "rejovenir-eidolon",
+  "n": "Rejovenir eidolon",
+  "e": "Rejuvenate Eidolon",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "summoner": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una gota de la teva sang)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "eidolon tocat"
+    ],
+    "durada": "instantània",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com <i>rejovenir eidolon, menor</i>, excepte que cura 3d10 punts de dany + 1 punt per nivell de llançador (màxim +10).</p>"
+  ]
+}

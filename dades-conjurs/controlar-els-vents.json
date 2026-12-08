@@ -1,0 +1,43 @@
+{
+  "s": "controlar-els-vents",
+  "n": "Controlar els vents",
+  "e": "Control Winds",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "core",
+  "v": {
+    "druid": 5,
+    "shaman": 5,
+    "hunter": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "40 peus/nivell",
+    "objectiu": [
+      "Àrea",
+      "cilindre de 40 peus/nivell de radi i 40 peus d'alçada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "air 5, weather 6",
+    "Mystery": "wind 5"
+  },
+  "desc": [
+    "<p>Alteres la força del vent a l'àrea que et rodeja. Pots fer que el vent bufi en una direcció o manera determinades, augmentar-ne la força o disminuir-la. La nova direcció i força del vent perduren fins que s'acaba el conjur o fins que decideixis alterar la teva obra, cosa que requereix concentració. Si ho desitges, pots crear un «ull» d'aire en calma de fins a 80 peus de diàmetre al centre de l'àrea, i pots optar per limitar l'àrea a qualsevol àrea cilíndrica inferior al teu límit total.</p>",
+    "<p><i>Direcció del vent</i>: pots triar un de quatre patrons bàsics de vent perquè actuï sobre l'àrea del conjur.</p>",
+    "<ul>\n<li>Una ràfega descendent bufa del centre cap a fora amb la mateixa força en totes direccions.</li>\n<li>Una ràfega ascendent bufa des de les vores exteriors cap al centre amb la mateixa força des de totes direccions, desviant-se cap amunt abans de topar amb l'ull del centre.</li>\n<li>La rotació fa que els vents giravoltin al voltant del centre en sentit horari o antihorari.</li>\n<li>Un cop de vent simplement fa que els vents bufin en una sola direcció per tota l'àrea, d'un costat a l'altre.</li>\n</ul>",
+    "<p><i>Força del vent</i>: per cada tres nivells de llançador, pots augmentar o disminuir la força del vent en un nivell. Cada assalt, en el teu torn, una criatura dins del vent ha de fer una tirada de Fortalesa o patir l'efecte d'estar en una zona ventosa. Vegeu Entorn per a més detalls.</p>",
+    "<p>Els vents forts (21+ mph) dificulten la navegació.</p>",
+    "<p>Un vent sever (31+ mph) causa danys menors a vaixells i edificis.</p>",
+    "<p>Una tempesta de vent (51+ mph) expulsa del cel la majoria de criatures voladores, arrenca d'arrel arbres petits, enderroca estructures lleugeres de fusta, arrenca teulades i posa en perill els vaixells.</p>",
+    "<p>Els vents de força d'huracà (75+ mph) destrueixen edificis de fusta, arrenquen d'arrel arbres grans i fan que la majoria de vaixells s'enfonsin.</p>",
+    "<p>Un tornado (175+ mph) destrueix tots els edificis no fortificats i sovint arrenca d'arrel arbres grans.</p>"
+  ]
+}

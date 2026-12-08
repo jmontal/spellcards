@@ -1,0 +1,32 @@
+{
+  "s": "instrument-d-agonia",
+  "n": "Instrument d'agonia",
+  "e": "Instrument of Agony",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "inquisitor": 2,
+    "cleric/oracle": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "arma tocada"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Voluntat anul·la (inofensiu, objecte), vegeu el text",
+    "resistencia": "sí (inofensiu, objecte), vegeu el text"
+  },
+  "x": {
+    "Subdomain": "kyton (evil, law) 2"
+  },
+  "desc": [
+    "<p>Fas que una arma exsudi una aura palpable de fúria divina. Mentre empunya aquesta arma, una criatura guanya un bonificador de moral de +2 a les proves d'Intimidar. Quan un atac fet amb l'arma objectiu impacta, qui l'empunya pot gastar una acció gratuïta per descarregar l'efecte i infligir agonia a la criatura que l'arma ha colpejat. Si aquesta criatura té resistència a conjurs, s'aplica contra aquest efecte. Si la criatura falla una tirada de salvació de Voluntat, queda nauseada durant 1d4+1 assalts. Si supera la tirada de salvació, la criatura queda indisposada durant 1 assalt. La condició d'indisposat creada per l'instrument és un efecte que afecta la ment.</p>"
+  ]
+}

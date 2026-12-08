@@ -1,0 +1,37 @@
+{
+  "s": "nuvol-incendiari",
+  "n": "Núvol incendiari",
+  "e": "Incendiary Cloud",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [
+    "foc"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 8,
+    "summoner": 6
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Àrea",
+      "el núvol s'estén en un radi de 20 peus, amb 20 peus d'alçada"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Reflexos la meitat; vegeu el text",
+    "resistencia": "no"
+  },
+  "x": {
+    "Domain": "fire 8",
+    "Elemental School": "fire 8",
+    "Mystery": "apocalypse 8, flame 8"
+  },
+  "desc": [
+    "<p>Un conjur de <i>núvol incendiari</i> crea un núvol de fum turbulent travessat per brases blanques d'incandescència. El fum obstrueix tota la vista, com fa un <i>núvol de boira</i>. A més, les brases blanques dins del núvol causen 6d6 punts de dany de foc a tot el que hi ha dins del núvol en el teu torn cada assalt. Tots els objectius poden fer tirades de salvació de Reflexos cada assalt per rebre la meitat del dany.</p>",
+    "<p>Igual que amb un conjur de <i>núvol mortal</i>, el fum s'allunya de tu a 10 peus per assalt. Calcula la nova expansió del fum cada assalt a partir del seu nou punt d'origen, que és 10 peus més lluny d'on eres quan vas llançar el conjur. Concentrant-te, pots fer que el núvol es mogui fins a 60 peus cada assalt. Qualsevol part del núvol que s'estendria més enllà del teu abast màxim es dissipa sense fer cap mal, i redueix l'expansió de la resta a partir d'aleshores.</p>",
+    "<p>Igual que amb el <i>núvol de boira</i>, el vent dispersa el fum, i el conjur no es pot llançar sota l'aigua.</p>"
+  ]
+}

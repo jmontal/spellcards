@@ -1,0 +1,33 @@
+{
+  "s": "compartir-memoria",
+  "n": "Compartir memòria",
+  "e": "Share Memory",
+  "esc": "endevinació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "witch": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "tu i una criatura tocada"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Elemental School": "void 2"
+  },
+  "desc": [
+    "<p>Enllaces momentàniament la teva ment amb l'objectiu i comparteixes un sol record d'una durada no superior a 1 minut. Pots mostrar a l'objectiu un dels teus records, mostrar-li un dels seus propis records, o veure un dels records de l'objectiu.</p>"
+  ]
+}

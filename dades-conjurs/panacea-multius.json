@@ -1,0 +1,40 @@
+{
+  "s": "panacea-multius",
+  "n": "Panacea multiús",
+  "e": "Polypurpose Panacea",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "um",
+  "v": {
+    "alchemist": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "vegeu a sota",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Això crea un de diversos efectes de nivell de truc relacionats amb la teva salut, el teu benestar i el teu entreteniment. La panacea no té efectes secundaris (per exemple, la panacea d'embriaguesa no provoca ressaca). Quan fas servir <i>panacea multiús</i>, tria un dels efectes següents.</p>",
+    "<p><i>Analgèsic</i>: no sents dolors ni molèsties lleus, com els de l'artritis, un refredat o una ressaca, durant 1 hora. Mentre duri, obtens un bonificador de resistència de +2 contra els conjurs relacionats amb el dolor.</p>",
+    "<p><i>Claredat</i>: obtens un bonificador de competència de +1 a una sola tirada d'atac, tirada de salvació o prova d'habilitat dins d'1 minut. Has de triar fer servir el bonificador abans de fer la tirada a la qual s'aplica.</p>",
+    "<p><i>Al·lucinació</i>: tens al·lucinacions agradables durant 1 hora, com llums errants, música, animals surrealistes i juganers, etc. Pots adonar-te que no són reals, però distreuen, i pateixes un penalitzador de -2 a les proves de Percepció mentre duri.</p>",
+    "<p><i>Embriaguesa</i>: et sents còmodament begut durant 1 hora, com si haguessis pres unes quantes begudes alcohòliques.</p>",
+    "<p><i>Somni lúcid</i>: si prens aquesta panacea dins d'1 hora abans d'anar a dormir, tens un somni lúcid que està sota el teu control i dura una hora.</p>",
+    "<p><i>Resistència</i>: obtens un bonificador de resistència de +1 a les tirades de salvació durant 1 minut.</p>",
+    "<p><i>Son</i>: entres en un son agradable i reparador durant almenys 1 hora llevat que et despertin. Si normalment començaries a dormir en aquest moment, quan s'acaba la panacea continues dormint amb normalitat.</p>",
+    "<p><i>Sobrietat</i>: et tornes completament sobri durant 1 hora, i s'anul·len els penalitzadors a les teves accions per estar begut (GameMastery Guide 237). Els mètodes màgics i alquímics (com <i>detectar verí</i>) continuen detectant-te com a embriac. El temps passat sota l'efecte d'aquesta panacea no compta per al temps necessari per desembriagar-se (només endarrereix la teva embriaguesa).</p>",
+    "<p><i>Tenacitat</i>: obtens 1 punt de vida temporal durant 1 minut.</p>",
+    "<p><i>Vigília</i>: et mantens despert durant 2 hores sense sentir son i sense efectes secundaris com el nerviosisme. Obtens un bonificador de resistència de +5 contra els conjurs relacionats amb el son, com <i>cançó de bressol</i> i <i>son</i>. Aquest ús de la panacea només endarrereix la teva necessitat de dormir i no compta com a descans ni com a son. El pots fer servir diverses vegades seguides, però a mesura que cada efecte es dissipa, estàs tan cansat com ho estaries si no haguessis fet servir la panacea.</p>"
+  ]
+}

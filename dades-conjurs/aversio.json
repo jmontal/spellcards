@@ -1,0 +1,38 @@
+{
+  "s": "aversio",
+  "n": "Aversió",
+  "e": "Aversion",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "oa",
+  "v": {
+    "bard": 2,
+    "druid": 3,
+    "sorcerer/wizard": 3,
+    "witch": 3,
+    "hunter": 3,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 dia/nivell",
+    "tirada": "Voluntat parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Plantes una repulsió a la ment del subjecte, de manera que la criatura eviti un objecte o un lloc. Has de triar un objecte o lloc concret. Un lloc triat d'aquesta manera no pot ser més gran que un cub de 50 peus de costat. L'aversió és només a la ment de l'objectiu, de manera que l'objecte o lloc triat no està subjecte a cap efecte màgic. Si l'objectiu falla la tirada de salvació, no pot apropar-se a 60 peus o menys de l'objecte o lloc triat.</p>",
+    "<p>L'objectiu fa tots els esforços raonables per evitar l'objecte de l'aversió, però no es posarà en perill per mantenir-la. Per exemple, si l'objecte de l'aversió és un pont però s'acosta un incendi forestal que probablement matarà l'objectiu, ignora l'aversió i creua el pont per salvar-se.</p>",
+    "<p>Si l'objectiu ha d'ignorar les condicions de l'aversió, queda nauseat fins que deixi de violar l'aversió.</p>",
+    "<p>Si l'objectiu supera la tirada de salvació, en canvi queda indisposat mentre és a 60 peus o menys de l'objecte o lloc, però no se sent obligat a mantenir-se'n lluny.</p>"
+  ]
+}

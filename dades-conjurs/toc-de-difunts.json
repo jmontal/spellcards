@@ -1,0 +1,38 @@
+{
+  "s": "toc-de-difunts",
+  "n": "Toc de difunts",
+  "e": "Death Knell",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "mort",
+    "malvat"
+  ],
+  "f": "core",
+  "v": {
+    "antipaladin": 1,
+    "cleric/oracle": 2,
+    "inquisitor": 2,
+    "witch": 2,
+    "spiritualist": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura viva tocada"
+    ],
+    "durada": "instantània/10 minuts per DC del subjecte; vegeu el text",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Domain": "death 2"
+  },
+  "desc": [
+    "<p>Extreus la força vital que s'esvaeix d'una criatura i la fas servir per alimentar el teu propi poder. En llançar aquest conjur, toques una criatura viva que té -1 o menys punts de vida. Si el subjecte falla la seva tirada de salvació, mor, i tu obtens 1d8 punts de vida temporals i un bonificador de millora de +2 a la Força. A més, el teu nivell de llançador efectiu augmenta en +1, millorant els efectes de conjur que depenen del nivell de llançador. Aquest augment del nivell de llançador efectiu no et dona accés a més conjurs. Aquests efectes duren 10 minuts per DC de la criatura subjecte.</p>"
+  ]
+}

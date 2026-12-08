@@ -1,0 +1,40 @@
+{
+  "s": "lligam-planar-menor",
+  "n": "Lligam planar menor",
+  "e": "Planar Binding, Lesser",
+  "esc": "conjuració",
+  "sub": "crida",
+  "d": [
+    "see text"
+  ],
+  "f": "core",
+  "v": {
+    "sorcerer/wizard": 5,
+    "summoner": 4
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells); vegeu el text",
+    "objectiu": [
+      "Objectiu",
+      "un elemental o forani amb 6 DC o menys"
+    ],
+    "durada": "instantània",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "no i sí; vegeu el text"
+  },
+  "x": {},
+  "b": "lligam-planar",
+  "bn": "Lligam planar",
+  "desc": [
+    "<p>Llançar aquest conjur és un acte perillós: atreure una criatura d'un altre pla cap a una trampa preparada específicament, que ha d'estar dins de l'abast del conjur. La criatura cridada queda retinguda a la trampa fins que accepta fer un servei a canvi de la seva llibertat.</p>",
+    "<p>Per crear la trampa has de fer servir un conjur de <i>cercle màgic</i>, orientat cap a dins. Cal conèixer i declarar el tipus de criatura que es vol lligar. Si vols cridar un individu concret, has d'utilitzar el seu nom propi en llançar el conjur.</p>",
+    "<p>La criatura objectiu pot fer una tirada de salvació de Voluntat. Si supera la tirada, resisteix el conjur. Si falla la tirada, és atreta immediatament cap a la trampa (la resistència a conjurs no impedeix que sigui cridada). La criatura pot escapar de la trampa si enfronta amb èxit la seva resistència a conjurs a la teva prova de nivell de llançador, mitjançant un viatge dimensional, o amb una prova de Carisma superada (CD 15 + la meitat del teu nivell de llançador + el teu modificador de Carisma). Pot provar cada mètode una vegada al dia. Si s'allibera, pot fugir o atacar-te. Una <i>àncora dimensional</i> llançada sobre la criatura n'impedeix l'escapada mitjançant viatge dimensional. També pots fer servir un diagrama de crida (vegeu <i>cercle màgic contra el mal</i>) per fer la trampa més segura.</p>",
+    "<p>Si la criatura no s'allibera de la trampa, pots mantenir-la lligada tant de temps com t'atreveixis. Pots intentar obligar la criatura a fer un servei descrivint-lo i potser oferint algun tipus de recompensa. Fas una prova de Carisma oposada a la prova de Carisma de la criatura. La prova rep un bonificador de +0 a +6 segons la naturalesa del servei i la recompensa. Si la criatura guanya la prova oposada, es nega a fer el servei. Es poden fer noves ofertes, suborns i similars, o tornar a oferir els anteriors, cada 24 hores. Aquest procés es pot repetir fins que la criatura promet servir-te, fins que s'allibera o fins que decideixes desfer-te'n amb algun altre conjur. Mai s'accepten exigències impossibles ni ordres poc raonables. Si alguna vegada treus un 1 natural a la prova de Carisma, la criatura s'allibera de l'efecte del conjur i pot escapar o atacar-te.</p>",
+    "<p>Un cop completat el servei sol·licitat, la criatura només ha d'informar-te'n i és enviada a l'instant d'on havia vingut. La criatura pot buscar venjança més tard. Si assignes alguna tasca oberta que la criatura no pugui completar amb les seves pròpies accions, el conjur continua vigent un màxim d'1 dia per nivell de llançador, i la criatura obté una oportunitat immediata d'alliberar-se (amb la mateixa probabilitat de resistir que quan va quedar atrapada). Tingues en compte que un receptor astut pot capgirar algunes instruccions.</p>",
+    "<p>Quan fas servir un conjur de crida per cridar una criatura d'aire, caòtica, de terra, malvada, de foc, bona, legal o d'aigua, el conjur és d'aquest tipus.</p>",
+    "<h4>Penses cridar un forani?</h4>",
+    "<p>Vegeu Lligar foraners per a un examen en profunditat de l'acte de cridar foraners en busca d'ajuda.</p>"
+  ]
+}

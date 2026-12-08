@@ -1,0 +1,34 @@
+{
+  "s": "fuet-d-aranyes",
+  "n": "Fuet d'aranyes",
+  "e": "Whip of Spiders",
+  "esc": "conjuració",
+  "sub": "invocació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "bard": 2,
+    "druid": 2,
+    "sorcerer/wizard": 2,
+    "summoner": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M/FD (un quadrat de drap vermell)",
+    "abast": "0 peus",
+    "objectiu": [
+      "Efecte",
+      "eixam amb forma de fuet"
+    ],
+    "durada": "1 assalt/nivell (D) (vegeu el text)",
+    "tirada": "cap",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Invoques centenars d'aranyes de mida Diminuta, que s'aferren les unes a les altres amb la forma d'un fuet fet per a una criatura de la teva mida. Pots empunyar aquest objecte com si fos un fuet de debò, tret que fas un atac de contacte cos a cos amb ell en lloc d'un atac normal. Qualsevol criatura que colpegis amb el fuet pateix dany d'eixam com si l'ataqués un eixam d'aranyes (1d6 punts de dany més verí i distracció). El fuet d'eixam pot ferir criatures amb armadura o amb armadura natural, encara que un fuet normal no pogués. No es pot fer servir per fer atacs d'empenta, de presa ni d'ensopegada, i (a diferència d'un eixam) està subjecte a la probabilitat de fallar per dissimulació i cobertura.</p>",
+    "<p>El fuet és immune a tot el dany d'arma, mai no queda trontollat ni reduït a l'estat de moribund pel dany, i és immune a qualsevol conjur o efecte que tingui com a objectiu un nombre concret de criatures (incloent-hi els conjurs d'un sol objectiu com <i>desintegrar</i>). El fuet pateix la meitat més de dany dels conjurs o efectes que afecten una àrea, però com que es considera part del teu equip, només pateix dany si falles una tirada de salvació amb un 1 o si un oponent l'agafa específicament com a objectiu. El fuet no té la vulnerabilitat dels eixams als vents forts.</p>",
+    "<p>Com a acció estàndard, pots transformar el fuet en un eixam d'aranyes (tots els quadrats de l'eixam han de ser a 15 peus o menys de tu); a partir d'aleshores funciona com <i>invocar eixam</i>. L'eixam d'aranyes té 3 punts de vida i es manté en aquesta forma durant 2 assalts o fins al final de la durada d'aquest conjur, el que passi primer.</p>"
+  ]
+}

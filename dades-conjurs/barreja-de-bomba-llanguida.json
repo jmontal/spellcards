@@ -1,0 +1,32 @@
+{
+  "s": "barreja-de-bomba-llanguida",
+  "n": "Barreja de bomba llanguida",
+  "e": "Languid Bomb Admixture",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (especial, vegeu a continuació)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Quan beus un extracte creat amb aquesta fórmula, fas un canvi significatiu a la teva reserva màgica que modifica la naturalesa de totes les bombes que crees i llances durant la durada d'aquest extracte. Aquest efecte sobre la teva reserva màgica no afecta cap dels descobriments que fas servir per modificar les teves bombes, però només pots tenir actiu un efecte de barreja alhora (fórmules amb les paraules «barreja de bomba» als títols). Si beus una altra barreja de bomba, els efectes de la barreja de bomba anterior s'acaben i els de la nova passen a ser actius.</p>",
+    "<p>Quan llances una bomba i impactes un objectiu directe, afecta fins a quatre criatures: la criatura que la bomba ha colpejat directament i fins a tres criatures més danyades per l'esquitx (a elecció de l'alquimista). Aquestes criatures han de superar una tirada de salvació de Voluntat o quedar fatigades.</p>"
+  ]
+}

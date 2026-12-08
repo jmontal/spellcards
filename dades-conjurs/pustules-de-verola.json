@@ -1,0 +1,32 @@
+{
+  "s": "pustules-de-verola",
+  "n": "Pústules de verola",
+  "e": "Pox Pustules",
+  "esc": "nigromància",
+  "sub": "",
+  "d": [
+    "malaltia"
+  ],
+  "f": "apg",
+  "v": {
+    "druid": 2,
+    "witch": 2,
+    "hunter": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (fulles d'una planta tòxica)",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Fortalesa anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Infliges una erupció dolorosa i pruriginosa a la criatura objectiu. L'objectiu queda indisposat i pateix un penalitzador de -4 a la Destresa (aquest penalitzador no pot reduir la Destresa per sota de 0). L'objectiu pot gastar una acció de moviment gratant-se furiosament l'erupció per eliminar la condició d'indisposat (però no el penalitzador a la Destresa) fins al començament del seu proper torn.</p>"
+  ]
+}

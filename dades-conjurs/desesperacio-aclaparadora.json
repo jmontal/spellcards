@@ -1,0 +1,39 @@
+{
+  "s": "desesperacio-aclaparadora",
+  "n": "Desesperació aclaparadora",
+  "e": "Crushing Despair",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "emoció",
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "bloodrager": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "explosió en forma de con"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {
+    "Subdomain": "isolation 4"
+  },
+  "desc": [
+    "<p>Un con invisible de desesperació causa una gran tristesa als subjectes. Cada criatura afectada pateix un penalitzador de -2 a les tirades d'atac, tirades de salvació, proves de característica, proves d'habilitat i tirades de dany d'arma.</p>",
+    "<p><i>Desesperació aclaparadora</i> contraresta i dissipa <i>bona esperança</i>.</p>"
+  ]
+}

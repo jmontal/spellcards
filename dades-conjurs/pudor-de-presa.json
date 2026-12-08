@@ -1,0 +1,32 @@
+{
+  "s": "pudor-de-presa",
+  "n": "Pudor de presa",
+  "e": "Stench of Prey",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "druid": 3,
+    "ranger": 3,
+    "shaman": 3,
+    "hunter": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura (vegeu el text)"
+    ],
+    "durada": "1 minut/nivell",
+    "tirada": "Fortalesa anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>L'objectiu exhala una olor intensa que la majoria de depredadors reconeixen com la pudor d'una presa indefensa. Les 1d4+1 criatures depredadores més properes situades a 30 peus o menys han de superar una tirada de salvació de Voluntat o començar a atacar l'objectiu (els animals amb l'aptitud d'olfacte són afectats si són a 60 peus o menys). Si el depredador és un animal, un ensinistrador el pot fer apartar de l'objectiu amb el truc «a terra» o amb qualsevol efecte que suspengui o dissipi efectes d'emoció o de fúria.</p>",
+    "<p>Aquest conjur no té cap efecte sobre els constructes, els morts vius ni les criatures amb l'aptitud d'aura antinatural o amb efectes que repel·leixin els animals.</p>"
+  ]
+}

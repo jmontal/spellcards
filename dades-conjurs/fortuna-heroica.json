@@ -1,0 +1,35 @@
+{
+  "s": "fortuna-heroica",
+  "n": "Fortuna heroica",
+  "e": "Heroic Fortune",
+  "esc": "evocació",
+  "sub": "",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 2,
+    "bard": 2,
+    "cleric/oracle": 2,
+    "paladin": 3,
+    "investigator": 2,
+    "skald": 2,
+    "warpriest": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD, M (pols de diamant valorada en 100 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura tocada"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p><b>Nota</b>: aquest conjur tracta els punts d'heroi. Vegeu Punts d'heroi per a tots els detalls.</p>",
+    "<p>Aquest conjur atorga 1 punt d'heroi a l'objectiu. Aquest punt d'heroi s'ha de gastar abans que s'acabi la durada o es perd. El punt d'heroi de bonificació es gasta abans que qualsevol altre punt d'heroi que l'objectiu pugui tenir.</p>"
+  ]
+}

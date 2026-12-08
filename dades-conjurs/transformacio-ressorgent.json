@@ -1,0 +1,32 @@
+{
+  "s": "transformacio-ressorgent",
+  "n": "Transformació ressorgent",
+  "e": "Resurgent Transformation",
+  "esc": "conjuració",
+  "sub": "guariment",
+  "d": [],
+  "f": "apg",
+  "v": {
+    "alchemist": 5,
+    "investigator": 5
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pessiga de ferro meteòric valorada en 100 mo)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 hora/nivell o fins que s'activi, i després 1 assalt/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p><i>Transformació ressorgent</i> et dona la capacitat de recuperar-te de ferides mortals amb vitalitat renovada i voluntat de lluitar, però a un preu. Un cop llançada, la <i>transformació ressorgent</i> queda latent fins a 1 hora per nivell, fins que quedis reduït a una quarta part dels punts de vida o menys. Un cop activada, guanyes immediatament un bonificador de millora de +4 a la Constitució i la Força, RD 5/-, i els beneficis d'un conjur de <i>pressa</i>. A més, cures 4d8 punts de dany + 1 punt per nivell de llançador (màxim +25). La <i>transformació ressorgent</i> fins i tot et pot salvar de la mort curant el dany d'una ferida que d'altra manera seria mortal, tot i que no evita la mort per dany massiu ni per causes que no siguin la pèrdua de punts de vida. Les teves facultats mentals queden afeblides per aquesta transformació màgica, de manera que pateixes 1d4 punts de dany a la Intel·ligència i a la Saviesa.</p>",
+    "<p>Els avantatges de la teva transformació persisteixen durant 1 assalt per nivell de llançador després que s'activi el conjur. Quan el conjur s'acaba, passa una factura elevada: et deixa exhaust i t'infligeix 1d4 punts de dany a la Constitució. Fer servir més d'una <i>transformació ressorgent</i> en un dia és especialment arriscat.</p>",
+    "<p>L'expiració d'una segona <i>transformació ressorgent</i> en un període de 24 hores t'infligeix 1d4 punts addicionals de dany a la Constitució i provoca la mort per xoc del sistema tret que superis una tirada de salvació de Fortalesa de CD 15, feta després d'haver aplicat el dany a la Constitució.</p>",
+    "<p>Si el conjur expira o és dissipat abans que s'hagi activat la transformació, no hi ha cap efecte advers.</p>"
+  ]
+}

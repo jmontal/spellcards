@@ -1,0 +1,31 @@
+{
+  "s": "glif-de-malefici",
+  "n": "Glif de malefici",
+  "e": "Hex Glyph",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "shaman": 3,
+    "witch": 3
+  },
+  "c": {
+    "temps": "10 minuts",
+    "components": "V, S, M (pols de diamant valorada en 200 mo)",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu o àrea",
+      "objecte tocat o fins a 5 peus quadrats/nivell"
+    ],
+    "durada": "permanent fins que es descarregui (D)",
+    "tirada": "vegeu el text",
+    "resistencia": "no (objecte) i sí (vegeu el text)"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur funciona com la versió de glif de conjur (vegeu el requadre de la dreta) de <i>glif de protecció</i>, excepte que pots emmagatzemar un embruix que coneguis (però no un embruix major ni un embruix superior) en lloc d'un conjur. Si l'embruix té un objectiu, l'objectiu és l'intrús. Si l'embruix té una àrea o un efecte amorf, l'àrea o l'efecte es centra en l'intrús. L'embruix activat fa servir el nivell de llançador i la CD d'aquest conjur.</p>",
+    "<p>Glifs de conjur</p>",
+    "<p>Pots emmagatzemar qualsevol conjur nociu de nivell 3 o inferior que coneguis. Totes les característiques del conjur que depenen del nivell es basen en el teu nivell de llançador en el moment de llançar el glif. Si el conjur té un objectiu, l'objectiu és l'intrús. Si el conjur té una àrea o un efecte amorf, l'àrea o l'efecte es centra en l'intrús. Si el conjur invoca criatures, apareixen tan a prop com sigui possible de l'intrús i l'ataquen. Les tirades de salvació i la resistència a conjurs funcionen amb normalitat, excepte que la CD es basa en el nivell del conjur emmagatzemat al glif.</p>"
+  ]
+}

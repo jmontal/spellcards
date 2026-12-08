@@ -1,0 +1,30 @@
+{
+  "s": "labia",
+  "n": "Labia",
+  "e": "Glibness",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [],
+  "f": "core",
+  "v": {
+    "bard": 3,
+    "skald": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "S",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 min./nivell (D)",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>El teu parlar esdevé fluid i més creïble, i fa que els qui t'escolten es creguin cada paraula que dius. Guanyes un bonificador de +20 a les proves d'Enganyar fetes per convèncer algú de la veritat de les teves paraules. Aquest bonificador no s'aplica a altres usos de l'habilitat d'Enganyar, com ara fintar en combat, crear una distracció per amagar-te o comunicar un missatge ocult mitjançant insinuacions.</p>",
+    "<p>Si s'utilitza contra tu un efecte màgic que detectaria les teves mentides o et forçaria a dir la veritat, l'usuari de l'efecte ha de superar una prova de nivell de llançador (1d20 + nivell de llançador) contra una CD de 15 + el teu nivell de llançador per tenir èxit. El fracàs vol dir que l'efecte no detecta les teves mentides ni et força a dir només la veritat.</p>"
+  ]
+}

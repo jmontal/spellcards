@@ -1,0 +1,37 @@
+{
+  "s": "boira-solida",
+  "n": "Boira sòlida",
+  "e": "Solid Fog",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "core",
+  "v": {
+    "magus": 4,
+    "shaman": 4,
+    "sorcerer/wizard": 4,
+    "witch": 4,
+    "spiritualist": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pèsols en pols i una peülla d'animal)",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "boira que s'escampa en un radi de 20 peus"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "no"
+  },
+  "x": {
+    "Subdomain": "cloud 4",
+    "Elemental School": "water 4"
+  },
+  "desc": [
+    "<p>Aquest conjur funciona com <i>núvol de boira</i>, però a més d'obstruir la visió, la boira sòlida és tan espessa que dificulta el moviment. Les criatures que es mouen per una boira sòlida es mouen a la meitat de la seva velocitat normal i reben un penalitzador de -2 a totes les tirades d'atac i de dany cos a cos. Els vapors impedeixen els atacs eficaços amb armes a distància (excepte els raigs màgics i similars). Una criatura o objecte que cau dins la boira sòlida es frena de manera que cada 10 peus de vapor que travessa redueix el dany per caiguda en 1d6. Una criatura no pot fer un pas de 5 peus mentre és dins la boira sòlida. La boira sòlida, i els efectes que funcionen com ella, no s'acumulen entre si pel que fa a la reducció de moviment i als penalitzadors d'atac.</p>",
+    "<p>A diferència de la boira normal, només un vent sever (31+ mph) dispersa aquests vapors, i ho fa en 1 assalt.</p>",
+    "<p>La boira sòlida es pot fer permanent amb el conjur <i>permanència</i>. Una boira sòlida permanent dispersada pel vent es torna a formar en 10 minuts.</p>"
+  ]
+}

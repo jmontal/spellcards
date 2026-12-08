@@ -1,0 +1,34 @@
+{
+  "s": "pas-d-abjuracio",
+  "n": "Pas d'abjuració",
+  "e": "Abjuring Step",
+  "esc": "abjuració",
+  "sub": "force",
+  "d": [],
+  "f": "uc",
+  "v": {
+    "alchemist": 1,
+    "bard": 1,
+    "magus": 1,
+    "sorcerer/wizard": 1,
+    "investigator": 1,
+    "skald": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (una pota de conill)",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt/nivell o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur crea un efecte de força subtil i complex que és més eficaç quan l'utilitza un llançador o usuari de fórmules que es mou poc o s'està quiet. Mentre estiguis sota els efectes d'aquest conjur, pots fer dos passos de 5 peus cada assalt i llançar conjurs i fer servir aptituds sortílegues sense provocar atacs d'oportunitat.</p>",
+    "<p>Aquest conjur es descarrega automàticament tan bon punt fas un atac, llances un conjur nociu contra una altra criatura o et mous més de 5 peus amb una sola acció de moviment. Si l'acció que descarrega el conjur també provoca atacs d'oportunitat, aquesta acció continua provocant-los com és habitual.</p>"
+  ]
+}

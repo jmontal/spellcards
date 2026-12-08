@@ -1,0 +1,45 @@
+{
+  "s": "caminar-per-l-aire",
+  "n": "Caminar per l'aire",
+  "e": "Air Walk",
+  "esc": "transmutació",
+  "sub": "",
+  "d": [
+    "aire"
+  ],
+  "f": "uc",
+  "v": {
+    "alchemist": 4,
+    "cleric/oracle": 4,
+    "druid": 4,
+    "hunter": 4,
+    "investigator": 4,
+    "warpriest": 4
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "criatura (de mida Gegantina o inferior) tocada"
+    ],
+    "durada": "10 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "air 4"
+  },
+  "desc": [
+    "<p>El subjecte pot caminar per l'aire com si caminés sobre terra sòlida. Moure's cap amunt és semblant a pujar un pendent. L'angle màxim possible, tant cap amunt com cap avall, és de 45 graus, a una velocitat igual a la meitat de la velocitat normal del caminant de l'aire.</p>",
+    "<p>Un vent fort (21 o més milles per hora) pot empènyer el subjecte o retenir-lo. Al final del torn d'una criatura cada assalt, el vent desplaça el caminant de l'aire 5 peus per cada 5 milles per hora de velocitat del vent. La criatura pot patir penalitzadors addicionals amb vents excepcionalment forts o turbulents, com ara la pèrdua de control del moviment o dany físic per les sacsejades.</p>",
+    "<p>Si la durada del conjur s'acaba mentre el subjecte encara és enlaire, la màgia falla lentament. El subjecte davalla flotant 60 peus per assalt durant 1d6 assalts. Si arriba a terra en aquest temps, aterra sense perill. Si no, cau la resta de la distància i rep 1d6 punts de dany per cada 10 peus de caiguda. Com que dissipar un conjur equival a acabar-lo, el subjecte també davalla d'aquesta manera si el conjur <i>caminar per l'aire</i> és dissipat, però no si és anul·lat per un <i>camp antimàgic</i>.</p>",
+    "<p>Pots llançar <i>caminar per l'aire</i> sobre una muntura entrenada especialment perquè es pugui muntar a través de l'aire. Pots ensinistrar una muntura perquè es mogui amb l'ajuda de <i>caminar per l'aire</i> (compta com un truc; vegeu l'habilitat Animals) amb 1 setmana de feina i una prova d'Animals CD 25.</p>",
+    "<h4>Caminar per l'aire, comunal</h4>",
+    "<p><b>Escola</b> transmutació [aire]; <b>Nivell</b> alquimista 5, clergue 5, druida 5</p>",
+    "<p><b>Temps de llançament</b> 1 acció estàndard<br/><b>Components</b> V, S, FD</p>",
+    "<p><b>Abast</b> contacte<br/><b>Objectiu</b> criatures tocades<br/><b>Durada</b> 10 min./nivell<br/><b>Tirada de salvació</b> cap; <b>Resistència a conjurs</b> sí (inofensiu)</p>",
+    "<p>Aquest conjur funciona com <i>caminar per l'aire</i>, però la durada es divideix en intervals de 10 minuts entre les criatures tocades.</p>"
+  ]
+}

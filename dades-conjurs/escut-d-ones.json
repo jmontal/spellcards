@@ -1,0 +1,36 @@
+{
+  "s": "escut-d-ones",
+  "n": "Escut d'ones",
+  "e": "Wave Shield",
+  "esc": "abjuració",
+  "sub": "",
+  "d": [
+    "aigua"
+  ],
+  "f": "acg",
+  "v": {
+    "bloodrager": 1,
+    "druid": 1,
+    "magus": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "hunter": 1
+  },
+  "c": {
+    "temps": "1 acció immediata",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "1 assalt o fins que es descarregui",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Crees un torrent d'aigua que flueix amb el contorn aproximat d'un escut. L'aigua et protegeix d'un atac físic o de foc, i et dona RD/- i resistència al foc iguals a la meitat del teu nivell de llançador (mínim 1) contra aquell atac. Un cop el conjur ha reduït el dany d'un atac contra tu, es descarrega.</p>"
+  ]
+}

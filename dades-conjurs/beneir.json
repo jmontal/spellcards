@@ -1,0 +1,39 @@
+{
+  "s": "beneir",
+  "n": "Beneir",
+  "e": "Bless",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "core",
+  "v": {
+    "cleric/oracle": 1,
+    "inquisitor": 1,
+    "paladin": 1,
+    "shaman": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, FD",
+    "abast": "50 peus",
+    "objectiu": [
+      "Àrea",
+      "el llançador i tots els aliats dins d'una explosió de 50 peus centrada en el llançador"
+    ],
+    "durada": "1 min./nivell",
+    "tirada": "cap",
+    "resistencia": "sí (inofensiu)"
+  },
+  "x": {
+    "Domain": "community 1",
+    "Subdomain": "leadership 1, resolve 1",
+    "Bloodline": "celestial 1"
+  },
+  "desc": [
+    "<p><i>Beneir</i> omple els teus aliats de coratge. Cada aliat obté un bonificador de moral de +1 a les tirades d'atac i a les tirades de salvació contra efectes de por.</p>",
+    "<p><i>Beneir</i> contraresta i dissipa <i>perdició</i>.</p>"
+  ]
+}

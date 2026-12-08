@@ -1,0 +1,28 @@
+{
+  "s": "font-de-magia-d-esperits",
+  "n": "Font de màgia d'esperits",
+  "e": "Font of Spirit Magic",
+  "esc": "conjuració",
+  "sub": "creació",
+  "d": [],
+  "f": "acg",
+  "v": {
+    "shaman": 3
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S, M (pols d'or valorada en 50 mo)",
+    "abast": "30 peus",
+    "objectiu": [
+      "Àrea",
+      "emanació de 30 peus de radi centrada en tu"
+    ],
+    "durada": "concentració + 1 assalt/nivell",
+    "tirada": "Voluntat anul·la (inofensiu)",
+    "resistencia": "no"
+  },
+  "x": {},
+  "desc": [
+    "<p>Amplifiques l'efecte de la màgia associada al teu esperit i al teu esperit errant (qualssevol conjurs de les llistes de conjurs de màgia d'esperits d'aquests esperits). Quan els aliats dins de l'àrea llancen aquests conjurs, guanyen un bonificador de +2 a les proves de nivell de llançador i a les proves de concentració, així com a les CD dels conjurs. Aquest bonificador és un bonificador sagrat si ets d'alineament bo o un bonificador profà si ets d'alineament malvat; si no ets ni bo ni malvat, pots triar quin tipus de bonificador atorga el conjur quan el llances.</p>"
+  ]
+}
