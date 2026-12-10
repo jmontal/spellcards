@@ -6,7 +6,10 @@ Aplicació web estàtica (`index.html`) per generar i imprimir en **A4** un joc 
 
 ## Característiques principals
 
-* **Selecció per classe i conjurs:** permet triar la classe de personatge (amb nom en català a la interfície i a les cartes) i introduir identificadors o noms de conjurs (un per línia), ordenats automàticament per nivell i nom.
+* **Selecció per classe, autocompletar i conjurs:**
+  * Permet triar la classe de personatge (amb nom en català a la interfície i a les cartes) i introduir identificadors o noms de conjurs (un per línia), ordenats automàticament **per nivell i nom**.
+  * **Cercador amb autocompletar** integrat sobre `index.json`: cerca per nom en català, identificador (`id` / `s`), nom en anglès (`e`) o escola, indica el nivell per a la classe activa (o si pertany a una altra classe o ja és a la llista) i afegeix el conjur al quadre de text amb clic o teclat (`↑`/`↓` i `Enter`).
+  * **Conjurs fora de la classe (excepcions):** permet incloure conjurs d'altres classes o dominis amb la sintaxi `Nom del conjur / motiu de l'excepció nivell` (per exemple, `curar ferides lleus / Domini de curació 1`), detectant el número final sense necessitat de posar `#` davant (tot i que `#` continua sent compatible).
 * **Format estàndard (63 × 88 mm) tipus *Magic: The Gathering*:** cartes de `6,3 × 8,8 cm` amb `2,5 mm` de marge blanc exterior, marc interior amb el color de l'escola de màgia (endinsat `1 mm`) i vista interactiva en pantalla on pots fer clic (o prémer `Enter`/`Espai`) per girar cada carta.
 * **Paginació automàtica i reversos intel·ligents:**
   * Si la descripció cap a l'anvers, el revers mostra l'emblema i les dades de l'escola.
@@ -89,7 +92,7 @@ Exemple d'entrada a `index.json`:
 
 ### 2. Fitxer de detall del conjur (`./dades-conjurs/<id-conjur>.json`)
 
-Quan un conjur és vàlid per a la classe seleccionada, es carrega el seu fitxer JSON individual per omplir els camps tècnics i la descripció de la carta.
+Quan un conjur és vàlid per a la classe seleccionada (o s'inclou com a excepció), es carrega el seu fitxer JSON individual per omplir els camps tècnics i la descripció de la carta.
 
 Exemple de `<id-conjur>.json`:
 
@@ -147,7 +150,7 @@ Com que `index.html` carrega fitxers JSON i SVG mitjançant `fetch()`, cal servi
 python3 -m http.server 8000
 ```
 
-Després obre `http://localhost:8000` al navegador, configura la classe, la llista de conjurs i les opcions de tapes, comptadors i orientació, prem **Generar cartes** i fes servir **Imprimir cartes** (o **Imprimir guies de calibratge**) per exportar a PDF o imprimir en A4.
+Després obre `http://localhost:8000` al navegador, configura la classe, la llista de conjurs (amb el cercador, l'àrea de text o excepcions del tipus `conjur / motiu nivell`) i les opcions de tapes, comptadors i orientació, prem **Generar cartes** i fes servir **Imprimir cartes** (o **Imprimir guies de calibratge**) per exportar a PDF o imprimir en A4.
 
 ## Consells d'impressió en PDF
 

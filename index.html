@@ -85,8 +85,134 @@
 
     .camp-conjurs-creixent textarea {
       flex: 1;
-      min-height: 360px;
+      min-height: 320px;
       resize: vertical;
+    }
+
+    /* Autocompletar de conjurs */
+    .autocompletar-wrapper {
+      position: relative;
+      margin-bottom: 0.65rem;
+    }
+
+    .autocompletar-input-row {
+      display: flex;
+      gap: 0.45rem;
+      align-items: center;
+    }
+
+    .autocompletar-input-row input[type="search"] {
+      flex: 1;
+      width: 100%;
+      padding: 0.55rem 0.65rem;
+      font-size: 0.96rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .autocompletar-input-row input[type="search"]:focus {
+      outline: 2px solid rgba(37, 99, 235, 0.25);
+      border-color: var(--primary);
+    }
+
+    .autocompletar-estat {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+      min-height: 1.05rem;
+    }
+
+    .autocompletar-llista {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      z-index: 90;
+      max-height: 260px;
+      overflow-y: auto;
+      margin: 0;
+      padding: 0.25rem 0;
+      list-style: none;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.14);
+    }
+
+    .autocompletar-llista[hidden] {
+      display: none;
+    }
+
+    .autocompletar-opcio {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.48rem 0.7rem;
+      cursor: pointer;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+    }
+
+    .autocompletar-opcio:last-child {
+      border-bottom: none;
+    }
+
+    .autocompletar-opcio:hover,
+    .autocompletar-opcio.activa {
+      background: #eff6ff;
+    }
+
+    .autocompletar-opcio-principal {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      gap: 0.06rem;
+    }
+
+    .autocompletar-opcio-nom {
+      font-weight: 700;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .autocompletar-opcio-meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .autocompletar-opcio-badge {
+      flex-shrink: 0;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.16rem 0.42rem;
+      border-radius: 999px;
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .autocompletar-opcio-badge.no-classe {
+      background: #fef2f2;
+      color: #b91c1c;
+    }
+
+    .autocompletar-opcio-badge.ja-afegit {
+      background: #dcfce7;
+      color: #15803d;
+    }
+
+    .autocompletar-buit {
+      padding: 0.6rem 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
     }
 
     .subtitol-seccio-form {
@@ -1203,7 +1329,7 @@
       color: var(--negre-trencat);
       padding: 0.15rem 0.26rem;
       border-radius: 4px;
-      max-width: 66px;
+      max-width: 72px;
       white-space: normal;
       overflow-wrap: anywhere;
       text-transform: uppercase;
@@ -1217,7 +1343,7 @@
 
     .carta-revers:not(.carta-revers-logo) .carta-nivell {
       padding: 0.1rem 0.2rem;
-      max-width: 58px;
+      max-width: 62px;
       gap: 0.02rem;
     }
 
@@ -1565,16 +1691,29 @@
           </div>
 
           <div class="camp camp-conjurs-creixent">
+            <label for="cercador-conjur">Cercar i afegir conjurs des de index.json</label>
+            <div class="autocompletar-wrapper" id="autocompletar-conjurs">
+              <div class="autocompletar-input-row">
+                <input
+                  type="search"
+                  id="cercador-conjur"
+                  placeholder="Escriu el nom, ID o nom en anglès d'un conjur..."
+                  autocomplete="off"
+                  role="combobox"
+                  aria-expanded="false"
+                  aria-autocomplete="list"
+                  aria-controls="llista-autocompletar"
+                />
+              </div>
+              <ul id="llista-autocompletar" class="autocompletar-llista" role="listbox" hidden></ul>
+              <div id="autocompletar-estat" class="autocompletar-estat" aria-live="polite"></div>
+            </div>
+
             <label for="conjurs">Identificador o nom dels conjurs (un a cada línia)</label>
             <textarea id="conjurs" name="conjurs" placeholder="Ex.: 
 detectar-magia
 llegir-magia
-ma-del-mag
-marca-arcana
-prestidigitacio
-missatge
-espurna
-remendar">
+curar ferides lleus / Domini de curació 1">
 ruixat-de-colors
 deja-vu
 depilar
@@ -1597,7 +1736,7 @@ missatge
 espurna
 remendar
 so-fantasmal</textarea>
-            <div class="ajuda">Índex a <code>./dades-conjurs/index.json</code>, conjurs a <code>./dades-conjurs/&lt;id&gt;.json</code>, portades a <code>./assets/portades/&lt;nom&gt;.svg</code> i <code>&lt;nom&gt;_contra.svg</code>, i escoles a <code>./assets/escoles/&lt;escola&gt;.svg</code>.</div>
+            <div class="ajuda">Per afegir un conjur fora de la classe seleccionada, escriu: <code>Nom del conjur / motiu de l'excepció nivell</code> (p. ex. <code>curar ferides lleus / Domini de curació 1</code>).</div>            
           </div>
         </div>
 
@@ -1981,6 +2120,10 @@ so-fantasmal</textarea>
     const selectorOrientacio = document.getElementById("orientacio-impressio");
     const resumOrientacio = document.getElementById("resum-orientacio");
     const selectorClasse = document.getElementById("classe");
+    const cercadorConjur = document.getElementById("cercador-conjur");
+    const llistaAutocompletar = document.getElementById("llista-autocompletar");
+    const autocompletarEstat = document.getElementById("autocompletar-estat");
+    const textareaConjurs = document.getElementById("conjurs");
     const selectorPortada = document.getElementById("portada");
     const campPropietari = document.getElementById("propietari");
     const campNivellClassePropietari = document.getElementById("nivell-classe-propietari");
@@ -2259,7 +2402,12 @@ so-fantasmal</textarea>
     }
 
     selectorPortada.addEventListener("change", actualitzarPreviewTapes);
-    selectorClasse.addEventListener("change", actualitzarPreviewTapes);
+    selectorClasse.addEventListener("change", () => {
+      actualitzarPreviewTapes();
+      if (!llistaAutocompletar.hidden) {
+        actualitzarSuggerimentsAutocompletar();
+      }
+    });
     checkboxPortada.addEventListener("change", actualitzarEstatControlsTapes);
     checkboxContraportada.addEventListener("change", actualitzarEstatControlsTapes);
     actualitzarEstatControlsTapes();
@@ -2576,6 +2724,323 @@ so-fantasmal</textarea>
       }));
     }
 
+    /**
+     * Analitza una línia del textarea i detecta si té el format d'excepció:
+     *   "Nom del conjur / motiu de l'excepció nivell"
+     * El nivell és el número final (amb espais opcionals i # opcional per compatibilitat).
+     */
+    function parsejarLiniaConjur(liniaRaw) {
+      const original = String(liniaRaw ?? "").trim();
+      if (!original) return null;
+
+      const idxBarra = original.indexOf("/");
+      if (idxBarra === -1) {
+        return {
+          original,
+          termeConjur: original,
+          esExcepcio: false,
+          motiuExcepcio: "",
+          nivellExcepcio: null,
+          nivellValid: true
+        };
+      }
+
+      const termeConjur = original.slice(0, idxBarra).trim();
+      const resta = original.slice(idxBarra + 1).trim();
+
+      let motiuExcepcio = resta;
+      let nivellExcepcio = null;
+      const nivellValid = true;
+
+      const matchNumeroFinal = resta.match(/^(.*?)(?:\s+#?(-?\d+))\s*$/);
+      if (matchNumeroFinal) {
+        motiuExcepcio = matchNumeroFinal[1].trim();
+        nivellExcepcio = parseInt(matchNumeroFinal[2], 10);
+      }
+
+      return {
+        original,
+        termeConjur,
+        esExcepcio: true,
+        motiuExcepcio,
+        nivellExcepcio,
+        nivellValid
+      };
+    }
+
+    /* --- Autocompletar de conjurs des de index.json --- */
+    let opcionsAutocompletarActuals = [];
+    let indexActiuAutocompletar = -1;
+    let carregantIndexAutocompletar = false;
+
+    function obtenirNivellPerClasse(conjur, classeSeleccionada) {
+      if (!conjur || !conjur.v || typeof conjur.v !== "object") return undefined;
+      const classeClau = normalitzarTextCerca(classeSeleccionada);
+      const clauClasseReal = Object.keys(conjur.v).find(
+        k => normalitzarTextCerca(k) === classeClau
+      );
+      if (clauClasseReal === undefined) return undefined;
+      const nivell = conjur.v[clauClasseReal];
+      return nivell !== undefined && nivell !== null ? nivell : undefined;
+    }
+
+    function obtenirConjursJaAfegitsSet() {
+      const linies = String(textareaConjurs?.value ?? "")
+        .split(/\r?\n/)
+        .map(l => {
+          const parsed = parsejarLiniaConjur(l);
+          return parsed ? normalitzarTextCerca(parsed.termeConjur) : "";
+        })
+        .filter(Boolean);
+      return new Set(linies);
+    }
+
+    function tancarLlistaAutocompletar() {
+      llistaAutocompletar.hidden = true;
+      llistaAutocompletar.innerHTML = "";
+      cercadorConjur.setAttribute("aria-expanded", "false");
+      opcionsAutocompletarActuals = [];
+      indexActiuAutocompletar = -1;
+    }
+
+    function afegirConjurATextarea(conjur) {
+      const valorAInserir = String(conjur.id ?? conjur.nom ?? "").trim();
+      if (!valorAInserir) return;
+
+      const jaExisteix = obtenirConjursJaAfegitsSet();
+      const clauInserir = normalitzarTextCerca(valorAInserir);
+      const clauNom = normalitzarTextCerca(conjur.nom);
+
+      if (jaExisteix.has(clauInserir) || (clauNom && jaExisteix.has(clauNom))) {
+        autocompletarEstat.textContent = `"${conjur.nom || valorAInserir}" ja és a la llista.`;
+      } else {
+        const textActual = String(textareaConjurs.value ?? "");
+        const separador = textActual.length === 0 || textActual.endsWith("\n") ? "" : "\n";
+        textareaConjurs.value = `${textActual}${separador}${valorAInserir}`;
+        textareaConjurs.dispatchEvent(new Event("input", { bubbles: true }));
+        autocompletarEstat.textContent = `Afegit "${conjur.nom || valorAInserir}" (${valorAInserir}).`;
+      }
+
+      cercadorConjur.value = "";
+      tancarLlistaAutocompletar();
+      cercadorConjur.focus();
+    }
+
+    function marcarOpcioActiva(nouIndex) {
+      const items = llistaAutocompletar.querySelectorAll(".autocompletar-opcio");
+      if (items.length === 0) {
+        indexActiuAutocompletar = -1;
+        return;
+      }
+      indexActiuAutocompletar = ((nouIndex % items.length) + items.length) % items.length;
+      items.forEach((el, idx) => {
+        const esActiva = idx === indexActiuAutocompletar;
+        el.classList.toggle("activa", esActiva);
+        el.setAttribute("aria-selected", String(esActiva));
+        if (esActiva) {
+          el.scrollIntoView({ block: "nearest" });
+        }
+      });
+    }
+
+    function filtrarConjursAutocompletar(llistaConjurs, consulta, classeSeleccionada) {
+      const q = normalitzarTextCerca(consulta);
+      const jaAfegits = obtenirConjursJaAfegitsSet();
+
+      const puntuats = [];
+      for (const conjur of llistaConjurs) {
+        const nomNorm = normalitzarTextCerca(conjur.nom);
+        const idNorm = normalitzarTextCerca(conjur.id);
+        const anglesNorm = normalitzarTextCerca(conjur.nomAngles);
+        const escolaNorm = normalitzarTextCerca(conjur.escola);
+
+        let prioritat = 99;
+        if (!q) {
+          prioritat = 5;
+        } else if (nomNorm === q || idNorm === q || anglesNorm === q) {
+          prioritat = 0;
+        } else if (nomNorm.startsWith(q) || idNorm.startsWith(q)) {
+          prioritat = 1;
+        } else if (anglesNorm.startsWith(q)) {
+          prioritat = 2;
+        } else if (
+          nomNorm.includes(q) ||
+          idNorm.includes(q) ||
+          anglesNorm.includes(q) ||
+          escolaNorm.includes(q)
+        ) {
+          prioritat = 3;
+        } else {
+          continue;
+        }
+
+        const nivellClasse = obtenirNivellPerClasse(conjur, classeSeleccionada);
+        const disponibleClasse = nivellClasse !== undefined;
+        const jaEnLlista =
+          jaAfegits.has(idNorm) || (nomNorm && jaAfegits.has(nomNorm));
+
+        puntuats.push({
+          conjur,
+          prioritat,
+          nivellClasse,
+          disponibleClasse,
+          jaEnLlista
+        });
+      }
+
+      puntuats.sort((a, b) => {
+        if (a.prioritat !== b.prioritat) return a.prioritat - b.prioritat;
+        if (a.disponibleClasse !== b.disponibleClasse) return a.disponibleClasse ? -1 : 1;
+        const nomA = String(a.conjur.nom || a.conjur.id || "");
+        const nomB = String(b.conjur.nom || b.conjur.id || "");
+        return nomA.localeCompare(nomB, "ca", { sensitivity: "base" });
+      });
+
+      return puntuats.slice(0, 15);
+    }
+
+    async function actualitzarSuggerimentsAutocompletar() {
+      const consulta = cercadorConjur.value;
+      const classeSeleccionada = selectorClasse.value;
+
+      if (carregantIndexAutocompletar) return;
+
+      try {
+        if (!dadesConjursCache) {
+          carregantIndexAutocompletar = true;
+          autocompletarEstat.textContent = "Carregant index.json...";
+          await obtenirDadesConjurs();
+          autocompletarEstat.textContent = "";
+        }
+      } catch (err) {
+        autocompletarEstat.textContent = `No s'ha pogut carregar index.json (${err.message}).`;
+        tancarLlistaAutocompletar();
+        return;
+      } finally {
+        carregantIndexAutocompletar = false;
+      }
+
+      const llistaConjurs = normalitzarLlistaConjurs(dadesConjursCache);
+      const resultats = filtrarConjursAutocompletar(llistaConjurs, consulta, classeSeleccionada);
+
+      llistaAutocompletar.innerHTML = "";
+      opcionsAutocompletarActuals = resultats.map(r => r.conjur);
+      indexActiuAutocompletar = -1;
+
+      if (resultats.length === 0) {
+        const buitEl = document.createElement("li");
+        buitEl.className = "autocompletar-buit";
+        buitEl.textContent = "Cap conjur coincideix amb la cerca.";
+        llistaAutocompletar.appendChild(buitEl);
+        llistaAutocompletar.hidden = false;
+        cercadorConjur.setAttribute("aria-expanded", "true");
+        return;
+      }
+
+      resultats.forEach((entry, idx) => {
+        const { conjur, nivellClasse, disponibleClasse, jaEnLlista } = entry;
+        const li = document.createElement("li");
+        li.className = "autocompletar-opcio";
+        li.setAttribute("role", "option");
+        li.setAttribute("aria-selected", "false");
+
+        const principal = document.createElement("div");
+        principal.className = "autocompletar-opcio-principal";
+
+        const nomDiv = document.createElement("div");
+        nomDiv.className = "autocompletar-opcio-nom";
+        nomDiv.textContent = conjur.nom || String(conjur.id);
+
+        const metaDiv = document.createElement("div");
+        metaDiv.className = "autocompletar-opcio-meta";
+        const partsMeta = [String(conjur.id)];
+        if (conjur.escola) partsMeta.push(conjur.escola);
+        if (conjur.nomAngles && normalitzarTextCerca(conjur.nomAngles) !== normalitzarTextCerca(conjur.nom)) {
+          partsMeta.push(conjur.nomAngles);
+        }
+        metaDiv.textContent = partsMeta.join(" · ");
+
+        principal.appendChild(nomDiv);
+        principal.appendChild(metaDiv);
+
+        const badge = document.createElement("span");
+        badge.className = "autocompletar-opcio-badge";
+        if (jaEnLlista) {
+          badge.classList.add("ja-afegit");
+          badge.textContent = disponibleClasse ? `Niv. ${nivellClasse} · Afegit` : "Afegit";
+        } else if (disponibleClasse) {
+          badge.textContent = `Niv. ${nivellClasse}`;
+        } else {
+          badge.classList.add("no-classe");
+          badge.textContent = "Altra classe";
+        }
+
+        li.appendChild(principal);
+        li.appendChild(badge);
+
+        li.addEventListener("mousedown", (e) => {
+          e.preventDefault();
+          afegirConjurATextarea(conjur);
+        });
+
+        li.addEventListener("mousemove", () => {
+          marcarOpcioActiva(idx);
+        });
+
+        llistaAutocompletar.appendChild(li);
+      });
+
+      llistaAutocompletar.hidden = false;
+      cercadorConjur.setAttribute("aria-expanded", "true");
+      if (opcionsAutocompletarActuals.length > 0) {
+        marcarOpcioActiva(0);
+      }
+    }
+
+    cercadorConjur.addEventListener("focus", () => {
+      actualitzarSuggerimentsAutocompletar();
+    });
+
+    cercadorConjur.addEventListener("input", () => {
+      actualitzarSuggerimentsAutocompletar();
+    });
+
+    cercadorConjur.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown") {
+        event.preventDefault();
+        if (llistaAutocompletar.hidden) {
+          actualitzarSuggerimentsAutocompletar();
+        } else {
+          marcarOpcioActiva(indexActiuAutocompletar + 1);
+        }
+      } else if (event.key === "ArrowUp") {
+        event.preventDefault();
+        if (!llistaAutocompletar.hidden) {
+          marcarOpcioActiva(indexActiuAutocompletar - 1);
+        }
+      } else if (event.key === "Enter") {
+        if (!llistaAutocompletar.hidden && opcionsAutocompletarActuals.length > 0) {
+          event.preventDefault();
+          const triat = opcionsAutocompletarActuals[
+            indexActiuAutocompletar >= 0 ? indexActiuAutocompletar : 0
+          ];
+          if (triat) {
+            afegirConjurATextarea(triat);
+          }
+        }
+      } else if (event.key === "Escape") {
+        tancarLlistaAutocompletar();
+      }
+    });
+
+    document.addEventListener("click", (event) => {
+      const wrapper = document.getElementById("autocompletar-conjurs");
+      if (wrapper && !wrapper.contains(event.target)) {
+        tancarLlistaAutocompletar();
+      }
+    });
+    /* --- Fi autocompletar --- */
+
     function ordenacioPerNivellINom(a, b) {
       const numA = Number(a.nivell);
       const numB = Number(b.nivell);
@@ -2599,18 +3064,33 @@ so-fantasmal</textarea>
       return String(a.id || "").localeCompare(String(b.id || ""), "ca", { sensitivity: "base" });
     }
 
+    function obtenirNivellPerDefecteQualsevolClasse(conjur) {
+      if (!conjur || !conjur.v || typeof conjur.v !== "object") return undefined;
+      const valors = Object.values(conjur.v)
+        .map(v => Number(v))
+        .filter(n => Number.isFinite(n));
+      if (valors.length === 0) return undefined;
+      return Math.min(...valors);
+    }
+
     function comprovarConjurs(llistaConjurs, classeSeleccionada, liniesText) {
-      const termesBuscats = liniesText
+      const liniesParsejades = liniesText
         .split(/\r?\n/)
-        .map(linia => linia.trim())
-        .filter(linia => linia.length > 0);
+        .map(parsejarLiniaConjur)
+        .filter(Boolean);
 
       const classeClau = normalitzarTextCerca(classeSeleccionada);
       const trobats = [];
       const noTrobat = [];
+      let totalExcepcions = 0;
 
-      for (const termeBuscat of termesBuscats) {
-        const termeNorm = normalitzarTextCerca(termeBuscat);
+      for (const entrada of liniesParsejades) {
+        const termeNorm = normalitzarTextCerca(entrada.termeConjur);
+
+        if (!termeNorm) {
+          noTrobat.push(entrada.original);
+          continue;
+        }
 
         const conjurTrobat =
           llistaConjurs.find(c => normalitzarTextCerca(c.id) === termeNorm) ||
@@ -2619,8 +3099,39 @@ so-fantasmal</textarea>
             (c.nomAngles && normalitzarTextCerca(c.nomAngles) === termeNorm)
           );
 
-        if (!conjurTrobat || !conjurTrobat.v || typeof conjurTrobat.v !== "object") {
-          noTrobat.push(termeBuscat);
+        if (!conjurTrobat) {
+          noTrobat.push(entrada.original);
+          continue;
+        }
+
+        if (entrada.esExcepcio) {
+          if (!entrada.motiuExcepcio || !entrada.nivellValid) {
+            noTrobat.push(entrada.original);
+            continue;
+          }
+
+          const nivellFinal = entrada.nivellExcepcio !== null
+            ? entrada.nivellExcepcio
+            : obtenirNivellPerDefecteQualsevolClasse(conjurTrobat);
+
+          if (nivellFinal === undefined || nivellFinal === null) {
+            noTrobat.push(entrada.original);
+            continue;
+          }
+
+          totalExcepcions += 1;
+          trobats.push({
+            ...conjurTrobat,
+            classe: entrada.motiuExcepcio,
+            etiquetaClassePersonalitzada: entrada.motiuExcepcio,
+            esExcepcio: true,
+            nivell: nivellFinal
+          });
+          continue;
+        }
+
+        if (!conjurTrobat.v || typeof conjurTrobat.v !== "object") {
+          noTrobat.push(entrada.original);
           continue;
         }
 
@@ -2634,16 +3145,22 @@ so-fantasmal</textarea>
           trobats.push({
             ...conjurTrobat,
             classe: classeSeleccionada,
+            esExcepcio: false,
             nivell: nivellClasse
           });
         } else {
-          noTrobat.push(termeBuscat);
+          noTrobat.push(entrada.original);
         }
       }
 
       trobats.sort(ordenacioPerNivellINom);
 
-      return { nomsBuscats: termesBuscats, trobats, noTrobat };
+      return {
+        nomsBuscats: liniesParsejades.map(e => e.original),
+        trobats,
+        noTrobat,
+        totalExcepcions
+      };
     }
 
     async function obtenirDetallConjur(idConjur) {
@@ -3165,7 +3682,7 @@ so-fantasmal</textarea>
       const descriptors = Array.isArray(d.d) ? d.d : dadesConjur.descriptors || [];
       const font = d.f || dadesConjur.font || "";
       const idSlug = d.s || dadesConjur.id;
-      const etiquetaClasse = obtenirEtiquetaClasse(dadesConjur.classe);
+      const etiquetaClasse = dadesConjur.etiquetaClassePersonalitzada || obtenirEtiquetaClasse(dadesConjur.classe);
 
       const escolaSlug = obtenirSlugEscola(escola);
       const colorEscola = obtenirColorEscola(escolaSlug);
@@ -3339,7 +3856,7 @@ so-fantasmal</textarea>
       const bonusCaracteristica = obtenirBonusCaracteristica();
       const { x: compX, y: compY } = obtenirCompensacioRevers(true);
       const { percent: escalaPercent } = obtenirEscalaImpressio(true);
-      const textConjurs = document.getElementById("conjurs").value;
+      const textConjurs = textareaConjurs.value;
       const classeVisible = obtenirEtiquetaClasse(classe);
       const slotsPerNivell = obtenirSlotsPerNivell();
       const contadorsAddicionals = obtenirContadorsAddicionals();
@@ -3362,7 +3879,7 @@ so-fantasmal</textarea>
       try {
         const rawData = await obtenirDadesConjurs();
         const llistaConjurs = normalitzarLlistaConjurs(rawData);
-        const { nomsBuscats, trobats, noTrobat } = comprovarConjurs(llistaConjurs, classe, textConjurs);
+        const { nomsBuscats, trobats, noTrobat, totalExcepcions } = comprovarConjurs(llistaConjurs, classe, textConjurs);
 
         if (nomsBuscats.length === 0) {
           const parellesTapes = [];
@@ -3399,7 +3916,8 @@ so-fantasmal</textarea>
         }
 
         let resumHTML = `<h2>Resultats per a <strong>${escaparHTML(classeVisible)}</strong></h2>`;
-        resumHTML += `<p class="ok"><strong>Conjurs vàlids:</strong> ${trobats.length}</p>`;
+        const detallExcepcions = totalExcepcions > 0 ? ` (inclou ${totalExcepcions} ${totalExcepcions === 1 ? "excepció" : "excepcions"})` : "";
+        resumHTML += `<p class="ok"><strong>Conjurs vàlids:</strong> ${trobats.length}${escaparHTML(detallExcepcions)}</p>`;
 
         if (noTrobat.length > 0) {
           resumHTML += `<p class="error"><strong>No trobats o no disponibles per a ${escaparHTML(classeVisible)} (${noTrobat.length}):</strong> ${noTrobat.map(escaparHTML).join(", ")}</p>`;
