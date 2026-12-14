@@ -1,0 +1,36 @@
+{
+  "s": "parany-d-ombra",
+  "n": "Parany d'ombra",
+  "e": "Shadow Trap",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [],
+  "f": "bos",
+  "v": {
+    "antipaladin": 1,
+    "bard": 1,
+    "bloodrager": 1,
+    "cleric/oracle": 1,
+    "shaman": 1,
+    "sorcerer/wizard": 1,
+    "witch": 1,
+    "skald": 1,
+    "warpriest": 1
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "una criatura"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Claves l'ombra de l'objectiu al lloc on és ara: l'objectiu queda enredat i no pot allunyar-se més de 5 peus de la posició original, com si tingués l'ombra ancorada al terreny. Cada assalt, al seu torn, l'objectiu pot intentar una nova tirada de salvació com a acció d'assalt complet per posar fi a l'efecte. Una criatura voladora enredada d'aquesta manera només pot mantenir-se suspesa al lloc o caure. Aquest conjur falla automàticament si es llança sobre una criatura que no projecta ombra, i s'acaba si la criatura queda completament dins d'una àrea sense cap il·luminació.</p>"
+  ]
+}

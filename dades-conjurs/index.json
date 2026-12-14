@@ -179,9 +179,9 @@
     "esc": "conjuració",
     "f": "acg",
     "v": {
+      "sorcerer/wizard": 1,
       "alchemist": 1,
       "witch": 1,
-      "sorcerer/wizard": 1,
       "investigator": 1
     }
   },
@@ -255,10 +255,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
+      "sorcerer/wizard": 7,
+      "druid": 7,
       "alchemist": 5,
       "witch": 7,
-      "druid": 7,
-      "sorcerer/wizard": 7,
       "investigator": 5
     }
   },
@@ -269,10 +269,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
+      "sorcerer/wizard": 4,
+      "druid": 4,
       "alchemist": 3,
       "witch": 4,
-      "druid": 4,
-      "sorcerer/wizard": 4,
       "hunter": 4,
       "investigator": 3
     }
@@ -298,10 +298,10 @@
     "esc": "evocació",
     "f": "acg",
     "v": {
-      "witch": 4,
-      "druid": 4,
       "sorcerer/wizard": 4,
+      "druid": 4,
       "magus": 4,
+      "witch": 4,
       "hunter": 4
     }
   },
@@ -408,8 +408,8 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
-      "alchemist": 5,
       "druid": 5,
+      "alchemist": 5,
       "cleric/oracle": 5,
       "hunter": 5,
       "investigator": 5,
@@ -640,14 +640,14 @@
     "esc": "encantament",
     "f": "acg",
     "v": {
-      "witch": 1,
-      "antipaladin": 1,
       "druid": 2,
-      "paladin": 1,
       "ranger": 1,
-      "inquisitor": 1,
-      "bard": 2,
       "shaman": 2,
+      "antipaladin": 1,
+      "bard": 2,
+      "inquisitor": 1,
+      "witch": 1,
+      "paladin": 1,
       "hunter": 1,
       "skald": 2
     }
@@ -699,9 +699,9 @@
     "f": "um",
     "v": {
       "sorcerer/wizard": 3,
+      "shaman": 2,
       "cleric/oracle": 2,
       "spiritualist": 2,
-      "shaman": 2,
       "warpriest": 2
     }
   },
@@ -779,12 +779,12 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
-      "alchemist": 2,
-      "summoner": 2,
+      "sorcerer/wizard": 2,
       "druid": 2,
       "ranger": 2,
-      "sorcerer/wizard": 2,
+      "alchemist": 2,
       "cleric/oracle": 2,
+      "summoner": 2,
       "hunter": 2,
       "investigator": 2,
       "warpriest": 2
@@ -804,16 +804,16 @@
     }
   },
   {
-    "s": "closca-anti-incorporia",
-    "n": "Closca anti-incorpòria",
+    "s": "closca-antiincorporia",
+    "n": "Closca antiincorpòria",
     "e": "Anti-Incorporeal Shell",
     "esc": "abjuració",
     "f": "acg",
     "v": {
-      "witch": 4,
+      "shaman": 4,
       "cleric/oracle": 4,
       "spiritualist": 4,
-      "shaman": 4,
+      "witch": 4,
       "warpriest": 4
     }
   },
@@ -1333,11 +1333,11 @@
     "esc": "evocació",
     "f": "apg",
     "v": {
-      "druid": 4,
-      "bloodrager": 4,
       "sorcerer/wizard": 4,
-      "magus": 4,
+      "druid": 4,
       "shaman": 4,
+      "magus": 4,
+      "bloodrager": 4,
       "hunter": 4
     }
   },
@@ -1501,10 +1501,10 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "alchemist": 4,
-      "bloodrager": 4,
       "sorcerer/wizard": 4,
       "magus": 4,
+      "alchemist": 4,
+      "bloodrager": 4,
       "investigator": 4
     }
   },
@@ -1515,9 +1515,9 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "alchemist": 5,
       "sorcerer/wizard": 5,
       "magus": 5,
+      "alchemist": 5,
       "investigator": 5
     }
   },
@@ -1528,9 +1528,9 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "alchemist": 6,
       "sorcerer/wizard": 6,
       "magus": 6,
+      "alchemist": 6,
       "investigator": 6
     }
   },
@@ -1560,8 +1560,8 @@
     }
   },
   {
-    "s": "atorgar-auras",
-    "n": "Atorgar auras",
+    "s": "atorgar-aures",
+    "n": "Atorgar aures",
     "e": "Bestow Auras",
     "esc": "abjuració",
     "f": "acg",
@@ -1664,8 +1664,8 @@
     }
   },
   {
-    "s": "barrera-de-fulls",
-    "n": "Barrera de fulls",
+    "s": "barrera-de-fulles",
+    "n": "Barrera de fulles",
     "e": "Blade Barrier",
     "esc": "evocació",
     "f": "core",
@@ -2105,8 +2105,8 @@
     }
   },
   {
-    "s": "ull-de-bomber",
-    "n": "Ull de bomber",
+    "s": "ull-de-bombarder",
+    "n": "Ull de bombarder",
     "e": "Bomber’s Eye",
     "esc": "transmutació",
     "f": "apg",
@@ -2289,12 +2289,12 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "summoner": 4,
-      "druid": 6,
       "sorcerer/wizard": 6,
-      "cleric/oracle": 6,
-      "magus": 6,
+      "druid": 6,
       "shaman": 6,
+      "magus": 6,
+      "cleric/oracle": 6,
+      "summoner": 4,
       "hunter": 6,
       "warpriest": 6
     }
@@ -2698,11 +2698,11 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "summoner": 4,
-      "druid": 6,
       "sorcerer/wizard": 6,
-      "bard": 6,
+      "druid": 6,
       "magus": 6,
+      "bard": 6,
+      "summoner": 4,
       "hunter": 6,
       "skald": 6
     }
@@ -3260,17 +3260,30 @@
     "esc": "endevinació",
     "f": "core",
     "v": {
-      "alchemist": 1,
-      "witch": 1,
       "sorcerer/wizard": 1,
-      "cleric/oracle": 1,
-      "spiritualist": 1,
-      "inquisitor": 1,
-      "bard": 1,
       "shaman": 1,
+      "bard": 1,
+      "alchemist": 1,
+      "cleric/oracle": 1,
+      "inquisitor": 1,
+      "spiritualist": 1,
+      "witch": 1,
       "investigator": 1,
       "skald": 1,
       "warpriest": 1
+    }
+  },
+  {
+    "s": "mentider-compulsiu",
+    "n": "Mentider compulsiu",
+    "e": "Compulsive Liar",
+    "esc": "encantament",
+    "f": "ui",
+    "v": {
+      "bard": 1,
+      "sorcerer/wizard": 2,
+      "witch": 2,
+      "skald": 1
     }
   },
   {
@@ -3394,10 +3407,10 @@
     "esc": "nigromància",
     "f": "um",
     "v": {
-      "witch": 5,
-      "druid": 5,
       "sorcerer/wizard": 6,
+      "druid": 5,
       "cleric/oracle": 5,
+      "witch": 5,
       "hunter": 5,
       "warpriest": 5
     }
@@ -3677,9 +3690,9 @@
     "esc": "conjuració",
     "f": "um",
     "v": {
-      "witch": 9,
       "sorcerer/wizard": 9,
-      "cleric/oracle": 9
+      "cleric/oracle": 9,
+      "witch": 9
     }
   },
   {
@@ -3689,10 +3702,10 @@
     "esc": "conjuració",
     "f": "um",
     "v": {
-      "summoner": 5,
-      "witch": 7,
       "sorcerer/wizard": 7,
-      "cleric/oracle": 7
+      "cleric/oracle": 7,
+      "summoner": 5,
+      "witch": 7
     }
   },
   {
@@ -3715,8 +3728,8 @@
     "f": "core",
     "v": {
       "sorcerer/wizard": 8,
-      "cleric/oracle": 8,
-      "shaman": 8
+      "shaman": 8,
+      "cleric/oracle": 8
     }
   },
   {
@@ -3896,10 +3909,10 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "witch": 9,
       "druid": 9,
+      "shaman": 8,
       "cleric/oracle": 8,
-      "shaman": 8
+      "witch": 9
     }
   },
   {
@@ -3932,12 +3945,12 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "witch": 6,
       "druid": 6,
+      "shaman": 5,
+      "bard": 5,
       "cleric/oracle": 5,
       "inquisitor": 5,
-      "bard": 5,
-      "shaman": 5,
+      "witch": 6,
       "hunter": 6,
       "skald": 5,
       "warpriest": 5
@@ -3973,12 +3986,12 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "witch": 7,
       "druid": 7,
+      "shaman": 6,
+      "bard": 6,
       "cleric/oracle": 6,
       "inquisitor": 6,
-      "bard": 6,
-      "shaman": 6,
+      "witch": 7,
       "skald": 6,
       "warpriest": 6
     }
@@ -4013,10 +4026,10 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "witch": 8,
       "druid": 8,
+      "shaman": 7,
       "cleric/oracle": 7,
-      "shaman": 7
+      "witch": 8
     }
   },
   {
@@ -4214,10 +4227,10 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
-      "alchemist": 3,
-      "antipaladin": 3,
-      "ranger": 4,
       "sorcerer/wizard": 3,
+      "ranger": 4,
+      "antipaladin": 3,
+      "alchemist": 3,
       "hunter": 4,
       "investigator": 3
     }
@@ -4229,10 +4242,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 4,
-      "antipaladin": 4,
-      "ranger": 4,
       "sorcerer/wizard": 4,
+      "ranger": 4,
+      "antipaladin": 4,
+      "alchemist": 4,
       "hunter": 4,
       "investigator": 4
     }
@@ -4292,11 +4305,11 @@
     "esc": "encantament",
     "f": "um",
     "v": {
+      "sorcerer/wizard": 4,
+      "bard": 4,
+      "inquisitor": 4,
       "summoner": 4,
       "witch": 4,
-      "sorcerer/wizard": 4,
-      "inquisitor": 4,
-      "bard": 4,
       "skald": 4
     }
   },
@@ -4403,8 +4416,8 @@
     }
   },
   {
-    "s": "veilla-de-morts",
-    "n": "Veilla de morts",
+    "s": "vetlla-de-morts",
+    "n": "Vetlla de morts",
     "e": "Deathwatch",
     "esc": "nigromància",
     "f": "core",
@@ -4576,14 +4589,14 @@
     "esc": "conjuració",
     "f": "uc",
     "v": {
-      "alchemist": 3,
-      "witch": 3,
       "druid": 3,
-      "paladin": 3,
       "ranger": 3,
+      "bard": 3,
+      "alchemist": 3,
       "cleric/oracle": 3,
       "inquisitor": 3,
-      "bard": 3,
+      "witch": 3,
+      "paladin": 3,
       "hunter": 3,
       "investigator": 3,
       "skald": 3,
@@ -5059,11 +5072,11 @@
     "esc": "endevinació",
     "f": "acg",
     "v": {
-      "witch": 1,
       "sorcerer/wizard": 1,
-      "spiritualist": 1,
-      "bard": 1,
       "shaman": 1,
+      "bard": 1,
+      "spiritualist": 1,
+      "witch": 1,
       "skald": 1
     }
   },
@@ -5117,8 +5130,8 @@
       "bard": 2,
       "inquisitor": 2,
       "sorcerer/wizard": 2,
-      "alchemist": 1,
       "antipaladin": 1,
+      "alchemist": 1,
       "investigator": 1,
       "skald": 1
     }
@@ -5619,11 +5632,11 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "summoner": 4,
       "sorcerer/wizard": 6,
-      "cleric/oracle": 6,
-      "bard": 6,
       "shaman": 6,
+      "bard": 6,
+      "cleric/oracle": 6,
+      "summoner": 4,
       "skald": 6,
       "warpriest": 6
     }
@@ -5764,9 +5777,9 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "alchemist": 5,
       "sorcerer/wizard": 5,
       "magus": 5,
+      "alchemist": 5,
       "investigator": 5
     }
   },
@@ -5777,9 +5790,9 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "alchemist": 6,
       "sorcerer/wizard": 6,
       "magus": 6,
+      "alchemist": 6,
       "investigator": 6
     }
   },
@@ -5901,12 +5914,12 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
-      "alchemist": 3,
-      "druid": 2,
-      "paladin": 2,
-      "ranger": 2,
       "sorcerer/wizard": 2,
+      "druid": 2,
+      "ranger": 2,
+      "alchemist": 3,
       "cleric/oracle": 2,
+      "paladin": 2,
       "hunter": 2,
       "investigator": 3,
       "warpriest": 2
@@ -5964,8 +5977,8 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
-      "summoner": 6,
-      "sorcerer/wizard": 6
+      "sorcerer/wizard": 6,
+      "summoner": 6
     }
   },
   {
@@ -6151,8 +6164,8 @@
     }
   },
   {
-    "s": "envoltura-eteria",
-    "n": "Envoltura etèria",
+    "s": "embolcallament-eteri",
+    "n": "Embolcallament eteri",
     "e": "Ethereal Envelopment",
     "esc": "conjuració",
     "f": "oa",
@@ -6281,8 +6294,8 @@
       "magus": 1,
       "sorcerer/wizard": 1,
       "summoner": 1,
-      "bloodrager": 1,
       "spiritualist": 1,
+      "bloodrager": 1,
       "investigator": 1,
       "skald": 1
     }
@@ -6439,12 +6452,12 @@
     "esc": "nigromància",
     "f": "um",
     "v": {
+      "sorcerer/wizard": 4,
+      "shaman": 4,
       "alchemist": 4,
+      "spiritualist": 4,
       "witch": 4,
       "bloodrager": 4,
-      "sorcerer/wizard": 4,
-      "spiritualist": 4,
-      "shaman": 4,
       "investigator": 4
     }
   },
@@ -6901,10 +6914,10 @@
     "esc": "evocació",
     "f": "acg",
     "v": {
-      "druid": 4,
-      "bloodrager": 4,
       "sorcerer/wizard": 4,
+      "druid": 4,
       "magus": 4,
+      "bloodrager": 4,
       "hunter": 4
     }
   },
@@ -7268,8 +7281,8 @@
     "f": "oa",
     "v": {
       "antipaladin": 4,
-      "spiritualist": 5,
-      "inquisitor": 5
+      "inquisitor": 5,
+      "spiritualist": 5
     }
   },
   {
@@ -7462,10 +7475,10 @@
     "esc": "encantament",
     "f": "core",
     "v": {
-      "witch": 4,
       "sorcerer/wizard": 4,
-      "inquisitor": 4,
       "bard": 3,
+      "inquisitor": 4,
+      "witch": 4,
       "skald": 3
     }
   },
@@ -7647,8 +7660,8 @@
     }
   },
   {
-    "s": "labia",
-    "n": "Labia",
+    "s": "verbola",
+    "n": "Vèrbola",
     "e": "Glibness",
     "esc": "transmutació",
     "f": "core",
@@ -7877,8 +7890,8 @@
       "inquisitor": 0,
       "summoner": 0,
       "witch": 0,
-      "spiritualist": 0,
       "shaman": 0,
+      "spiritualist": 0,
       "hunter": 0,
       "warpriest": 0
     }
@@ -8042,8 +8055,8 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "cleric/oracle": 9,
-      "shaman": 9
+      "shaman": 9,
+      "cleric/oracle": 9
     }
   },
   {
@@ -8190,8 +8203,8 @@
     "esc": "evocació",
     "f": "apg",
     "v": {
-      "cleric/oracle": 5,
       "bard": 4,
+      "cleric/oracle": 5,
       "skald": 4,
       "warpriest": 5
     }
@@ -8244,8 +8257,8 @@
     "esc": "abjuració",
     "f": "acg",
     "v": {
-      "witch": 5,
-      "shaman": 5
+      "shaman": 5,
+      "witch": 5
     }
   },
   {
@@ -8532,9 +8545,9 @@
     "esc": "conjuració",
     "f": "uc",
     "v": {
+      "sorcerer/wizard": 7,
       "summoner": 6,
-      "witch": 7,
-      "sorcerer/wizard": 7
+      "witch": 7
     }
   },
   {
@@ -8938,11 +8951,11 @@
     "esc": "encantament",
     "f": "oa",
     "v": {
-      "witch": 3,
-      "antipaladin": 2,
       "sorcerer/wizard": 3,
+      "antipaladin": 2,
+      "inquisitor": 2,
       "spiritualist": 2,
-      "inquisitor": 2
+      "witch": 3
     }
   },
   {
@@ -8952,11 +8965,11 @@
     "esc": "encantament",
     "f": "oa",
     "v": {
-      "witch": 7,
-      "antipaladin": 4,
       "sorcerer/wizard": 7,
+      "antipaladin": 4,
+      "inquisitor": 5,
       "spiritualist": 5,
-      "inquisitor": 5
+      "witch": 7
     }
   },
   {
@@ -9179,14 +9192,14 @@
     "esc": "il·lusió",
     "f": "core",
     "v": {
-      "alchemist": 4,
-      "summoner": 3,
-      "antipaladin": 4,
       "sorcerer/wizard": 4,
-      "spiritualist": 4,
-      "inquisitor": 4,
-      "bard": 4,
+      "antipaladin": 4,
       "magus": 4,
+      "bard": 4,
+      "alchemist": 4,
+      "inquisitor": 4,
+      "spiritualist": 4,
+      "summoner": 3,
       "investigator": 4,
       "skald": 4
     }
@@ -9198,8 +9211,8 @@
     "esc": "il·lusió",
     "f": "core",
     "v": {
-      "summoner": 5,
-      "sorcerer/wizard": 7
+      "sorcerer/wizard": 7,
+      "summoner": 5
     }
   },
   {
@@ -9478,8 +9491,8 @@
     }
   },
   {
-    "s": "barreja-de-bomba-llanguida",
-    "n": "Barreja de bomba llanguida",
+    "s": "barreja-de-bomba-languida",
+    "n": "Barreja de bomba lànguida",
     "e": "Languid Bomb Admixture",
     "esc": "encantament",
     "f": "uc",
@@ -9976,12 +9989,12 @@
     "esc": "transmutació",
     "f": "acg",
     "v": {
+      "sorcerer/wizard": 1,
+      "magus": 1,
       "alchemist": 1,
       "summoner": 1,
       "witch": 1,
       "bloodrager": 1,
-      "sorcerer/wizard": 1,
-      "magus": 1,
       "investigator": 1
     }
   },
@@ -10223,13 +10236,13 @@
     "esc": "abjuració",
     "f": "core",
     "v": {
-      "summoner": 3,
-      "antipaladin": 3,
       "sorcerer/wizard": 3,
-      "cleric/oracle": 3,
-      "spiritualist": 3,
-      "inquisitor": 3,
       "shaman": 3,
+      "antipaladin": 3,
+      "cleric/oracle": 3,
+      "inquisitor": 3,
+      "spiritualist": 3,
+      "summoner": 3,
       "warpriest": 3
     }
   },
@@ -10240,13 +10253,13 @@
     "esc": "abjuració",
     "f": "core",
     "v": {
-      "summoner": 3,
-      "antipaladin": 3,
       "sorcerer/wizard": 3,
-      "cleric/oracle": 3,
-      "spiritualist": 3,
-      "inquisitor": 3,
       "shaman": 3,
+      "antipaladin": 3,
+      "cleric/oracle": 3,
+      "inquisitor": 3,
+      "spiritualist": 3,
+      "summoner": 3,
       "warpriest": 3
     }
   },
@@ -10271,10 +10284,10 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "summoner": 3,
       "druid": 3,
       "ranger": 3,
       "spiritualist": 3,
+      "summoner": 3,
       "hunter": 3
     }
   },
@@ -10608,9 +10621,9 @@
     "esc": "encantament",
     "f": "acg",
     "v": {
-      "witch": 1,
       "sorcerer/wizard": 1,
       "bard": 1,
+      "witch": 1,
       "skald": 1
     }
   },
@@ -10627,8 +10640,8 @@
     }
   },
   {
-    "s": "remendar",
-    "n": "Remendar",
+    "s": "adobar",
+    "n": "Adobar",
     "e": "Mending",
     "esc": "transmutació",
     "f": "core",
@@ -10714,8 +10727,8 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
-      "witch": 9,
-      "sorcerer/wizard": 9
+      "sorcerer/wizard": 9,
+      "witch": 9
     }
   },
   {
@@ -10725,10 +10738,10 @@
     "esc": "encantament",
     "f": "core",
     "v": {
-      "witch": 5,
       "sorcerer/wizard": 5,
-      "spiritualist": 5,
       "bard": 5,
+      "spiritualist": 5,
+      "witch": 5,
       "skald": 5
     }
   },
@@ -10771,8 +10784,8 @@
     "f": "oa",
     "v": {
       "sorcerer/wizard": 1,
-      "spiritualist": 1,
-      "shaman": 1
+      "shaman": 1,
+      "spiritualist": 1
     }
   },
   {
@@ -11025,11 +11038,11 @@
     "esc": "transmutació",
     "f": "acg",
     "v": {
-      "alchemist": 1,
-      "druid": 1,
       "sorcerer/wizard": 1,
-      "magus": 1,
+      "druid": 1,
       "shaman": 1,
+      "magus": 1,
+      "alchemist": 1,
       "hunter": 1,
       "investigator": 1
     }
@@ -11054,10 +11067,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 4,
-      "bloodrager": 4,
       "sorcerer/wizard": 4,
       "magus": 4,
+      "alchemist": 4,
+      "bloodrager": 4,
       "investigator": 4
     }
   },
@@ -11068,9 +11081,9 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 5,
       "sorcerer/wizard": 5,
       "magus": 5,
+      "alchemist": 5,
       "investigator": 5
     }
   },
@@ -11081,9 +11094,9 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 6,
       "sorcerer/wizard": 6,
       "magus": 6,
+      "alchemist": 6,
       "investigator": 6
     }
   },
@@ -11122,10 +11135,10 @@
     "esc": "conjuració",
     "f": "uc",
     "v": {
-      "summoner": 2,
-      "witch": 2,
       "sorcerer/wizard": 2,
-      "magus": 2
+      "magus": 2,
+      "summoner": 2,
+      "witch": 2
     }
   },
   {
@@ -11147,9 +11160,9 @@
     "esc": "il·lusió",
     "f": "acg",
     "v": {
+      "bard": 2,
       "cleric/oracle": 2,
       "inquisitor": 2,
-      "bard": 2,
       "skald": 2,
       "warpriest": 2
     }
@@ -11198,10 +11211,10 @@
     "esc": "endevinació",
     "f": "uc",
     "v": {
-      "witch": 6,
-      "ranger": 4,
       "sorcerer/wizard": 6,
+      "ranger": 4,
       "inquisitor": 6,
+      "witch": 6,
       "hunter": 4
     }
   },
@@ -11302,16 +11315,16 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "alchemist": 4,
-      "witch": 4,
       "druid": 3,
-      "paladin": 4,
       "ranger": 3,
-      "cleric/oracle": 4,
-      "spiritualist": 4,
-      "inquisitor": 4,
-      "bard": 4,
       "shaman": 4,
+      "bard": 4,
+      "alchemist": 4,
+      "cleric/oracle": 4,
+      "inquisitor": 4,
+      "spiritualist": 4,
+      "witch": 4,
+      "paladin": 4,
       "hunter": 3,
       "investigator": 4,
       "skald": 4,
@@ -11350,6 +11363,20 @@
     }
   },
   {
+    "s": "jurament-d-anonimat",
+    "n": "Jurament d'anonimat",
+    "e": "Oath of Anonymity",
+    "esc": "il·lusió",
+    "f": "isin",
+    "v": {
+      "bard": 0,
+      "inquisitor": 0,
+      "paladin": 1,
+      "sorcerer/wizard": 0,
+      "skald": 0
+    }
+  },
+  {
     "s": "jurament-de-pau",
     "n": "Jurament de pau",
     "e": "Oath of Peace",
@@ -11378,9 +11405,9 @@
     "esc": "nigromància",
     "f": "oa",
     "v": {
-      "witch": 7,
       "sorcerer/wizard": 7,
-      "spiritualist": 6
+      "spiritualist": 6,
+      "witch": 7
     }
   },
   {
@@ -11428,8 +11455,8 @@
     }
   },
   {
-    "s": "fluix-d-obsidiana",
-    "n": "Fluix d'obsidiana",
+    "s": "flux-d-obsidiana",
+    "n": "Flux d'obsidiana",
     "e": "Obsidian Flow",
     "esc": "transmutació",
     "f": "uc",
@@ -11685,8 +11712,8 @@
     "esc": "conjuració",
     "f": "acg",
     "v": {
-      "cleric/oracle": 4,
       "bard": 4,
+      "cleric/oracle": 4,
       "skald": 4,
       "warpriest": 4
     }
@@ -11755,7 +11782,7 @@
   },
   {
     "s": "veri-pernicios",
-    "n": "Verí pernicios",
+    "n": "Verí perniciós",
     "e": "Pernicious Poison",
     "esc": "nigromància",
     "f": "um",
@@ -12046,8 +12073,8 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "cleric/oracle": 8,
-      "shaman": 8
+      "shaman": 8,
+      "cleric/oracle": 8
     }
   },
   {
@@ -12057,8 +12084,8 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "cleric/oracle": 4,
       "shaman": 4,
+      "cleric/oracle": 4,
       "warpriest": 4
     }
   },
@@ -12435,9 +12462,9 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
+      "sorcerer/wizard": 3,
       "alchemist": 3,
       "summoner": 3,
-      "sorcerer/wizard": 3,
       "investigator": 3
     }
   },
@@ -12466,11 +12493,11 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
-      "summoner": 2,
-      "paladin": 2,
       "sorcerer/wizard": 2,
       "cleric/oracle": 2,
       "inquisitor": 2,
+      "summoner": 2,
+      "paladin": 2,
       "warpriest": 2
     }
   },
@@ -12503,12 +12530,12 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
-      "summoner": 4,
+      "sorcerer/wizard": 4,
       "druid": 4,
       "ranger": 3,
-      "sorcerer/wizard": 4,
       "cleric/oracle": 4,
       "inquisitor": 4,
+      "summoner": 4,
       "hunter": 3,
       "warpriest": 4
     }
@@ -12822,10 +12849,10 @@
       "druid": 5,
       "paladin": 4,
       "ranger": 4,
-      "witch": 6,
+      "shaman": 6,
       "cleric/oracle": 5,
       "spiritualist": 5,
-      "shaman": 6,
+      "witch": 6,
       "warpriest": 5
     }
   },
@@ -13021,10 +13048,10 @@
     "esc": "transmutació",
     "f": "core",
     "v": {
-      "summoner": 3,
-      "bloodrager": 4,
       "sorcerer/wizard": 4,
-      "magus": 4
+      "magus": 4,
+      "summoner": 3,
+      "bloodrager": 4
     }
   },
   {
@@ -13100,10 +13127,10 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
-      "witch": 2,
       "sorcerer/wizard": 2,
-      "cleric/oracle": 2,
       "magus": 2,
+      "cleric/oracle": 2,
+      "witch": 2,
       "warpriest": 2
     }
   },
@@ -13409,14 +13436,14 @@
     "esc": "abjuració",
     "f": "uc",
     "v": {
-      "alchemist": 3,
-      "summoner": 3,
-      "druid": 3,
-      "paladin": 3,
-      "ranger": 3,
       "sorcerer/wizard": 3,
+      "druid": 3,
+      "ranger": 3,
+      "alchemist": 3,
       "cleric/oracle": 3,
       "inquisitor": 3,
+      "summoner": 3,
+      "paladin": 3,
       "hunter": 3,
       "investigator": 3,
       "warpriest": 3
@@ -13518,8 +13545,8 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "cleric/oracle": 7,
-      "shaman": 7
+      "shaman": 7,
+      "cleric/oracle": 7
     }
   },
   {
@@ -13529,13 +13556,13 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
-      "alchemist": 2,
       "druid": 2,
-      "paladin": 1,
-      "cleric/oracle": 2,
-      "spiritualist": 2,
-      "inquisitor": 2,
       "shaman": 2,
+      "alchemist": 2,
+      "cleric/oracle": 2,
+      "inquisitor": 2,
+      "spiritualist": 2,
+      "paladin": 1,
       "hunter": 2,
       "investigator": 2,
       "warpriest": 2
@@ -13646,13 +13673,13 @@
     "esc": "conjuració",
     "f": "uc",
     "v": {
-      "witch": 3,
-      "ranger": 2,
       "sorcerer/wizard": 3,
+      "ranger": 2,
+      "magus": 2,
+      "bard": 3,
       "cleric/oracle": 3,
       "inquisitor": 2,
-      "bard": 3,
-      "magus": 2,
+      "witch": 3,
       "hunter": 2,
       "skald": 3,
       "warpriest": 3
@@ -14007,12 +14034,12 @@
     "esc": "endevinació",
     "f": "core",
     "v": {
-      "witch": 7,
-      "druid": 7,
       "sorcerer/wizard": 7,
-      "cleric/oracle": 7,
-      "bard": 6,
+      "druid": 7,
       "shaman": 7,
+      "bard": 6,
+      "cleric/oracle": 7,
+      "witch": 7,
       "skald": 6
     }
   },
@@ -14066,6 +14093,18 @@
     "v": {
       "druid": 8,
       "sorcerer/wizard": 8
+    }
+  },
+  {
+    "s": "ombres-cercadores",
+    "n": "Ombres cercadores",
+    "e": "Searching Shadows",
+    "esc": "il·lusió",
+    "f": "isin",
+    "v": {
+      "bard": 2,
+      "sorcerer/wizard": 2,
+      "skald": 2
     }
   },
   {
@@ -14207,6 +14246,17 @@
     }
   },
   {
+    "s": "sobrecarrega-sensorial",
+    "n": "Sobrecàrrega sensorial",
+    "e": "Sensory Overload",
+    "esc": "encantament",
+    "f": "pa",
+    "v": {
+      "sorcerer/wizard": 2,
+      "witch": 2
+    }
+  },
+  {
     "s": "segell-de-la-serp-sepia",
     "n": "Segell de la serp sèpia",
     "e": "Sepia Snake Sigil",
@@ -14251,11 +14301,11 @@
     "esc": "nigromància",
     "f": "oa",
     "v": {
-      "witch": 5,
-      "cleric/oracle": 5,
-      "spiritualist": 3,
-      "inquisitor": 4,
       "shaman": 4,
+      "cleric/oracle": 5,
+      "inquisitor": 4,
+      "spiritualist": 3,
+      "witch": 5,
       "warpriest": 5
     }
   },
@@ -14288,9 +14338,9 @@
     "esc": "transmutació",
     "f": "oa",
     "v": {
-      "witch": 7,
       "sorcerer/wizard": 7,
-      "spiritualist": 5
+      "spiritualist": 5,
+      "witch": 7
     }
   },
   {
@@ -14362,6 +14412,24 @@
       "sorcerer/wizard": 4,
       "spiritualist": 4,
       "skald": 4
+    }
+  },
+  {
+    "s": "parany-d-ombra",
+    "n": "Parany d'ombra",
+    "e": "Shadow Trap",
+    "esc": "il·lusió",
+    "f": "bos",
+    "v": {
+      "antipaladin": 1,
+      "bard": 1,
+      "bloodrager": 1,
+      "cleric/oracle": 1,
+      "shaman": 1,
+      "sorcerer/wizard": 1,
+      "witch": 1,
+      "skald": 1,
+      "warpriest": 1
     }
   },
   {
@@ -14853,10 +14921,10 @@
     "esc": "encantament",
     "f": "core",
     "v": {
-      "witch": 1,
       "sorcerer/wizard": 1,
-      "bard": 1,
       "shaman": 1,
+      "bard": 1,
+      "witch": 1,
       "skald": 1
     }
   },
@@ -15307,9 +15375,9 @@
     "esc": "abjuració",
     "f": "acg",
     "v": {
-      "witch": 8,
       "sorcerer/wizard": 8,
-      "cleric/oracle": 8
+      "cleric/oracle": 8,
+      "witch": 8
     }
   },
   {
@@ -15347,10 +15415,10 @@
     "esc": "transmutació",
     "f": "uc",
     "v": {
+      "sorcerer/wizard": 3,
+      "druid": 3,
       "alchemist": 3,
       "summoner": 3,
-      "druid": 3,
-      "sorcerer/wizard": 3,
       "hunter": 3,
       "investigator": 3
     }
@@ -15397,8 +15465,8 @@
     "esc": "evocació",
     "f": "oa",
     "v": {
-      "spiritualist": 3,
-      "shaman": 4
+      "shaman": 4,
+      "spiritualist": 3
     }
   },
   {
@@ -15473,8 +15541,8 @@
       "druid": 0,
       "inquisitor": 0,
       "witch": 0,
-      "spiritualist": 0,
       "shaman": 0,
+      "spiritualist": 0,
       "hunter": 0,
       "warpriest": 0
     }
@@ -15748,10 +15816,10 @@
     "esc": "abjuració",
     "f": "acg",
     "v": {
-      "paladin": 1,
       "sorcerer/wizard": 1,
       "cleric/oracle": 1,
       "inquisitor": 1,
+      "paladin": 1,
       "warpriest": 1
     }
   },
@@ -15762,10 +15830,10 @@
     "esc": "abjuració",
     "f": "acg",
     "v": {
-      "paladin": 3,
       "sorcerer/wizard": 3,
       "cleric/oracle": 3,
       "inquisitor": 3,
+      "paladin": 3,
       "warpriest": 3
     }
   },
@@ -15799,8 +15867,8 @@
     "esc": "nigromància",
     "f": "apg",
     "v": {
-      "witch": 9,
-      "sorcerer/wizard": 9
+      "sorcerer/wizard": 9,
+      "witch": 9
     }
   },
   {
@@ -15920,12 +15988,12 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
+      "sorcerer/wizard": 2,
+      "druid": 2,
+      "shaman": 2,
+      "bard": 2,
       "summoner": 2,
       "witch": 2,
-      "druid": 2,
-      "sorcerer/wizard": 2,
-      "bard": 2,
-      "shaman": 2,
       "hunter": 2,
       "skald": 2
     }
@@ -15999,10 +16067,10 @@
     "esc": "transmutació",
     "f": "acg",
     "v": {
-      "witch": 1,
-      "bloodrager": 1,
       "sorcerer/wizard": 1,
-      "magus": 1
+      "magus": 1,
+      "witch": 1,
+      "bloodrager": 1
     }
   },
   {
@@ -16507,10 +16575,10 @@
     "f": "um",
     "v": {
       "sorcerer/wizard": 4,
-      "cleric/oracle": 4,
-      "spiritualist": 4,
-      "inquisitor": 3,
       "bard": 3,
+      "cleric/oracle": 4,
+      "inquisitor": 3,
+      "spiritualist": 4,
       "skald": 3,
       "warpriest": 4
     }
@@ -16522,10 +16590,10 @@
     "esc": "abjuració",
     "f": "oa",
     "v": {
-      "summoner": 4,
       "sorcerer/wizard": 4,
       "cleric/oracle": 4,
       "inquisitor": 4,
+      "summoner": 4,
       "warpriest": 4
     }
   },
@@ -16638,11 +16706,11 @@
     "esc": "evocació",
     "f": "acg",
     "v": {
-      "druid": 3,
-      "bloodrager": 3,
-      "ranger": 3,
       "sorcerer/wizard": 3,
+      "druid": 3,
+      "ranger": 3,
       "magus": 3,
+      "bloodrager": 3,
       "hunter": 3
     }
   },
@@ -16742,12 +16810,12 @@
     "esc": "endevinació",
     "f": "uc",
     "v": {
+      "sorcerer/wizard": 4,
+      "bard": 3,
       "alchemist": 4,
+      "cleric/oracle": 5,
       "summoner": 4,
       "witch": 4,
-      "sorcerer/wizard": 4,
-      "cleric/oracle": 5,
-      "bard": 3,
       "investigator": 4,
       "skald": 3,
       "warpriest": 5
@@ -17180,10 +17248,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 5,
       "sorcerer/wizard": 5,
-      "spiritualist": 5,
       "magus": 5,
+      "alchemist": 5,
+      "spiritualist": 5,
       "investigator": 5
     }
   },
@@ -17194,10 +17262,10 @@
     "esc": "transmutació",
     "f": "um",
     "v": {
-      "alchemist": 6,
       "sorcerer/wizard": 6,
-      "spiritualist": 6,
       "magus": 6,
+      "alchemist": 6,
+      "spiritualist": 6,
       "investigator": 6
     }
   },
@@ -17405,12 +17473,12 @@
     "esc": "conjuració",
     "f": "core",
     "v": {
+      "sorcerer/wizard": 1,
+      "magus": 1,
+      "bard": 1,
+      "spiritualist": 1,
       "summoner": 1,
       "witch": 1,
-      "sorcerer/wizard": 1,
-      "spiritualist": 1,
-      "bard": 1,
-      "magus": 1,
       "skald": 1
     }
   },
@@ -17478,6 +17546,18 @@
       "bard": 4,
       "sorcerer/wizard": 6,
       "skald": 4
+    }
+  },
+  {
+    "s": "recipient-buit",
+    "n": "Recipient buit",
+    "e": "Vacuous Vessel",
+    "esc": "il·lusió",
+    "f": "bm",
+    "v": {
+      "bard": 0,
+      "sorcerer/wizard": 0,
+      "skald": 0
     }
   },
   {
@@ -17568,7 +17648,7 @@
   },
   {
     "s": "ventriloquia",
-    "n": "Ventriloquia",
+    "n": "Ventrilòquia",
     "e": "Ventriloquism",
     "esc": "il·lusió",
     "f": "core",
@@ -17623,8 +17703,8 @@
     }
   },
   {
-    "s": "barreja-de-bomba-de-vibra",
-    "n": "Barreja de bomba de vibra",
+    "s": "barreja-de-bomba-d-escurco",
+    "n": "Barreja de bomba d'escurçó",
     "e": "Viper Bomb Admixture",
     "esc": "conjuració",
     "f": "uc",
@@ -17758,8 +17838,8 @@
     }
   },
   {
-    "s": "planyivol-de-la-banshee",
-    "n": "Planyívol de la banshee",
+    "s": "plany-de-la-banshee",
+    "n": "Plany de la banshee",
     "e": "Wail of the Banshee",
     "esc": "nigromància",
     "f": "core",
@@ -18253,8 +18333,8 @@
     }
   },
   {
-    "s": "eixamplar-auras",
-    "n": "Eixamplar auras",
+    "s": "eixamplar-aures",
+    "n": "Eixamplar aures",
     "e": "Widen Auras",
     "esc": "transmutació",
     "f": "acg",
@@ -18340,9 +18420,9 @@
     "esc": "nigromància",
     "f": "oa",
     "v": {
-      "witch": 7,
+      "shaman": 6,
       "spiritualist": 5,
-      "shaman": 6
+      "witch": 7
     }
   },
   {
@@ -18448,8 +18528,8 @@
     }
   },
   {
-    "s": "corona-de-fulls",
-    "n": "Corona de fulls",
+    "s": "corona-de-fulles",
+    "n": "Corona de fulles",
     "e": "Wreath of Blades",
     "esc": "abjuració",
     "f": "uc",

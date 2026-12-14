@@ -1,0 +1,31 @@
+{
+  "s": "sobrecarrega-sensorial",
+  "n": "Sobrecàrrega sensorial",
+  "e": "Sensory Overload",
+  "esc": "encantament",
+  "sub": "compulsió",
+  "d": [
+    "afecta la ment"
+  ],
+  "f": "pa",
+  "v": {
+    "sorcerer/wizard": 2,
+    "witch": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "curt (25 peus + 5 peus/2 nivells)",
+    "objectiu": [
+      "Objectiu",
+      "1 criatura"
+    ],
+    "durada": "1 assalt/nivell",
+    "tirada": "Voluntat anul·la (vegeu el text)",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Sobrecarregues els sentits de la criatura objectiu i li dificultes la concentració. Mentre dura l'efecte, l'objectiu ha de superar una tirada de salvació de Voluntat amb la mateixa CD que l'efecte original per fer qualsevol acció estàndard o d'assalt complet. Si la falla, la criatura perd l'acció que ha provocat la tirada de salvació. Si la supera, la criatura pot fer l'acció, però l'efecte del conjur no queda anul·lat.</p>"
+  ]
+}

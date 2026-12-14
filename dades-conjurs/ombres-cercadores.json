@@ -1,0 +1,33 @@
+{
+  "s": "ombres-cercadores",
+  "n": "Ombres cercadores",
+  "e": "Searching Shadows",
+  "esc": "il·lusió",
+  "sub": "ombra",
+  "d": [
+    "ombra"
+  ],
+  "f": "isin",
+  "v": {
+    "bard": 2,
+    "sorcerer/wizard": 2,
+    "skald": 2
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V, S",
+    "abast": "mitjà (100 peus + 10 peus/nivell)",
+    "objectiu": [
+      "Efecte",
+      "ombres en una expansió de 10 peus de radi"
+    ],
+    "durada": "concentració",
+    "tirada": "Reflexos parcial",
+    "resistencia": "sí"
+  },
+  "x": {},
+  "desc": [
+    "<p>Uns filaments d'ombra sondegen una àrea buscant una criatura o un objecte que especifiques per la forma, la mida o la textura. Cada assalt, les ombres fan una prova de Percepció a les caselles que toquen, amb un bonificador total igual al teu nivell de llançador + el teu modificador de Carisma o d'Intel·ligència, el que sigui més alt. Pots moure les ombres fins a 30 peus o canviar el criteri de cerca com a part de la concentració en el conjur. Sempre que les ombres entrin en contacte amb una criatura amb resistència a conjurs, has d'intentar una prova de nivell de llançador per superar la seva resistència a conjurs. Si falles, el conjur s'acaba.</p>",
+    "<p>Quan les ombres localitzen l'objecte o la criatura que busques, en coneixes la forma i la mida i pots ordenar a les ombres que intentin agafar-lo. Si les ombres busquen una criatura, l'àrea que cobreixen esdevé terreny difícil per a aquesta criatura, i la criatura ha de superar una tirada de salvació de Reflexos o queda enredada i no es pot moure. Si canvies el criteri de la criatura o l'objecte buscat, o apartes les ombres d'un objectiu enredat, queda alliberat. Si l'objectiu és un objecte que porta una criatura, les ombres intenten una prova de maniobra de combat de desarmar o de robar, segons correspongui, amb el mateix modificador que la seva prova de Percepció. Les ombres poden agafar i moure objectes no màgics que ningú no porti i que pesin fins a 5 lliures.</p>"
+  ]
+}

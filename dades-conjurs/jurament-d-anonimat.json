@@ -1,0 +1,33 @@
+{
+  "s": "jurament-d-anonimat",
+  "n": "Jurament d'anonimat",
+  "e": "Oath of Anonymity",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "isin",
+  "v": {
+    "bard": 0,
+    "inquisitor": 0,
+    "paladin": 1,
+    "sorcerer/wizard": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció estàndard",
+    "components": "V",
+    "abast": "personal",
+    "objectiu": [
+      "Objectiu",
+      "tu"
+    ],
+    "durada": "10 minuts/nivell",
+    "tirada": "",
+    "resistencia": ""
+  },
+  "x": {},
+  "desc": [
+    "<p>Jures no revelar la teva identitat, i la màgia impedeix que ningú la descobreixi mentre evitis ensenyar la cara o altres trets fàcilment identificables. El conjur et distorsiona la veu i altera subtilment el teu llenguatge corporal i l'aspecte del teu equip i dels animals que facis servir, ja siguin companys, muntures o d'un altre tipus. Aquest conjur no fa que sembli que ets una criatura d'un altre tipus, ni canvia la teva alçada o complexió aparents.</p>",
+    "<p>Aquest conjur et dona un bonificador +10 a les proves de Disfressar-se per amagar la teva identitat, però no a les proves per fer-te passar per algú en concret. El conjur distorsiona l'aspecte de la teva veu, del teu equip i dels teus animals de la mateixa manera cada vegada, i crea bàsicament una personalitat alternativa que poden reconèixer els qui l'han observada abans.</p>"
+  ]
+}

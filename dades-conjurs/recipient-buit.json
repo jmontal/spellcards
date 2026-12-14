@@ -1,0 +1,31 @@
+{
+  "s": "recipient-buit",
+  "n": "Recipient buit",
+  "e": "Vacuous Vessel",
+  "esc": "il·lusió",
+  "sub": "miratge",
+  "d": [],
+  "f": "bm",
+  "v": {
+    "bard": 0,
+    "sorcerer/wizard": 0,
+    "skald": 0
+  },
+  "c": {
+    "temps": "1 acció ràpida",
+    "components": "V",
+    "abast": "contacte",
+    "objectiu": [
+      "Objectiu",
+      "recipient tocat"
+    ],
+    "durada": "1 assalt/nivell (D)",
+    "tirada": "Voluntat anul·la, vegeu el text",
+    "resistencia": "sí, vegeu el text"
+  },
+  "x": {},
+  "desc": [
+    "<p>Aquest conjur fa que una bossa, un cofre, un sac o un altre recipient sembli buit, tant a la vista com al tacte. El recipient no pot fer més d'1 peu cúbic per nivell de llançador, o el conjur falla. Qualsevol que miri dins del recipient o hi fiqui la mà ha de superar una tirada de salvació de Voluntat o percebrà el recipient com si fos completament buit. Tots els objectes que hi havia dins quan es va llançar el conjur hi continuen sent, però no es poden detectar si no es treuen de la bossa (per exemple, per algú que els pugui percebre o que capgiri el recipient).</p>",
+    "<p>Llançar <i>recipient buit</i> sobre un altre recipient, o posar un objecte nou al recipient existent, descarta immediatament el conjur que estava actiu.</p>"
+  ]
+}
