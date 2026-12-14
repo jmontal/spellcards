@@ -1889,13 +1889,13 @@ curar ferides lleus / Domini de curació 1"></textarea>
             <legend id="legend-slots-conjurs">Conjurs disponibles al dia per nivell (màx. 7 per nivell)</legend>
 
             <div class="slots-graella">
-              <label class="slot-camp">
+              <label class="slot-camp"> 
                 <span>Cantrips</span>
-                <input type="number" id="slots-nivell-0" data-nivell="0" min="0" max="7" value="4" />
+                <input type="number" id="slots-nivell-0" data-nivell="0" min="0" max="7" value="0" />
               </label>
               <label class="slot-camp">
                 <span>Nivell 1</span>
-                <input type="number" id="slots-nivell-1" data-nivell="1" min="0" max="7" value="2" />
+                <input type="number" id="slots-nivell-1" data-nivell="1" min="0" max="7" value="0" />
               </label>
               <label class="slot-camp">
                 <span>Nivell 2</span>
@@ -1950,7 +1950,7 @@ curar ferides lleus / Domini de curació 1"></textarea>
                 </label>
                 <label class="comptador-addicional-camp">
                   <span>Màxim</span>
-                  <input type="number" id="extra-max-1" min="0" max="12" value="4" />
+                  <input type="number" id="extra-max-1" min="0" max="12" value="0" />
                 </label>
                 <label class="comptador-addicional-camp">
                   <span>Nota petita</span>
@@ -2358,6 +2358,9 @@ curar ferides lleus / Domini de curació 1"></textarea>
     aplicarAjustosImpressioCSS(true);
 
     function calcularMaximSlotsPerAmplada() {
+
+      return 8; // Valor fixat per evitar problemes de mesura amb el CSS i el DOM. Si vols provar la mesura real, descomenta el codi següent.
+
       const sondeig = document.createElement("div");
       sondeig.className = "carta carta-revers carta-revers-tapa-interior carta-revers-conjurs-diaris";
       sondeig.style.position = "fixed";
@@ -2391,6 +2394,8 @@ curar ferides lleus / Domini de curació 1"></textarea>
       const ampleDc = dcEl ? dcEl.getBoundingClientRect().width : 19;
       const ampleExtraDreta = dretaEl ? Math.max(0, dretaEl.getBoundingClientRect().width - ampleDc) : 4;
 
+      alert(`Ample de la fila: ${ampleFila}px, Ample de l'etiqueta: ${ampleEtiq}px, Ample del DC: ${ampleDc}px, Ample extra a la dreta: ${ampleExtraDreta}px`);
+
       sondeig.remove();
 
       const ampleDisponibleCaselles = Math.max(
@@ -2398,6 +2403,7 @@ curar ferides lleus / Domini de curació 1"></textarea>
         ampleFila - ampleEtiq - ampleDc - ampleExtraDreta - 10
       );
       const caben = Math.floor((ampleDisponibleCaselles + 2.0) / PAS_CASELLA_PX);
+
       return Math.max(1, Math.min(MAX_CONJURS_PER_NIVELL_BASE, caben));
     }
 
